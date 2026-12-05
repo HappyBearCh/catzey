@@ -1,0 +1,69 @@
+import Link from 'next/link';
+import { imageUrl, objectShelf, type FreerObject } from '@/lib/collections';
+import { getGroup } from '@/lib/number-groups';
+
+/**
+ * One picture from the Freer Gallery, as the Smithsonian publishes it. Every
+ * word on the card is the museum's except the shelf line, which is ours.
+ */
+export function FreerObjectCard({ obj, eager = false }: { obj: FreerObject; eager?: boolean }) {
+  const shelf = objectShelf(obj);
+  // One frame for every picture: hanging scrolls, screens and album leaves
+  // differ wildly in shape, and a grid of mismatched heights leaves gaps. The
+  // whole image always shows, letterboxed inside the frame.
+  const ratio = 1.25;
+  const by = [obj.artist, obj.date].filter(Boolean).join(' · ');
+
+  return (
+    <article id={obj.accession} className="manga-panel h-full flex flex-col scroll-mt-24">
+      <a
+        href={obj.link}
+        className="relative block overflow-hidden bg-paper-2 dark:bg-ground-2 border-b-2 border-[rgb(var(--ink-line))]"
+        style={{ aspectRatio: `1 / ${ratio}` }}
+        rel="noopener"
+        aria-label={`${obj.title} at the National Museum of Asian Art`}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element -- served and scaled by the Smithsonian's own image service */}
+        <img
+          src={imageUrl(obj, 480)}
+          alt={obj.alt ? `${obj.title} — ${obj.alt.toLowerCase()}` : obj.title}
+          width={480}
+          height={Math.round(480 * ratio)}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+          className="absolute inset-0 w-full h-full p-3 object-contain"
+        />
+      </a>
+      <div className="p-4 flex flex-col gap-1.5 flex-1">
+        <h3 className="font-display text-base font-semibold leading-snug text-ink dark:text-parchment">
+          {obj.title}
+        </h3>
+        {by && <p className="text-sm text-ink-2 dark:text-parchment/75">{by}</p>}
+        {obj.medium && <p className="text-xs text-ink-muted dark:text-parchment/55">{obj.medium}</p>}
+        {obj.label && (
+          <details className="mt-1 text-sm">
+            <summary className="cursor-pointer eyebrow py-1">The museum&rsquo;s label</summary>
+            <p className="mt-1 leading-relaxed text-ink-2 dark:text-parchment/75">{obj.label}</p>
+          </details>
+        )}
+        <span className="flex-1" />
+        <div className="flex items-center justify-between gap-2 pt-2 mt-1 border-t border-line text-xs">
+          <Link
+            href={`/number/${shelf.value}`}
+            className="inline-flex items-center gap-1.5 py-1 hover:text-gold transition-colors"
+            title={shelf.by === 'year' ? `Dated ${shelf.raw}, which reduces to ${shelf.value}` : `Title letters total ${shelf.raw}, which reduces to ${shelf.value}`}
+          >
+            <span className="sigil sigil-sm" aria-hidden="true">{shelf.value}</span>
+            <span>
+              {shelf.by === 'year' ? `${shelf.raw} → ` : ''}
+              {getGroup(shelf.value).shelf}
+            </span>
+          </Link>
+          <a href={obj.link} rel="noopener" className="py-1 text-ink-muted dark:text-parchment/55 hover:text-gold transition-colors">
+            {obj.accession} ↗
+          </a>
+        </div>
+      </div>
+    </article>
+  );
+}

@@ -5,6 +5,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { OnThisPage } from '@/components/OnThisPage';
 import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headings';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
+import { CollectionStrip } from '@/components/CollectionStrip';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { notFound } from 'next/navigation';
 import {
@@ -199,6 +200,8 @@ export default async function LearnTopicPage({ params }: Props) {
       {reading && (
         <div className="ref-prose mt-12" dangerouslySetInnerHTML={{ __html: reading }} />
       )}
+
+      <CollectionStrip kind="learn" slug={topic.slug} className="mt-12" />
 
       <ShelfNeighbours
         title={topic.title}

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { getObjectsOnShelf, imageUrl } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import {
   GROUP_NUMBERS,
@@ -83,6 +84,8 @@ export default async function ShelfPage({ params }: { params: Promise<{ n: strin
   const group = getGroup(n);
   const profile = groupProfile(n);
   const entries = await getShelf(n);
+  // Labelled pictures first: they are the ones with something to read.
+  const pictures = getObjectsOnShelf(n).sort((a, b) => Number(!!b.label) - Number(!!a.label));
 
   const sections = KIND_ORDER.map((kind) => ({
     kind,
@@ -208,6 +211,46 @@ export default async function ShelfPage({ params }: { params: Promise<{ n: strin
             </section>
           ))}
         </>
+      )}
+
+      {pictures.length > 0 && (
+        <section className="mb-12" aria-labelledby="freer-pictures">
+          <div className="flex items-baseline gap-4 mb-3 pb-2 border-b border-line">
+            <h2 id="freer-pictures" className="chapter-title text-lg">
+              <span>From the Freer Gallery</span>
+            </h2>
+            <span className="flex-1" />
+            <span className="eyebrow text-ink-muted dark:text-parchment/55">{pictures.length}</span>
+          </div>
+          <p className="text-sm text-ink-muted dark:text-parchment/60 mb-5">
+            Edo-period paintings from the Smithsonian&rsquo;s open-access collection that reduce to {n} —
+            by the year they were painted where the museum gives one, otherwise by their title.{' '}
+            <Link href="/collections" className="underline decoration-dotted hover:text-gold">
+              About the collection
+            </Link>
+          </p>
+          <ul className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
+            {pictures.slice(0, 12).map((o) => (
+              <li key={o.id}>
+                <Link href={`/collections/${o.group}#${o.accession}`} className="group block">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- scaled by the Smithsonian's image service */}
+                  <img
+                    src={imageUrl(o, 240)}
+                    alt=""
+                    width={240}
+                    height={240}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full aspect-square object-cover bg-paper-2 dark:bg-ground-2 border border-line group-hover:border-gold transition-colors"
+                  />
+                  <span className="block text-xs leading-snug mt-1.5 line-clamp-2 text-ink-2 dark:text-parchment/75 group-hover:text-gold">
+                    {o.title}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <nav className="flex items-stretch justify-between gap-4 border-t border-line pt-6 mt-14">

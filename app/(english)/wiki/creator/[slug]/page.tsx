@@ -6,6 +6,9 @@ import { OnThisPage } from '@/components/OnThisPage';
 import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headings';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
+import { LocAuthorityPanel } from '@/components/LocAuthorityPanel';
+import { CollectionStrip } from '@/components/CollectionStrip';
+import { getLocAuthority, formatLocDate, locYear, type LocAuthority } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import { getCreator, getAllCreators, getWorksByCreator, getWorksBySlugs, getLearnTopic, type Creator, type Work } from '@/lib/education';
 import { metaDescription, splitReading, documentTitle } from '@/lib/seo';
@@ -56,7 +59,7 @@ function creatorLead(creator: Creator, works: Work[]): string {
  * The questions people search about a creator, answered from the profile's
  * own fields and the works that credit it — nothing is written per creator.
  */
-function quickAnswers(creator: Creator, works: Work[]): { question: string; answer: string }[] {
+function quickAnswers(creator: Creator, works: Work[], loc?: LocAuthority): { question: string; answer: string }[] {
   const qa: { question: string; answer: string }[] = [];
   const n = creator.name;
   if (works.length > 0) {
@@ -75,6 +78,13 @@ function quickAnswers(creator: Creator, works: Work[]): { question: string; answ
   }
   if (creator.bornYear) {
     qa.push({ question: `When was ${n} born?`, answer: `${n} was born in ${creator.bornYear}.` });
+  } else if (loc && formatLocDate(loc.birthDate)) {
+    // Our profile gives no year; the Library of Congress record does, and the
+    // answer says whose figure it is.
+    qa.push({
+      question: `When was ${n} born?`,
+      answer: `The Library of Congress name authority file gives ${formatLocDate(loc.birthDate)}.`,
+    });
   }
   if (creator.nativeName) {
     qa.push({ question: `How is ${n} written in Japanese?`, answer: `${n} is written ${creator.nativeName}.` });
@@ -133,7 +143,9 @@ export default async function CreatorPage({ params }: Props) {
   const headings = extractHeadings(body);
   const { standfirst, rest } = splitStandfirst(body);
   const guide = getLearnTopic(`where-to-start-with-${creator.slug}`);
-  const answers = quickAnswers(creator, works);
+  const loc = getLocAuthority(creator.slug);
+  const answers = quickAnswers(creator, works, loc);
+  const locBorn = loc && !creator.bornYear ? locYear(loc.birthDate) : null;
   const faqLd = answers.length > 0 && {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -154,7 +166,10 @@ export default async function CreatorPage({ params }: Props) {
     jobTitle: ROLE_TITLE[creator.role] ?? creator.role,
     description: creator.bioSource ?? creator.bio,
     ...(creator.imageUrl && { image: creator.imageUrl }),
-    ...(creator.bornYear && { birthDate: String(creator.bornYear) }),
+    ...(creator.bornYear ? { birthDate: String(creator.bornYear) } : locBorn ? { birthDate: String(locBorn) } : {}),
+    ...(loc?.deathDate && locYear(loc.deathDate) && { deathDate: loc.deathDate.replace(/\?$/, '') }),
+    // The national library's identifier for the same person.
+    ...(loc && { sameAs: [loc.uri] }),
     // The works point back here through their own `author` @id; listing them
     // as knowsAbout would claim them as subjects rather than creations.
   };
@@ -217,6 +232,10 @@ export default async function CreatorPage({ params }: Props) {
         about={`${BASE}/wiki/creator/${creator.slug}#person`}
         className="mt-6"
       />
+
+      {loc && <LocAuthorityPanel authority={loc} bornYear={creator.bornYear} className="mt-8" />}
+
+      <CollectionStrip kind="creators" slug={creator.slug} className="mt-10" />
 
       {works.length > 0 && (
         <section className="mt-10 pt-6 border-t border-site-border">

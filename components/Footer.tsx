@@ -10,6 +10,7 @@ const COLUMNS = [
       { label: 'Series & creators', href: '/wiki' },
       { label: 'Guides', href: '/guides' },
       { label: 'Essays', href: '/series' },
+      { label: 'Before manga', href: '/collections' },
     ],
   },
   {
@@ -30,6 +31,7 @@ const COLUMNS = [
       { label: 'How filing works', href: '/numbers' },
       { label: 'Numerology guide', href: '/numerology' },
       { label: 'Editorial policy', href: '/editorial-policy' },
+      { label: 'Open data', href: '/open-data' },
       { label: 'Contact', href: '/contact' },
     ],
   },

@@ -1,0 +1,3813 @@
+{
+  "source": "Library of Congress Name Authority File (id.loc.gov)",
+  "retrieved": "2026-12-05",
+  "authorities": [
+    {
+      "slug": "adachitoka",
+      "lccn": "n2007061996",
+      "uri": "https://id.loc.gov/authorities/names/n2007061996",
+      "heading": "Adachi, Toka",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Manga artists"
+      ],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Alive, 2007-; joint pseudonym of two manga artists"
+    },
+    {
+      "slug": "ai-yazawa",
+      "lccn": "no2004009089",
+      "uri": "https://id.loc.gov/authorities/names/no2004009089",
+      "heading": "Yazawa, Ai, 1967-",
+      "nativeLabels": [
+        "矢沢あい"
+      ],
+      "birthDate": "1967",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "aidairo",
+      "lccn": "no2020040449",
+      "uri": "https://id.loc.gov/authorities/names/no2020040449",
+      "heading": "AidaIro (Fantasy comic writer)",
+      "nativeLabels": [
+        "あいだいろ (Fantasy comic writer)"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "aka-akasaka",
+      "lccn": "no2018089541",
+      "uri": "https://id.loc.gov/authorities/names/no2018089541",
+      "heading": "Akasaka, Aka",
+      "nativeLabels": [
+        "赤坂アカ"
+      ],
+      "birthDate": "1988",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "akane-shimizu",
+      "lccn": "no2017012024",
+      "uri": "https://id.loc.gov/authorities/names/no2017012024",
+      "heading": "Shimizu, Akane",
+      "nativeLabels": [
+        "清水, 茜"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "aki-hamaji",
+      "lccn": "no2023130047",
+      "uri": "https://id.loc.gov/authorities/names/no2023130047",
+      "heading": "Hamazi, Aki",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Miyazaki-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "reviewed",
+      "evidence": "Bocchi the Rock! 1, 2023"
+    },
+    {
+      "slug": "akihito-tsukushi",
+      "lccn": "no2018164227",
+      "uri": "https://id.loc.gov/authorities/names/no2018164227",
+      "heading": "Tsukushi, Akihito, 1979-",
+      "nativeLabels": [
+        "つくしあきひと"
+      ],
+      "birthDate": "1979-05-05",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "akiko-higashimura",
+      "lccn": "n2011008067",
+      "uri": "https://id.loc.gov/authorities/names/n2011008067",
+      "heading": "Higashimura, Akiko",
+      "nativeLabels": [
+        "東村アキコ"
+      ],
+      "birthDate": "1975-10-15",
+      "deathDate": null,
+      "birthPlace": "Miyazaki-ken (Japan)",
+      "occupations": [
+        "Artist"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "akimi-yoshida",
+      "lccn": "nr99017841",
+      "uri": "https://id.loc.gov/authorities/names/nr99017841",
+      "heading": "Yoshida, Akimi",
+      "nativeLabels": [
+        "吉田秋生"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "akira-amano",
+      "lccn": "no2008150576",
+      "uri": "https://id.loc.gov/authorities/names/no2008150576",
+      "heading": "Amano, Akira, 1973-",
+      "nativeLabels": [
+        "あまの あきら",
+        "天野明"
+      ],
+      "birthDate": "1973",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "akira-hanasaki",
+      "lccn": "nr98007024",
+      "uri": "https://id.loc.gov/authorities/names/nr98007024",
+      "heading": "Hanasaki, Akira, 1956-",
+      "nativeLabels": [
+        "花咲アキラ"
+      ],
+      "birthDate": "1956",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "akira-toriyama",
+      "lccn": "nr95046446",
+      "uri": "https://id.loc.gov/authorities/names/nr95046446",
+      "heading": "Toriyama, Akira, 1955-2024",
+      "nativeLabels": [
+        "鳥山明"
+      ],
+      "birthDate": "1955",
+      "deathDate": "2024-03-01",
+      "birthPlace": null,
+      "occupations": [
+        "Comics writers"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "arina-tanemura",
+      "lccn": "nb2008006697",
+      "uri": "https://id.loc.gov/authorities/names/nb2008006697",
+      "heading": "Tanemura, Arina",
+      "nativeLabels": [
+        "種村有菜"
+      ],
+      "birthDate": "1978-03-12",
+      "deathDate": null,
+      "birthPlace": "Ichinomiya-shi (Japan)",
+      "occupations": [
+        "Artists"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "atsushi-okubo",
+      "lccn": "n2009068773",
+      "uri": "https://id.loc.gov/authorities/names/n2009068773",
+      "heading": "Ōkubo, Atsushi",
+      "nativeLabels": [
+        "大久保篤"
+      ],
+      "birthDate": "1979-09-20",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "aya-nakahara",
+      "lccn": "no2007158657",
+      "uri": "https://id.loc.gov/authorities/names/no2007158657",
+      "heading": "Nakahara, Aya",
+      "nativeLabels": [
+        "中原アヤ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "bisco-hatori",
+      "lccn": "no2007122207",
+      "uri": "https://id.loc.gov/authorities/names/no2007122207",
+      "heading": "Hatori, Bisco",
+      "nativeLabels": [
+        "葉鳥ビスコ"
+      ],
+      "birthDate": "1975-08-30",
+      "deathDate": null,
+      "birthPlace": "Saitama-ken (Japan)",
+      "occupations": [
+        "Artists"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "boichi",
+      "lccn": "no2013099862",
+      "uri": "https://id.loc.gov/authorities/names/no2013099862",
+      "heading": "Boichi, 1973-",
+      "nativeLabels": [
+        "ボウイチ"
+      ],
+      "birthDate": "1973-01-29",
+      "deathDate": null,
+      "birthPlace": "Seoul (Korea)",
+      "occupations": [
+        "Manga creator"
+      ],
+      "fields": [
+        "Manga publishing"
+      ],
+      "matchedBy": "romanized+year"
+    },
+    {
+      "slug": "buronson",
+      "lccn": "n2006087051",
+      "uri": "https://id.loc.gov/authorities/names/n2006087051",
+      "heading": "Buronson, 1947-",
+      "nativeLabels": [
+        "武論尊"
+      ],
+      "birthDate": "1947-06-16",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "chica-umino",
+      "lccn": "no2004041916",
+      "uri": "https://id.loc.gov/authorities/names/no2004041916",
+      "heading": "Umino, Chica",
+      "nativeLabels": [
+        "羽海野チカ",
+        "우미노 치카"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Cartoonists"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "chugong",
+      "lccn": "n2020059546",
+      "uri": "https://id.loc.gov/authorities/names/n2020059546",
+      "heading": "Ch'ugong",
+      "nativeLabels": [
+        "추공"
+      ],
+      "birthDate": "1984",
+      "deathDate": null,
+      "birthPlace": "Pusan (Korea)",
+      "occupations": [
+        "Novelists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "coolkyousinnjya",
+      "lccn": "no2018074798",
+      "uri": "https://id.loc.gov/authorities/names/no2018074798",
+      "heading": "Coolkyousinnjya (Manga author)",
+      "nativeLabels": [
+        "クール教信者‏ (Manga author)"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "daisuke-hagiwara",
+      "lccn": "no2015153119",
+      "uri": "https://id.loc.gov/authorities/names/no2015153119",
+      "heading": "Hagiwara, Daisuke",
+      "nativeLabels": [
+        "萩原ダイスケ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Author",
+        "Illustrator"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "eiichiro-oda",
+      "lccn": "nb2007009259",
+      "uri": "https://id.loc.gov/authorities/names/nb2007009259",
+      "heading": "Oda, Eiichirō, 1975-",
+      "nativeLabels": [
+        "おだえいいちろう",
+        "尾田栄一郎"
+      ],
+      "birthDate": "1975-01-01",
+      "deathDate": null,
+      "birthPlace": "Kumamoto-shi, Japan",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "fujiko-f-fujio",
+      "lccn": "no2015047766",
+      "uri": "https://id.loc.gov/authorities/names/no2015047766",
+      "heading": "Fujiko, Fujio F., 1933-1996",
+      "nativeLabels": [
+        "藤子・F・不二雄",
+        "藤子不二雄, F."
+      ],
+      "birthDate": "1933-12-01",
+      "deathDate": "1996-09-23",
+      "birthPlace": "Toyama-ken (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "fumi-yoshinaga",
+      "lccn": "no2004018568",
+      "uri": "https://id.loc.gov/authorities/names/no2004018568",
+      "heading": "Yoshinaga, Fumi, 1971-",
+      "nativeLabels": [
+        "よしながふみ"
+      ],
+      "birthDate": "1971",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "gege-akutami",
+      "lccn": "no2020040173",
+      "uri": "https://id.loc.gov/authorities/names/no2020040173",
+      "heading": "Akutami, Gege, 1992-",
+      "nativeLabels": [
+        "芥見, 下々"
+      ],
+      "birthDate": "1992",
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Cartoonists",
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "gido-amagakure",
+      "lccn": "no2016126902",
+      "uri": "https://id.loc.gov/authorities/names/no2016126902",
+      "heading": "Amagakure, Gido",
+      "nativeLabels": [
+        "雨隠, ギド"
+      ],
+      "birthDate": "19uu-08-21",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Illustration of books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "go-nagai",
+      "lccn": "nr96023300",
+      "uri": "https://id.loc.gov/authorities/names/nr96023300",
+      "heading": "Nagai, Gō, 1945-",
+      "nativeLabels": [
+        "永井豪"
+      ],
+      "birthDate": "1945-09-06",
+      "deathDate": null,
+      "birthPlace": "Wajima-shi (Japan)",
+      "occupations": [
+        "Cartoonists",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Science fiction",
+        "Fantasy fiction",
+        "Horror tales",
+        "Erotica"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "goseki-kojima",
+      "lccn": "no2002076583",
+      "uri": "https://id.loc.gov/authorities/names/no2002076583",
+      "heading": "Kojima, Gōseki",
+      "nativeLabels": [
+        "小島剛夕"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "gosho-aoyama",
+      "lccn": "no2005103956",
+      "uri": "https://id.loc.gov/authorities/names/no2005103956",
+      "heading": "Aoyama, Gōshō",
+      "nativeLabels": [
+        "青山剛昌"
+      ],
+      "birthDate": "1963",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hajime-isayama",
+      "lccn": "n2011043217",
+      "uri": "https://id.loc.gov/authorities/names/n2011043217",
+      "heading": "Isayama, Hajime, 1986-",
+      "nativeLabels": [
+        "諫山創"
+      ],
+      "birthDate": "1986",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hajime-komoto",
+      "lccn": "no2021094387",
+      "uri": "https://id.loc.gov/authorities/names/no2021094387",
+      "heading": "Komoto, Hajime",
+      "nativeLabels": [
+        "甲本, 一"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "haro-aso",
+      "lccn": "no2010154472",
+      "uri": "https://id.loc.gov/authorities/names/no2010154472",
+      "heading": "Aso, Haro, 1980-",
+      "nativeLabels": [],
+      "birthDate": "1980",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "reviewed",
+      "evidence": "Hyde & Closer, 2010; Shonen Sunday"
+    },
+    {
+      "slug": "haruichi-furudate",
+      "lccn": "no2016005180",
+      "uri": "https://id.loc.gov/authorities/names/no2016005180",
+      "heading": "Furudate, Haruichi, 1983-",
+      "nativeLabels": [
+        "古舘春一"
+      ],
+      "birthDate": "1983-03-07",
+      "deathDate": null,
+      "birthPlace": "Iwate-ken (Japan)",
+      "occupations": [
+        "Comics writers"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "haruko-ichikawa",
+      "lccn": "no2017138198",
+      "uri": "https://id.loc.gov/authorities/names/no2017138198",
+      "heading": "Ichikawa, Haruko, 1980-",
+      "nativeLabels": [
+        "市川春子"
+      ],
+      "birthDate": "1980",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hayao-miyazaki",
+      "lccn": "nr93013379",
+      "uri": "https://id.loc.gov/authorities/names/nr93013379",
+      "heading": "Miyazaki, Hayao, 1941-",
+      "nativeLabels": [
+        "宮崎駿"
+      ],
+      "birthDate": "1941-01-05",
+      "deathDate": null,
+      "birthPlace": "Bunkyō-ku (Tokyo, Japan)",
+      "occupations": [
+        "Motion picture directors",
+        "Motion picture producers",
+        "Comics writers",
+        "Comic book artists",
+        "Animators"
+      ],
+      "fields": [
+        "Animated films--Production and direction",
+        "Animation (Cinematography)",
+        "Comics (Graphic works)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hideaki-sorachi",
+      "lccn": "no2008158561",
+      "uri": "https://id.loc.gov/authorities/names/no2008158561",
+      "heading": "Sorachi, Hideaki",
+      "nativeLabels": [
+        "소라치 히데아키",
+        "そらち ひであき",
+        "空知 英秋"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hikaru-nakamura",
+      "lccn": "no2016096109",
+      "uri": "https://id.loc.gov/authorities/names/no2016096109",
+      "heading": "Nakamura, Hikaru, 1984-",
+      "nativeLabels": [
+        "なかむらひかる",
+        "中村光"
+      ],
+      "birthDate": "1984-04-21",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiro-fujiwara",
+      "lccn": "no2010057978",
+      "uri": "https://id.loc.gov/authorities/names/no2010057978",
+      "heading": "Fujiwara, Hiro",
+      "nativeLabels": [
+        "和泉 ヒロ"
+      ],
+      "birthDate": "1981-12-23",
+      "deathDate": null,
+      "birthPlace": "Hyōgo-ken (Japan)",
+      "occupations": [
+        "Manga artist"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiro-mashima",
+      "lccn": "n2005006590",
+      "uri": "https://id.loc.gov/authorities/names/n2005006590",
+      "heading": "Mashima, Hiro, 1977-",
+      "nativeLabels": [
+        "真島ヒロ"
+      ],
+      "birthDate": "1977-05-03",
+      "deathDate": null,
+      "birthPlace": "Nagano-ken (Japan)",
+      "occupations": [
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiroaki-samura",
+      "lccn": "no99045266",
+      "uri": "https://id.loc.gov/authorities/names/no99045266",
+      "heading": "Samura, Hiroaki",
+      "nativeLabels": [
+        "沙村広明"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hirohiko-araki",
+      "lccn": "no2006062352",
+      "uri": "https://id.loc.gov/authorities/names/no2006062352",
+      "heading": "Araki, Hirohiko, 1960-",
+      "nativeLabels": [
+        "荒木飛呂彦"
+      ],
+      "birthDate": "1960-06-07",
+      "deathDate": null,
+      "birthPlace": "Sendai-shi (Miyagi-ken, Japan)",
+      "occupations": [
+        "Mangaka"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiromu-arakawa",
+      "lccn": "nr2006010019",
+      "uri": "https://id.loc.gov/authorities/names/nr2006010019",
+      "heading": "Arakawa, Hiromu, 1973-",
+      "nativeLabels": [
+        "荒川弘"
+      ],
+      "birthDate": "1973",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiroshi-shiibashi",
+      "lccn": "no2011021071",
+      "uri": "https://id.loc.gov/authorities/names/no2011021071",
+      "heading": "Shiibashi, Hiroshi, 1980-",
+      "nativeLabels": [
+        "椎橋寬"
+      ],
+      "birthDate": "1980",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiroya-oku",
+      "lccn": "no2006043783",
+      "uri": "https://id.loc.gov/authorities/names/no2006043783",
+      "heading": "Oku, Hiroya",
+      "nativeLabels": [
+        "奥浩哉"
+      ],
+      "birthDate": "1967-09-16",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hiroyuki-asada",
+      "lccn": "no2009140526",
+      "uri": "https://id.loc.gov/authorities/names/no2009140526",
+      "heading": "Asada, Hiroyuki, 1968-",
+      "nativeLabels": [],
+      "birthDate": "1968-02-15",
+      "deathDate": null,
+      "birthPlace": "Yokohama-shi (Japan)",
+      "occupations": [
+        "Author",
+        "Illustrator"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "hiroyuki-takei",
+      "lccn": "nb2008003008",
+      "uri": "https://id.loc.gov/authorities/names/nb2008003008",
+      "heading": "Takei, Hiroyuki",
+      "nativeLabels": [
+        "武井博之"
+      ],
+      "birthDate": "1972-05-15",
+      "deathDate": null,
+      "birthPlace": "Yomogita-mura (Japan)",
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "hitoshi-iwaaki",
+      "lccn": "no2003049069",
+      "uri": "https://id.loc.gov/authorities/names/no2003049069",
+      "heading": "Iwaaki, Hitoshi",
+      "nativeLabels": [
+        "岩明均"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "ichigo-takano",
+      "lccn": "no2017001218",
+      "uri": "https://id.loc.gov/authorities/names/no2017001218",
+      "heading": "Takano, Ichigo, 1986-",
+      "nativeLabels": [
+        "高野, 苺"
+      ],
+      "birthDate": "1986",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Illustration of books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "ikki-kajiwara",
+      "lccn": "n95077879",
+      "uri": "https://id.loc.gov/authorities/names/n95077879",
+      "heading": "Kajiwara, Ikki, 1936-1987",
+      "nativeLabels": [
+        "梶原一騎"
+      ],
+      "birthDate": "1936",
+      "deathDate": "1987-01-21",
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "inio-asano",
+      "lccn": "no2009179816",
+      "uri": "https://id.loc.gov/authorities/names/no2009179816",
+      "heading": "Asano, Inio, 1980-",
+      "nativeLabels": [
+        "浅野いにお"
+      ],
+      "birthDate": "1980-09-22",
+      "deathDate": null,
+      "birthPlace": "Ibaraki-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "io-sakisaka",
+      "lccn": "no2012142583",
+      "uri": "https://id.loc.gov/authorities/names/no2012142583",
+      "heading": "Sakisaka, Io",
+      "nativeLabels": [
+        "咲坂, 伊緖"
+      ],
+      "birthDate": "19uu-06-08",
+      "deathDate": null,
+      "birthPlace": "Tokyo, Japan",
+      "occupations": [
+        "Graphic novel illustrator",
+        "Graphic novel writer"
+      ],
+      "fields": [
+        "Illustrations",
+        "Writing"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "izumi-matsumoto",
+      "lccn": "nr98039128",
+      "uri": "https://id.loc.gov/authorities/names/nr98039128",
+      "heading": "Matsumoto, Izumi, 1958-2020",
+      "nativeLabels": [
+        "まつもと泉"
+      ],
+      "birthDate": "1958",
+      "deathDate": "2020-10-06",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "izumi-tsubaki",
+      "lccn": "no2010127244",
+      "uri": "https://id.loc.gov/authorities/names/no2010127244",
+      "heading": "Tsubaki, Izumi",
+      "nativeLabels": [
+        "椿, いづみ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Saitama-ken (Japan)",
+      "occupations": [
+        "Manga artist"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "jang-sung-rak",
+      "lccn": "n2023027088",
+      "uri": "https://id.loc.gov/authorities/names/n2023027088",
+      "heading": "Chang, Sŏng-nak, 1985-2022",
+      "nativeLabels": [
+        "장 성락"
+      ],
+      "birthDate": "1985",
+      "deathDate": "2022-07-23",
+      "birthPlace": null,
+      "occupations": [
+        "Comic book artists",
+        "Illustrators",
+        "Comics writers",
+        "Chief executive officers"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "jiro-taniguchi",
+      "lccn": "nr95021887",
+      "uri": "https://id.loc.gov/authorities/names/nr95021887",
+      "heading": "Taniguchi, Jirō",
+      "nativeLabels": [
+        "谷口ジロー",
+        "谷口治郎"
+      ],
+      "birthDate": "1947-08-14",
+      "deathDate": "2017-02-11",
+      "birthPlace": "Tottori-shi (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "julietta-suzuki",
+      "lccn": "no2009161247",
+      "uri": "https://id.loc.gov/authorities/names/no2009161247",
+      "heading": "Suzuki, Julietta",
+      "nativeLabels": [
+        "鈴木ジユリエツタ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Karakuri Odette, 2009; Japanese mangaka"
+    },
+    {
+      "slug": "jun-mayuzuki",
+      "lccn": "no2019027938",
+      "uri": "https://id.loc.gov/authorities/names/no2019027938",
+      "heading": "Mayuzuki, Jun, 1983-",
+      "nativeLabels": [
+        "眉月じゅん"
+      ],
+      "birthDate": "1983-04-27",
+      "deathDate": null,
+      "birthPlace": "Yokohama-shi (Japan)",
+      "occupations": [
+        "Cartoonists",
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "jun-mochizuki",
+      "lccn": "no2009197657",
+      "uri": "https://id.loc.gov/authorities/names/no2009197657",
+      "heading": "Mochizuki, Jun",
+      "nativeLabels": [
+        "望月淳"
+      ],
+      "birthDate": "19XX-12-22",
+      "deathDate": null,
+      "birthPlace": "Kanagawa-ken (Japan)",
+      "occupations": [
+        "Artists"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "junji-ito",
+      "lccn": "no2007123944",
+      "uri": "https://id.loc.gov/authorities/names/no2007123944",
+      "heading": "Itō, Junji, 1963-",
+      "nativeLabels": [
+        "伊藤潤二"
+      ],
+      "birthDate": "1963-07-31",
+      "deathDate": null,
+      "birthPlace": "Gifu-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kafka-asagiri",
+      "lccn": "no2017063809",
+      "uri": "https://id.loc.gov/authorities/names/no2017063809",
+      "heading": "Asagiri, Kafuka",
+      "nativeLabels": [
+        "朝霧カフカ"
+      ],
+      "birthDate": "1984",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Screenwriters"
+      ],
+      "fields": [
+        "Manga (Comic books)",
+        "Light novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kaiu-shirai",
+      "lccn": "no2018024401",
+      "uri": "https://id.loc.gov/authorities/names/no2018024401",
+      "heading": "Shirai, Kaiu",
+      "nativeLabels": [
+        "白井 カイウ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kakifly",
+      "lccn": "no2010189076",
+      "uri": "https://id.loc.gov/authorities/names/no2010189076",
+      "heading": "Kakifly (Artist)",
+      "nativeLabels": [
+        "かきふらい (Artist)"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "K-On, 2010"
+    },
+    {
+      "slug": "kamome-shirahama",
+      "lccn": "no2019053703",
+      "uri": "https://id.loc.gov/authorities/names/no2019053703",
+      "heading": "Shirahama, Kamome",
+      "nativeLabels": [
+        "白浜鷗"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kanehito-yamada",
+      "lccn": "no2021139108",
+      "uri": "https://id.loc.gov/authorities/names/no2021139108",
+      "heading": "Yamada, Kanehito",
+      "nativeLabels": [
+        "山田鐘人"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels",
+        "Authors"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kaoru-mori",
+      "lccn": "no2008103584",
+      "uri": "https://id.loc.gov/authorities/names/no2008103584",
+      "heading": "Mori, Kaoru, 1978-",
+      "nativeLabels": [
+        "森薰"
+      ],
+      "birthDate": "1978",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "karuho-shiina",
+      "lccn": "no2010085251",
+      "uri": "https://id.loc.gov/authorities/names/no2010085251",
+      "heading": "Shiina, Karuho",
+      "nativeLabels": [
+        "椎名軽穂"
+      ],
+      "birthDate": "1975",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Kimi no todoke, 2010"
+    },
+    {
+      "slug": "katsuhiro-otomo",
+      "lccn": "nr90009131",
+      "uri": "https://id.loc.gov/authorities/names/nr90009131",
+      "heading": "Ōtomo, Katsuhiro, 1954-",
+      "nativeLabels": [
+        "大友克洋"
+      ],
+      "birthDate": "1954-04-14",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists",
+        "Illustrators"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "katsura-hoshino",
+      "lccn": "no2009018092",
+      "uri": "https://id.loc.gov/authorities/names/no2009018092",
+      "heading": "Hoshino, Katsura",
+      "nativeLabels": [
+        "호시노 카츠라",
+        "ホシノ カツラ",
+        "星野 桂"
+      ],
+      "birthDate": "1980-04-21",
+      "deathDate": null,
+      "birthPlace": "Shiga-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kazue-kato",
+      "lccn": "no2011067826",
+      "uri": "https://id.loc.gov/authorities/names/no2011067826",
+      "heading": "Katō, Kazue, 1980-",
+      "nativeLabels": [
+        "加藤和恵"
+      ],
+      "birthDate": "1980",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kazuhiro-fujita",
+      "lccn": "no2014058232",
+      "uri": "https://id.loc.gov/authorities/names/no2014058232",
+      "heading": "Fujita, Kazuhiro, 1964-",
+      "nativeLabels": [
+        "藤田, 和日郎"
+      ],
+      "birthDate": "1964-05-24",
+      "deathDate": null,
+      "birthPlace": "Hokkaido (Japan)",
+      "occupations": [
+        "Artist"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kazuki-takahashi",
+      "lccn": "nr2003011815",
+      "uri": "https://id.loc.gov/authorities/names/nr2003011815",
+      "heading": "Takahashi, Kazuki, 1961-2022",
+      "nativeLabels": [
+        "高橋和希"
+      ],
+      "birthDate": "1961-10-04",
+      "deathDate": "2022-07-06?",
+      "birthPlace": "Tokyo (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kazuo-koike",
+      "lccn": "n88273633",
+      "uri": "https://id.loc.gov/authorities/names/n88273633",
+      "heading": "Koike, Kazuo, 1936-2019",
+      "nativeLabels": [
+        "小池一夫"
+      ],
+      "birthDate": "1936-05-08",
+      "deathDate": "2019-04-17",
+      "birthPlace": "Daisen-shi (Japan)",
+      "occupations": [
+        "Cartoonists",
+        "Novelists",
+        "Businesspeople",
+        "Artist",
+        "Cartoonist",
+        "Author"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kazuo-umezu",
+      "lccn": "no2009118344",
+      "uri": "https://id.loc.gov/authorities/names/no2009118344",
+      "heading": "Umezu, Kazuo, 1936-2024",
+      "nativeLabels": [
+        "楳図かずお",
+        "楳図一雄"
+      ],
+      "birthDate": "1936-09-03",
+      "deathDate": "2024-10-28",
+      "birthPlace": "Wakayama-ken (Japan)",
+      "occupations": [
+        "Cartoonists",
+        "Illustrators",
+        "Authors",
+        "Screenwriters",
+        "Motion picture actors and actresses",
+        "Television actors and actresses",
+        "Motion picture producers and directors",
+        "Musicians"
+      ],
+      "fields": [
+        "Cartooning",
+        "Motion picture industry",
+        "Television broadcasting",
+        "Music",
+        "Horror comics",
+        "Humorous comics"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kei-sanbe",
+      "lccn": "n2007084019",
+      "uri": "https://id.loc.gov/authorities/names/n2007084019",
+      "heading": "Sanbe, Kei",
+      "nativeLabels": [
+        "三部敬"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Hokkaido (Japan)",
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "reviewed",
+      "evidence": "Kamiyadori, 2006-; Japanese manga author"
+    },
+    {
+      "slug": "kei-urana",
+      "lccn": "no2024068390",
+      "uri": "https://id.loc.gov/authorities/names/no2024068390",
+      "heading": "Urana, Kei",
+      "nativeLabels": [
+        "裏那, 圭"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "keiichi-arawi",
+      "lccn": "no2016052511",
+      "uri": "https://id.loc.gov/authorities/names/no2016052511",
+      "heading": "Arawi, Keiichi, 1977-",
+      "nativeLabels": [
+        "あらゐ, けいいち",
+        "新井, 圭一"
+      ],
+      "birthDate": "1977",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comic book writer",
+        "Illustration"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Illustration"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "keiji-nakazawa",
+      "lccn": "n82000435",
+      "uri": "https://id.loc.gov/authorities/names/n82000435",
+      "heading": "Nakazawa, Keiji",
+      "nativeLabels": [
+        "中沢啓治"
+      ],
+      "birthDate": "1939-03-14",
+      "deathDate": "2012-12-19",
+      "birthPlace": "Hiroshima-shi (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "ken-akamatsu",
+      "lccn": "n2004042432",
+      "uri": "https://id.loc.gov/authorities/names/n2004042432",
+      "heading": "Akamatsu, Ken",
+      "nativeLabels": [
+        "赤松健"
+      ],
+      "birthDate": "1968-07-05",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "ken-wakui",
+      "lccn": "no2012109368",
+      "uri": "https://id.loc.gov/authorities/names/no2012109368",
+      "heading": "Wakui, Ken",
+      "nativeLabels": [
+        "ワクイ, ケン",
+        "和久井健"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [
+        "Graphic novels",
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kengo-hanazawa",
+      "lccn": "n2014047102",
+      "uri": "https://id.loc.gov/authorities/names/n2014047102",
+      "heading": "Hanazawa, Kengo, 1974-",
+      "nativeLabels": [
+        "花沢健吾"
+      ],
+      "birthDate": "1974-01-15",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Ai amu a hīrō, 2009-"
+    },
+    {
+      "slug": "kenjiro-hata",
+      "lccn": "nb2009008922",
+      "uri": "https://id.loc.gov/authorities/names/nb2009008922",
+      "heading": "Hata, Kenjirō, 1975-",
+      "nativeLabels": [
+        "はたけんじろう",
+        "畑健二郎"
+      ],
+      "birthDate": "1975-10-19",
+      "deathDate": null,
+      "birthPlace": "Fukuoka-ken (Japan)",
+      "occupations": [
+        "Artist"
+      ],
+      "fields": [
+        "Comic books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kentaro-miura",
+      "lccn": "n2008008440",
+      "uri": "https://id.loc.gov/authorities/names/n2008008440",
+      "heading": "Miura, Kentarō",
+      "nativeLabels": [
+        "三浦建太郎"
+      ],
+      "birthDate": "1966",
+      "deathDate": "2021-05-06",
+      "birthPlace": "Chiba-ken (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kiyohiko-azuma",
+      "lccn": "no2006057267",
+      "uri": "https://id.loc.gov/authorities/names/no2006057267",
+      "heading": "Azuma, Kiyohiko",
+      "nativeLabels": [
+        "あずまきよひこ"
+      ],
+      "birthDate": "1968-05-27",
+      "deathDate": null,
+      "birthPlace": "Takasago-shi (Japan)",
+      "occupations": [
+        "Authors",
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kohei-horikoshi",
+      "lccn": "no2013043961",
+      "uri": "https://id.loc.gov/authorities/names/no2013043961",
+      "heading": "Horikoshi, Kōhei, 1986-",
+      "nativeLabels": [
+        "堀越, 耕平"
+      ],
+      "birthDate": "1986-11-20",
+      "deathDate": null,
+      "birthPlace": "Aichi-gun, Japan",
+      "occupations": [
+        "Manga author",
+        "Manga artist"
+      ],
+      "fields": [
+        "Manga publishing"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kohta-hirano",
+      "lccn": "nb2005020544",
+      "uri": "https://id.loc.gov/authorities/names/nb2005020544",
+      "heading": "Hirano, Kohta",
+      "nativeLabels": [
+        "平野耕太"
+      ],
+      "birthDate": "1973-07-14",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comic book artist",
+        "Comic book author"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "konami-kanata",
+      "lccn": "no2010108164",
+      "uri": "https://id.loc.gov/authorities/names/no2010108164",
+      "heading": "Konami, Kanata, 1958-",
+      "nativeLabels": [
+        "こなみかなた",
+        "湖南彼方 (Konami Kanata)"
+      ],
+      "birthDate": "1958",
+      "deathDate": null,
+      "birthPlace": "Nagano-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kore-yamazaki",
+      "lccn": "no2015167821",
+      "uri": "https://id.loc.gov/authorities/names/no2015167821",
+      "heading": "Yamazaki, Kore",
+      "nativeLabels": [
+        "ヤマザキコレ."
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Manga author",
+        "Manga illustrator"
+      ],
+      "fields": [
+        "Comic book industry"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kosuke-fujishima",
+      "lccn": "no00049814",
+      "uri": "https://id.loc.gov/authorities/names/no00049814",
+      "heading": "Fujishima, Kōsuke",
+      "nativeLabels": [
+        "藤島康介"
+      ],
+      "birthDate": "1964-07-07",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Manga artist"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kotaro-takata",
+      "lccn": "no2021095151",
+      "uri": "https://id.loc.gov/authorities/names/no2021095151",
+      "heading": "Takata, Kotaro, 1978-",
+      "nativeLabels": [
+        "高田, 康太郎"
+      ],
+      "birthDate": "1978-10-25",
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kousuke-oono",
+      "lccn": "no2019155421",
+      "uri": "https://id.loc.gov/authorities/names/no2019155421",
+      "heading": "Oono, Kousuke",
+      "nativeLabels": [
+        "おおのこうすけ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Artists",
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels",
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "koyoharu-gotouge",
+      "lccn": "no2018090037",
+      "uri": "https://id.loc.gov/authorities/names/no2018090037",
+      "heading": "Gotōge, Koyoharu, 1988-",
+      "nativeLabels": [
+        "吾峠呼世晴"
+      ],
+      "birthDate": "1988-05-05",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators",
+        "Comics writers"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "kozue-amano",
+      "lccn": "n2009017832",
+      "uri": "https://id.loc.gov/authorities/names/n2009017832",
+      "heading": "Amano, Kozue",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Aqua, 2007-, the series that became Aria"
+    },
+    {
+      "slug": "kyoko-mizuki",
+      "lccn": "n2014182947",
+      "uri": "https://id.loc.gov/authorities/names/n2014182947",
+      "heading": "Mizuki, Kyōko, 1949-",
+      "nativeLabels": [
+        "水木杏子"
+      ],
+      "birthDate": "1949",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "leiji-matsumoto",
+      "lccn": "n80071448",
+      "uri": "https://id.loc.gov/authorities/names/n80071448",
+      "heading": "Matsumoto, Reiji, 1938-2023",
+      "nativeLabels": [
+        "松本零士"
+      ],
+      "birthDate": "1938-01-25",
+      "deathDate": "2023-02-13",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "machiko-hasegawa",
+      "lccn": "nr90010463",
+      "uri": "https://id.loc.gov/authorities/names/nr90010463",
+      "heading": "Hasegawa, Machiko, 1920-1992",
+      "nativeLabels": [
+        "長谷川町子"
+      ],
+      "birthDate": "1920-01-30",
+      "deathDate": "1992-05-27",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "makoto-yukimura",
+      "lccn": "n2005070458",
+      "uri": "https://id.loc.gov/authorities/names/n2005070458",
+      "heading": "Yukimura, Makoto, 1976-",
+      "nativeLabels": [
+        "幸村誠"
+      ],
+      "birthDate": "1976",
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Cartoons and comics"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "mari-yamazaki",
+      "lccn": "no2012011523",
+      "uri": "https://id.loc.gov/authorities/names/no2012011523",
+      "heading": "Yamazaki, Mari, 1967-",
+      "nativeLabels": [
+        "ヤマザキマリ"
+      ],
+      "birthDate": "1967-04-20",
+      "deathDate": null,
+      "birthPlace": "Tokyo (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "masakazu-ishiguro",
+      "lccn": "no2021105178",
+      "uri": "https://id.loc.gov/authorities/names/no2021105178",
+      "heading": "Ishiguro, Masakazu, 1977-",
+      "nativeLabels": [],
+      "birthDate": "1977-09-08",
+      "deathDate": null,
+      "birthPlace": "Fukui-shi (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "romanized+year"
+    },
+    {
+      "slug": "masakazu-katsura",
+      "lccn": "no00066735",
+      "uri": "https://id.loc.gov/authorities/names/no00066735",
+      "heading": "Katsura, Masakazu",
+      "nativeLabels": [
+        "桂正和"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Shadow lady, 1999"
+    },
+    {
+      "slug": "masami-kurumada",
+      "lccn": "n2004145094",
+      "uri": "https://id.loc.gov/authorities/names/n2004145094",
+      "heading": "Kurumada, Masami",
+      "nativeLabels": [
+        "車田正美"
+      ],
+      "birthDate": "1953",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "masamune-shirow",
+      "lccn": "n96105426",
+      "uri": "https://id.loc.gov/authorities/names/n96105426",
+      "heading": "Shirō, Masamune",
+      "nativeLabels": [
+        "士郎正宗"
+      ],
+      "birthDate": "1961-11-23",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "masashi-kishimoto",
+      "lccn": "no2005119043",
+      "uri": "https://id.loc.gov/authorities/names/no2005119043",
+      "heading": "Kishimoto, Masashi, 1974-",
+      "nativeLabels": [
+        "岸本斉史"
+      ],
+      "birthDate": "1974-11-08",
+      "deathDate": null,
+      "birthPlace": "Nagi-chō (Japan)",
+      "occupations": [
+        "Artists"
+      ],
+      "fields": [
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "matsuri-hino",
+      "lccn": "no2008112781",
+      "uri": "https://id.loc.gov/authorities/names/no2008112781",
+      "heading": "Hino, Matsuri",
+      "nativeLabels": [
+        "樋野 まつり"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Sapporo-shi (Japan)",
+      "occupations": [
+        "Manga artist"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "mengo-yokoyari",
+      "lccn": "n2017020003",
+      "uri": "https://id.loc.gov/authorities/names/n2017020003",
+      "heading": "Yokoyari, Mengo",
+      "nativeLabels": [
+        "横槍メンゴ"
+      ],
+      "birthDate": "1988-02-27",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comic book artist",
+        "Comic book author",
+        "Cartoonists"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "misaki-takamatsu",
+      "lccn": "no2023118217",
+      "uri": "https://id.loc.gov/authorities/names/no2023118217",
+      "heading": "Takamatsu, Misaki",
+      "nativeLabels": [],
+      "birthDate": "1992-03-21",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Artists"
+      ],
+      "fields": [
+        "Manga (Comic books)",
+        "Art"
+      ],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "mitsuru-adachi",
+      "lccn": "nr98012758",
+      "uri": "https://id.loc.gov/authorities/names/nr98012758",
+      "heading": "Adachi, Mitsuru, 1951-",
+      "nativeLabels": [
+        "あだち充",
+        "安達充"
+      ],
+      "birthDate": "1951",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "mitsutoshi-shimabukuro",
+      "lccn": "no2010104080",
+      "uri": "https://id.loc.gov/authorities/names/no2010104080",
+      "heading": "Shimabukuro, Mitsutoshi, 1975-",
+      "nativeLabels": [
+        "島袋光年"
+      ],
+      "birthDate": "1975",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "mizuho-kusanagi",
+      "lccn": "n2007046591",
+      "uri": "https://id.loc.gov/authorities/names/n2007046591",
+      "heading": "Kusanagi, Mizuho, 1979-",
+      "nativeLabels": [],
+      "birthDate": "1979-02-03",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Artists"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "reviewed",
+      "evidence": "Mugen spiral, 2007-"
+    },
+    {
+      "slug": "mohiro-kitoh",
+      "lccn": "no2010074169",
+      "uri": "https://id.loc.gov/authorities/names/no2010074169",
+      "heading": "Kitō, Mohiro, 1966-",
+      "nativeLabels": [
+        "鬼頭莫宏"
+      ],
+      "birthDate": "1966",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "mokumokuren",
+      "lccn": "no2023118782",
+      "uri": "https://id.loc.gov/authorities/names/no2023118782",
+      "heading": "Mokumokuren",
+      "nativeLabels": [
+        "モクモクれん"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comics writers",
+        "Comic book artists"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "momoko-sakura",
+      "lccn": "no96037358",
+      "uri": "https://id.loc.gov/authorities/names/no96037358",
+      "heading": "Sakura, Momoko",
+      "nativeLabels": [
+        "さくらももこ"
+      ],
+      "birthDate": "1965",
+      "deathDate": "2018-08-15",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "monkey-punch",
+      "lccn": "nr98012996",
+      "uri": "https://id.loc.gov/authorities/names/nr98012996",
+      "heading": "Monkī Panchi, 1937-2019",
+      "nativeLabels": [
+        "モンキーパンチ",
+        "加藤一彦"
+      ],
+      "birthDate": "1937",
+      "deathDate": "2019-04-11",
+      "birthPlace": "Hokkaido (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "moto-hagio",
+      "lccn": "nr97017800",
+      "uri": "https://id.loc.gov/authorities/names/nr97017800",
+      "heading": "Hagio, Moto, 1949-",
+      "nativeLabels": [
+        "萩尾望都"
+      ],
+      "birthDate": "1949",
+      "deathDate": null,
+      "birthPlace": "Fukuoka-ken (Japan)",
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "muneyuki-kaneshiro",
+      "lccn": "no2022077208",
+      "uri": "https://id.loc.gov/authorities/names/no2022077208",
+      "heading": "Kaneshiro, Muneyuki",
+      "nativeLabels": [
+        "金城宗幸"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Osaka (Japan)",
+      "occupations": [
+        "Authors",
+        "Artists"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "nakaba-suzuki",
+      "lccn": "no2014070456",
+      "uri": "https://id.loc.gov/authorities/names/no2014070456",
+      "heading": "Suzuki, Nakaba, 1977-",
+      "nativeLabels": [
+        "鈴木央"
+      ],
+      "birthDate": "1977-02-08",
+      "deathDate": null,
+      "birthPlace": "Sukagawa-shi (Japan)",
+      "occupations": [
+        "Manga artist"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "naoki-urasawa",
+      "lccn": "nr96035371",
+      "uri": "https://id.loc.gov/authorities/names/nr96035371",
+      "heading": "Urasawa, Naoki, 1960-",
+      "nativeLabels": [
+        "浦沢直樹"
+      ],
+      "birthDate": "1960-01-02",
+      "deathDate": null,
+      "birthPlace": "Fuchū-shi (Tokyo, Japan)",
+      "occupations": [
+        "Manga artist",
+        "Musician"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "naoko-takeuchi",
+      "lccn": "n88135196",
+      "uri": "https://id.loc.gov/authorities/names/n88135196",
+      "heading": "Takeuchi, Naoko",
+      "nativeLabels": [
+        "武內直子"
+      ],
+      "birthDate": "1967-03-15",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "naoshi-arakawa",
+      "lccn": "n2014018346",
+      "uri": "https://id.loc.gov/authorities/names/n2014018346",
+      "heading": "Arakawa, Naoshi",
+      "nativeLabels": [
+        "新川直司"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "naoya-matsumoto",
+      "lccn": "no2022084062",
+      "uri": "https://id.loc.gov/authorities/names/no2022084062",
+      "heading": "Matsumoto, Naoya, 1982-",
+      "nativeLabels": [
+        "松本直也"
+      ],
+      "birthDate": "1982-05-02",
+      "deathDate": null,
+      "birthPlace": "Hyōgo-ken (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [
+        "Manga (Comic books)",
+        "Light novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "natsu-hyuga",
+      "lccn": "no2021049998",
+      "uri": "https://id.loc.gov/authorities/names/no2021049998",
+      "heading": "Hyūga, Natsu",
+      "nativeLabels": [
+        "日向, 夏"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Light novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "natsuki-takaya",
+      "lccn": "n2005027754",
+      "uri": "https://id.loc.gov/authorities/names/n2005027754",
+      "heading": "Takaya, Natsuki, 1973-",
+      "nativeLabels": [
+        "高屋奈月"
+      ],
+      "birthDate": "1973-07-07",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "negi-haruba",
+      "lccn": "no2019070334",
+      "uri": "https://id.loc.gov/authorities/names/no2019070334",
+      "heading": "Haruba, Negi, 1991-",
+      "nativeLabels": [
+        "春場, ねぎ"
+      ],
+      "birthDate": "1991-07-27",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "nekokurage",
+      "lccn": "no2021050096",
+      "uri": "https://id.loc.gov/authorities/names/no2021050096",
+      "heading": "Nekokurage (Mangaka)",
+      "nativeLabels": [
+        "ねこクラゲ (Mangaka)"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "nobuhiro-watsuki",
+      "lccn": "no2004111500",
+      "uri": "https://id.loc.gov/authorities/names/no2004111500",
+      "heading": "Watsuki, Nobuhiro",
+      "nativeLabels": [
+        "和月伸宏"
+      ],
+      "birthDate": "1970",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "nobuyuki-fukumoto",
+      "lccn": "n2022014873",
+      "uri": "https://id.loc.gov/authorities/names/n2022014873",
+      "heading": "Fukumoto, Nobuyuki",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comic book artist"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "norihiro-yagi",
+      "lccn": "no2008001712",
+      "uri": "https://id.loc.gov/authorities/names/no2008001712",
+      "heading": "Yagi, Norihiro",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "oh-great",
+      "lccn": "n2006089256",
+      "uri": "https://id.loc.gov/authorities/names/n2006089256",
+      "heading": "Oh! Great",
+      "nativeLabels": [
+        "大暮維人"
+      ],
+      "birthDate": "1972-02-22",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "osamu-akimoto",
+      "lccn": "nr98006341",
+      "uri": "https://id.loc.gov/authorities/names/nr98006341",
+      "heading": "Akimoto, Osamu, 1952-",
+      "nativeLabels": [
+        "秋本治"
+      ],
+      "birthDate": "1952",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "osamu-tezuka",
+      "lccn": "n84050367",
+      "uri": "https://id.loc.gov/authorities/names/n84050367",
+      "heading": "Tezuka, Osamu, 1928-1989",
+      "nativeLabels": [
+        "手塚治虫"
+      ],
+      "birthDate": "[1926-11-03,1928-11]",
+      "deathDate": "1989-02-09",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "paru-itagaki",
+      "lccn": "no2019155806",
+      "uri": "https://id.loc.gov/authorities/names/no2019155806",
+      "heading": "Itagaki, Paru, 1993-",
+      "nativeLabels": [
+        "板垣, 巴留"
+      ],
+      "birthDate": "1993-09-09",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels",
+        "Short stories",
+        "Illustration of books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "posuka-demizu",
+      "lccn": "no2018024997",
+      "uri": "https://id.loc.gov/authorities/names/no2018024997",
+      "heading": "Demizu, Posuka, 1988-",
+      "nativeLabels": [
+        "出水ぽすか"
+      ],
+      "birthDate": "1988-01-17",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators",
+        "Cartoonists"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "q-hayashida",
+      "lccn": "no2011114539",
+      "uri": "https://id.loc.gov/authorities/names/no2011114539",
+      "heading": "Hayashida, Q, 1977-",
+      "nativeLabels": [
+        "林田, 球"
+      ],
+      "birthDate": "1977",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comics (Graphic works)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "rensuke-oshikiri",
+      "lccn": "no2020056300",
+      "uri": "https://id.loc.gov/authorities/names/no2020056300",
+      "heading": "Oshikiri, Rensuke, 1979-",
+      "nativeLabels": [
+        "押切, 蓮介"
+      ],
+      "birthDate": "1979",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "riichiro-inagaki",
+      "lccn": "no2007123968",
+      "uri": "https://id.loc.gov/authorities/names/no2007123968",
+      "heading": "Inagaki, Riichiro",
+      "nativeLabels": [
+        "稲垣理一郎"
+      ],
+      "birthDate": "1976-06-20",
+      "deathDate": null,
+      "birthPlace": "Tokyo (Japan)",
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "riyoko-ikeda",
+      "lccn": "n85059657",
+      "uri": "https://id.loc.gov/authorities/names/n85059657",
+      "heading": "Ikeda, Riyoko",
+      "nativeLabels": [
+        "池田理代子"
+      ],
+      "birthDate": "1947",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "rumiko-takahashi",
+      "lccn": "n94004405",
+      "uri": "https://id.loc.gov/authorities/names/n94004405",
+      "heading": "Takahashi, Rumiko, 1957-",
+      "nativeLabels": [
+        "高桥留美子"
+      ],
+      "birthDate": "1957-10-10",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "ryoko-kui",
+      "lccn": "no2017120930",
+      "uri": "https://id.loc.gov/authorities/names/no2017120930",
+      "heading": "Kui, Ryoko",
+      "nativeLabels": [
+        "九井, 諒子"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "ryuhei-tamura",
+      "lccn": "no2025081194",
+      "uri": "https://id.loc.gov/authorities/names/no2025081194",
+      "heading": "Tamura, Ryūhei, 1980-",
+      "nativeLabels": [
+        "田村隆平"
+      ],
+      "birthDate": "1980-04-19",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Artists",
+        "Comics writers",
+        "Comic book artists"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "sango-harukawa",
+      "lccn": "no2017064603",
+      "uri": "https://id.loc.gov/authorities/names/no2017064603",
+      "heading": "Harukawa, Sango",
+      "nativeLabels": [
+        "春河35"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels",
+        "Illustration of books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "sanpei-shirato",
+      "lccn": "nr92015933",
+      "uri": "https://id.loc.gov/authorities/names/nr92015933",
+      "heading": "Shirato, Sanpei, 1932-2021",
+      "nativeLabels": [
+        "白土三平"
+      ],
+      "birthDate": "1932",
+      "deathDate": "2021-10-08",
+      "birthPlace": "Suginami-ku (Tokyo, Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "satoru-nii",
+      "lccn": "no2025008359",
+      "uri": "https://id.loc.gov/authorities/names/no2025008359",
+      "heading": "Nii, Satoru",
+      "nativeLabels": [
+        "にいさとる"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators",
+        "Authors",
+        "Writers",
+        "Comic book artists"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels",
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "satoru-noda",
+      "lccn": "no2017124160",
+      "uri": "https://id.loc.gov/authorities/names/no2017124160",
+      "heading": "Noda, Satoru",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Kitahiroshima-shi (Japan)",
+      "occupations": [
+        "Artists",
+        "Comics writers",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "satsuki-yoshino",
+      "lccn": "no2015059333",
+      "uri": "https://id.loc.gov/authorities/names/no2015059333",
+      "heading": "Yoshino, Satsuki",
+      "nativeLabels": [
+        "ヨシノ, サツキ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Gotō Islands (Japan)",
+      "occupations": [
+        "Manga author",
+        "Manga artist"
+      ],
+      "fields": [
+        "Manga industry"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shigeru-mizuki",
+      "lccn": "n82248651",
+      "uri": "https://id.loc.gov/authorities/names/n82248651",
+      "heading": "Mizuki, Shigeru, 1922-2015",
+      "nativeLabels": [
+        "水木しげる",
+        "武良茂"
+      ],
+      "birthDate": "[1922-03-08,1924]",
+      "deathDate": "2015-11-30",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shinichi-fukuda",
+      "lccn": "no2022071412",
+      "uri": "https://id.loc.gov/authorities/names/no2022071412",
+      "heading": "Fukuda, Shin'ichi (Manga artist)",
+      "nativeLabels": [
+        "福田, 晋一"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shinichi-ishizuka",
+      "lccn": "n2009081812",
+      "uri": "https://id.loc.gov/authorities/names/n2009081812",
+      "heading": "Ishizuka, Shin'ichi, 1971-",
+      "nativeLabels": [
+        "石塚真一"
+      ],
+      "birthDate": "1971",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shinobu-ohtaka",
+      "lccn": "n2009050714",
+      "uri": "https://id.loc.gov/authorities/names/n2009050714",
+      "heading": "Ōtaka, Shinobu",
+      "nativeLabels": [],
+      "birthDate": "1983-05-09",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "reviewed",
+      "evidence": "Sumomo mo, momo mo, 2009-; author of mangas"
+    },
+    {
+      "slug": "shotaro-ishinomori",
+      "lccn": "n87903772",
+      "uri": "https://id.loc.gov/authorities/names/n87903772",
+      "heading": "Ishinomori, Shōtarō, 1938-1998",
+      "nativeLabels": [
+        "石ノ森章太郎"
+      ],
+      "birthDate": "1938-01-25",
+      "deathDate": "1998-01-28",
+      "birthPlace": null,
+      "occupations": [
+        "Comic illustrator"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shuichi-shigeno",
+      "lccn": "n2005031289",
+      "uri": "https://id.loc.gov/authorities/names/n2005031289",
+      "heading": "Shigeno, Shūichi",
+      "nativeLabels": [
+        "しげの秀一",
+        "重野秀一"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shun-saeki",
+      "lccn": "no2015001526",
+      "uri": "https://id.loc.gov/authorities/names/no2015001526",
+      "heading": "Saeki, Shun",
+      "nativeLabels": [
+        "佐伯,俊"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrator"
+      ],
+      "fields": [
+        "Illustration",
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "shuzo-oshimi",
+      "lccn": "no2012062529",
+      "uri": "https://id.loc.gov/authorities/names/no2012062529",
+      "heading": "Oshimi, Shūzō",
+      "nativeLabels": [
+        "押見, 修造"
+      ],
+      "birthDate": "1981",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "soichiro-yamamoto",
+      "lccn": "no2019062381",
+      "uri": "https://id.loc.gov/authorities/names/no2019062381",
+      "heading": "Yamamoto, Sōichirō",
+      "nativeLabels": [
+        "山本, 崇一朗"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "sorata-akiduki",
+      "lccn": "no2019074956",
+      "uri": "https://id.loc.gov/authorities/names/no2019074956",
+      "heading": "Akiduki, Sorata",
+      "nativeLabels": [
+        "あきづき 空太"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Aichi-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Artists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "sosuke-toka",
+      "lccn": "no2024087671",
+      "uri": "https://id.loc.gov/authorities/names/no2024087671",
+      "heading": "Tōka, Sōsuke, 1975-",
+      "nativeLabels": [
+        "十日草輔"
+      ],
+      "birthDate": "1975",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "sui-ishida",
+      "lccn": "no2015081359",
+      "uri": "https://id.loc.gov/authorities/names/no2015081359",
+      "heading": "Ishida, Sui",
+      "nativeLabels": [
+        "石田スイ"
+      ],
+      "birthDate": "1986-12-28",
+      "deathDate": null,
+      "birthPlace": "Fukuoka-ken (Japan)",
+      "occupations": [
+        "Artists",
+        "Authors",
+        "Cartoonists"
+      ],
+      "fields": [
+        "Graphic novels",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "suzue-miuchi",
+      "lccn": "n2014040101",
+      "uri": "https://id.loc.gov/authorities/names/n2014040101",
+      "heading": "Miuchi, Suzue, 1951-",
+      "nativeLabels": [
+        "美内すずえ"
+      ],
+      "birthDate": "1951",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tadatoshi-fujimaki",
+      "lccn": "no2016159418",
+      "uri": "https://id.loc.gov/authorities/names/no2016159418",
+      "heading": "Fujimaki, Tadatoshi, 1982-",
+      "nativeLabels": [
+        "藤卷, 忠俊‏"
+      ],
+      "birthDate": "1982",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Illustration of books"
+      ],
+      "matchedBy": "romanized+year"
+    },
+    {
+      "slug": "taiyo-matsumoto",
+      "lccn": "no2008022280",
+      "uri": "https://id.loc.gov/authorities/names/no2008022280",
+      "heading": "Matsumoto, Taiyō, 1967-",
+      "nativeLabels": [
+        "松本大洋"
+      ],
+      "birthDate": "1967",
+      "deathDate": null,
+      "birthPlace": "Tokyo (Japan)",
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "takako-shimura",
+      "lccn": "no2011095452",
+      "uri": "https://id.loc.gov/authorities/names/no2011095452",
+      "heading": "Shimura, Takako, 1973-",
+      "nativeLabels": [
+        "志村貴子"
+      ],
+      "birthDate": "1973-10-23",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "takao-saito",
+      "lccn": "no99033146",
+      "uri": "https://id.loc.gov/authorities/names/no99033146",
+      "heading": "Saitō, Takao, 1936-2021",
+      "nativeLabels": [
+        "さいとうたかを",
+        "斎藤隆夫"
+      ],
+      "birthDate": "1936-11-03",
+      "deathDate": "2021-09-24",
+      "birthPlace": "Wakayama-ken (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "takashi-hashiguchi",
+      "lccn": "no2011118048",
+      "uri": "https://id.loc.gov/authorities/names/no2011118048",
+      "heading": "Hashiguchi, Takashi, 1967-",
+      "nativeLabels": [],
+      "birthDate": "1967",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "takashi-nagasaki",
+      "lccn": "no2009204602",
+      "uri": "https://id.loc.gov/authorities/names/no2009204602",
+      "heading": "Nagasaki, Takashi",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Pluto, 2009, co-authored with Naoki Urasawa"
+    },
+    {
+      "slug": "takayuki-yamaguchi",
+      "lccn": "no2011128705",
+      "uri": "https://id.loc.gov/authorities/names/no2011128705",
+      "heading": "Yamaguchi, Takayuki, 1966-",
+      "nativeLabels": [
+        "山口, 貴由"
+      ],
+      "birthDate": "1966",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "takehiko-inoue",
+      "lccn": "nr98029288",
+      "uri": "https://id.loc.gov/authorities/names/nr98029288",
+      "heading": "Inoue, Takehiko",
+      "nativeLabels": [
+        "井上雄彥"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "takeshi-konomi",
+      "lccn": "no2008165718",
+      "uri": "https://id.loc.gov/authorities/names/no2008165718",
+      "heading": "Konomi, Takeshi, 1970-",
+      "nativeLabels": [
+        "許斐剛"
+      ],
+      "birthDate": "1970",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "takeshi-obata",
+      "lccn": "n2007044192",
+      "uri": "https://id.loc.gov/authorities/names/n2007044192",
+      "heading": "Obata, Takeshi, 1969-",
+      "nativeLabels": [
+        "小畑健"
+      ],
+      "birthDate": "1969-02-11",
+      "deathDate": null,
+      "birthPlace": "Niigata-ken (Japan)",
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tatsuki-fujimoto",
+      "lccn": "n2019017649",
+      "uri": "https://id.loc.gov/authorities/names/n2019017649",
+      "heading": "Fujimoto, Tatsuki",
+      "nativeLabels": [
+        "藤本タツキ"
+      ],
+      "birthDate": "1992-10-10",
+      "deathDate": null,
+      "birthPlace": "Nikaho-shi (Japan)",
+      "occupations": [
+        "Comics artists",
+        "Cartoonists",
+        "Comic book writer and artist"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tatsuya-endo",
+      "lccn": "no2020145112",
+      "uri": "https://id.loc.gov/authorities/names/no2020145112",
+      "heading": "Endō, Tatsuya, 1980-",
+      "nativeLabels": [
+        "遠藤達哉"
+      ],
+      "birthDate": "1980-07-23",
+      "deathDate": null,
+      "birthPlace": "Ibaraki-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tetsu-kariya",
+      "lccn": "nr96038536",
+      "uri": "https://id.loc.gov/authorities/names/nr96038536",
+      "heading": "Kariya, Tetsu, 1941-",
+      "nativeLabels": [
+        "雁屋哲"
+      ],
+      "birthDate": "1941",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "b. 1941; writer of comic books"
+    },
+    {
+      "slug": "tetsuo-hara",
+      "lccn": "no00094643",
+      "uri": "https://id.loc.gov/authorities/names/no00094643",
+      "heading": "Hara, Tetsuo, 1961-",
+      "nativeLabels": [
+        "原哲夫"
+      ],
+      "birthDate": "1961-02-09",
+      "deathDate": null,
+      "birthPlace": "Tokyo (Japan)",
+      "occupations": [
+        "Mangaka"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tetsuya-chiba",
+      "lccn": "nr98029246",
+      "uri": "https://id.loc.gov/authorities/names/nr98029246",
+      "heading": "Chiba, Tetsuya, 1939-2026",
+      "nativeLabels": [
+        "ちばてつや",
+        "千葉徹弥"
+      ],
+      "birthDate": "1939",
+      "deathDate": "2026-10-22",
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists",
+        "Comics writers",
+        "College presidents"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tite-kubo",
+      "lccn": "no2007125360",
+      "uri": "https://id.loc.gov/authorities/names/no2007125360",
+      "heading": "Kubo, Tite",
+      "nativeLabels": [
+        "久保帯人"
+      ],
+      "birthDate": "1977-06-26",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tomoko-ninomiya",
+      "lccn": "n2005036463",
+      "uri": "https://id.loc.gov/authorities/names/n2005036463",
+      "heading": "Ninomiya, Tomoko",
+      "nativeLabels": [
+        "二ノ宮知子"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "toru-fujisawa",
+      "lccn": "n2005029885",
+      "uri": "https://id.loc.gov/authorities/names/n2005029885",
+      "heading": "Fujisawa, Tohru",
+      "nativeLabels": [
+        "藤沢とおる"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tsubasa-yamaguchi",
+      "lccn": "no2017117390",
+      "uri": "https://id.loc.gov/authorities/names/no2017117390",
+      "heading": "Yamaguchi, Tsubasa",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "reviewed",
+      "evidence": "She and her cat, 2017; 山口 つばさ (mangaka)"
+    },
+    {
+      "slug": "tsugumi-ohba",
+      "lccn": "n2007044235",
+      "uri": "https://id.loc.gov/authorities/names/n2007044235",
+      "heading": "Ōba, Tsugumi",
+      "nativeLabels": [
+        "大場つぐみ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Tokyo, Japan",
+      "occupations": [
+        "Manga writer"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tsukasa-abe",
+      "lccn": "no2024001639",
+      "uri": "https://id.loc.gov/authorities/names/no2024001639",
+      "heading": "Abe, Tsukasa (Manga artist)",
+      "nativeLabels": [
+        "アベ, ツカサ‏ (Manga artist)"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comic book artists"
+      ],
+      "fields": [
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "tsukasa-hojo",
+      "lccn": "nr98013049",
+      "uri": "https://id.loc.gov/authorities/names/nr98013049",
+      "heading": "Hōjō, Tsukasa, 1959-",
+      "nativeLabels": [
+        "北条司"
+      ],
+      "birthDate": "1959",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Shitī hantā, 1986-1992; comics artist, b. 1959"
+    },
+    {
+      "slug": "tsutomu-nihei",
+      "lccn": "n2006071037",
+      "uri": "https://id.loc.gov/authorities/names/n2006071037",
+      "heading": "Nihei, Tsutomu, 1971-",
+      "nativeLabels": [
+        "弐瓶勉"
+      ],
+      "birthDate": "1971",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "wataru-yoshizumi",
+      "lccn": "no2003034383",
+      "uri": "https://id.loc.gov/authorities/names/no2003034383",
+      "heading": "Yoshizumi, Wataru",
+      "nativeLabels": [
+        "吉住涉"
+      ],
+      "birthDate": "1963-06-18",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yana-toboso",
+      "lccn": "no2010012297",
+      "uri": "https://id.loc.gov/authorities/names/no2010012297",
+      "heading": "Toboso, Yana, 1984-",
+      "nativeLabels": [
+        "枢やな."
+      ],
+      "birthDate": "1984-01-24",
+      "deathDate": null,
+      "birthPlace": "Warabi-shi (Japan)",
+      "occupations": [
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yasuhiro-nightow",
+      "lccn": "no2004008382",
+      "uri": "https://id.loc.gov/authorities/names/no2004008382",
+      "heading": "Nightow, Yasuhiro",
+      "nativeLabels": [
+        "内藤泰弘"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Comic book artists",
+        "Comics writers"
+      ],
+      "fields": [
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yasuhisa-hara",
+      "lccn": "n2014039985",
+      "uri": "https://id.loc.gov/authorities/names/n2014039985",
+      "heading": "Hara, Yasuhisa, 1975-",
+      "nativeLabels": [
+        "原泰久"
+      ],
+      "birthDate": "1975-06-09",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Cartoonist1999",
+        "Cartoonist"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yoichi-takahashi",
+      "lccn": "nr98013143",
+      "uri": "https://id.loc.gov/authorities/names/nr98013143",
+      "heading": "Takahashi, Yōichi, 1960-",
+      "nativeLabels": [
+        "高橋陽一"
+      ],
+      "birthDate": "1960",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Kyaputen tsubasa, 1982-1989; comics artist, b. 1960"
+    },
+    {
+      "slug": "yoko-kamio",
+      "lccn": "no2008018053",
+      "uri": "https://id.loc.gov/authorities/names/no2008018053",
+      "heading": "Kamio, Yōko",
+      "nativeLabels": [
+        "神尾葉子"
+      ],
+      "birthDate": "1966",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yoshihiro-tatsumi",
+      "lccn": "n2005092850",
+      "uri": "https://id.loc.gov/authorities/names/n2005092850",
+      "heading": "Tatsumi, Yoshihiro, 1935-2015",
+      "nativeLabels": [
+        "辰巳ヨシヒロ",
+        "辰巳嘉裕"
+      ],
+      "birthDate": "1935",
+      "deathDate": "2015-03-07",
+      "birthPlace": "Osaka (Japan)",
+      "occupations": [
+        "Cartoonists"
+      ],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yoshihiro-togashi",
+      "lccn": "no2004007093",
+      "uri": "https://id.loc.gov/authorities/names/no2004007093",
+      "heading": "Togashi, Yoshihiro",
+      "nativeLabels": [
+        "富樫義博"
+      ],
+      "birthDate": "1966-04-27",
+      "deathDate": null,
+      "birthPlace": "Shinjō-shi (Japan)",
+      "occupations": [
+        "Writers",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Illustration of books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yoshito-usui",
+      "lccn": "no2005045149",
+      "uri": "https://id.loc.gov/authorities/names/no2005045149",
+      "heading": "Usui, Yoshito, 1958-2009",
+      "nativeLabels": [
+        "臼井儀人"
+      ],
+      "birthDate": "1958",
+      "deathDate": "2009",
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Kureyon Shin-chan, 1992-"
+    },
+    {
+      "slug": "yoshitoki-oima",
+      "lccn": "no2011130112",
+      "uri": "https://id.loc.gov/authorities/names/no2011130112",
+      "heading": "Ōima, Yoshitoki",
+      "nativeLabels": [
+        "大今, 良時"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yoshiyuki-sadamoto",
+      "lccn": "n2003032078",
+      "uri": "https://id.loc.gov/authorities/names/n2003032078",
+      "heading": "Sadamoto, Yoshiyuki, 1962-",
+      "nativeLabels": [
+        "貞本義行"
+      ],
+      "birthDate": "1962-01-29",
+      "deathDate": null,
+      "birthPlace": "Tokushima-ken (Japan)",
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuji-kaku",
+      "lccn": "no2020150256",
+      "uri": "https://id.loc.gov/authorities/names/no2020150256",
+      "heading": "Kaku, Yuji",
+      "nativeLabels": [
+        "賀来, ゆうじ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Cartoonists",
+        "Illustrators",
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuki-kodama",
+      "lccn": "n2013072001",
+      "uri": "https://id.loc.gov/authorities/names/n2013072001",
+      "heading": "Kodama, Yuki (Writer of comic books)",
+      "nativeLabels": [
+        "小玉ユキ"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "reviewed",
+      "evidence": "Sakamichi no aporon, 2012"
+    },
+    {
+      "slug": "yuki-midorikawa",
+      "lccn": "no2010004921",
+      "uri": "https://id.loc.gov/authorities/names/no2010004921",
+      "heading": "Midorikawa, Yuki, 1976-",
+      "nativeLabels": [
+        "緑川ゆき",
+        "緑川ゆ, d1976-"
+      ],
+      "birthDate": "1976",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuki-suetsugu",
+      "lccn": "n2009063361",
+      "uri": "https://id.loc.gov/authorities/names/n2009063361",
+      "heading": "Suetsugu, Yuki, 1975-",
+      "nativeLabels": [
+        "末次由紀"
+      ],
+      "birthDate": "1975-09-08",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Manga (Comic books)"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuki-tabata",
+      "lccn": "no2016145424",
+      "uri": "https://id.loc.gov/authorities/names/no2016145424",
+      "heading": "Tabata, Yūki",
+      "nativeLabels": [
+        "田畠, 裕基"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Fukuoka-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels",
+        "Illustration of books"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuki-urushibara",
+      "lccn": "n2009001364",
+      "uri": "https://id.loc.gov/authorities/names/n2009001364",
+      "heading": "Urushibara, Yuki",
+      "nativeLabels": [],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "romanized+work"
+    },
+    {
+      "slug": "yukinobu-tatsu",
+      "lccn": "no2023029430",
+      "uri": "https://id.loc.gov/authorities/names/no2023029430",
+      "heading": "Tatsu, Yukinobu",
+      "nativeLabels": [
+        "龍 幸伸"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Authors",
+        "Artists",
+        "Cartoonists",
+        "Comic book artists"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yumi-hotta",
+      "lccn": "no2007108255",
+      "uri": "https://id.loc.gov/authorities/names/no2007108255",
+      "heading": "Hotta, Yumi",
+      "nativeLabels": [
+        "ほったゆみ",
+        "堀田由美"
+      ],
+      "birthDate": "1957-10-15",
+      "deathDate": null,
+      "birthPlace": "Japan",
+      "occupations": [
+        "Authors"
+      ],
+      "fields": [
+        "Graphic novels",
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yumi-unita",
+      "lccn": "no2010132433",
+      "uri": "https://id.loc.gov/authorities/names/no2010132433",
+      "heading": "Unita, Yumi, 1972-",
+      "nativeLabels": [
+        "宇仁田ゆみ"
+      ],
+      "birthDate": "1972",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yumiko-igarashi",
+      "lccn": "nr96027706",
+      "uri": "https://id.loc.gov/authorities/names/nr96027706",
+      "heading": "Igarashi, Yumiko, 1950-",
+      "nativeLabels": [
+        "いがらしゆみこ",
+        "五十嵐優美子"
+      ],
+      "birthDate": "1950-08-26",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yusei-matsui",
+      "lccn": "no2015027192",
+      "uri": "https://id.loc.gov/authorities/names/no2015027192",
+      "heading": "Matsui, Yūsei, 1981-",
+      "nativeLabels": [
+        "松井優征"
+      ],
+      "birthDate": "1981-01-31",
+      "deathDate": null,
+      "birthPlace": "Saitama-ken (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yusuke-murata",
+      "lccn": "no2007123959",
+      "uri": "https://id.loc.gov/authorities/names/no2007123959",
+      "heading": "Murata, Yusuke, 1978-",
+      "nativeLabels": [
+        "村田雄介"
+      ],
+      "birthDate": "1978-07-04",
+      "deathDate": null,
+      "birthPlace": "Miyagi (Japan)",
+      "occupations": [],
+      "fields": [],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yusuke-nomura",
+      "lccn": "no2022077201",
+      "uri": "https://id.loc.gov/authorities/names/no2022077201",
+      "heading": "Nomura, Yusuke, 1987-",
+      "nativeLabels": [
+        "ノ村優介"
+      ],
+      "birthDate": "1987-03-02",
+      "deathDate": null,
+      "birthPlace": "Kyoto (Japan)",
+      "occupations": [
+        "Artists",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc."
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuto-suzuki",
+      "lccn": "no2022140656",
+      "uri": "https://id.loc.gov/authorities/names/no2022140656",
+      "heading": "Suzuki, Yūto",
+      "nativeLabels": [
+        "スズキ, ユウト",
+        "鈴木, 祐斗"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Comic books, strips, etc.",
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuto-tsukuda",
+      "lccn": "no2015000520",
+      "uri": "https://id.loc.gov/authorities/names/no2015000520",
+      "heading": "Tsukuda, Yuto, 1989-",
+      "nativeLabels": [
+        "附田, 祐斗"
+      ],
+      "birthDate": "1989-03-13",
+      "deathDate": null,
+      "birthPlace": null,
+      "occupations": [
+        "Author"
+      ],
+      "fields": [
+        "Writing",
+        "Manga"
+      ],
+      "matchedBy": "native-script"
+    },
+    {
+      "slug": "yuu-watase",
+      "lccn": "no2002038401",
+      "uri": "https://id.loc.gov/authorities/names/no2002038401",
+      "heading": "Watase, Yuu, 1970-",
+      "nativeLabels": [
+        "渡瀨悠宇"
+      ],
+      "birthDate": "1970-03-05",
+      "deathDate": null,
+      "birthPlace": "Kishiwada-shi (Japan)",
+      "occupations": [
+        "Authors",
+        "Illustrators"
+      ],
+      "fields": [
+        "Graphic novels"
+      ],
+      "matchedBy": "native-script"
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { prisma } from '@/lib/db';
 import { ARCHIVE_CATEGORIES } from '@/lib/types';
 import { GROUP_NUMBERS } from '@/lib/number-groups';
 import { getAllNumberedSets } from '@/lib/numbered-sets';
+import { COLLECTION_GROUPS } from '@/lib/collection-groups';
 import { getAllGuides } from '@/lib/guides';
 import { getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { getAllGenres } from '@/lib/genre-info';
@@ -159,6 +160,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/wiki`, lastModified: wikiUpdated, changeFrequency: 'weekly' as const, priority: 0.85 },
     { url: `${BASE}/numbers`, lastModified: referenceUpdated, changeFrequency: 'weekly' as const, priority: 0.85 },
     { url: `${BASE}/sets`, changeFrequency: 'monthly' as const, priority: 0.85 },
+    { url: `${BASE}/collections`, changeFrequency: 'monthly' as const, priority: 0.8 },
+    ...COLLECTION_GROUPS.map((g) => ({
+      url: `${BASE}/collections/${g.slug}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    { url: `${BASE}/open-data`, changeFrequency: 'monthly' as const, priority: 0.4 },
     { url: `${BASE}/guides`, changeFrequency: 'monthly' as const, priority: 0.7 },
     { url: `${BASE}/numerology`, changeFrequency: 'monthly' as const, priority: 0.6 },
     { url: `${BASE}/series`, changeFrequency: 'weekly' as const, priority: 0.7 },

@@ -1,0 +1,1493 @@
+{
+  "source": "Library of Congress Genre/Form Terms and Subject Headings (id.loc.gov)",
+  "retrieved": "2026-12-05",
+  "terms": {
+    "manga": [
+      {
+        "id": "gf2022026036",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2022026036",
+        "label": "Manga",
+        "relation": "same",
+        "note": "Comics employing a set of Japanese stylistic conventions such as black and white illustrations, right-to-left panel orientation, stylized character design with exaggerated features and expressions, dramatically shaped speech bubbles, speed lines, and onomatopoetic and exclamatory typography.",
+        "established": "November 2022",
+        "altLabels": [
+          "American manga",
+          "Amerimanga",
+          "English-language manga",
+          "Global manga",
+          "International manga",
+          "Manga-influenced comics",
+          "Manga-inspired comics",
+          "Manga-style comics",
+          "Neo-manga",
+          "Nissei comi",
+          "OEL manga",
+          "Original English-language manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2023026059",
+            "label": "Yuri manga"
+          },
+          {
+            "id": "gf2023026060",
+            "label": "Shōjo manga"
+          },
+          {
+            "id": "gf2023026061",
+            "label": "Shōnen manga"
+          },
+          {
+            "id": "gf2023026096",
+            "label": "Boys love (Manga)"
+          },
+          {
+            "id": "gf2023026122",
+            "label": "Isekai manga"
+          },
+          {
+            "id": "gf2024026089",
+            "label": "Seinen manga"
+          }
+        ]
+      },
+      {
+        "id": "sh2022006465",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2022006465",
+        "label": "Manga (Comic books)",
+        "relation": "same",
+        "note": "Here are entered works on comics employing a set of Japanese stylistic conventions such as black and white illustrations, right-to-left panel orientation, stylized character design, exaggerated features and expressions, dramatically shaped speech bubbles, speed lines and onomatopoetic and exclamatory typography.",
+        "established": "November 2022",
+        "altLabels": [
+          "American manga",
+          "Amerimanga",
+          "English-language manga",
+          "Global manga",
+          "International manga",
+          "Manga-influenced comics",
+          "Manga-inspired comics",
+          "Manga-style comics",
+          "Neo-manga",
+          "Nissei comi",
+          "OEL manga",
+          "Original English-language manga"
+        ],
+        "broader": [
+          {
+            "id": "sh85028863",
+            "label": "Comic books, strips, etc."
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2021008221",
+            "label": "Boys love (Manga)"
+          },
+          {
+            "id": "sh2023001593",
+            "label": "Yuri manga"
+          },
+          {
+            "id": "sh2023001594",
+            "label": "Shōnen manga"
+          },
+          {
+            "id": "sh2023001595",
+            "label": "Shōjo manga"
+          },
+          {
+            "id": "sh2024001859",
+            "label": "Libraries--Special collections--Manga (Comic books)"
+          }
+        ]
+      }
+    ],
+    "shonen": [
+      {
+        "id": "gf2023026061",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026061",
+        "label": "Shōnen manga",
+        "relation": "same",
+        "note": null,
+        "established": "September 2023",
+        "altLabels": [
+          "Boys' manga",
+          "Shounen manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "sh2023001594",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2023001594",
+        "label": "Shōnen manga",
+        "relation": "same",
+        "note": "Here are entered works on manga that emphasize action and adventure.",
+        "established": "December 2023",
+        "altLabels": [
+          "Boys' manga",
+          "Shounen manga"
+        ],
+        "broader": [
+          {
+            "id": "sh2022006465",
+            "label": "Manga (Comic books)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "shojo": [
+      {
+        "id": "gf2023026060",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026060",
+        "label": "Shōjo manga",
+        "relation": "same",
+        "note": null,
+        "established": "September 2023",
+        "altLabels": [
+          "Girls' manga",
+          "Shoujo manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "sh2023001595",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2023001595",
+        "label": "Shōjo manga",
+        "relation": "same",
+        "note": "Here are entered works on manga that emphasize emotions and relationships.",
+        "established": "December 2023",
+        "altLabels": [
+          "Girls' manga",
+          "Shoujo manga"
+        ],
+        "broader": [
+          {
+            "id": "sh2022006465",
+            "label": "Manga (Comic books)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "seinen": [
+      {
+        "id": "gf2024026089",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2024026089",
+        "label": "Seinen manga",
+        "relation": "same",
+        "note": null,
+        "established": "February 2025",
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "yuri": [
+      {
+        "id": "gf2023026059",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026059",
+        "label": "Yuri manga",
+        "relation": "same",
+        "note": null,
+        "established": "September 2023",
+        "altLabels": [
+          "Girls' love manga",
+          "GL manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "sh2023001593",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2023001593",
+        "label": "Yuri manga",
+        "relation": "same",
+        "note": null,
+        "established": "December 2023",
+        "altLabels": [
+          "Girls' love manga",
+          "GL manga"
+        ],
+        "broader": [
+          {
+            "id": "sh2022006465",
+            "label": "Manga (Comic books)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "boys-love": [
+      {
+        "id": "gf2023026096",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026096",
+        "label": "Boys love (Manga)",
+        "relation": "same",
+        "note": null,
+        "established": "September 2023",
+        "altLabels": [
+          "BL manga",
+          "JUNE manga",
+          "Shōnen-ai manga",
+          "Shounen-ai manga",
+          "Tanbi manga",
+          "Yaoi manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "sh2021008221",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2021008221",
+        "label": "Boys love (Manga)",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "BL manga",
+          "Boys love (Gay erotica)",
+          "JUNE manga",
+          "Shōnen-ai manga",
+          "Shounen-ai manga",
+          "Tanbi manga",
+          "Yaoi manga"
+        ],
+        "broader": [
+          {
+            "id": "sh2022006465",
+            "label": "Manga (Comic books)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "yaoi": [
+      {
+        "id": "gf2023026096",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026096",
+        "label": "Boys love (Manga)",
+        "relation": "nearest",
+        "note": null,
+        "established": "September 2023",
+        "altLabels": [
+          "BL manga",
+          "JUNE manga",
+          "Shōnen-ai manga",
+          "Shounen-ai manga",
+          "Tanbi manga",
+          "Yaoi manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "shonen-ai": [
+      {
+        "id": "gf2023026096",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026096",
+        "label": "Boys love (Manga)",
+        "relation": "nearest",
+        "note": null,
+        "established": "September 2023",
+        "altLabels": [
+          "BL manga",
+          "JUNE manga",
+          "Shōnen-ai manga",
+          "Shounen-ai manga",
+          "Tanbi manga",
+          "Yaoi manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "isekai": [
+      {
+        "id": "gf2023026122",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026122",
+        "label": "Isekai manga",
+        "relation": "same",
+        "note": null,
+        "established": "January 2024",
+        "altLabels": [
+          "Parallel world manga"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026331",
+            "label": "Fantasy comics"
+          },
+          {
+            "id": "gf2022026036",
+            "label": "Manga"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "manhwa": [
+      {
+        "id": "gf2024026083",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2024026083",
+        "label": "Manhwa",
+        "relation": "same",
+        "note": null,
+        "established": "February 2026",
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "slice-of-life": [
+      {
+        "id": "gf2022026062",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2022026062",
+        "label": "Slice-of-life comics",
+        "relation": "same",
+        "note": "Comics centered on normal people and everyday life, sometimes told in vignette, abstract, or episodic format.",
+        "established": "December 2022",
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "light-novel": [
+      {
+        "id": "gf2018026099",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2018026099",
+        "label": "Light novels",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Rainobe",
+          "Raito noberu",
+          "Ranobe"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026339",
+            "label": "Fiction"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "sh2018001967",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2018001967",
+        "label": "Light novels",
+        "relation": "same",
+        "note": "Here are entered works on dialogue- and action-driven fiction that draws heavily on manga themes, plots, and character types.",
+        "established": null,
+        "altLabels": [
+          "Japanese light novels",
+          "Light novels, Japanese",
+          "Rainobe",
+          "Raito noberu",
+          "Ranobe"
+        ],
+        "broader": [
+          {
+            "id": "sh85048050",
+            "label": "Fiction"
+          },
+          {
+            "id": "sh85104907",
+            "label": "Popular literature"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "webtoon": [
+      {
+        "id": "gf2022026011",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2022026011",
+        "label": "Webcomics",
+        "relation": "nearest",
+        "note": "Comics published primarily or only online, that may incorporate web-specific capabilities such as infinite canvas, animation, pixel art, and interactive elements.",
+        "established": "May 2022",
+        "altLabels": [
+          "Internet comics",
+          "On-line comics",
+          "Online comics",
+          "Web comics",
+          "Webtoons"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "web-manga": [
+      {
+        "id": "gf2022026011",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2022026011",
+        "label": "Webcomics",
+        "relation": "nearest",
+        "note": "Comics published primarily or only online, that may incorporate web-specific capabilities such as infinite canvas, animation, pixel art, and interactive elements.",
+        "established": "May 2022",
+        "altLabels": [
+          "Internet comics",
+          "On-line comics",
+          "Online comics",
+          "Web comics",
+          "Webtoons"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "body-horror": [
+      {
+        "id": "gf2023026073",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026073",
+        "label": "Body horror comics",
+        "relation": "same",
+        "note": "Horror comics in which the horror is principally derived from the graphic destruction or degeneration of the human body.",
+        "established": "September 2023",
+        "altLabels": [
+          "Biological horror comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026372",
+            "label": "Horror comics"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "horror-manga": [
+      {
+        "id": "gf2014026372",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026372",
+        "label": "Horror comics",
+        "relation": "nearest",
+        "note": "Comics that are intended to shock or frighten by inducing feelings of revulsion, terror, or loathing.",
+        "established": null,
+        "altLabels": [
+          "Scary comics",
+          "Terror comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2023026073",
+            "label": "Body horror comics"
+          }
+        ]
+      }
+    ],
+    "sf-manga": [
+      {
+        "id": "gf2014026530",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026530",
+        "label": "Science fiction comics",
+        "relation": "nearest",
+        "note": "Comics that depict imagined scientific or technological advances (e.g., time travel, artificial intelligence) and their impact on society.",
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2014026224",
+            "label": "Apocalyptic comics"
+          },
+          {
+            "id": "gf2014026301",
+            "label": "Dystopian comics"
+          },
+          {
+            "id": "gf2014026557",
+            "label": "Steampunk comics"
+          },
+          {
+            "id": "gf2019026008",
+            "label": "Time-travel comics"
+          },
+          {
+            "id": "gf2019026017",
+            "label": "Cyberpunk comics"
+          },
+          {
+            "id": "gf2019026019",
+            "label": "Space operas (Comics)"
+          },
+          {
+            "id": "gf2020026011",
+            "label": "Afrofuturist comics"
+          }
+        ]
+      }
+    ],
+    "romance-manga": [
+      {
+        "id": "gf2014026515",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026515",
+        "label": "Romance comics",
+        "relation": "nearest",
+        "note": "Comics that primarily depict romantic love.",
+        "established": null,
+        "altLabels": [
+          "Love comics",
+          "Romantic comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "sports-manga": [
+      {
+        "id": "gf2014026553",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026553",
+        "label": "Sports comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Sport comics",
+          "Sporting comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "historical-manga": [
+      {
+        "id": "gf2014026368",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026368",
+        "label": "Historical comics",
+        "relation": "nearest",
+        "note": "Comics set during a recognizable time period prior to the time in which they were written.",
+        "established": null,
+        "altLabels": [
+          "Historical fiction comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "educational-manga": [
+      {
+        "id": "gf2014026305",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026305",
+        "label": "Educational comics",
+        "relation": "nearest",
+        "note": "Comics that are intended to impart knowledge and information, including those for classroom use. For comics that use a structured format to teach or train the reader see [Instructional comics.]",
+        "established": null,
+        "altLabels": [
+          "Informational comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026114",
+            "label": "Instructional and educational works"
+          },
+          {
+            "id": "gf2014026453",
+            "label": "Nonfiction comics"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "gag-manga": [
+      {
+        "id": "gf2014026376",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026376",
+        "label": "Humorous comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          },
+          {
+            "id": "gf2014026110",
+            "label": "Humor"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2014026572",
+            "label": "Eight-pagers (Comic books)"
+          },
+          {
+            "id": "gf2023026071",
+            "label": "Satirical comics"
+          }
+        ]
+      }
+    ],
+    "zombie-manga": [
+      {
+        "id": "gf2018026037",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2018026037",
+        "label": "Zombie comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2019026104",
+            "label": "Monster comics"
+          },
+          {
+            "id": "gf2014026468",
+            "label": "Paranormal comics"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "mystery-manga": [
+      {
+        "id": "gf2014026279",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026279",
+        "label": "Detective and mystery comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Crime comics",
+          "Detective comics",
+          "Mystery comics",
+          "Police comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2014026451",
+            "label": "Noir comics"
+          }
+        ]
+      }
+    ],
+    "war-manga": [
+      {
+        "id": "gf2014026589",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026589",
+        "label": "War comics",
+        "relation": "nearest",
+        "note": "Comics that feature military conflicts.",
+        "established": null,
+        "altLabels": [
+          "Anti-war comics",
+          "Antiwar comics",
+          "Combat comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "post-apocalyptic": [
+      {
+        "id": "gf2014026224",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026224",
+        "label": "Apocalyptic comics",
+        "relation": "nearest",
+        "note": "Comics set in a world or civilization after a catastrophic event (e.g., nuclear war, an alien invasion), sometimes also including the period immediately preceding the event. For comics set in an uncertain future, in a society ruled by an ineffectual, corrupt, or oppressive regime or by aliens, robots, etc., see [Dystopian comics.]",
+        "established": null,
+        "altLabels": [
+          "Doomsday comics",
+          "End-of-the-world comics",
+          "Post-apocalyptic comics",
+          "Post-apocalyptic science fiction comics",
+          "Postapocalyptic comics",
+          "Postapocalyptic science fiction comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026530",
+            "label": "Science fiction comics"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "chanbara": [
+      {
+        "id": "gf2015026024",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2015026024",
+        "label": "Samurai comics",
+        "relation": "nearest",
+        "note": "Comics that feature samurai and are usually set in the Tokugawa period of Japanese history.",
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "vampire": [
+      {
+        "id": "gf2018026021",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2018026021",
+        "label": "Vampire comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2019026104",
+            "label": "Monster comics"
+          },
+          {
+            "id": "gf2014026468",
+            "label": "Paranormal comics"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "sh85141948",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85141948",
+        "label": "Vampires",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Lesbian vampires"
+        ],
+        "broader": [
+          {
+            "id": "sh90003031",
+            "label": "Dead--Folklore"
+          },
+          {
+            "id": "sh85086994",
+            "label": "Monsters"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85054826",
+            "label": "Ghouls and ogres"
+          }
+        ]
+      }
+    ],
+    "anime-adaptation": [
+      {
+        "id": "gf2023026047",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2023026047",
+        "label": "Anime (Television programs)",
+        "relation": "nearest",
+        "note": "Animated television programs employing a set of Japanese stylistic conventions.",
+        "established": "September 2023",
+        "altLabels": [
+          "Anime-style television programs",
+          "Direct-to-video anime (Television programs)",
+          "Japanimation (Television programs)",
+          "OAV (Television programs)",
+          "Original animation video (Television programs)",
+          "Original video animation (Television programs)",
+          "OVA (Television programs)",
+          "TV anime"
+        ],
+        "broader": [
+          {
+            "id": "gf2011026050",
+            "label": "Animated television programs"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2023026124",
+            "label": "Isekai anime (Television programs)"
+          }
+        ]
+      }
+    ],
+    "yokai": [
+      {
+        "id": "sh2008000111",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2008000111",
+        "label": "Yōkai (Japanese folklore)",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85050126",
+            "label": "Folklore--Japan"
+          },
+          {
+            "id": "sh2008000547",
+            "label": "Monsters--Japan"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "kamishibai": [
+      {
+        "id": "sh85071414",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85071414",
+        "label": "Kamishibai",
+        "relation": "same",
+        "note": "Here are entered general works and those that deal solely with the presentation of Kamishibai plays. The texts of Kamishibai plays and works treating them from a textual point of view are entered under [Kamishibai plays.]",
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85023698",
+            "label": "Children's theater"
+          },
+          {
+            "id": "sh85128631",
+            "label": "Street theater"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "gf2016026022",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2016026022",
+        "label": "Kamishibai plays",
+        "relation": "nearest",
+        "note": "Japanese stories told with cards that have pictures on one side for the audience, and the story and stage directions for the storyteller on the reverse side.",
+        "established": null,
+        "altLabels": [
+          "Kamishibai drama",
+          "Paper drama"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026297",
+            "label": "Drama"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "cosplay": [
+      {
+        "id": "sh2015001998",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2015001998",
+        "label": "Cosplay",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Costume play"
+        ],
+        "broader": [
+          {
+            "id": "sh85004709",
+            "label": "Amusements"
+          },
+          {
+            "id": "sh85114860",
+            "label": "Role playing"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "yakuza": [
+      {
+        "id": "sh86000518",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh86000518",
+        "label": "Yakuza",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85095528",
+            "label": "Organized crime"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "onomatopoeia": [
+      {
+        "id": "sh85094814",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85094814",
+        "label": "Onomatopoeia",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85074518",
+            "label": "Language and languages"
+          },
+          {
+            "id": "sh85125403",
+            "label": "Sound symbolism"
+          },
+          {
+            "id": "sh85125413",
+            "label": "Sounds, Words for"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "grimoire": [
+      {
+        "id": "sh2018001537",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2018001537",
+        "label": "Grimoires",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Books of magic (Grimoires)",
+          "Magic, Books of (Grimoires)"
+        ],
+        "broader": [
+          {
+            "id": "sh85058659",
+            "label": "Handbooks, vade-mecums, etc."
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "reincarnation": [
+      {
+        "id": "sh85112429",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85112429",
+        "label": "Reincarnation",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Past-lives regression",
+          "Rebirth",
+          "Regression, Past-lives"
+        ],
+        "broader": [
+          {
+            "id": "sh85106160",
+            "label": "Pre-existence"
+          },
+          {
+            "id": "sh85125350",
+            "label": "Soul"
+          },
+          {
+            "id": "sh85134716",
+            "label": "Theosophy"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85008938",
+            "label": "Astrology and reincarnation"
+          },
+          {
+            "id": "sh85086536",
+            "label": "Mokṣa"
+          },
+          {
+            "id": "sh85106586",
+            "label": "Pretas (Buddhism)"
+          }
+        ]
+      }
+    ],
+    "time-slip": [
+      {
+        "id": "sh88005014",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh88005014",
+        "label": "Time travel",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Time-slip"
+        ],
+        "broader": [
+          {
+            "id": "sh85118629",
+            "label": "Science fiction"
+          },
+          {
+            "id": "sh85125911",
+            "label": "Space and time"
+          },
+          {
+            "id": "sh85144441",
+            "label": "Voyages, Imaginary"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "cyborg": [
+      {
+        "id": "sh95004713",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh95004713",
+        "label": "Cyborgs",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Cybernetic organisms"
+        ],
+        "broader": [
+          {
+            "id": "sh85100163",
+            "label": "Persons"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "robot": [
+      {
+        "id": "sh85114637",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85114637",
+        "label": "Robots",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Automata",
+          "Automatons"
+        ],
+        "broader": [
+          {
+            "id": "sh85114628",
+            "label": "Robotics"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh00000121",
+            "label": "Parallel robots"
+          },
+          {
+            "id": "sh2003005867",
+            "label": "Robotic pets"
+          },
+          {
+            "id": "sh2007005901",
+            "label": "Military robots"
+          },
+          {
+            "id": "sh2010004106",
+            "label": "Microrobots"
+          },
+          {
+            "id": "sh2011005839",
+            "label": "Robotic sailboats"
+          },
+          {
+            "id": "sh2019000067",
+            "label": "Robotic animals"
+          },
+          {
+            "id": "sh85004921",
+            "label": "Androids"
+          },
+          {
+            "id": "sh85114639",
+            "label": "Robots, Industrial"
+          },
+          {
+            "id": "sh88005238",
+            "label": "Mobile robots"
+          },
+          {
+            "id": "sh92004682",
+            "label": "Robot hands"
+          },
+          {
+            "id": "sh97003729",
+            "label": "Automaton chess players"
+          },
+          {
+            "id": "sh97006962",
+            "label": "Autonomous robots"
+          }
+        ]
+      }
+    ],
+    "dragon": [
+      {
+        "id": "sh85039287",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85039287",
+        "label": "Dragons",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85086994",
+            "label": "Monsters"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2007003162",
+            "label": "Tarasque"
+          },
+          {
+            "id": "sh85039282",
+            "label": "Dragon slayer (Tale)"
+          },
+          {
+            "id": "sh89003086",
+            "label": "Ladon (Greek mythology)"
+          },
+          {
+            "id": "sj2021055874",
+            "label": "Ladon (Greek mythology)"
+          }
+        ]
+      }
+    ],
+    "parody": [
+      {
+        "id": "sh85098254",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85098254",
+        "label": "Parody",
+        "relation": "same",
+        "note": "Here are entered works on the literary form of humorous or satirical imitation of a serious piece of literature. Collections of parodies in several languages or of several literatures, in the English language, or of English and American literature are entered under [Parodies.] Collections in other languages or in other literatures are entered under [Parodies] qualified by language or nationality, e.g. [Parodies, French.]",
+        "established": null,
+        "altLabels": [
+          "Comic literature",
+          "Literature, Comic",
+          "Travesty"
+        ],
+        "broader": [
+          {
+            "id": "sh85117645",
+            "label": "Satire"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "pen-name": [
+      {
+        "id": "sh85005416",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85005416",
+        "label": "Anonyms and pseudonyms",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Anonyms and pseudonyms--Dictionaries",
+          "Assumed names",
+          "Fictitious names",
+          "Noms de plume",
+          "Pen names",
+          "Pseudonyms"
+        ],
+        "broader": [
+          {
+            "id": "sh85009793",
+            "label": "Authors"
+          },
+          {
+            "id": "sh85089622",
+            "label": "Names, Personal"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85004757",
+            "label": "Anagrams"
+          },
+          {
+            "id": "sh85005414",
+            "label": "Anonymous letters"
+          },
+          {
+            "id": "sh85061772",
+            "label": "Homonymous authors"
+          },
+          {
+            "id": "sh85064673",
+            "label": "Fictitious imprints"
+          },
+          {
+            "id": "sj2021059089",
+            "label": "Anagrams"
+          }
+        ]
+      }
+    ],
+    "kitsune": [
+      {
+        "id": "sh87000124",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh87000124",
+        "label": "Foxes--Folklore",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Foxes (in religion, folk-lore, etc.)"
+        ],
+        "broader": [],
+        "narrower": []
+      }
+    ],
+    "yurei": [
+      {
+        "id": "sh2009125922",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2009125922",
+        "label": "Ghosts--Japan",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [],
+        "narrower": []
+      }
+    ],
+    "exorcist": [
+      {
+        "id": "sh85046394",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85046394",
+        "label": "Exorcism",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Evil spirits, Expulsion of",
+          "Expulsion of evil spirits"
+        ],
+        "broader": [
+          {
+            "id": "sh85036663",
+            "label": "Demonology"
+          },
+          {
+            "id": "sh85114211",
+            "label": "Rites and ceremonies"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85149672",
+            "label": "Zār"
+          }
+        ]
+      }
+    ],
+    "mangaka": [
+      {
+        "id": "sh85020532",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85020532",
+        "label": "Cartoonists",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Caricaturists",
+          "Cartoon artists"
+        ],
+        "broader": [
+          {
+            "id": "sh85008276",
+            "label": "Artists"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2002006503",
+            "label": "Jewish cartoonists"
+          },
+          {
+            "id": "sh2014002064",
+            "label": "Indian cartoonists"
+          },
+          {
+            "id": "sh85147493",
+            "label": "Women cartoonists"
+          },
+          {
+            "id": "sh93001665",
+            "label": "Editorial cartoonists"
+          },
+          {
+            "id": "sh95001069",
+            "label": "Lesbian cartoonists"
+          },
+          {
+            "id": "sh95001070",
+            "label": "Gay cartoonists"
+          },
+          {
+            "id": "dg2022060155",
+            "label": "Editorial cartoonists"
+          }
+        ]
+      }
+    ]
+  }
+}

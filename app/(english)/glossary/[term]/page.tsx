@@ -6,6 +6,9 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { OnThisPage } from '@/components/OnThisPage';
 import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headings';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
+import { CollectionStrip } from '@/components/CollectionStrip';
+import { LocTermsPanel } from '@/components/LocTermsPanel';
+import { getLocTerms } from '@/lib/collections';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { notFound } from 'next/navigation';
 import {
@@ -95,6 +98,9 @@ export default async function GlossaryTermPage({ params }: Props) {
   ];
   const category = GLOSSARY_CATEGORIES.find((c) => c.slug === term.category);
 
+  const locTerms = getLocTerms(term.slug);
+  const locSame = locTerms.filter((t) => t.relation === 'same');
+
   const termLd = {
     '@context': 'https://schema.org',
     '@type': 'DefinedTerm',
@@ -109,6 +115,8 @@ export default async function GlossaryTermPage({ params }: Props) {
       url: `${BASE}/glossary`,
     },
     ...(term.aliases.length > 0 && { alternateName: term.aliases }),
+    // Only terms that are the same concept, never the nearest one.
+    ...(locSame.length > 0 && { sameAs: locSame.map((t) => t.uri) }),
     ...(category && { termCode: category.slug }),
     inLanguage: 'en',
   };
@@ -214,6 +222,10 @@ export default async function GlossaryTermPage({ params }: Props) {
       {reading && (
         <div className="ref-prose mt-12" dangerouslySetInnerHTML={{ __html: reading }} />
       )}
+
+      <LocTermsPanel terms={locTerms} className="mt-10" />
+
+      <CollectionStrip kind="glossary" slug={term.slug} className="mt-12" />
 
       <ShelfNeighbours
         title={term.term}

@@ -1,0 +1,283 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { getAllCreators } from '@/lib/education';
+import {
+  getAllLocAuthorities,
+  getAllObjects,
+  formatLocDate,
+  LOC_RETRIEVED,
+  FREER_RETRIEVED,
+  COLLECTION_GROUPS,
+  locGenreTimeline,
+  glossarySlugsWithLocTerms,
+  LOC_TERMS_RETRIEVED,
+} from '@/lib/collections';
+import { getAllGlossaryTerms } from '@/lib/education';
+import { documentTitle } from '@/lib/seo';
+
+export const revalidate = false;
+
+const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
+const TITLE = 'Open Data: U.S. Public Datasets Behind Catzye';
+const DESCRIPTION =
+  'How Catzye uses the Library of Congress Name Authority File and Smithsonian Open Access: what was taken, how it was matched, and what was left out.';
+
+export const metadata: Metadata = {
+  title: documentTitle(TITLE),
+  description: DESCRIPTION,
+  alternates: { canonical: `${BASE}/open-data` },
+  openGraph: {
+    siteName: 'Catzye',
+    locale: 'en_US',
+    type: 'website',
+    title: TITLE,
+    description: DESCRIPTION,
+    url: `${BASE}/open-data`,
+    images: [{ url: `/og?title=${encodeURIComponent('Open Data')}`, width: 1200, height: 630 }],
+  },
+};
+
+const MATCH_LABEL = {
+  'native-script': 'Japanese or Korean name',
+  'romanized+year': 'Name and birth year',
+  'romanized+work': 'Name and a cited work',
+  reviewed: 'Checked by hand',
+} as const;
+
+export default async function OpenDataPage() {
+  const creators = await getAllCreators();
+  const authorities = getAllLocAuthorities();
+  const byName = new Map(creators.map((c) => [c.slug, c]));
+  const rows = authorities
+    .map((a) => ({ a, c: byName.get(a.slug)! }))
+    .filter((r) => r.c)
+    .sort((x, y) => x.c.name.localeCompare(y.c.name));
+  const reviewed = authorities.filter((a) => a.matchedBy === 'reviewed').length;
+  const unmatched = creators.filter((c) => !authorities.some((a) => a.slug === c.slug));
+  const objects = getAllObjects();
+  const timeline = locGenreTimeline();
+  const pairedTerms = glossarySlugsWithLocTerms().length;
+  const termName = new Map(getAllGlossaryTerms().map((t) => [t.slug, t.term]));
+
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: TITLE,
+    description: DESCRIPTION,
+    url: `${BASE}/open-data`,
+    citation: [
+      {
+        '@type': 'Dataset',
+        name: 'Library of Congress Genre/Form Terms and Subject Headings',
+        url: 'https://id.loc.gov/',
+        creator: { '@type': 'Organization', name: 'Library of Congress' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Library of Congress Name Authority File',
+        url: 'https://id.loc.gov/authorities/names.html',
+        creator: { '@type': 'Organization', name: 'Library of Congress' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Smithsonian Open Access',
+        url: 'https://www.si.edu/openaccess',
+        license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+        creator: { '@type': 'Organization', name: 'Smithsonian Institution' },
+      },
+    ],
+  };
+
+  return (
+    <div className="max-w-3xl mx-auto px-4 py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <Breadcrumbs
+        items={[
+          { name: 'Home', href: '/' },
+          { name: 'Open data', href: '/open-data' },
+        ]}
+        className="mb-5"
+      />
+
+      <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-4">
+        Open data
+      </h1>
+      <p className="bubble text-lg leading-relaxed text-ink dark:text-parchment/90 mb-10">
+        Catzye is written by hand. Two kinds of fact on it are not ours, and come instead from
+        public datasets published by U.S. federal institutions. This page says what they are,
+        how they were joined to the reference, and where they stop.
+      </p>
+
+      <div className="ref-prose">
+        <h2 id="library-of-congress">The Library of Congress Name Authority File</h2>
+        <p>
+          When a U.S. library catalogues a book, it identifies the author against a shared file of
+          names kept by the Library of Congress. Each record fixes one person: the authorized form
+          of the name, the forms it appears in on title pages, dates, and the sources the
+          cataloguer checked. It is published as linked open data at{' '}
+          <a href="https://id.loc.gov/" rel="noopener">id.loc.gov</a>, with no key and no
+          restriction.
+        </p>
+        <p>
+          {rows.length} of our {creators.length} creators are matched to a record, and each
+          creator page shows it. The match is strict, because a wrong record is worse than none —
+          the file holds five people named Amano Akira, and two people written 森薰 who were
+          born five years apart. A record is
+          accepted only when
+        </p>
+        <ul>
+          <li>its Japanese or Korean form equals the name on our profile, and it also either
+            describes a comics creator, cites one of the creator&rsquo;s works, or gives our birth
+            year; or</li>
+          <li>its romanized name equals ours, it describes a comics creator, and its birth year
+            equals ours; or</li>
+          <li>its romanized name equals ours and the cataloguer&rsquo;s own sources cite one of the
+            creator&rsquo;s works on this site; or</li>
+          <li>it was checked by hand. {reviewed} records the rules could not reach — usually
+            because the Library cites a work by its Japanese romanization, as <em>Shitī
+            hantā</em> for City Hunter — were read one by one, and each is accepted only on a
+            citation in the record itself, which the creator page quotes.</li>
+        </ul>
+        <p>
+          Kanji variants (薰 and 薫, 澤 and 沢) and katakana against hiragana are treated as the
+          same name. Everything else is left unmatched rather than guessed, which is why{' '}
+          {unmatched.length} creators — mostly those who publish under a single romanized word,
+          like ONE or CLAMP — have no record shown.
+        </p>
+        <p>
+          The panels quote the Library rather than correct it, and the profiles were not
+          rewritten to match. Where the two disagree on a birth year, the creator page says so.
+          Comparing them did catch two mistakes of ours, which were fixed by hand: a birth year
+          two years out, and a profile still written in the present tense for an artist the
+          Library&rsquo;s record shows had died.
+        </p>
+        <p>
+          Snapshot taken {LOC_RETRIEVED} by <code>scripts/import-loc-authorities.ts</code>.
+        </p>
+
+        <h2 id="vocabularies">Library of Congress genre terms and subject headings</h2>
+        <p>
+          The Library also keeps the vocabularies libraries use to say what a book <em>is</em>{' '}
+          (Genre/Form Terms) and what it is <em>about</em> (Subject Headings). {pairedTerms} glossary
+          entries are paired with one, and the entry shows the Library&rsquo;s term, its own
+          definition where it has written one, and the broader and narrower terms around it.
+        </p>
+        <p>
+          Unlike the name matches, these pairings were made by hand, because a search for
+          &ldquo;gutter&rdquo; returns roof gutters. Each is marked as either the same concept or
+          only the nearest term the vocabulary has — Horror comics for horror manga, Cartoonists
+          for mangaka. Only same-concept pairs are declared equivalent in the page&rsquo;s
+          structured data. Snapshot taken {LOC_TERMS_RETRIEVED} by{' '}
+          <code>scripts/import-loc-terms.ts</code>.
+        </p>
+        <p>
+          The records also say when each term was established, and the dates tell their own
+          story. The Library had no genre term for manga until November 2022; before that, a volume
+          of <em>One Piece</em> could only be given the general term Comics (Graphic works). Its
+          demographic terms followed between 2023 and 2025. Josei, at the time of the snapshot,
+          still had none.
+        </p>
+      </div>
+
+      <section className="mt-6 mb-10" aria-labelledby="timeline">
+        <h3 id="timeline" className="chapter-title text-lg mb-4">
+          <span>When the Library named manga&rsquo;s genres</span>
+        </h3>
+        <ol className="manga-panel divide-y divide-line">
+          {timeline.map(({ term, glossary }) => (
+            <li key={term.id} className="flex gap-4 p-3 text-sm">
+              <span className="w-32 shrink-0 font-display font-semibold text-gold">{term.established}</span>
+              <span>
+                <a href={term.uri} rel="noopener" className="font-semibold hover:text-gold">
+                  {term.label}
+                </a>
+                <span className="text-ink-muted dark:text-parchment/60">
+                  {' '}
+                  — glossary:{' '}
+                  {glossary.map((g, i) => (
+                    <span key={g}>
+                      {i > 0 && ', '}
+                      <Link href={`/glossary/${g}`} className="underline decoration-dotted hover:text-gold">
+                        {termName.get(g) ?? g}
+                      </Link>
+                    </span>
+                  ))}
+                </span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <div className="ref-prose">
+        <h2 id="smithsonian">Smithsonian Open Access</h2>
+        <p>
+          The Smithsonian, a U.S. federal trust, publishes millions of collection records and
+          images under CC0. Catzye uses one corner of it: {objects.length} Edo-period Japanese
+          paintings in the Freer Gallery of Art, part of the National Museum of Asian Art —
+          everything the museum tags as ukiyo-e, plus the work of the painters our notes
+          discuss. They are shown in <Link href="/collections">Collections</Link>, in{' '}
+          {COLLECTION_GROUPS.length} groups, and on the history guides, glossary entries and
+          shelves those groups relate to.
+        </p>
+        <p>
+          The records were read from the Smithsonian&rsquo;s bulk release rather than its search
+          API, which needs a key. Titles, dates, media and the museum&rsquo;s labels are copied
+          as published; images load from the Smithsonian&rsquo;s own image service and are not
+          stored here. Snapshot taken {FREER_RETRIEVED} by{' '}
+          <code>scripts/import-freer-collection.ts</code>.
+        </p>
+
+        <h2 id="what-is-not-here">What is not here</h2>
+        <p>
+          Library of Congress name records cover people, so the series pages carry none. The
+          Smithsonian holds books about manga too, but catalogue records for books are not
+          pictures a reader can look at, and they were left out. No figure from either dataset
+          was used to write a sentence of prose on this site.
+        </p>
+      </div>
+
+      <section className="mt-12" aria-labelledby="matched">
+        <h2 id="matched" className="chapter-title text-lg mb-4">
+          <span>Every matched creator</span>
+        </h2>
+        <div className="overflow-x-auto manga-panel">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="text-left border-b-2 border-[rgb(var(--ink-line))]">
+                <th className="p-2">Creator</th>
+                <th className="p-2">LoC heading</th>
+                <th className="p-2">Born</th>
+                <th className="p-2">Matched by</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(({ a, c }) => (
+                <tr key={a.slug} className="border-b border-line last:border-0 align-top">
+                  <td className="p-2">
+                    <Link href={`/wiki/creator/${c.slug}`} className="hover:text-gold">
+                      {c.name}
+                    </Link>
+                  </td>
+                  <td className="p-2">
+                    <a href={a.uri} rel="noopener" className="hover:text-gold">
+                      {a.heading}
+                    </a>
+                  </td>
+                  <td className="p-2 whitespace-nowrap">{formatLocDate(a.birthDate) ?? '—'}</td>
+                  <td className="p-2 text-ink-muted dark:text-parchment/60">{MATCH_LABEL[a.matchedBy]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {unmatched.length > 0 && (
+          <p className="mt-4 text-sm text-ink-muted dark:text-parchment/60 leading-relaxed">
+            Not matched: {unmatched.map((c) => c.name).join(', ')}.
+          </p>
+        )}
+      </section>
+    </div>
+  );
+}
