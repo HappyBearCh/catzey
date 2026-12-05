@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { groupsRelatedTo, sampleObjects, imageUrl, getObjectsInGroup, type CollectionGroup } from '@/lib/collections';
 
 /**
- * "In the U.S. national collections": the Freer Gallery pictures a page's
+ * "In the U.S. national collections": the Smithsonian pictures a page's
  * subject points to, shown as a strip that leads to the full group. Renders
  * nothing when no group names the page, so it can sit on every template.
  */
@@ -24,7 +24,8 @@ export function CollectionStrip({
         <span>In the U.S. national collections</span>
       </h2>
       <p className="text-sm text-ink-muted dark:text-parchment/60 mb-5">
-        Open-access pictures from the Smithsonian&rsquo;s Freer Gallery of Art.
+        Open-access paintings and prints from the Smithsonian&rsquo;s Freer Gallery of Art and
+        Cooper Hewitt.
       </p>
       <div className="space-y-6">
         {groups.map((g) => (

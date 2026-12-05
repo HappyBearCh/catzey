@@ -1,5 +1,5 @@
 {
-  "source": "Smithsonian Open Access — National Museum of Asian Art (Freer Gallery of Art)",
+  "source": "Smithsonian Open Access — Freer Gallery of Art (National Museum of Asian Art); Cooper Hewitt, Smithsonian Design Museum",
   "licence": "CC0",
   "retrieved": "2026-12-05",
   "objects": [
@@ -21,7 +21,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.95/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.97",
@@ -41,7 +42,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.97/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.107",
@@ -61,7 +63,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.107/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.110",
@@ -81,7 +84,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.110/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.111",
@@ -101,7 +105,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.111/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135a",
@@ -121,7 +126,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135a/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135d",
@@ -141,7 +147,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135d/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135e",
@@ -161,7 +168,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135e/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135g",
@@ -181,7 +189,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135g/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135h",
@@ -201,7 +210,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135h/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135i",
@@ -221,7 +231,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135i/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1900.47",
@@ -241,7 +252,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1900.47/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.165",
@@ -261,7 +273,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.165/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.2",
@@ -281,7 +294,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.2/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.3",
@@ -301,7 +315,8 @@
       "alt": "Screen (two-panel)",
       "link": "https://asia.si.edu/object/F1902.3/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.27",
@@ -321,7 +336,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.27/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.48",
@@ -341,7 +357,8 @@
       "alt": "Screen (six-panel)",
       "link": "https://asia.si.edu/object/F1902.48/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.49",
@@ -361,7 +378,8 @@
       "alt": "Screen (six-panel)",
       "link": "https://asia.si.edu/object/F1902.49/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.100",
@@ -381,7 +399,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.100/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.178",
@@ -401,7 +420,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.178/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.221",
@@ -421,7 +441,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.221/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.222",
@@ -441,7 +462,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.222/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.254",
@@ -461,7 +483,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.254/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.258",
@@ -481,7 +504,8 @@
       "alt": "Hanging scroll (unmounted)",
       "link": "https://asia.si.edu/object/F1902.258/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.2",
@@ -501,7 +525,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.2/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.52",
@@ -521,7 +546,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.52/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.53",
@@ -541,7 +567,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.53/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.109",
@@ -561,7 +588,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.109/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.125",
@@ -581,7 +609,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.125/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.126",
@@ -601,7 +630,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.126/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.127",
@@ -621,7 +651,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.127/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.128",
@@ -641,7 +672,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.128/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.129",
@@ -661,7 +693,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.129/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.130",
@@ -681,7 +714,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.130/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.143-144",
@@ -701,7 +735,8 @@
       "alt": "Screens (six-panel)",
       "link": "https://asia.si.edu/object/F1903.143-144/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.216",
@@ -721,7 +756,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.216/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.288",
@@ -741,7 +777,8 @@
       "alt": "Drawing",
       "link": "https://asia.si.edu/object/F1903.288/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.73",
@@ -761,7 +798,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.73/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.132",
@@ -781,7 +819,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.132/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.133",
@@ -801,7 +840,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.133/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.134",
@@ -821,7 +861,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.134/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.135",
@@ -841,7 +882,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.135/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.142",
@@ -854,14 +896,15 @@
       "medium": "Ink, color, and gold on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 39.5 × 170.1 cm (15 9/16 × 67 in)",
-      "label": null,
+      "label": "Unfinished. Titles inscribed. Silk makimono.",
       "image": "FS-7875_01",
       "imageWidth": 5120,
       "imageHeight": 2731,
       "alt": "Handscroll",
       "link": "https://asia.si.edu/object/F1904.142/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.173",
@@ -881,7 +924,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.173/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.174",
@@ -901,7 +945,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.174/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.175-176",
@@ -921,7 +966,8 @@
       "alt": "Screens (two-panel)",
       "link": "https://asia.si.edu/object/F1904.175-176/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.177",
@@ -941,7 +987,8 @@
       "alt": "Screen (two-panel)",
       "link": "https://asia.si.edu/object/F1904.177/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.178",
@@ -961,7 +1008,8 @@
       "alt": "Screen (two-panel)",
       "link": "https://asia.si.edu/object/F1904.178/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.179-180",
@@ -981,7 +1029,8 @@
       "alt": "Screens (six-panel)",
       "link": "https://asia.si.edu/object/F1904.179-180/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.181",
@@ -1001,7 +1050,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.181/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.182",
@@ -1021,7 +1071,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.182/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.183",
@@ -1041,7 +1092,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.183/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.184",
@@ -1061,7 +1113,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.184/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.186",
@@ -1081,7 +1134,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.186/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.187",
@@ -1101,7 +1155,8 @@
       "alt": "Fan (mounted as a hanging scroll)",
       "link": "https://asia.si.edu/object/F1904.187/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.189",
@@ -1121,7 +1176,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.189/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.190",
@@ -1141,7 +1197,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.190/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.204-205",
@@ -1161,7 +1218,8 @@
       "alt": "Screens (six-panel)",
       "link": "https://asia.si.edu/object/F1904.204-205/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.206",
@@ -1181,7 +1239,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.206/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.207",
@@ -1201,7 +1260,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.207/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.208",
@@ -1221,7 +1281,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.208/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.209",
@@ -1241,7 +1302,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.209/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.210",
@@ -1261,7 +1323,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.210/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.211",
@@ -1281,7 +1344,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.211/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.212",
@@ -1301,7 +1365,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.212/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.213",
@@ -1321,7 +1386,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.213/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.214",
@@ -1341,7 +1407,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.214/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.215",
@@ -1361,7 +1428,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.215/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.216",
@@ -1381,7 +1449,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.216/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.218",
@@ -1401,7 +1470,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.218/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.219",
@@ -1421,7 +1491,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.219/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.220",
@@ -1441,7 +1512,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.220/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.221",
@@ -1461,7 +1533,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.221/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.222",
@@ -1481,7 +1554,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.222/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.223",
@@ -1501,7 +1575,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.223/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.224",
@@ -1521,7 +1596,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.224/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.225",
@@ -1541,7 +1617,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.225/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.226",
@@ -1561,7 +1638,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.226/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.227",
@@ -1581,7 +1659,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.227/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.228",
@@ -1601,7 +1680,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.228/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.229",
@@ -1621,7 +1701,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.229/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.230",
@@ -1641,7 +1722,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.230/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.231",
@@ -1661,7 +1743,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.231/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.232",
@@ -1681,7 +1764,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.232/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.233",
@@ -1701,7 +1785,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.233/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.234",
@@ -1721,7 +1806,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.234/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.235",
@@ -1741,7 +1827,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.235/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.236",
@@ -1761,7 +1848,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.236/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.237",
@@ -1781,7 +1869,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.237/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.238",
@@ -1801,7 +1890,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.238/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.239",
@@ -1821,7 +1911,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.239/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.240",
@@ -1841,7 +1932,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.240/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.241",
@@ -1861,7 +1953,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.241/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.242",
@@ -1881,7 +1974,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.242/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.243",
@@ -1901,7 +1995,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.243/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.244",
@@ -1921,7 +2016,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.244/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.245",
@@ -1941,7 +2037,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.245/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.246",
@@ -1961,7 +2058,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.246/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.247",
@@ -1981,7 +2079,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.247/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.248",
@@ -2001,7 +2100,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.248/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.249",
@@ -2021,7 +2121,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.249/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.250",
@@ -2041,7 +2142,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.250/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.251",
@@ -2061,7 +2163,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.251/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.252",
@@ -2081,7 +2184,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.252/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.254",
@@ -2101,7 +2205,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.254/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.255",
@@ -2121,7 +2226,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.255/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.256",
@@ -2141,7 +2247,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.256/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.257",
@@ -2161,7 +2268,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.257/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.258",
@@ -2181,7 +2289,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.258/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.259",
@@ -2201,7 +2310,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.259/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.260",
@@ -2221,7 +2331,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.260/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.261",
@@ -2241,7 +2352,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.261/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.262",
@@ -2261,7 +2373,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.262/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.263",
@@ -2281,7 +2394,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.263/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.264",
@@ -2301,7 +2415,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.264/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.265",
@@ -2321,7 +2436,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.265/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.266",
@@ -2341,7 +2457,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.266/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.267",
@@ -2361,7 +2478,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.267/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.268",
@@ -2381,7 +2499,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.268/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.269",
@@ -2401,7 +2520,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.269/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.270",
@@ -2421,7 +2541,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.270/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.271",
@@ -2441,7 +2562,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.271/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.272",
@@ -2461,7 +2583,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.272/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.273",
@@ -2481,7 +2604,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.273/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.275",
@@ -2501,7 +2625,8 @@
       "alt": "Drawing",
       "link": "https://asia.si.edu/object/F1904.275/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.276",
@@ -2521,7 +2646,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.276/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.277",
@@ -2541,7 +2667,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.277/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.278",
@@ -2561,7 +2688,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.278/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.279",
@@ -2581,7 +2709,8 @@
       "alt": "Drawing",
       "link": "https://asia.si.edu/object/F1904.279/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.280",
@@ -2601,7 +2730,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.280/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.281",
@@ -2621,7 +2751,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.281/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.283",
@@ -2641,7 +2772,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.283/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.413",
@@ -2661,7 +2793,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.413/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.414",
@@ -2681,7 +2814,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.414/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.415",
@@ -2701,7 +2835,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.415/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.416",
@@ -2721,7 +2856,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.416/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.417",
@@ -2741,7 +2877,8 @@
       "alt": "Drawing",
       "link": "https://asia.si.edu/object/F1904.417/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.418",
@@ -2761,7 +2898,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.418/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.419",
@@ -2781,7 +2919,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.419/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.420",
@@ -2801,7 +2940,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.420/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.421",
@@ -2821,7 +2961,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.421/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.422",
@@ -2841,7 +2982,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.422/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.423",
@@ -2861,7 +3003,8 @@
       "alt": "Drawing",
       "link": "https://asia.si.edu/object/F1904.423/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.424",
@@ -2881,7 +3024,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.424/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.425",
@@ -2901,7 +3045,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.425/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.426",
@@ -2921,7 +3066,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.426/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.427",
@@ -2941,7 +3087,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.427/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.428",
@@ -2961,7 +3108,8 @@
       "alt": "Album leaf",
       "link": "https://asia.si.edu/object/F1904.428/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.228",
@@ -2981,7 +3129,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1905.228/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.270",
@@ -3001,7 +3150,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1905.270/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.276",
@@ -3021,7 +3171,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1905.276/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.282",
@@ -3041,7 +3192,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1905.282/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.51",
@@ -3061,7 +3213,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1906.51/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.368",
@@ -3081,7 +3234,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1907.368/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.369",
@@ -3101,7 +3255,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1907.369/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.370",
@@ -3121,7 +3276,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1907.370/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.371",
@@ -3141,7 +3297,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1907.371/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.372",
@@ -3161,7 +3318,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1907.372/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.373",
@@ -3181,7 +3339,344 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1907.373/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hokusai"
+      "group": "hokusai",
+      "museum": "freer"
+    },
+    {
+      "id": "chndm_1941-31-117",
+      "accession": "1941-31-117",
+      "title": "Kajikazawa in Kei Province (Koshu Kajikazawa) From the series, Thirty-six Views of Mt. Fuji",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1823–29",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "landscapes",
+      "dimensions": "26 x 37.8 cm (10 1/4 x 14 7/8 in.)",
+      "label": "A fisherman and his young apprentice are perched on an overhanging cliff, being crushed by violent waves. The foamy water resembles that of the famous Great Wave off Kanagawa. The serenity of Mt. Fuji rising above the fog balances out the turbulent seas. The fisherman’s posture and his extended lines, cast out, copy the triangle form of Mt. Fuji. This symmetry is often seen in many of Hokusai’s prints. Using only three colors, brown, green, and blue, he captures the daily life of a fisherman, using gradation and subtle tones.",
+      "image": "CHSDM-4E25E9787D4F2-000001",
+      "imageWidth": 4480,
+      "imageHeight": 3134,
+      "alt": "KAJIKAZAWA IN KEI PROVINCE (KOSHU KAJIKAZAWA) FROM THE SERIES, THIRTY-SIX VIEWS OF MT. FUJI",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74550",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-121",
+      "accession": "1941-31-121",
+      "title": "Bridge at Yedo",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": "Hokusai shows a crowded scene of visitors and passersby, all crossing the Yedo Bridge. The yellow bridge contrasts the bright yellow wood with accents of reds, blues, and greens. Half a dozen boats are also hauling materials or other working-class folks from one destination to another.",
+      "image": "CHSDM-601A5B491AF42-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3851,
+      "alt": "BRIDGE AT YEDO",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74559",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-122",
+      "accession": "1941-31-122",
+      "title": "View of a Shrine",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": "A scene of a shrine, protected by a forest of trees and bushes, is lush and covered with green. The bright pink outline of a tree suggests that it might be springtime. Below the torii entrance are two people entering the spiritual place. On the left side of the page is a man potentially gardening or maintaining the landscape of the shrine.",
+      "image": "CHSDM-8887372775BE2-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3793,
+      "alt": "VIEW OF A SHRINE",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74560",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-123",
+      "accession": "1941-31-123",
+      "title": "Scene of a Village",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": "A scene of a village shows an array of characters of all ages. The left page shows an older man sweeping and cleaning outside. The right side shows an extraordinarily tall man entertaining children as well as a stray dog. Behind the giddy children are other working-class men talking away. An older man, sitting on a bench, is also paying attention to the magician. Behind the figures shows the landscape of the village located directly on the banks of a body of water.",
+      "image": "CHSDM-A1913AD111322-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3782,
+      "alt": "SCENE OF A VILLAGE",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74561",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-124",
+      "accession": "1941-31-124",
+      "title": "Two women viewing the scenery",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "Print",
+      "dimensions": null,
+      "label": "Two women sit on the top of a pavilion taking in the view of the bridge and admiring the changing of the leaves. The bright red leaves on the trees inform the viewer that autumn has arrived. The abstracted undulating waves are a gesture associated with the famous artist Hokusai. Notice how the women lack a face, and their black hair acts as a silhouette as they blend into the water.",
+      "image": "CHSDM-8A94E770C36B2-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3793,
+      "alt": "TWO WOMEN VIEWING THE SCENERY",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74562",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-125",
+      "accession": "1941-31-125",
+      "title": "New Years in Yoshiwara",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "figures",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-DC8745C1AD052-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3793,
+      "alt": "NEW YEARS IN YOSHIWARA",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74563",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-126",
+      "accession": "1941-31-126",
+      "title": "Scene on the Sumida River",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-623131C9BD042-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3793,
+      "alt": "SCENE ON THE SUMIDA RIVER",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74564",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-127",
+      "accession": "1941-31-127",
+      "title": "Kites at Tsuiji",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-72DDFE1006A72-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3793,
+      "alt": "KITES AT TSUIJI",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74565",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-128",
+      "accession": "1941-31-128",
+      "title": "Shinto Temple at Masashi",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-0F3DC98FD8D82-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3793,
+      "alt": "SHINTO TEMPLE AT MASASHI",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74566",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-129",
+      "accession": "1941-31-129",
+      "title": "Moto Yamagi Boshi",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-75397AEE0C4F2-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3808,
+      "alt": "MOTO YAMAGI BOSHI",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74567",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-130",
+      "accession": "1941-31-130",
+      "title": "Takanawar enterance to the Tokaido (Takanawa no chidori)",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-613A932439472-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3808,
+      "alt": "TAKANAWAR ENTERANCE TO THE TOKAIDO (TAKANAWA NO CHIDORI)",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74570",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-131",
+      "accession": "1941-31-131",
+      "title": "Teahouse on the Sumida River",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-7F85F3B0F5A52-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3770,
+      "alt": "TEAHOUSE ON THE SUMIDA RIVER",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74571",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-132",
+      "accession": "1941-31-132",
+      "title": "Evening on Inada; Ferries on the Sumida River",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1760-1849",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-E4E60A75C3452-000001",
+      "imageWidth": 5120,
+      "imageHeight": 3770,
+      "alt": "EVENING ON INADA; FERRIES ON THE SUMIDA RIVER",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74572",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1966-7-5",
+      "accession": "1966-7-5",
+      "title": "Tokaido Okazaki, Yahagi no bashi (The Archers' Bridge at Okazaki, on the Takaido), from Sho-koku Meiko Kiran (Views of Bridges in Various Provinces)",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "1831–32",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": "24.8 x 36.5 cm (9 3/4 x 14 3/8 in.)",
+      "label": "Image shows a landscape with a long bridge with many figures, carrying bundles across it. Lower left foreground depicts roofs of houses and tops of trees. Japanese characters in upper right corner.",
+      "image": "CHSDM-1966-7-5MattFlynn",
+      "imageWidth": 6400,
+      "imageHeight": 4573,
+      "alt": "TOKAIDO OKAZAKI, YAHAGI NO BASHI (THE ARCHERS' BRIDGE AT OKAZAKI, ON THE TAKAIDO), FROM SHO-KOKU MEIKO KIRAN (VIEWS OF BRIDGES IN VARIOUS PROVINCES)",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/137824",
+      "credit": "Gift of Mr. and Mrs. Maxime Hermanos",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1966-7-9",
+      "accession": "1966-7-9",
+      "title": "Jito Tenno (Workers Dyeing Cloth), from Hyakunin Isshu ubaga Etoki (The Hundred Poems Explained by the Nurse)",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "ca. 1840",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": "25.6 x 36.5 cm (10 1/16 x 14 3/8 in.)",
+      "label": "Scene shows workers in various stages of dyeing cloth.",
+      "image": "CHSDM-1966-7-9MattFlynn",
+      "imageWidth": 6080,
+      "imageHeight": 4328,
+      "alt": "JITO TENNO (WORKERS DYEING CLOTH), FROM HYAKUNIN ISSHU UBAGA ETOKI (THE HUNDRED POEMS EXPLAINED BY THE NURSE)",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/137828",
+      "credit": "Gift of Mr. and Mrs. Maxime Hermanos",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1966-7-11",
+      "accession": "1966-7-11",
+      "title": "Dainagon Tsunenobu (Workers, beside the sea, dyeing cloth), from Hyakunin isshu ubaga etoki (A Hundred Poems Explained by the Nurse)",
+      "artist": "Katsushika Hokusai",
+      "artistFull": "Katsushika Hokusai, 1760 – 1849",
+      "date": "ca. 1839",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "landscapes",
+      "dimensions": "25.3 x 36.5 cm (9 15/16 x 14 3/8 in.)",
+      "label": "Scene shows workers, beside the sea, in various stages of dyeing cloth, probably indigo. Japanese characters in upper left.",
+      "image": "CHSDM-1966-7-11MattFlynn",
+      "imageWidth": 6080,
+      "imageHeight": 4445,
+      "alt": "DAINAGON TSUNENOBU (WORKERS, BESIDE THE SEA, DYEING CLOTH), FROM HYAKUNIN ISSHU UBAGA ETOKI (A HUNDRED POEMS EXPLAINED BY THE NURSE)",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/137793",
+      "credit": "Gift of Mr. and Mrs. Maxime Hermanos",
+      "group": "hokusai",
+      "museum": "cooper-hewitt"
     },
     {
       "id": "fsg_F1898.7",
@@ -3201,7 +3696,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.7/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.14",
@@ -3221,7 +3717,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.14/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.98",
@@ -3241,7 +3738,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.98/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.100",
@@ -3261,7 +3759,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.100/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.101",
@@ -3281,7 +3780,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.101/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.112",
@@ -3294,14 +3794,15 @@
       "medium": "Color, ink, and gold on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 67.8 × 29.9 cm (26 11/16 × 11 3/4 in)",
-      "label": null,
+      "label": "Inscription and seal.",
       "image": "FS-7982_07",
       "imageWidth": 1684,
       "imageHeight": 6720,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.112/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.114",
@@ -3321,7 +3822,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.114/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.118",
@@ -3341,7 +3843,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.118/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.119",
@@ -3361,7 +3864,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.119/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.122",
@@ -3381,7 +3885,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.122/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.424",
@@ -3394,14 +3899,15 @@
       "medium": "Ink and color on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 36 x 41.3 cm (14 3/16 x 16 1/4 in)",
-      "label": null,
+      "label": "Seven young women in a bamboo grove. Color and black. Signature and seal.",
       "image": "FS-5597_02",
       "imageWidth": 3520,
       "imageHeight": 3069,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.424/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.429",
@@ -3414,14 +3920,15 @@
       "medium": "Full color, lacquer black, ink, and slight color on silk",
       "type": "Painting",
       "dimensions": "H x W: 37 x 58.1 cm (14 9/16 x 22 7/8 in)",
-      "label": null,
+      "label": "Landscape: a yujo sitting on a bench. Full color, lacquer black, ink and slight gold. Signature and seal. Silk panel.",
       "image": "FS-5887_02",
       "imageWidth": 2240,
       "imageHeight": 1739,
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.429/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1900.110",
@@ -3434,14 +3941,15 @@
       "medium": "Ink, color, and gold on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 52.3 x 80.6 cm (20 9/16 x 31 3/4 in)",
-      "label": null,
+      "label": "Interior: a man coming to visit a woman lying on her bed. Ink, full color and gold powder. Signature and seal.",
       "image": "FS-8040_10",
       "imageWidth": 6272,
       "imageHeight": 9280,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1900.110/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.7",
@@ -3461,7 +3969,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.7/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.9",
@@ -3481,7 +3990,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1901.9/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.229",
@@ -3501,7 +4011,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.229/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.250",
@@ -3521,7 +4032,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.250/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.252",
@@ -3541,7 +4053,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.252/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.256",
@@ -3561,7 +4074,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.256/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.60",
@@ -3581,7 +4095,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.60/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.61",
@@ -3601,7 +4116,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.61/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.67",
@@ -3621,7 +4137,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.67/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.73",
@@ -3641,7 +4158,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.73/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.74",
@@ -3661,7 +4179,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.74/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.136",
@@ -3681,7 +4200,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.136/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.96",
@@ -3701,7 +4221,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.96/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.97a-b",
@@ -3721,7 +4242,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.97a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.99a-b",
@@ -3741,7 +4263,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.99a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.110a-b",
@@ -3761,7 +4284,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.110a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.195",
@@ -3781,7 +4305,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.195/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.345a-b",
@@ -3801,7 +4326,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.345a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.346a-b",
@@ -3821,7 +4347,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.346a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.311",
@@ -3841,7 +4368,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1905.311/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.266-267",
@@ -3861,7 +4389,8 @@
       "alt": "Screens (six-panel)",
       "link": "https://asia.si.edu/object/F1906.266-267/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "early-ukiyo-e"
+      "group": "early-ukiyo-e",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.51",
@@ -3881,7 +4410,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.51/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.96",
@@ -3901,7 +4431,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.96/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.108",
@@ -3921,7 +4452,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.108/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.120",
@@ -3941,7 +4473,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.120/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.433",
@@ -3961,7 +4494,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.433/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.11",
@@ -3981,7 +4515,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.11/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.230",
@@ -4001,7 +4536,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.230/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.64",
@@ -4021,7 +4557,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.64/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.65",
@@ -4034,14 +4571,15 @@
       "medium": "Full color on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 41.8 × 69.3 cm (16 7/16 × 27 5/16 in)",
-      "label": null,
+      "label": "A woman with flowing robes sitting beside a writing table. Signature and seal; inscription and three seals.",
       "image": "FS-5808_04",
       "imageWidth": 2240,
       "imageHeight": 1595,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.65/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "picture-book-makers"
+      "group": "picture-book-makers",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.10",
@@ -4054,14 +4592,15 @@
       "medium": "Color, ink, and gold on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 92.7 x 30 cm (36 1/2 x 11 13/16 in)",
-      "label": null,
+      "label": "Signature and kakihan.",
       "image": "FS-7981_06",
       "imageWidth": 1918,
       "imageHeight": 6720,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.10/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.60",
@@ -4081,7 +4620,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.60/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.74",
@@ -4101,7 +4641,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.74/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.75",
@@ -4114,14 +4655,15 @@
       "medium": "Color and gold on silk",
       "type": "Painting",
       "dimensions": "H x W: 144.7 x 88.3 cm (56 15/16 x 34 3/4 in)",
-      "label": null,
+      "label": "Inscription, signature and two seals.",
       "image": "FS-F1898.75_001",
       "imageWidth": 4674,
       "imageHeight": 10240,
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.75/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.102",
@@ -4141,7 +4683,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.102/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.104",
@@ -4161,7 +4704,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.104/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.105",
@@ -4181,7 +4725,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.105/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.106",
@@ -4201,7 +4746,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.106/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.109",
@@ -4221,7 +4767,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.109/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.113",
@@ -4241,7 +4788,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.113/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.115",
@@ -4261,7 +4809,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.115/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.121",
@@ -4281,7 +4830,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.121/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.123",
@@ -4301,7 +4851,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.123/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.124",
@@ -4321,7 +4872,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.124/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.125",
@@ -4341,7 +4893,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.125/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.126",
@@ -4361,7 +4914,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.126/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135c",
@@ -4381,7 +4935,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135c/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.135j",
@@ -4401,7 +4956,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1898.135j/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.136",
@@ -4421,7 +4977,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.136/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.416a-b",
@@ -4441,7 +4998,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1898.416a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.420",
@@ -4461,7 +5019,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.420/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.423",
@@ -4481,7 +5040,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.423/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.426",
@@ -4501,7 +5061,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.426/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.427",
@@ -4521,7 +5082,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.427/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.432",
@@ -4541,7 +5103,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.432/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.500",
@@ -4561,7 +5124,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.500/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1899.16",
@@ -4581,7 +5145,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1899.16/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1899.17",
@@ -4601,7 +5166,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1899.17/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1900.58",
@@ -4621,7 +5187,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1900.58/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1900.114",
@@ -4641,7 +5208,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1900.114/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.5",
@@ -4661,7 +5229,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1901.5/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.166",
@@ -4674,14 +5243,15 @@
       "medium": "Full color, ink, and gold on paper",
       "type": "Painting",
       "dimensions": "H x W (image): 38.5 × 54.8 cm (15 3/16 × 21 9/16 in)",
-      "label": null,
+      "label": "Murasaki Shikibu ( A young woman with writing materials in a pavilion overlooking a river).",
       "image": "FS-5598_06",
       "imageWidth": 3840,
       "imageHeight": 2818,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.166/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.255",
@@ -4701,7 +5271,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.255/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.54",
@@ -4721,7 +5292,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.54/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.56",
@@ -4741,7 +5313,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.56/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.63",
@@ -4761,7 +5334,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.63/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.72",
@@ -4781,7 +5355,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.72/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.97",
@@ -4801,7 +5376,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.97/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.106",
@@ -4821,7 +5397,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.106/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.132",
@@ -4841,7 +5418,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.132/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.133",
@@ -4861,7 +5439,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.133/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.145-146",
@@ -4881,7 +5460,8 @@
       "alt": "Screens (six-panel)",
       "link": "https://asia.si.edu/object/F1903.145-146/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.217",
@@ -4901,7 +5481,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.217/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.274",
@@ -4921,7 +5502,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.274/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.291",
@@ -4941,7 +5523,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.291/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.100",
@@ -4961,7 +5544,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.100/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.105a-b",
@@ -4981,7 +5565,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.105a-b/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.106",
@@ -5001,7 +5586,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.106/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.109",
@@ -5021,7 +5607,8 @@
       "alt": "Woodblock",
       "link": "https://asia.si.edu/object/F1904.109/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.188",
@@ -5041,7 +5628,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.188/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.191",
@@ -5061,7 +5649,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.191/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.357",
@@ -5081,7 +5670,8 @@
       "alt": "Album",
       "link": "https://asia.si.edu/object/F1904.357/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.234",
@@ -5101,7 +5691,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1905.234/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.271",
@@ -5121,7 +5712,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1905.271/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.308",
@@ -5141,7 +5733,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1905.308/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1905.309",
@@ -5161,7 +5754,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1905.309/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.11",
@@ -5181,7 +5775,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1906.11/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.46",
@@ -5201,7 +5796,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1906.46/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.47",
@@ -5221,7 +5817,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1906.47/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.233",
@@ -5241,7 +5838,8 @@
       "alt": "Screen (six-panel)",
       "link": "https://asia.si.edu/object/F1906.233/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.234",
@@ -5261,7 +5859,428 @@
       "alt": "Screen (six-panel)",
       "link": "https://asia.si.edu/object/F1906.234/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "actors-and-beauties"
+      "group": "actors-and-beauties",
+      "museum": "freer"
+    },
+    {
+      "id": "chndm_1941-31-12-1",
+      "accession": "1941-31-12-1",
+      "title": "Pentaptych: Five girls with theater puppets",
+      "artist": "Utagawa Kuniyasu",
+      "artistFull": "Utagawa Kuniyasu, Japanese, 1794 – 1832",
+      "date": "1805–20",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": "H: OM385 W: OM263 (each) oban",
+      "label": "Horizontal rectangle. Five vertical prints form a horizontal composition. Girls are seen (upper parts only) manipulating dolls in a puppet performance. Chrysanthemum blooms above.",
+      "image": "CHSDM-B7E4078F1CA92-000001",
+      "imageWidth": 3082,
+      "imageHeight": 4480,
+      "alt": "PENTAPTYCH: FIVE GIRLS WITH THEATER PUPPETS",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74553",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-12-2",
+      "accession": "1941-31-12-2",
+      "title": "Pentaptych: Five girls with theater puppets",
+      "artist": "Utagawa Kuniyasu",
+      "artistFull": "Utagawa Kuniyasu, Japanese, 1794 – 1832",
+      "date": "1805–20",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-3AB47754DF2B2-000001",
+      "imageWidth": 3110,
+      "imageHeight": 4480,
+      "alt": "PENTAPTYCH: FIVE GIRLS WITH THEATER PUPPETS",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74554",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-12-3",
+      "accession": "1941-31-12-3",
+      "title": "Pentaptych: Five girls with theater puppets",
+      "artist": "Utagawa Kuniyasu",
+      "artistFull": "Utagawa Kuniyasu, Japanese, 1794 – 1832",
+      "date": "1805–20",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-49DEB6EBD1D42-000001",
+      "imageWidth": 3106,
+      "imageHeight": 4480,
+      "alt": "PENTAPTYCH: FIVE GIRLS WITH THEATER PUPPETS",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74555",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-12-4",
+      "accession": "1941-31-12-4",
+      "title": "Pentaptych: Five girls with theater puppets",
+      "artist": "Utagawa Kuniyasu",
+      "artistFull": "Utagawa Kuniyasu, Japanese, 1794 – 1832",
+      "date": "1805–20",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-686894CE08192-000001",
+      "imageWidth": 3113,
+      "imageHeight": 4480,
+      "alt": "PENTAPTYCH: FIVE GIRLS WITH THEATER PUPPETS",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74556",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-12-5",
+      "accession": "1941-31-12-5",
+      "title": "Pentaptych: Five girls with theater puppets",
+      "artist": "Utagawa Kuniyasu",
+      "artistFull": "Utagawa Kuniyasu, Japanese, 1794 – 1832",
+      "date": "1805–20",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-DB42C3B628702-000001",
+      "imageWidth": 3128,
+      "imageHeight": 4480,
+      "alt": "PENTAPTYCH: FIVE GIRLS WITH THEATER PUPPETS",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74557",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1941-31-141",
+      "accession": "1941-31-141",
+      "title": "Omezo Ichikawa in the role of Kajiwara Genta",
+      "artist": "Utagawa Toyokuni",
+      "artistFull": "Utagawa Toyokuni, Japanese, 1769 – 1825",
+      "date": "ca. 1815",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "figures",
+      "dimensions": "H: OM312 W: OM142 Hoso-e???",
+      "label": "Vertical rectangle. An actor in an angularly-patterned robe, carries a bow and is shown half-bending. Upper left, two panels of inscription. At bottom: publisher's symbol and artist's signature.",
+      "image": "CHSDM-0E44E8BDCCCE2-000001",
+      "imageWidth": 1659,
+      "imageHeight": 3520,
+      "alt": "OMEZO ICHIKAWA IN THE ROLE OF KAJIWARA GENTA",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/74582",
+      "credit": "Gift of the Estate of Mrs. Robert H. Patterson",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-111-83",
+      "accession": "1955-111-83",
+      "title": "Geisha",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "1855",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "theater",
+      "dimensions": null,
+      "label": "Utagawa Kunisada is one of the lesser-known ukiyo-e printmakers, but he is no less talented than his contemporaries Hokusai and Hiroshige. Herem the architectural designs, wood mark in the night sky, and the magnitude of colors and prints in the geisha’s kimono are numerous examples as to how Kunisada is just as talented. Kunisada’s mostly known for depicting women, kabuki actors, and couples in the thrawls of lovemaking.",
+      "image": "CHSDM-C6D8E35972D92-000001",
+      "imageWidth": 3274,
+      "imageHeight": 4480,
+      "alt": "GEISHA",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111385",
+      "credit": null,
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-111-85",
+      "accession": "1955-111-85",
+      "title": "Part of a triptych: man with a parasol",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "1854",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-3A28FB9CED002-000001",
+      "imageWidth": 3229,
+      "imageHeight": 4480,
+      "alt": "PART OF A TRIPTYCH: MAN WITH A PARASOL",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111387",
+      "credit": null,
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-111-86",
+      "accession": "1955-111-86",
+      "title": "Chokichi, \"the untamed horse\"",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "ca. 1850",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-0BF920E6DCF82-000001",
+      "imageWidth": 3311,
+      "imageHeight": 4800,
+      "alt": "CHOKICHI, \"THE UNTAMED HORSE\"",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111388",
+      "credit": null,
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-111-87",
+      "accession": "1955-111-87",
+      "title": "The actor Igoro Sawai",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "ca. 1850",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-DA71E62A8ADC2-000001",
+      "imageWidth": 3331,
+      "imageHeight": 4800,
+      "alt": "THE ACTOR IGORO SAWAI",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111389",
+      "credit": null,
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-111-91",
+      "accession": "1955-111-91",
+      "title": "Catching a mouse",
+      "artist": "Kitagawa Utamaro",
+      "artistFull": "Kitagawa Utamaro, Japanese, 1754 – 1806",
+      "date": "ca. 1800",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": "H: OM380 L: OM257",
+      "label": "Vertical rectangle. A woman, lighted match in hand, stands over a little boy, who dumps cocoons into a tray. At the left, a Kakemono showing knights in battle with a wild beast (parody on scene).",
+      "image": "CHSDM-9CF74054C3582-000001",
+      "imageWidth": 3105,
+      "imageHeight": 4480,
+      "alt": "CATCHING A MOUSE",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111394",
+      "credit": "Given by W. F. Mitchell",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-111-99",
+      "accession": "1955-111-99",
+      "title": "The actor Yae Misazo",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "1858",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": null,
+      "label": null,
+      "image": "CHSDM-09B2ABAE49002-000001",
+      "imageWidth": 3355,
+      "imageHeight": 4800,
+      "alt": "THE ACTOR YAE MISAZO",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111402",
+      "credit": null,
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1955-151-23",
+      "accession": "1955-151-23",
+      "title": "Fragment: Sawamura Sojuro drawing his sword",
+      "artist": "Utagawa Kuninao",
+      "artistFull": "Utagawa Kuninao, Japanese, 1793 – 1854",
+      "date": "1820–25",
+      "period": null,
+      "medium": "Woodblock print (ukiyo-e) on mulberry paper (washi), ink with color",
+      "type": "theater",
+      "dimensions": "H: OM375 W: OM161 oban***",
+      "label": "Vertical rectangle. Standing male actor in tragic mask, facing left, and clutching the hilt of his sword with his right hand. Inscriptions, upper and lower right.",
+      "image": "CHSDM-91BC1FBC24672-000001",
+      "imageWidth": 1979,
+      "imageHeight": 4480,
+      "alt": "FRAGMENT: SAWAMURA SOJURO DRAWING HIS SWORD",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/111867",
+      "credit": "Given by Mr. and Mrs. William Franklin Mitchell",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1957-148-65",
+      "accession": "1957-148-65",
+      "title": "The Sumo Wrestler, Koyanagi Tsunekichi",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "ca. 1840",
+      "period": null,
+      "medium": "Colored woodcut in yellow, blue, red, and black ink on mulberry paper",
+      "type": "theater",
+      "dimensions": "37.5 × 25.5 cm (14 3/4 × 10 1/16 in.)",
+      "label": "Full length figure of a sumo wrestler, wearing a horizontally striped skirt with fringe edge.",
+      "image": "CHSDM-42662353113F2-000001",
+      "imageWidth": 3165,
+      "imageHeight": 4480,
+      "alt": "THE SUMO WRESTLER, KOYANAGI TSUNEKICHI",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/118517",
+      "credit": "Given by Cooper Union Museum Picture Library",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1960-9-2",
+      "accession": "1960-9-2",
+      "title": "Woman viewing Cherry Blossoms on the Bank of the Sumida River (Sumidagawa hana no kei)",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "ca. 1840",
+      "period": null,
+      "medium": "woodblock print on paper",
+      "type": "Print",
+      "dimensions": "350 × 245 mm (13 3/4 × 9 5/8 in.)",
+      "label": "Vertical rectangle. Standing woman in a landscape, turned three-quarters left, her gaze directed over her left shoulder. A blossoming bush in the right foreground, and a tree in the left background.",
+      "image": "CHSDM-0B4139A116662-000001",
+      "imageWidth": 2958,
+      "imageHeight": 4160,
+      "alt": "WOMAN VIEWING CHERRY BLOSSOMS ON THE BANK OF THE SUMIDA RIVER (SUMIDAGAWA HANA NO KEI)",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/128163",
+      "credit": "Transfer from the Cooper Union Picture Library",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1961-105-153",
+      "accession": "1961-105-153",
+      "title": "Two Members of Commodore Perry's Party, American Sailor and Soldier",
+      "artist": "Utagawa Yoshiiku",
+      "artistFull": "Utagawa Yoshiiku, Japanese, 1833 - 1904",
+      "date": "1861",
+      "period": null,
+      "medium": "Woodcut on mulberry paper",
+      "type": "Print",
+      "dimensions": "36.8 × 25.3 cm (14 1/2 × 9 15/16 in.)",
+      "label": "Standing American sailor and man with a stick. Lengthy inscription in Japanese at top and bottom right.",
+      "image": "CHSDM-AF5342A396432-000001",
+      "imageWidth": 2916,
+      "imageHeight": 4160,
+      "alt": "TWO MEMBERS OF COMMODORE PERRY'S PARTY, AMERICAN SAILOR AND SOLDIER",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/128535",
+      "credit": "Gift of Hamill and Barker",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1961-105-154",
+      "accession": "1961-105-154",
+      "title": "An American Officer Indicating Directions to his Wife (\"Amerikajin\"), from \"Japanese Translations of Barbarian Words (\"Bango wakai\")",
+      "artist": "Yoshitora Utagawa",
+      "artistFull": "Yoshitora Utagawa, Japanese, active 1850 - 1870",
+      "date": "1863",
+      "period": null,
+      "medium": "Woodcut on paper",
+      "type": "Print",
+      "dimensions": "36.8 × 25.3 cm (14 1/2 × 9 15/16 in.)",
+      "label": "Standing man and woman in western costume. He is shown in a Naval uniform; he is show in a Naval uniform. Lengthy inscription in Japanese at top, on a scroll. Yokohama print; censor seal: Kiwame.",
+      "image": "CHSDM-FAE6E6E3540F2-000001",
+      "imageWidth": 3078,
+      "imageHeight": 4480,
+      "alt": "AN AMERICAN OFFICER INDICATING DIRECTIONS TO HIS WIFE (\"AMERIKAJIN\"), FROM \"JAPANESE TRANSLATIONS OF BARBARIAN WORDS (\"BANGO WAKAI\")",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/128536",
+      "credit": "Gift of Hamill and Barker",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1961-105-156",
+      "accession": "1961-105-156",
+      "title": "A Member of Commodore Perry's Party, Western Woman on a Horse",
+      "artist": "Yoshitora Utagawa",
+      "artistFull": "Yoshitora Utagawa, Japanese, active 1850 - 1870",
+      "date": "1861",
+      "period": null,
+      "medium": "Woodcut on mulberry paper",
+      "type": "Print",
+      "dimensions": "36.8 × 25.3 cm (14 1/2 × 9 15/16 in.)",
+      "label": "Woman in wester costume on a black horse. Inscription in Japanese, upper left. Censor seal: Aratame.",
+      "image": "CHSDM-D31A87213B022-000001",
+      "imageWidth": 2951,
+      "imageHeight": 4160,
+      "alt": "A MEMBER OF COMMODORE PERRY'S PARTY, WESTERN WOMAN ON A HORSE",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/128538",
+      "credit": "Gift of Hamill and Barker",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1966-7-30",
+      "accession": "1966-7-30",
+      "title": "Matsumoto Koshiro leaping through a wall",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "ca. 1835",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "theater",
+      "dimensions": "H: OM388 W: OM265",
+      "label": "An animated samurai, Matsumoto Koshiro is leaping through a hole in a wall with his sword in mid-swing above his head. Notice how this exhilarating print elegantly framed with bamboo leaves complements the organic shape of the punched hole.",
+      "image": "CHSDM-E4AB283370AC2-000001",
+      "imageWidth": 3074,
+      "imageHeight": 4480,
+      "alt": "MATSUMOTO KOSHIRO LEAPING THROUGH A WALL",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/137814",
+      "credit": "Gift of Mr. and Mrs. Maxime Hermanos",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
+    },
+    {
+      "id": "chndm_1966-7-31",
+      "accession": "1966-7-31",
+      "title": "Woman washing fabric in a stream",
+      "artist": "Utagawa Kunisada",
+      "artistFull": "Utagawa Kunisada, Japanese, 1786 – 1864",
+      "date": "1857",
+      "period": null,
+      "medium": "Woodblock print in colored ink on paper",
+      "type": "theater",
+      "dimensions": "H: OM350 W: OM243",
+      "label": "This artisan, decorated in various designs, is rinsing a textile in the water. While her garments are mainly designed using shibori and bingata techniques, katazome was implemented to create the abstract checkered print. Behind her is another fabric that contains two tones of indigo blue. A cartoon in the top left shows a clear image of the grand Mount Fuji.",
+      "image": "CHSDM-640DFB8D6C602-000001",
+      "imageWidth": 3531,
+      "imageHeight": 4800,
+      "alt": "WOMAN WASHING FABRIC IN A STREAM",
+      "link": "https://collection.cooperhewitt.org/view/objects/asitem/id/137815",
+      "credit": "Gift of Mr. and Mrs. Maxime Hermanos",
+      "group": "actors-and-beauties",
+      "museum": "cooper-hewitt"
     },
     {
       "id": "fsg_F1902.274",
@@ -5281,7 +6300,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.274/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.275",
@@ -5301,7 +6321,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.275/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.108",
@@ -5321,7 +6342,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.108/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.136",
@@ -5334,14 +6356,15 @@
       "medium": "Ink and color on paper",
       "type": "Painting",
       "dimensions": "H x W: 28.8 x 863 cm (11 5/16 x 339 3/4 in)",
-      "label": null,
+      "label": "Signature and seal. Paper makimono. One of a pair with F1904.137.",
       "image": "FS-7873_03",
       "imageWidth": 6720,
       "imageHeight": 2688,
       "alt": "Handscroll",
       "link": "https://asia.si.edu/object/F1904.136/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.137",
@@ -5354,14 +6377,15 @@
       "medium": "Ink and color on paper",
       "type": "Painting",
       "dimensions": "H x W: 28.8 x 868.5 cm (11 5/16 x 341 15/16 in)",
-      "label": null,
+      "label": "Signature and seal. Paper makimono. One of a pair with F1904.136.",
       "image": "FS-7873_17",
       "imageWidth": 6720,
       "imageHeight": 2688,
       "alt": "Handscroll",
       "link": "https://asia.si.edu/object/F1904.137/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.138",
@@ -5381,7 +6405,8 @@
       "alt": "Handscroll",
       "link": "https://asia.si.edu/object/F1904.138/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.387",
@@ -5401,7 +6426,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.387/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.388",
@@ -5421,7 +6447,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1904.388/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1907.657",
@@ -5441,7 +6468,8 @@
       "alt": "Fan (mounted as album leaf)",
       "link": "https://asia.si.edu/object/F1907.657/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "hanabusa-itcho"
+      "group": "hanabusa-itcho",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1897.4",
@@ -5454,14 +6482,15 @@
       "medium": "Color and gold on paper",
       "type": "Painting",
       "dimensions": "H x W (overall): 114.3 × 59.3 cm (45 × 23 3/8 in)",
-      "label": null,
+      "label": "A picnic party with six figures. Three figures are seated and three are standing.",
       "image": "FS-F1897.4_001",
       "imageWidth": 5604,
       "imageHeight": 10240,
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1897.4/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.6",
@@ -5481,7 +6510,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.6/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.9",
@@ -5501,7 +6531,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.9/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.11",
@@ -5514,14 +6545,15 @@
       "medium": "Color on paper",
       "type": "Painting",
       "dimensions": "H x W (image): 204.5 x 44.7 cm (80 1/2 x 17 5/8 in)",
-      "label": null,
+      "label": "Seal.",
       "image": "FS-7981_09",
       "imageWidth": 1795,
       "imageHeight": 6720,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.11/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.12",
@@ -5534,14 +6566,15 @@
       "medium": "Full color and gold on panel",
       "type": "Painting",
       "dimensions": "H x W: 38.2 x 24.5 cm (15 1/16 x 9 5/8 in)",
-      "label": null,
+      "label": "Signature and one seal.",
       "image": "FS-8055_07",
       "imageWidth": 2974,
       "imageHeight": 5120,
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1898.12/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.92",
@@ -5554,14 +6587,15 @@
       "medium": "Full color and lacquer black on silk",
       "type": "Painting",
       "dimensions": "H x W (overall): 61.2 x 144.7 cm (24 1/8 x 56 15/16 in)",
-      "label": null,
+      "label": "Signature and seal.",
       "image": "FS-F1898.92_001",
       "imageWidth": 10240,
       "imageHeight": 4635,
       "alt": "Screen (two-panel)",
       "link": "https://asia.si.edu/object/F1898.92/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.103",
@@ -5574,14 +6608,15 @@
       "medium": "Ink and color on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 93.7 × 35.4 cm (36 7/8 × 13 15/16 in)",
-      "label": null,
+      "label": "Signature and two seals.",
       "image": "FS-5893_07",
       "imageWidth": 956,
       "imageHeight": 2240,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.103/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.425",
@@ -5594,14 +6629,15 @@
       "medium": "Full color on silk",
       "type": "Painting",
       "dimensions": "H x W (image): 73 x 32.3 cm (28 3/4 x 12 11/16 in)",
-      "label": null,
+      "label": "A yujo sitting outside a brothel and looking at a blank paper. Full color. Signature and seal.",
       "image": "FS-5597_03",
       "imageWidth": 1018,
       "imageHeight": 2240,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.425/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.428",
@@ -5614,14 +6650,15 @@
       "medium": "Ink and color on paper",
       "type": "Painting",
       "dimensions": "H x W (image): 31.2 x 53.5 cm (12 5/16 x 21 1/16 in)",
-      "label": null,
+      "label": "Street scene during a festival. Full color. Signature and one seal. Paper kakemono.",
       "image": "FS-5597_06",
       "imageWidth": 2560,
       "imageHeight": 1537,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.428/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.431",
@@ -5634,14 +6671,15 @@
       "medium": "Color on paper",
       "type": "Painting",
       "dimensions": "H x W (image): 122.8 × 49.5 cm (48 3/8 × 19 1/2 in)",
-      "label": null,
+      "label": "A courtesan and her attendant under a cherry tree. Color. Poem. Signature and seal. Paper kakemono.",
       "image": "FS-F1898.431_001",
       "imageWidth": 3721,
       "imageHeight": 10240,
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.431/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.434",
@@ -5661,7 +6699,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1898.434/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1898.505",
@@ -5681,7 +6720,8 @@
       "alt": "Screen (six-panel)",
       "link": "https://asia.si.edu/object/F1898.505/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1900.112",
@@ -5701,7 +6741,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1900.112/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.6",
@@ -5721,7 +6762,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1901.6/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.10",
@@ -5741,7 +6783,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.10/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.12",
@@ -5761,7 +6804,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.12/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.13",
@@ -5781,7 +6825,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.13/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.15",
@@ -5801,7 +6846,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1901.15/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.27",
@@ -5821,7 +6867,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1901.27/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1901.28",
@@ -5841,7 +6888,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1901.28/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.90",
@@ -5861,7 +6909,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.90/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.99",
@@ -5881,7 +6930,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1902.99/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.241",
@@ -5901,7 +6951,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.241/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.251",
@@ -5921,7 +6972,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.251/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1902.253",
@@ -5941,7 +6993,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1902.253/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.59",
@@ -5961,7 +7014,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.59/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.66",
@@ -5981,7 +7035,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.66/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.69",
@@ -6001,7 +7056,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.69/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.70",
@@ -6021,7 +7077,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.70/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.71",
@@ -6041,7 +7098,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.71/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.75",
@@ -6061,7 +7119,8 @@
       "alt": "Screen (two-panel)",
       "link": "https://asia.si.edu/object/F1903.75/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.76",
@@ -6081,7 +7140,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.76/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.100",
@@ -6101,7 +7161,8 @@
       "alt": "Screen (two-panel)",
       "link": "https://asia.si.edu/object/F1903.100/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.107",
@@ -6121,7 +7182,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.107/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.111",
@@ -6141,7 +7203,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.111/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.134",
@@ -6161,7 +7224,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.134/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.135a-c",
@@ -6181,7 +7245,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1903.135a-c/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1903.137",
@@ -6201,7 +7266,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1903.137/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.53",
@@ -6221,7 +7287,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.53/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.54",
@@ -6241,7 +7308,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.54/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.55",
@@ -6261,7 +7329,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.55/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.56",
@@ -6281,7 +7350,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.56/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.140",
@@ -6301,7 +7371,8 @@
       "alt": "Handscroll",
       "link": "https://asia.si.edu/object/F1904.140/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1904.194a-c",
@@ -6321,7 +7392,8 @@
       "alt": "Hanging scroll (mounted on panel)",
       "link": "https://asia.si.edu/object/F1904.194a-c/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.3a-c",
@@ -6341,7 +7413,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1906.3a-c/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.48",
@@ -6361,7 +7434,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1906.48/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1906.49",
@@ -6381,7 +7455,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1906.49/",
       "credit": "Gift of Charles Lang Freer",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     },
     {
       "id": "fsg_F1995.17",
@@ -6401,7 +7476,8 @@
       "alt": "Hanging scroll",
       "link": "https://asia.si.edu/object/F1995.17/",
       "credit": "Purchase — Harold P. Stern Memorial Fund",
-      "group": "more-floating-world"
+      "group": "more-floating-world",
+      "museum": "freer"
     }
   ]
 }

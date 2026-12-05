@@ -1,8 +1,8 @@
 /**
- * The Freer Gallery pictures, grouped by the painters they are by.
+ * The Smithsonian pictures, grouped by the artists who made them.
  *
- * The objects themselves are U.S. public data (data/freer-collection.json,
- * written by scripts/import-freer-collection.ts from Smithsonian Open Access).
+ * The objects themselves are U.S. public data (data/smithsonian-collection.json,
+ * written by scripts/import-smithsonian-collection.ts from Smithsonian Open Access).
  * What lives here is ours: which painters a reader of a manga reference should
  * meet, and a hand-written note on why. The notes are careful about one thing
  * the site's history guide is careful about too — none of these pictures is
@@ -29,9 +29,9 @@ export const COLLECTION_GROUPS: CollectionGroup[] = [
     slug: 'hokusai',
     title: 'Katsushika Hokusai',
     summary:
-      'Paintings by the artist whose fifteen-volume Hokusai Manga put the word manga into print — held in the largest group of his paintings outside Japan.',
+      'Paintings and prints by the artist whose fifteen-volume Hokusai Manga put the word manga into print — from the largest group of his paintings outside Japan.',
     intro: `<p>Katsushika Hokusai (1760–1849) is the reason the word <em>manga</em> turns up in every history of the medium. His <em>Hokusai Manga</em>, a set of sketchbooks published in fifteen volumes from 1814 (the last appeared after his death), filled page after page with people, animals, gods, waves and faces caught mid-expression. "Manga" there meant something like random or whimsical sketches, not comics.</p>
-<p>Charles Lang Freer bought Hokusai paintings in quantity around 1900, and the gallery he gave to the Smithsonian holds one of the largest groups of them anywhere outside Japan. Freer's gift bars the collection from being lent, so these are pictures you can only see in Washington — or here, through the Smithsonian's open-access images.</p>
+<p>Charles Lang Freer bought Hokusai paintings in quantity around 1900, and the gallery he gave to the Smithsonian holds one of the largest groups of them anywhere outside Japan. Freer's gift bars the collection from being lent, so these are pictures you can only see in Washington — or here, through the Smithsonian's open-access images. Alongside them are a few of his woodblock prints from Cooper Hewitt, the Smithsonian's design museum: landscapes from the series that made his name with a mass public, printed and sold the way the <em>Hokusai Manga</em> itself was.</p>
 <p>What a manga reader will notice is the economy of the line: a figure stated in a few strokes, movement shown by the pose rather than described. It is tempting to call that manga's ancestry. It is better described as a shared interest in the same problem — how much a drawing can leave out and still read at a glance.</p>`,
     artists: /Hokusai/,
     related: {

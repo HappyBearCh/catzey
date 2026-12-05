@@ -7,7 +7,7 @@ import {
   getObjectsInGroup,
   imageUrl,
   objectShelf,
-  FREER_RETRIEVED,
+  COLLECTION_RETRIEVED,
 } from '@/lib/collections';
 import { GROUP_NUMBERS, getGroup } from '@/lib/number-groups';
 import { documentTitle } from '@/lib/seo';
@@ -15,9 +15,9 @@ import { documentTitle } from '@/lib/seo';
 export const revalidate = false; // the snapshot is baked in at build time
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
-const TITLE = 'Before Manga: Hokusai and Ukiyo-e in the Freer Gallery';
+const TITLE = 'Before Manga: Hokusai and Ukiyo-e in the Smithsonian';
 const DESCRIPTION =
-  'Over 300 open-access Edo-period paintings from the Smithsonian’s Freer Gallery of Art — Hokusai, the picture-book makers, Itchō — read alongside the history of manga.';
+  'Over 350 open-access Edo-period paintings and woodblock prints from the Smithsonian’s Freer Gallery of Art and Cooper Hewitt — Hokusai, the picture-book makers, Itchō — read alongside the history of manga.';
 
 export const metadata: Metadata = {
   title: documentTitle(TITLE),
@@ -37,6 +37,7 @@ export const metadata: Metadata = {
 export default function CollectionsPage() {
   const all = getAllObjects();
   const labelled = all.filter((o) => o.label).length;
+  const prints = all.filter((o) => o.museum === 'cooper-hewitt').length;
   const byShelf = GROUP_NUMBERS.map((n) => ({ n, count: all.filter((o) => objectShelf(o).value === n).length })).filter(
     (s) => s.count > 0,
   );
@@ -82,9 +83,9 @@ export default function CollectionsPage() {
           Before <span className="italic text-gold">manga</span>
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2 dark:text-parchment/75">
-          {all.length} Edo-period paintings from the Freer Gallery of Art in Washington, published
-          by the Smithsonian as open access — and read here alongside the history of the medium
-          they are so often said to have started.
+          {all.length} Edo-period paintings and prints from two Smithsonian museums, published as
+          open access — and read here alongside the history of the medium they are so often said
+          to have started.
         </p>
       </header>
 
@@ -98,20 +99,24 @@ export default function CollectionsPage() {
           show you the pictures. This section does.
         </p>
         <p>
-          The Freer Gallery of Art is part of the Smithsonian&rsquo;s National Museum of Asian Art.
-          Charles Lang Freer gave it one of the great collections of Japanese painting outside
-          Japan, Hokusai above all, and the Smithsonian has released the images and records into
-          the public domain. Everything on these pages — titles, dates, media and the museum&rsquo;s
-          own labels — is the museum&rsquo;s, copied as published. The selection, the grouping and
+          Most of the pictures are paintings in the Freer Gallery of Art, part of the
+          Smithsonian&rsquo;s National Museum of Asian Art. Charles Lang Freer gave it one of the
+          great collections of Japanese painting outside Japan, Hokusai above all. The rest —{' '}
+          {prints} of them — are woodblock prints at Cooper Hewitt, the Smithsonian&rsquo;s design
+          museum in New York: actor prints, beauties, Hokusai&rsquo;s landscapes. A painting was
+          made once; a print was made to be sold by the hundred, which is the part of the story
+          manga actually inherits. The Smithsonian has released the images and records of both
+          into the public domain. Everything on these pages — titles, dates, media and the museum&rsquo;s
+          own labels and descriptions — is the museums&rsquo;, copied as published. The selection, the grouping and
           the notes on why each painter matters to a manga reader are ours.
         </p>
         <p>
           <strong>How the pictures are shelved.</strong> Like every text on Catzye, each picture
-          sits on a <Link href="/numbers">numbered shelf</Link>. A painting the museum dates to a
+          sits on a <Link href="/numbers">numbered shelf</Link>. A picture the museum dates to a
           single year is shelved by that year, because a figure the work carries in its own right
-          outranks its English title. Undated paintings — most of them — are shelved by the
+          outranks its English title. Undated pictures — most of them — are shelved by the
           letters of their title, which is the museum&rsquo;s description rather than the
-          painter&rsquo;s.
+          artist&rsquo;s.
         </p>
       </section>
 
@@ -168,8 +173,9 @@ export default function CollectionsPage() {
       </section>
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 max-w-2xl mx-auto text-center leading-relaxed">
-        Source: Smithsonian Open Access, National Museum of Asian Art (CC0). {labelled} of the{' '}
-        {all.length} pictures carry a published museum label. Snapshot taken {FREER_RETRIEVED};{' '}
+        Source: Smithsonian Open Access — Freer Gallery of Art (National Museum of Asian Art) and
+        Cooper Hewitt, Smithsonian Design Museum (CC0). {labelled} of the {all.length} pictures
+        carry a published museum label or description. Snapshot taken {COLLECTION_RETRIEVED};{' '}
         <Link href="/open-data" className="underline decoration-dotted hover:text-gold">
           how this data is used
         </Link>

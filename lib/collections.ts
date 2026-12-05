@@ -1,4 +1,4 @@
-import freerData from '@/data/freer-collection.json';
+import collectionData from '@/data/smithsonian-collection.json';
 import locData from '@/data/loc-authorities.json';
 import locTermsData from '@/data/loc-terms.json';
 import locWorksData from '@/data/loc-works.json';
@@ -10,9 +10,11 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 // refreshed by a script and read synchronously like every other data file, so
 // the pages stay static and work offline:
 //
-//   data/freer-collection.json  Smithsonian Open Access (CC0) — Edo-period
-//                                pictures in the Freer Gallery of Art.
-//                                scripts/import-freer-collection.ts
+//   data/smithsonian-collection.json
+//                                Smithsonian Open Access (CC0) — Edo-period
+//                                paintings in the Freer Gallery of Art and
+//                                woodblock prints at Cooper Hewitt.
+//                                scripts/import-smithsonian-collection.ts
 //   data/loc-authorities.json   Library of Congress Name Authority File —
 //                                the national library's record of each creator.
 //                                scripts/import-loc-authorities.ts
@@ -25,7 +27,7 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
-export interface FreerObject {
+export interface CollectionObject {
   id: string;
   accession: string;
   title: string;
@@ -44,7 +46,16 @@ export interface FreerObject {
   link: string;
   credit: string | null;
   group: string;
+  museum: MuseumSlug;
 }
+
+export type MuseumSlug = 'freer' | 'cooper-hewitt';
+
+/** The two Smithsonian museums the pictures come from. */
+export const MUSEUMS: Record<MuseumSlug, { name: string; short: string; holds: string }> = {
+  freer: { name: 'Freer Gallery of Art', short: 'Freer', holds: 'paintings' },
+  'cooper-hewitt': { name: 'Cooper Hewitt, Smithsonian Design Museum', short: 'Cooper Hewitt', holds: 'woodblock prints' },
+};
 
 export interface LocAuthority {
   slug: string;
@@ -62,20 +73,20 @@ export interface LocAuthority {
   evidence?: string;
 }
 
-const OBJECTS = freerData.objects as FreerObject[];
-export const FREER_RETRIEVED: string = freerData.retrieved;
+const OBJECTS = collectionData.objects as CollectionObject[];
+export const COLLECTION_RETRIEVED: string = collectionData.retrieved;
 
 const AUTHORITIES = new Map((locData.authorities as LocAuthority[]).map((a) => [a.slug, a]));
 export const LOC_RETRIEVED: string = locData.retrieved;
 
-// ── Freer Gallery ────────────────────────────────────────────────────────────
+// ── Smithsonian pictures ─────────────────────────────────────────────────────
 
 /** A Smithsonian image at a bounded size; ids.si.edu scales on request. */
-export function imageUrl(obj: Pick<FreerObject, 'image'>, max = 480): string {
+export function imageUrl(obj: Pick<CollectionObject, 'image'>, max = 480): string {
   return `https://ids.si.edu/ids/deliveryService?id=${encodeURIComponent(obj.image)}&max=${max}`;
 }
 
-export function getAllObjects(): FreerObject[] {
+export function getAllObjects(): CollectionObject[] {
   return OBJECTS;
 }
 
@@ -83,7 +94,7 @@ export function getCollectionGroup(slug: string): CollectionGroup | undefined {
   return COLLECTION_GROUPS.find((g) => g.slug === slug);
 }
 
-export function getObjectsInGroup(slug: string): FreerObject[] {
+export function getObjectsInGroup(slug: string): CollectionObject[] {
   // Objects with the museum's own label first: they have the most to say.
   return OBJECTS.filter((o) => o.group === slug).sort((a, b) => Number(!!b.label) - Number(!!a.label));
 }
@@ -93,7 +104,7 @@ export function getObjectsInGroup(slug: string): FreerObject[] {
  * "ca. 1814-1815", ranges and centuries give none: a figure has to be the
  * work's own, not an estimate of it.
  */
-export function datedYear(obj: Pick<FreerObject, 'date'>): number | null {
+export function datedYear(obj: Pick<CollectionObject, 'date'>): number | null {
   const m = obj.date?.match(/^(\d{4})$/);
   return m ? Number(m[1]) : null;
 }
@@ -104,7 +115,7 @@ export function datedYear(obj: Pick<FreerObject, 'date'>): number | null {
  * every dated painting carries is its year. Undated pictures fall back to the
  * title, like every other text here.
  */
-export function objectShelf(obj: FreerObject): { value: number; by: 'year' | 'title'; raw: number } {
+export function objectShelf(obj: CollectionObject): { value: number; by: 'year' | 'title'; raw: number } {
   const year = datedYear(obj);
   if (year) {
     const raw = String(year)
@@ -115,7 +126,7 @@ export function objectShelf(obj: FreerObject): { value: number; by: 'year' | 'ti
   return { value: titleValue(obj.title), by: 'title', raw: titleNumbers(obj.title).raw };
 }
 
-export function getObjectsOnShelf(n: number): FreerObject[] {
+export function getObjectsOnShelf(n: number): CollectionObject[] {
   return OBJECTS.filter((o) => objectShelf(o).value === n);
 }
 
@@ -125,7 +136,7 @@ export function groupsRelatedTo(kind: keyof CollectionGroup['related'], slug: st
 }
 
 /** A few pictures to show for a group: labelled ones first, then the rest. */
-export function sampleObjects(slug: string, n = 4): FreerObject[] {
+export function sampleObjects(slug: string, n = 4): CollectionObject[] {
   return getObjectsInGroup(slug).slice(0, n);
 }
 

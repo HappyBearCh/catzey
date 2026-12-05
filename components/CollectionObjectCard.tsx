@@ -1,18 +1,19 @@
 import Link from 'next/link';
-import { imageUrl, objectShelf, type FreerObject } from '@/lib/collections';
+import { imageUrl, objectShelf, MUSEUMS, type CollectionObject } from '@/lib/collections';
 import { getGroup } from '@/lib/number-groups';
 
 /**
- * One picture from the Freer Gallery, as the Smithsonian publishes it. Every
+ * One picture from the Smithsonian's collections, as the museum publishes it. Every
  * word on the card is the museum's except the shelf line, which is ours.
  */
-export function FreerObjectCard({ obj, eager = false }: { obj: FreerObject; eager?: boolean }) {
+export function CollectionObjectCard({ obj, eager = false }: { obj: CollectionObject; eager?: boolean }) {
   const shelf = objectShelf(obj);
   // One frame for every picture: hanging scrolls, screens and album leaves
   // differ wildly in shape, and a grid of mismatched heights leaves gaps. The
   // whole image always shows, letterboxed inside the frame.
   const ratio = 1.25;
   const by = [obj.artist, obj.date].filter(Boolean).join(' · ');
+  const museum = MUSEUMS[obj.museum];
 
   return (
     <article id={obj.accession} className="manga-panel h-full flex flex-col scroll-mt-24">
@@ -21,7 +22,7 @@ export function FreerObjectCard({ obj, eager = false }: { obj: FreerObject; eage
         className="relative block overflow-hidden bg-paper-2 dark:bg-ground-2 border-b-2 border-[rgb(var(--ink-line))]"
         style={{ aspectRatio: `1 / ${ratio}` }}
         rel="noopener"
-        aria-label={`${obj.title} at the National Museum of Asian Art`}
+        aria-label={`${obj.title} at the ${museum.name}`}
       >
         {/* eslint-disable-next-line @next/next/no-img-element -- served and scaled by the Smithsonian's own image service */}
         <img
@@ -42,7 +43,9 @@ export function FreerObjectCard({ obj, eager = false }: { obj: FreerObject; eage
         {obj.medium && <p className="text-xs text-ink-muted dark:text-parchment/55">{obj.medium}</p>}
         {obj.label && (
           <details className="mt-1 text-sm">
-            <summary className="cursor-pointer eyebrow py-1">The museum&rsquo;s label</summary>
+            <summary className="cursor-pointer eyebrow py-1">
+              {obj.museum === 'freer' ? 'The museum’s label' : 'The museum’s description'}
+            </summary>
             <p className="mt-1 leading-relaxed text-ink-2 dark:text-parchment/75">{obj.label}</p>
           </details>
         )}
@@ -60,7 +63,7 @@ export function FreerObjectCard({ obj, eager = false }: { obj: FreerObject; eage
             </span>
           </Link>
           <a href={obj.link} rel="noopener" className="py-1 text-ink-muted dark:text-parchment/55 hover:text-gold transition-colors">
-            {obj.accession} ↗
+            {museum.short} {obj.accession} ↗
           </a>
         </div>
       </div>

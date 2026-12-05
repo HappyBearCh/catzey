@@ -7,7 +7,7 @@ import {
   getAllObjects,
   formatLocDate,
   LOC_RETRIEVED,
-  FREER_RETRIEVED,
+  COLLECTION_RETRIEVED,
   COLLECTION_GROUPS,
   locGenreTimeline,
   glossarySlugsWithLocTerms,
@@ -61,6 +61,7 @@ export default async function OpenDataPage() {
   const reviewed = authorities.filter((a) => a.matchedBy === 'reviewed').length;
   const unmatched = creators.filter((c) => !authorities.some((a) => a.slug === c.slug));
   const objects = getAllObjects();
+  const prints = objects.filter((o) => o.museum === 'cooper-hewitt').length;
   const timeline = locGenreTimeline();
   const pairedTerms = glossarySlugsWithLocTerms().length;
   const termName = new Map(getAllGlossaryTerms().map((t) => [t.slug, t.term]));
@@ -256,18 +257,20 @@ export default async function OpenDataPage() {
         <p>
           The Smithsonian, a U.S. federal trust, publishes millions of collection records and
           images under CC0. Catzye uses one corner of it: {objects.length} Edo-period Japanese
-          paintings in the Freer Gallery of Art, part of the National Museum of Asian Art —
-          everything the museum tags as ukiyo-e, plus the work of the painters our notes
-          discuss. They are shown in <Link href="/collections">Collections</Link>, in{' '}
+          pictures from two of its museums — {objects.length - prints} paintings in the Freer
+          Gallery of Art, part of the National Museum of Asian Art, and {prints} woodblock prints
+          at Cooper Hewitt, Smithsonian Design Museum. The selection is everything either museum
+          tags as ukiyo-e, plus the work of the artists our notes discuss. They are shown in <Link href="/collections">Collections</Link>, in{' '}
           {COLLECTION_GROUPS.length} groups, and on the history guides, glossary entries and
           shelves those groups relate to.
         </p>
         <p>
           The records were read from the Smithsonian&rsquo;s bulk release rather than its search
-          API, which needs a key. Titles, dates, media and the museum&rsquo;s labels are copied
-          as published; images load from the Smithsonian&rsquo;s own image service and are not
-          stored here. Snapshot taken {FREER_RETRIEVED} by{' '}
-          <code>scripts/import-freer-collection.ts</code>.
+          API, which needs a key. Titles, dates, media and the museums&rsquo; own texts — the
+          Freer&rsquo;s wall labels, Cooper Hewitt&rsquo;s catalogue descriptions — are copied as
+          published; images load from the Smithsonian&rsquo;s own image service and are not
+          stored here. Snapshot taken {COLLECTION_RETRIEVED} by{' '}
+          <code>scripts/import-smithsonian-collection.ts</code>.
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>

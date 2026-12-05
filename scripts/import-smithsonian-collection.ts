@@ -1,13 +1,15 @@
 /**
- * Copy the Freer Gallery of Art's open-access Edo-period pictures into
- * data/freer-collection.json.
+ * Copy the Smithsonian's open-access Edo-period pictures — paintings from the
+ * Freer Gallery of Art, woodblock prints from Cooper Hewitt — into
+ * data/smithsonian-collection.json.
  *
- *   npx tsx scripts/import-freer-collection.ts          # fetch and write
- *   npx tsx scripts/import-freer-collection.ts --check  # fetch and report only
+ *   npx tsx scripts/import-smithsonian-collection.ts          # fetch and write
+ *   npx tsx scripts/import-smithsonian-collection.ts --check  # fetch and report only
  *
  * Source: Smithsonian Open Access, the bulk metadata release the Smithsonian
- * publishes on AWS (s3://smithsonian-open-access, unit "nmaa" — the National
- * Museum of Asian Art, which holds the Freer). The Smithsonian is a U.S.
+ * publishes on AWS (s3://smithsonian-open-access, units "nmaa" — the National
+ * Museum of Asian Art, which holds the Freer — and "chndm", Cooper Hewitt,
+ * Smithsonian Design Museum). The Smithsonian is a U.S.
  * federal trust; this release is CC0, metadata and images alike, and needs no
  * API key. Nothing in the output is written by us: titles, dates, media and
  * the museum's own label texts are copied as published.
@@ -22,9 +24,15 @@ import fs from 'fs';
 import path from 'path';
 import { COLLECTION_GROUPS, groupForArtist } from '@/lib/collection-groups';
 
-const OUT = path.join(process.cwd(), 'data', 'freer-collection.json');
+const OUT = path.join(process.cwd(), 'data', 'smithsonian-collection.json');
 const CHECK = process.argv.includes('--check');
-const BUCKET = 'https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaa';
+const BUCKET = 'https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan';
+/** Bucket unit → the museum slug stored on each object (see MUSEUMS in lib/collections). */
+const UNITS = [
+  ['nmaa', 'freer'],
+  ['chndm', 'cooper-hewitt'],
+] as const;
+type Museum = (typeof UNITS)[number][1];
 
 type Field = { label: string; content: string };
 
@@ -50,7 +58,7 @@ interface EdanRecord {
   };
 }
 
-export interface FreerObject {
+export interface CollectionObject {
   id: string;
   accession: string;
   title: string;
@@ -71,6 +79,7 @@ export interface FreerObject {
   link: string;
   credit: string | null;
   group: string;
+  museum: Museum;
 }
 
 /** The museum italicises work titles with <em>; a title here is plain text. */
@@ -85,7 +94,7 @@ const plain = (s: string) =>
 const first = (ft: Record<string, Field[]>, key: string, label?: string) =>
   (ft[key] ?? []).find((f) => !label || f.label === label)?.content?.trim() || null;
 
-function toObject(r: EdanRecord): FreerObject | null {
+function toObject(r: EdanRecord, museum: Museum): CollectionObject | null {
   const d = r.content.descriptiveNonRepeating;
   const ft = r.content.freetext ?? {};
   if (!(ft.place ?? []).some((p) => /Japan/.test(p.content))) return null;
@@ -93,9 +102,10 @@ function toObject(r: EdanRecord): FreerObject | null {
   if (!image) return null;
 
   const artistFull = first(ft, 'name');
-  // "Katsushika Hokusai 葛飾北斎 (1760-1849)" → "Katsushika Hokusai"
+  // "Katsushika Hokusai 葛飾北斎 (1760-1849)" → "Katsushika Hokusai";
+  // Cooper Hewitt's "Utagawa Kunisada, Japanese, 1786 – 1864" → "Utagawa Kunisada"
   const artist = artistFull
-    ? artistFull.replace(/\s*\(.*$/, '').replace(/[　-鿿豈-﫿].*$/, '').trim() || null
+    ? artistFull.replace(/,\s*(?:Japanese\b|\d{4}).*$/, '').replace(/\s*\(.*$/, '').replace(/[　-鿿豈-﫿].*$/, '').trim() || null
     : null;
   const ukiyoe = (r.content.indexedStructured?.topic ?? []).some((t) => /ukiyo/i.test(t));
   const group = groupForArtist(artist, ukiyoe);
@@ -113,7 +123,8 @@ function toObject(r: EdanRecord): FreerObject | null {
     medium: first(ft, 'physicalDescription', 'Medium'),
     type: first(ft, 'objectType'),
     dimensions: first(ft, 'physicalDescription', 'Dimensions'),
-    label: first(ft, 'notes', 'Label'),
+    // The Freer publishes wall labels; Cooper Hewitt a catalogue description.
+    label: first(ft, 'notes', 'Label') ?? first(ft, 'notes', 'Description'),
     image: image.idsId!,
     imageWidth: image.width ?? null,
     imageHeight: image.height ?? null,
@@ -121,45 +132,55 @@ function toObject(r: EdanRecord): FreerObject | null {
     link: d.record_link ?? `https://asia.si.edu/object/${accession}/`,
     credit: first(ft, 'creditLine'),
     group,
+    museum,
   };
 }
 
-async function fetchShard(hex: string): Promise<string> {
+async function fetchShard(unit: string, hex: string): Promise<string> {
   for (let attempt = 0; attempt < 3; attempt++) {
-    const res = await fetch(`${BUCKET}/${hex}.txt`);
-    if (res.ok) return res.text();
+    try {
+      const res = await fetch(`${BUCKET}/${unit}/${hex}.txt`);
+      if (res.ok) return await res.text();
+    } catch {
+      // A dropped connection mid-shard; retried below like an HTTP error.
+    }
     await new Promise((r) => setTimeout(r, 1000 * (attempt + 1)));
   }
-  throw new Error(`Smithsonian bucket failed for shard ${hex}`);
+  throw new Error(`Smithsonian bucket failed for ${unit}/${hex}`);
 }
 
 async function main() {
   const shards = Array.from({ length: 256 }, (_, i) => i.toString(16).padStart(2, '0'));
-  const objects: FreerObject[] = [];
-  for (let i = 0; i < shards.length; i += 16) {
-    const texts = await Promise.all(shards.slice(i, i + 16).map(fetchShard));
-    for (const text of texts) {
-      for (const line of text.split('\n')) {
-        if (!line.trim()) continue;
-        const obj = toObject(JSON.parse(line) as EdanRecord);
-        if (obj) objects.push(obj);
+  const objects: CollectionObject[] = [];
+  for (const [unit, museum] of UNITS) {
+    for (let i = 0; i < shards.length; i += 16) {
+      const texts = await Promise.all(shards.slice(i, i + 16).map((h) => fetchShard(unit, h)));
+      for (const text of texts) {
+        for (const line of text.split('\n')) {
+          // Cheap pre-filter: most of Cooper Hewitt's shards are European design.
+          if (!line.trim() || !line.includes('Japan')) continue;
+          const obj = toObject(JSON.parse(line) as EdanRecord, museum);
+          if (obj) objects.push(obj);
+        }
       }
     }
   }
 
   // Stable order: by group as lib/collections lists them, then accession.
   const order = new Map(COLLECTION_GROUPS.map((g, i) => [g.slug, i]));
-  objects.sort((a, b) => order.get(a.group)! - order.get(b.group)! || a.accession.localeCompare(b.accession, 'en', { numeric: true }));
+  const museums = new Map(UNITS.map(([, m], i) => [m as string, i]));
+  objects.sort((a, b) => order.get(a.group)! - order.get(b.group)! || museums.get(a.museum)! - museums.get(b.museum)! || a.accession.localeCompare(b.accession, 'en', { numeric: true }));
 
   for (const g of COLLECTION_GROUPS) {
     const n = objects.filter((o) => o.group === g.slug).length;
     console.log(`${g.slug.padEnd(22)} ${n}`);
   }
+  for (const [, m] of UNITS) console.log(`${m.padEnd(22)} ${objects.filter((o) => o.museum === m).length}`);
   console.log(`${objects.length} objects, ${objects.filter((o) => o.label).length} with a museum label.`);
 
   if (!CHECK) {
     const payload = {
-      source: 'Smithsonian Open Access — National Museum of Asian Art (Freer Gallery of Art)',
+      source: 'Smithsonian Open Access — Freer Gallery of Art (National Museum of Asian Art); Cooper Hewitt, Smithsonian Design Museum',
       licence: 'CC0',
       retrieved: new Date().toISOString().slice(0, 10),
       objects,

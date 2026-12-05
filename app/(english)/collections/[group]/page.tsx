@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { FreerObjectCard } from '@/components/FreerObjectCard';
-import { COLLECTION_GROUPS, getCollectionGroup, getObjectsInGroup, imageUrl } from '@/lib/collections';
+import { CollectionObjectCard } from '@/components/CollectionObjectCard';
+import { COLLECTION_GROUPS, getCollectionGroup, getObjectsInGroup, imageUrl, MUSEUMS } from '@/lib/collections';
 import { getLearnTopic, getGlossaryTerm, getCreator } from '@/lib/education';
 import { documentTitle, metaDescription } from '@/lib/seo';
 
@@ -23,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = getCollectionGroup((await params).group);
   if (!g) return {};
-  const title = `${g.title} in the Freer Gallery`;
+  const title = `${g.title} in the Smithsonian`;
   const description = metaDescription(g.summary);
   const first = getObjectsInGroup(g.slug)[0];
   return {
@@ -83,6 +83,7 @@ export default async function CollectionGroupPage({ params }: Props) {
   };
 
   const index = COLLECTION_GROUPS.findIndex((x) => x.slug === g.slug);
+  const museums = [...new Set(objects.map((o) => o.museum))].map((m) => MUSEUMS[m].name);
   const others = COLLECTION_GROUPS.filter((x) => x.slug !== g.slug);
 
   return (
@@ -99,7 +100,7 @@ export default async function CollectionGroupPage({ params }: Props) {
 
       <header className="max-w-reading mx-auto mb-8">
         <p className="eyebrow mb-3">
-          Freer Gallery of Art · {index + 1} of {COLLECTION_GROUPS.length}
+          {museums.join(' · ')} · {index + 1} of {COLLECTION_GROUPS.length}
         </p>
         <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment">
           {g.title}
@@ -132,7 +133,7 @@ export default async function CollectionGroupPage({ params }: Props) {
       <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {objects.map((o, i) => (
           <li key={o.id}>
-            <FreerObjectCard obj={o} eager={i < 3} />
+            <CollectionObjectCard obj={o} eager={i < 3} />
           </li>
         ))}
       </ul>

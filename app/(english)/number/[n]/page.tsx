@@ -214,17 +214,18 @@ export default async function ShelfPage({ params }: { params: Promise<{ n: strin
       )}
 
       {pictures.length > 0 && (
-        <section className="mb-12" aria-labelledby="freer-pictures">
+        <section className="mb-12" aria-labelledby="smithsonian-pictures">
           <div className="flex items-baseline gap-4 mb-3 pb-2 border-b border-line">
-            <h2 id="freer-pictures" className="chapter-title text-lg">
-              <span>From the Freer Gallery</span>
+            <h2 id="smithsonian-pictures" className="chapter-title text-lg">
+              <span>From the Smithsonian</span>
             </h2>
             <span className="flex-1" />
             <span className="eyebrow text-ink-muted dark:text-parchment/55">{pictures.length}</span>
           </div>
           <p className="text-sm text-ink-muted dark:text-parchment/60 mb-5">
-            Edo-period paintings from the Smithsonian&rsquo;s open-access collection that reduce to {n} —
-            by the year they were painted where the museum gives one, otherwise by their title.{' '}
+            Edo-period paintings and prints from the Smithsonian&rsquo;s open-access collections that
+            reduce to {n} — by the year they were made where the museum gives one, otherwise by
+            their title.{' '}
             <Link href="/collections" className="underline decoration-dotted hover:text-gold">
               About the collection
             </Link>
