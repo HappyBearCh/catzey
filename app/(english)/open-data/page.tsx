@@ -12,7 +12,12 @@ import {
   locGenreTimeline,
   glossarySlugsWithLocTerms,
   LOC_TERMS_RETRIEVED,
+  getAllLocWorks,
+  locUniformTitle,
+  LOC_WORKS_RETRIEVED,
 } from '@/lib/collections';
+import { getAllWorks } from '@/lib/education';
+import { titleValue } from '@/lib/number-groups';
 import { getAllGlossaryTerms } from '@/lib/education';
 import { documentTitle } from '@/lib/seo';
 
@@ -59,6 +64,11 @@ export default async function OpenDataPage() {
   const timeline = locGenreTimeline();
   const pairedTerms = glossarySlugsWithLocTerms().length;
   const termName = new Map(getAllGlossaryTerms().map((t) => [t.slug, t.term]));
+  const series = await getAllWorks();
+  const seriesTitle = new Map(series.map((w) => [w.slug, w.title]));
+  const locWorks = getAllLocWorks();
+  const withOriginal = locWorks.filter((w) => w.work).length;
+  const sameShelf = locWorks.filter((w) => titleValue(locUniformTitle(w)) === titleValue(seriesTitle.get(w.slug) ?? '')).length;
 
   const ld = {
     '@context': 'https://schema.org',
@@ -76,6 +86,12 @@ export default async function OpenDataPage() {
       {
         '@type': 'Dataset',
         name: 'Library of Congress Name Authority File',
+        url: 'https://id.loc.gov/authorities/names.html',
+        creator: { '@type': 'Organization', name: 'Library of Congress' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Library of Congress Name Authority File: name-title records',
         url: 'https://id.loc.gov/authorities/names.html',
         creator: { '@type': 'Organization', name: 'Library of Congress' },
       },
@@ -104,7 +120,7 @@ export default async function OpenDataPage() {
         Open data
       </h1>
       <p className="bubble text-lg leading-relaxed text-ink dark:text-parchment/90 mb-10">
-        Catzye is written by hand. Two kinds of fact on it are not ours, and come instead from
+        Catzye is written by hand. A few kinds of fact on it are not ours, and come instead from
         public datasets published by U.S. federal institutions. This page says what they are,
         how they were joined to the reference, and where they stop.
       </p>
@@ -211,6 +227,31 @@ export default async function OpenDataPage() {
       </section>
 
       <div className="ref-prose">
+        <h2 id="series-records">How the Library catalogues each series</h2>
+        <p>
+          The same file holds records for works as well as people. A name-title record fixes the
+          title a work is catalogued under — almost always its Japanese title in the Library&rsquo;s
+          romanization, after the creator&rsquo;s name: <em>Miura, Kentarō. Beruseruku</em> — and
+          usually a second record for the English translation. {locWorks.length} of our{' '}
+          {series.length} series are matched, and each series page shows its records. For most,
+          the Library has catalogued only the English edition; {withOriginal} also have a record
+          for the Japanese original.
+        </p>
+        <p>
+          A record is accepted only when its name part is, letter for letter, the heading already
+          matched to one of the series&rsquo; creators above, and when its title or a title the
+          Library lists beside it equals one of ours. Equality, not resemblance: spin-offs, fan
+          books and art books share most of a title with the series and are left out, and so are
+          the collections and publishers&rsquo; reissue lines that list a series among their
+          variants. Snapshot taken {LOC_WORKS_RETRIEVED} by <code>scripts/import-loc-works.ts</code>.
+        </p>
+        <p>
+          A catalogue heading is a title, so it can be shelved like one. Filed by the
+          Library&rsquo;s heading instead of the title this reference uses, {sameShelf} of the{' '}
+          {locWorks.length} series would stay on the same shelf; the others would move, and each
+          series page says where.
+        </p>
+
         <h2 id="smithsonian">Smithsonian Open Access</h2>
         <p>
           The Smithsonian, a U.S. federal trust, publishes millions of collection records and
@@ -231,7 +272,8 @@ export default async function OpenDataPage() {
 
         <h2 id="what-is-not-here">What is not here</h2>
         <p>
-          Library of Congress name records cover people, so the series pages carry none. The
+          The Library&rsquo;s records say what a series is called and who made it, not what is in
+          it, so nothing on a series page beyond its catalogue titles comes from them. The
           Smithsonian holds books about manga too, but catalogue records for books are not
           pictures a reader can look at, and they were left out. No figure from either dataset
           was used to write a sentence of prose on this site.

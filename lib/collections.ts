@@ -1,11 +1,12 @@
 import freerData from '@/data/freer-collection.json';
 import locData from '@/data/loc-authorities.json';
 import locTermsData from '@/data/loc-terms.json';
+import locWorksData from '@/data/loc-works.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
 
-// U.S. public datasets the reference draws on. Both are committed snapshots,
+// U.S. public datasets the reference draws on. All are committed snapshots,
 // refreshed by a script and read synchronously like every other data file, so
 // the pages stay static and work offline:
 //
@@ -18,6 +19,9 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //   data/loc-terms.json         Library of Congress Genre/Form Terms and
 //                                Subject Headings, paired by hand to glossary
 //                                entries. scripts/import-loc-terms.ts
+//   data/loc-works.json         Library of Congress name-title records — the
+//                                title each series is catalogued under.
+//                                scripts/import-loc-works.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -211,4 +215,40 @@ export function locGenreTimeline(): { term: LocTerm; glossary: string[] }[] {
     }
   }
   return [...byId.values()].sort((a, b) => monthKey(a.term.established!) - monthKey(b.term.established!));
+}
+
+// ── Library of Congress work records ─────────────────────────────────────────
+
+export interface LocWorkRecord {
+  lccn: string;
+  uri: string;
+  label: string;
+  /** The title as the Library files it, without the creator's heading. */
+  title: string;
+  variants: string[];
+}
+
+export interface LocWork {
+  slug: string;
+  creator: string;
+  /** The record for the Japanese original ("Miura, Kentarō. Beruseruku"). */
+  work: LocWorkRecord | null;
+  /** The record for the English translation ("… Beruseruku. English"). */
+  english: LocWorkRecord | null;
+}
+
+const WORKS = new Map((locWorksData.works as LocWork[]).map((w) => [w.slug, w]));
+export const LOC_WORKS_RETRIEVED: string = locWorksData.retrieved;
+
+export function getLocWork(seriesSlug: string): LocWork | undefined {
+  return WORKS.get(seriesSlug);
+}
+
+export function getAllLocWorks(): LocWork[] {
+  return [...WORKS.values()];
+}
+
+/** The title a series is catalogued under: the original's record, else the translation's. */
+export function locUniformTitle(w: LocWork): string {
+  return (w.work ?? w.english)!.title;
 }

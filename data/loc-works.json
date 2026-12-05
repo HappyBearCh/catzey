@@ -1,0 +1,3000 @@
+{
+  "source": "Library of Congress Name Authority File, name-title records (id.loc.gov)",
+  "retrieved": "2026-12-05",
+  "works": [
+    {
+      "slug": "20th-century-boys",
+      "creator": "naoki-urasawa",
+      "work": null,
+      "english": {
+        "lccn": "no2016150947",
+        "uri": "https://id.loc.gov/authorities/names/no2016150947",
+        "label": "Urasawa, Naoki, 1960- 20 seiki shōnen. English",
+        "title": "20 seiki shōnen",
+        "variants": [
+          "Naoki Urasawa's 20th century boys",
+          "20th century boys",
+          "20世紀少年"
+        ]
+      }
+    },
+    {
+      "slug": "a-brides-story",
+      "creator": "kaoru-mori",
+      "work": null,
+      "english": {
+        "lccn": "no2014010007",
+        "uri": "https://id.loc.gov/authorities/names/no2014010007",
+        "label": "Mori, Kaoru, 1978- Otoyomegatari. English",
+        "title": "Otoyomegatari",
+        "variants": [
+          "Otoyome-Gatari",
+          "乙嫁語り",
+          "Bride's story"
+        ]
+      }
+    },
+    {
+      "slug": "a-distant-neighborhood",
+      "creator": "jiro-taniguchi",
+      "work": null,
+      "english": {
+        "lccn": "no2018169778",
+        "uri": "https://id.loc.gov/authorities/names/no2018169778",
+        "label": "Taniguchi, Jirō. Harukana machi e. English",
+        "title": "Harukana machi e",
+        "variants": [
+          "Harukana machie",
+          "遥かな町へ",
+          "Distant neighborhood"
+        ]
+      }
+    },
+    {
+      "slug": "a-drifting-life",
+      "creator": "yoshihiro-tatsumi",
+      "work": null,
+      "english": {
+        "lccn": "n2023031535",
+        "uri": "https://id.loc.gov/authorities/names/n2023031535",
+        "label": "Tatsumi, Yoshihiro, 1935-2015. Gekiga hyōryū. English",
+        "title": "Gekiga hyōryū",
+        "variants": [
+          "Drifting life"
+        ]
+      }
+    },
+    {
+      "slug": "a-silent-voice",
+      "creator": "yoshitoki-oima",
+      "work": null,
+      "english": {
+        "lccn": "no2015108592",
+        "uri": "https://id.loc.gov/authorities/names/no2015108592",
+        "label": "Ōima, Yoshitoki. Koe no katachi. English",
+        "title": "Koe no katachi",
+        "variants": [
+          "Silent voice",
+          "声の形"
+        ]
+      }
+    },
+    {
+      "slug": "after-the-rain",
+      "creator": "jun-mayuzuki",
+      "work": null,
+      "english": {
+        "lccn": "no2019028043",
+        "uri": "https://id.loc.gov/authorities/names/no2019028043",
+        "label": "Mayuzuki, Jun, 1983- Koi wa ameagari no yōni. English",
+        "title": "Koi wa ameagari no yōni",
+        "variants": [
+          "After the rain",
+          "恋は雨上がりのように"
+        ]
+      }
+    },
+    {
+      "slug": "air-gear",
+      "creator": "oh-great",
+      "work": null,
+      "english": {
+        "lccn": "n2007036517",
+        "uri": "https://id.loc.gov/authorities/names/n2007036517",
+        "label": "Oh! Great. Ea gia. English",
+        "title": "Ea gia",
+        "variants": [
+          "Air gear"
+        ]
+      }
+    },
+    {
+      "slug": "akira",
+      "creator": "katsuhiro-otomo",
+      "work": {
+        "lccn": "n93082010",
+        "uri": "https://id.loc.gov/authorities/names/n93082010",
+        "label": "Ōtomo, Katsuhiro, 1954- Akira",
+        "title": "Akira",
+        "variants": []
+      },
+      "english": {
+        "lccn": "n2005015645",
+        "uri": "https://id.loc.gov/authorities/names/n2005015645",
+        "label": "Ōtomo, Katsuhiro, 1954- Akira. English",
+        "title": "Akira",
+        "variants": []
+      }
+    },
+    {
+      "slug": "alice-in-borderland",
+      "creator": "haro-aso",
+      "work": null,
+      "english": {
+        "lccn": "no2022054246",
+        "uri": "https://id.loc.gov/authorities/names/no2022054246",
+        "label": "Aso, Haro, 1980- Imawa no kuni no Arisu. English",
+        "title": "Imawa no kuni no Arisu",
+        "variants": [
+          "Alice in Borderland",
+          "今際の国のアリス"
+        ]
+      }
+    },
+    {
+      "slug": "ao-haru-ride",
+      "creator": "io-sakisaka",
+      "work": null,
+      "english": {
+        "lccn": "no2018147157",
+        "uri": "https://id.loc.gov/authorities/names/no2018147157",
+        "label": "Sakisaka, Io. Aoharaido. English",
+        "title": "Aoharaido",
+        "variants": [
+          "Ao haru ride",
+          "アオハライド"
+        ]
+      }
+    },
+    {
+      "slug": "aria",
+      "creator": "kozue-amano",
+      "work": null,
+      "english": {
+        "lccn": "n2009023808",
+        "uri": "https://id.loc.gov/authorities/names/n2009023808",
+        "label": "Amano, Kozue. Akua. English",
+        "title": "Akua",
+        "variants": [
+          "Aqua",
+          "Aria",
+          "アクア",
+          "アリア"
+        ]
+      }
+    },
+    {
+      "slug": "assassination-classroom",
+      "creator": "yusei-matsui",
+      "work": null,
+      "english": {
+        "lccn": "no2015027172",
+        "uri": "https://id.loc.gov/authorities/names/no2015027172",
+        "label": "Matsui, Yūsei, 1981- Ansatsu kyoshitsu. English",
+        "title": "Ansatsu kyoshitsu",
+        "variants": [
+          "Assassination classroom"
+        ]
+      }
+    },
+    {
+      "slug": "astro-boy",
+      "creator": "osamu-tezuka",
+      "work": null,
+      "english": {
+        "lccn": "no2007054717",
+        "uri": "https://id.loc.gov/authorities/names/no2007054717",
+        "label": "Tezuka, Osamu, 1928-1989. Tetsuwan Atomu. English",
+        "title": "Tetsuwan Atomu",
+        "variants": [
+          "Astro boy"
+        ]
+      }
+    },
+    {
+      "slug": "attack-on-titan",
+      "creator": "hajime-isayama",
+      "work": null,
+      "english": {
+        "lccn": "no2014072680",
+        "uri": "https://id.loc.gov/authorities/names/no2014072680",
+        "label": "Isayama, Hajime, 1986- Shingeki no kyojin. English",
+        "title": "Shingeki no kyojin",
+        "variants": [
+          "進撃の巨人",
+          "Attack on Titan"
+        ]
+      }
+    },
+    {
+      "slug": "barakamon",
+      "creator": "satsuki-yoshino",
+      "work": null,
+      "english": {
+        "lccn": "n2015042839",
+        "uri": "https://id.loc.gov/authorities/names/n2015042839",
+        "label": "Yoshino, Satsuki, Barakamon. English",
+        "title": ", Barakamon",
+        "variants": []
+      }
+    },
+    {
+      "slug": "barefoot-gen",
+      "creator": "keiji-nakazawa",
+      "work": {
+        "lccn": "no2009166792",
+        "uri": "https://id.loc.gov/authorities/names/no2009166792",
+        "label": "Nakazawa, Keiji. Hadashi no Gen",
+        "title": "Hadashi no Gen",
+        "variants": []
+      },
+      "english": {
+        "lccn": "n88119941",
+        "uri": "https://id.loc.gov/authorities/names/n88119941",
+        "label": "Nakazawa, Keiji. Hadashi no Gen. English",
+        "title": "Hadashi no Gen",
+        "variants": [
+          "Barefoot Gen"
+        ]
+      }
+    },
+    {
+      "slug": "beastars",
+      "creator": "paru-itagaki",
+      "work": null,
+      "english": {
+        "lccn": "no2019155914",
+        "uri": "https://id.loc.gov/authorities/names/no2019155914",
+        "label": "Itagaki, Paru, 1993- Bisutazu. English",
+        "title": "Bisutazu",
+        "variants": [
+          "Beastars"
+        ]
+      }
+    },
+    {
+      "slug": "berserk",
+      "creator": "kentaro-miura",
+      "work": null,
+      "english": {
+        "lccn": "n2004155565",
+        "uri": "https://id.loc.gov/authorities/names/n2004155565",
+        "label": "Miura, Kentarō. Beruseruku. English",
+        "title": "Beruseruku",
+        "variants": [
+          "Berserk"
+        ]
+      }
+    },
+    {
+      "slug": "black-butler",
+      "creator": "yana-toboso",
+      "work": null,
+      "english": {
+        "lccn": "no2013044099",
+        "uri": "https://id.loc.gov/authorities/names/no2013044099",
+        "label": "Toboso, Yana, 1984- Kuroshitsuji. English",
+        "title": "Kuroshitsuji",
+        "variants": [
+          "黒執事",
+          "Black butler"
+        ]
+      }
+    },
+    {
+      "slug": "black-clover",
+      "creator": "yuki-tabata",
+      "work": null,
+      "english": {
+        "lccn": "no2016145425",
+        "uri": "https://id.loc.gov/authorities/names/no2016145425",
+        "label": "Tabata, Yūki. Burakku kurōbā. English",
+        "title": "Burakku kurōbā",
+        "variants": [
+          "ブラッククローバー",
+          "Black clover"
+        ]
+      }
+    },
+    {
+      "slug": "black-jack",
+      "creator": "osamu-tezuka",
+      "work": null,
+      "english": {
+        "lccn": "n2009020781",
+        "uri": "https://id.loc.gov/authorities/names/n2009020781",
+        "label": "Tezuka, Osamu, 1928-1989. Burakku Jakku. English",
+        "title": "Burakku Jakku",
+        "variants": [
+          "Black Jack"
+        ]
+      }
+    },
+    {
+      "slug": "blade-of-the-immortal",
+      "creator": "hiroaki-samura",
+      "work": {
+        "lccn": "n2002038002",
+        "uri": "https://id.loc.gov/authorities/names/n2002038002",
+        "label": "Samura, Hiroaki. Mugen no jūnin",
+        "title": "Mugen no jūnin",
+        "variants": []
+      },
+      "english": {
+        "lccn": "no2012118381",
+        "uri": "https://id.loc.gov/authorities/names/no2012118381",
+        "label": "Samura, Hiroaki. Mugen no jūnin. English",
+        "title": "Mugen no jūnin",
+        "variants": [
+          "Blade of the immortal"
+        ]
+      }
+    },
+    {
+      "slug": "blame",
+      "creator": "tsutomu-nihei",
+      "work": null,
+      "english": {
+        "lccn": "n2017040718",
+        "uri": "https://id.loc.gov/authorities/names/n2017040718",
+        "label": "Nihei, Tsutomu, 1971- Shinsouban buramu!. English",
+        "title": "Shinsouban buramu!",
+        "variants": [
+          "Blame!"
+        ]
+      }
+    },
+    {
+      "slug": "blood-blockade-battlefront",
+      "creator": "yasuhiro-nightow",
+      "work": null,
+      "english": {
+        "lccn": "no2014017214",
+        "uri": "https://id.loc.gov/authorities/names/no2014017214",
+        "label": "Nightow, Yasuhiro. Kekkai sensen. English",
+        "title": "Kekkai sensen",
+        "variants": [
+          "血界戦線",
+          "Blood blockade battlefront"
+        ]
+      }
+    },
+    {
+      "slug": "blood-on-the-tracks",
+      "creator": "shuzo-oshimi",
+      "work": null,
+      "english": {
+        "lccn": "n2020058408",
+        "uri": "https://id.loc.gov/authorities/names/n2020058408",
+        "label": "Oshimi, Shūzō. Chi no Wadachi. English",
+        "title": "Chi no Wadachi",
+        "variants": [
+          "Blood on the tracks"
+        ]
+      }
+    },
+    {
+      "slug": "blue-exorcist",
+      "creator": "kazue-kato",
+      "work": null,
+      "english": {
+        "lccn": "no2013038638",
+        "uri": "https://id.loc.gov/authorities/names/no2013038638",
+        "label": "Katō, Kazue, 1980- Ao no ekusoshisuto. English",
+        "title": "Ao no ekusoshisuto",
+        "variants": [
+          "青の祓魔師",
+          "Blue exorcist",
+          "Ao no exorcist"
+        ]
+      }
+    },
+    {
+      "slug": "blue-lock",
+      "creator": "muneyuki-kaneshiro",
+      "work": null,
+      "english": {
+        "lccn": "no2022089811",
+        "uri": "https://id.loc.gov/authorities/names/no2022089811",
+        "label": "Kaneshiro, Muneyuki. Burū rokku. English",
+        "title": "Burū rokku",
+        "variants": [
+          "Blue Lock",
+          "ブルーロック"
+        ]
+      }
+    },
+    {
+      "slug": "blue-period",
+      "creator": "tsubasa-yamaguchi",
+      "work": null,
+      "english": {
+        "lccn": "no2020151264",
+        "uri": "https://id.loc.gov/authorities/names/no2020151264",
+        "label": "Yamaguchi, Tsubasa. Burū piriodo. English",
+        "title": "Burū piriodo",
+        "variants": [
+          "Blue period",
+          "ブルーピリオド"
+        ]
+      }
+    },
+    {
+      "slug": "bocchi-the-rock",
+      "creator": "aki-hamaji",
+      "work": null,
+      "english": {
+        "lccn": "no2023130048",
+        "uri": "https://id.loc.gov/authorities/names/no2023130048",
+        "label": "Hamazi, Aki. Botchi za rokku! English",
+        "title": "Botchi za rokku!",
+        "variants": [
+          "Bocchi the Rock!"
+        ]
+      }
+    },
+    {
+      "slug": "buddha",
+      "creator": "osamu-tezuka",
+      "work": null,
+      "english": {
+        "lccn": "n2005020042",
+        "uri": "https://id.loc.gov/authorities/names/n2005020042",
+        "label": "Tezuka, Osamu, 1928-1989. Budda. English",
+        "title": "Budda",
+        "variants": [
+          "Buddha"
+        ]
+      }
+    },
+    {
+      "slug": "bungo-stray-dogs",
+      "creator": "kafka-asagiri",
+      "work": null,
+      "english": {
+        "lccn": "no2017064094",
+        "uri": "https://id.loc.gov/authorities/names/no2017064094",
+        "label": "Asagiri, Kafuka. Bungō sutorei doggusu. English",
+        "title": "Bungō sutorei doggusu",
+        "variants": [
+          "Bungo stray dogs",
+          "文豪ストレイドッグス"
+        ]
+      }
+    },
+    {
+      "slug": "captain-tsubasa",
+      "creator": "yoichi-takahashi",
+      "work": null,
+      "english": {
+        "lccn": "no2026099217",
+        "uri": "https://id.loc.gov/authorities/names/no2026099217",
+        "label": "Takahashi, Yōichi, 1960- Kyaputen tsubasa. English",
+        "title": "Kyaputen tsubasa",
+        "variants": [
+          "Captain Tsubasa",
+          "キャプテン翼"
+        ]
+      }
+    },
+    {
+      "slug": "cats-eye",
+      "creator": "tsukasa-hojo",
+      "work": null,
+      "english": {
+        "lccn": "no2026081667",
+        "uri": "https://id.loc.gov/authorities/names/no2026081667",
+        "label": "Hōjō, Tsukasa, 1959- Kyattsu ai. English",
+        "title": "Kyattsu ai",
+        "variants": [
+          "Cat's eye",
+          "Cat's eye omnibus"
+        ]
+      }
+    },
+    {
+      "slug": "cells-at-work",
+      "creator": "akane-shimizu",
+      "work": {
+        "lccn": "no2023024113",
+        "uri": "https://id.loc.gov/authorities/names/no2023024113",
+        "label": "Shimizu, Akane. Hataraku saibō",
+        "title": "Hataraku saibō",
+        "variants": [
+          "はたらく細胞"
+        ]
+      },
+      "english": {
+        "lccn": "no2017011635",
+        "uri": "https://id.loc.gov/authorities/names/no2017011635",
+        "label": "Shimizu, Akane. Hataraku saibō. English",
+        "title": "Hataraku saibō",
+        "variants": [
+          "Cells at work!",
+          "Hataraku saibou"
+        ]
+      }
+    },
+    {
+      "slug": "ceres-celestial-legend",
+      "creator": "yuu-watase",
+      "work": null,
+      "english": {
+        "lccn": "n2019041910",
+        "uri": "https://id.loc.gov/authorities/names/n2019041910",
+        "label": "Watase, Yuu, 1970- Ayashi no Ceres. English",
+        "title": "Ayashi no Ceres",
+        "variants": [
+          "Ceres, celestial legend"
+        ]
+      }
+    },
+    {
+      "slug": "chainsaw-man",
+      "creator": "tatsuki-fujimoto",
+      "work": null,
+      "english": {
+        "lccn": "no2021028060",
+        "uri": "https://id.loc.gov/authorities/names/no2021028060",
+        "label": "Fujimoto, Tatsuki. Chensō man. English",
+        "title": "Chensō man",
+        "variants": [
+          "Chainsaw man",
+          "チェンソーマン"
+        ]
+      }
+    },
+    {
+      "slug": "chis-sweet-home",
+      "creator": "konami-kanata",
+      "work": null,
+      "english": {
+        "lccn": "n2010079915",
+        "uri": "https://id.loc.gov/authorities/names/n2010079915",
+        "label": "Konami, Kanata, 1958- Chīzu suīto hōmu. English",
+        "title": "Chīzu suīto hōmu",
+        "variants": [
+          "Chiizu suiito houmu",
+          "Chi's sweet home"
+        ]
+      }
+    },
+    {
+      "slug": "claymore",
+      "creator": "norihiro-yagi",
+      "work": null,
+      "english": {
+        "lccn": "no2013111740",
+        "uri": "https://id.loc.gov/authorities/names/no2013111740",
+        "label": "Yagi, Norihiro. Kureimoa. English",
+        "title": "Kureimoa",
+        "variants": [
+          "クレイモア",
+          "Claymore"
+        ]
+      }
+    },
+    {
+      "slug": "codename-sailor-v",
+      "creator": "naoko-takeuchi",
+      "work": null,
+      "english": {
+        "lccn": "n2012057294",
+        "uri": "https://id.loc.gov/authorities/names/n2012057294",
+        "label": "Takeuchi, Naoko. Codename wa Sailor V. English",
+        "title": "Codename wa Sailor V",
+        "variants": [
+          "Codename Sailor V"
+        ]
+      }
+    },
+    {
+      "slug": "crayon-shin-chan",
+      "creator": "yoshito-usui",
+      "work": null,
+      "english": {
+        "lccn": "n2009023831",
+        "uri": "https://id.loc.gov/authorities/names/n2009023831",
+        "label": "Usui, Yoshito, 1958-2009. Kureyon Shin-chan. English",
+        "title": "Kureyon Shin-chan",
+        "variants": [
+          "Crayon Shinchan"
+        ]
+      }
+    },
+    {
+      "slug": "cross-game",
+      "creator": "mitsuru-adachi",
+      "work": null,
+      "english": {
+        "lccn": "n2019062477",
+        "uri": "https://id.loc.gov/authorities/names/n2019062477",
+        "label": "Adachi, Mitsuru, 1951- Kurosu gēmu. English",
+        "title": "Kurosu gēmu",
+        "variants": [
+          "Cross game"
+        ]
+      }
+    },
+    {
+      "slug": "cyborg-009",
+      "creator": "shotaro-ishinomori",
+      "work": null,
+      "english": {
+        "lccn": "n2005015830",
+        "uri": "https://id.loc.gov/authorities/names/n2005015830",
+        "label": "Ishinomori, Shōtarō, 1938-1998. Saibōgu 009. English",
+        "title": "Saibōgu 009",
+        "variants": [
+          "Cyborg 009",
+          "Cyborg009",
+          "Cyborg009, the manga"
+        ]
+      }
+    },
+    {
+      "slug": "d-gray-man",
+      "creator": "katsura-hoshino",
+      "work": null,
+      "english": {
+        "lccn": "no2013094606",
+        "uri": "https://id.loc.gov/authorities/names/no2013094606",
+        "label": "Hoshino, Katsura. Dī gureiman. English",
+        "title": "Dī gureiman",
+        "variants": [
+          "ディー・グレイマン",
+          "D. Gray-man"
+        ]
+      }
+    },
+    {
+      "slug": "dandadan",
+      "creator": "yukinobu-tatsu",
+      "work": null,
+      "english": {
+        "lccn": "no2024021123",
+        "uri": "https://id.loc.gov/authorities/names/no2024021123",
+        "label": "Tatsu, Yukinobu. Dandadan. English",
+        "title": "Dandadan",
+        "variants": []
+      }
+    },
+    {
+      "slug": "dead-dead-demons-dededede-destruction",
+      "creator": "inio-asano",
+      "work": null,
+      "english": {
+        "lccn": "no2019064946",
+        "uri": "https://id.loc.gov/authorities/names/no2019064946",
+        "label": "Asano, Inio, 1980- Deddo deddo dēmonzu dededede desutorakushon. English",
+        "title": "Deddo deddo dēmonzu dededede desutorakushon",
+        "variants": [
+          "Dead dead demon's dededede destruction",
+          "デッドデッドデーモンズデデデデデストラクション"
+        ]
+      }
+    },
+    {
+      "slug": "death-note",
+      "creator": "tsugumi-ohba",
+      "work": {
+        "lccn": "no2008075944",
+        "uri": "https://id.loc.gov/authorities/names/no2008075944",
+        "label": "Ōba, Tsugumi. Death note",
+        "title": "Death note",
+        "variants": []
+      },
+      "english": null
+    },
+    {
+      "slug": "delicious-in-dungeon",
+      "creator": "ryoko-kui",
+      "work": null,
+      "english": {
+        "lccn": "n2017068623",
+        "uri": "https://id.loc.gov/authorities/names/n2017068623",
+        "label": "Kui, Ryoko. Danjon meshi. English",
+        "title": "Danjon meshi",
+        "variants": [
+          "Delicious in dungeon"
+        ]
+      }
+    },
+    {
+      "slug": "demon-slayer",
+      "creator": "koyoharu-gotouge",
+      "work": null,
+      "english": {
+        "lccn": "no2018090954",
+        "uri": "https://id.loc.gov/authorities/names/no2018090954",
+        "label": "Gotōge, Koyoharu, 1988- Kimetsu no yaiba. English",
+        "title": "Kimetsu no yaiba",
+        "variants": [
+          "Demon slayer"
+        ]
+      }
+    },
+    {
+      "slug": "detective-conan",
+      "creator": "gosho-aoyama",
+      "work": null,
+      "english": {
+        "lccn": "no2013038564",
+        "uri": "https://id.loc.gov/authorities/names/no2013038564",
+        "label": "Aoyama, Gōshō. Meitantei Konan. English",
+        "title": "Meitantei Konan",
+        "variants": [
+          "Case closed",
+          "名探偵コナン",
+          "Meitante Conan"
+        ]
+      }
+    },
+    {
+      "slug": "devilman",
+      "creator": "go-nagai",
+      "work": null,
+      "english": {
+        "lccn": "no2019004181",
+        "uri": "https://id.loc.gov/authorities/names/no2019004181",
+        "label": "Nagai, Gō, 1945- Debiruman. English",
+        "title": "Debiruman",
+        "variants": [
+          "Devilman",
+          "デビルマン"
+        ]
+      }
+    },
+    {
+      "slug": "doraemon",
+      "creator": "fujiko-f-fujio",
+      "work": null,
+      "english": {
+        "lccn": "no2020008385",
+        "uri": "https://id.loc.gov/authorities/names/no2020008385",
+        "label": "Fujiko, Fujio F., 1933-1996. Doraemon. English",
+        "title": "Doraemon",
+        "variants": []
+      }
+    },
+    {
+      "slug": "dorohedoro",
+      "creator": "q-hayashida",
+      "work": null,
+      "english": {
+        "lccn": "no2018076109",
+        "uri": "https://id.loc.gov/authorities/names/no2018076109",
+        "label": "Hayashida, Q, 1977- Dorohedoro. English",
+        "title": "Dorohedoro",
+        "variants": [
+          "ドロヘドロ"
+        ]
+      }
+    },
+    {
+      "slug": "dororo",
+      "creator": "osamu-tezuka",
+      "work": null,
+      "english": {
+        "lccn": "n2009017648",
+        "uri": "https://id.loc.gov/authorities/names/n2009017648",
+        "label": "Tezuka, Osamu, 1928-1989. Dororo. English",
+        "title": "Dororo",
+        "variants": []
+      }
+    },
+    {
+      "slug": "dr-stone",
+      "creator": "riichiro-inagaki",
+      "work": null,
+      "english": {
+        "lccn": "no2018134679",
+        "uri": "https://id.loc.gov/authorities/names/no2018134679",
+        "label": "Inagaki, Riichiro. Dr. Stone. English",
+        "title": "Dr. Stone",
+        "variants": []
+      }
+    },
+    {
+      "slug": "dragon-ball",
+      "creator": "akira-toriyama",
+      "work": null,
+      "english": {
+        "lccn": "n2004143071",
+        "uri": "https://id.loc.gov/authorities/names/n2004143071",
+        "label": "Toriyama, Akira, 1955-2024. Doragon bōru. English",
+        "title": "Doragon bōru",
+        "variants": [
+          "Dragon ball"
+        ]
+      }
+    },
+    {
+      "slug": "drifters",
+      "creator": "kohta-hirano",
+      "work": null,
+      "english": {
+        "lccn": "n2017020458",
+        "uri": "https://id.loc.gov/authorities/names/n2017020458",
+        "label": "Hirano, Kohta. Dorifutazu. English",
+        "title": "Dorifutazu",
+        "variants": [
+          "Drifters"
+        ]
+      }
+    },
+    {
+      "slug": "emma",
+      "creator": "kaoru-mori",
+      "work": null,
+      "english": {
+        "lccn": "no2008164691",
+        "uri": "https://id.loc.gov/authorities/names/no2008164691",
+        "label": "Mori, Kaoru, 1978- Ema. English",
+        "title": "Ema",
+        "variants": [
+          "Emma"
+        ]
+      }
+    },
+    {
+      "slug": "erased",
+      "creator": "kei-sanbe",
+      "work": null,
+      "english": {
+        "lccn": "no2017031295",
+        "uri": "https://id.loc.gov/authorities/names/no2017031295",
+        "label": "Sanbe, Kei. Boku dake ga inai machi. English",
+        "title": "Boku dake ga inai machi",
+        "variants": [
+          "Erased"
+        ]
+      }
+    },
+    {
+      "slug": "eyeshield-21",
+      "creator": "riichiro-inagaki",
+      "work": null,
+      "english": {
+        "lccn": "no2025113435",
+        "uri": "https://id.loc.gov/authorities/names/no2025113435",
+        "label": "Inagaki, Riichiro. Ai shīrudo 21. English",
+        "title": "Ai shīrudo 21",
+        "variants": [
+          "アイシールド",
+          "Eyeshield 21"
+        ]
+      }
+    },
+    {
+      "slug": "fairy-tail",
+      "creator": "hiro-mashima",
+      "work": null,
+      "english": {
+        "lccn": "n2008069347",
+        "uri": "https://id.loc.gov/authorities/names/n2008069347",
+        "label": "Mashima, Hiro, 1977- Fearī teiru. English",
+        "title": "Fearī teiru",
+        "variants": [
+          "Fairy tail"
+        ]
+      }
+    },
+    {
+      "slug": "fire-force",
+      "creator": "atsushi-okubo",
+      "work": null,
+      "english": {
+        "lccn": "no2017040932",
+        "uri": "https://id.loc.gov/authorities/names/no2017040932",
+        "label": "Ōkubo, Atsushi. En'en no shōbōtai. English",
+        "title": "En'en no shōbōtai",
+        "variants": [
+          "炎炎ノ消防隊",
+          "Fire force"
+        ]
+      }
+    },
+    {
+      "slug": "fire-punch",
+      "creator": "tatsuki-fujimoto",
+      "work": null,
+      "english": {
+        "lccn": "n2019017652",
+        "uri": "https://id.loc.gov/authorities/names/n2019017652",
+        "label": "Fujimoto, Tatsuki. Faia panchi. English",
+        "title": "Faia panchi",
+        "variants": [
+          "Fire punch"
+        ]
+      }
+    },
+    {
+      "slug": "fist-of-the-north-star",
+      "creator": "buronson",
+      "work": null,
+      "english": {
+        "lccn": "no2021090503",
+        "uri": "https://id.loc.gov/authorities/names/no2021090503",
+        "label": "Buronson, 1947- Hokuto no ken. English",
+        "title": "Hokuto no ken",
+        "variants": [
+          "Fist of the North Star"
+        ]
+      }
+    },
+    {
+      "slug": "fly-me-to-the-moon",
+      "creator": "kenjiro-hata",
+      "work": null,
+      "english": {
+        "lccn": "no2021020196",
+        "uri": "https://id.loc.gov/authorities/names/no2021020196",
+        "label": "Hata, Kenjirō, 1975- Tonikaku kawai. English",
+        "title": "Tonikaku kawai",
+        "variants": [
+          "Fly me to the moon",
+          "Tonikakukawaii",
+          "トニカクカワイイ"
+        ]
+      }
+    },
+    {
+      "slug": "food-wars",
+      "creator": "yuto-tsukuda",
+      "work": null,
+      "english": {
+        "lccn": "no2015108803",
+        "uri": "https://id.loc.gov/authorities/names/no2015108803",
+        "label": "Tsukuda, Yuto, 1989- Shokugeki no soma. English",
+        "title": "Shokugeki no soma",
+        "variants": [
+          "食戟のソーマ",
+          "Food wars"
+        ]
+      }
+    },
+    {
+      "slug": "frieren",
+      "creator": "kanehito-yamada",
+      "work": {
+        "lccn": "no2025081830",
+        "uri": "https://id.loc.gov/authorities/names/no2025081830",
+        "label": "Yamada, Kanehito. Sōsō no Furīren",
+        "title": "Sōsō no Furīren",
+        "variants": [
+          "Frieren",
+          "葬送のフリーレン"
+        ]
+      },
+      "english": {
+        "lccn": "no2021147646",
+        "uri": "https://id.loc.gov/authorities/names/no2021147646",
+        "label": "Yamada, Kanehito. Sōsō no Frieren. English",
+        "title": "Sōsō no Frieren",
+        "variants": [
+          "Frieren: beyond journey's end",
+          "葬送のフリーレン"
+        ]
+      }
+    },
+    {
+      "slug": "fruits-basket",
+      "creator": "natsuki-takaya",
+      "work": null,
+      "english": {
+        "lccn": "n2005027758",
+        "uri": "https://id.loc.gov/authorities/names/n2005027758",
+        "label": "Takaya, Natsuki, 1973- Furūtsu basuketto. English",
+        "title": "Furūtsu basuketto",
+        "variants": [
+          "Fruits basket"
+        ]
+      }
+    },
+    {
+      "slug": "fullmetal-alchemist",
+      "creator": "hiromu-arakawa",
+      "work": null,
+      "english": {
+        "lccn": "no2013089820",
+        "uri": "https://id.loc.gov/authorities/names/no2013089820",
+        "label": "Arakawa, Hiromu, 1973- Hagane no Renkinjutsushi. English",
+        "title": "Hagane no Renkinjutsushi",
+        "variants": [
+          "鋼の錬金術師",
+          "Fullmetal alchemist"
+        ]
+      }
+    },
+    {
+      "slug": "gachiakuta",
+      "creator": "kei-urana",
+      "work": null,
+      "english": {
+        "lccn": "no2024069177",
+        "uri": "https://id.loc.gov/authorities/names/no2024069177",
+        "label": "Urana, Kei. Gachiakuta. English",
+        "title": "Gachiakuta",
+        "variants": [
+          "ガチアクタ"
+        ]
+      }
+    },
+    {
+      "slug": "gantz",
+      "creator": "hiroya-oku",
+      "work": null,
+      "english": {
+        "lccn": "no2021121315",
+        "uri": "https://id.loc.gov/authorities/names/no2021121315",
+        "label": "Oku, Hiroya. Gantz. English",
+        "title": "Gantz",
+        "variants": []
+      }
+    },
+    {
+      "slug": "ghost-in-the-shell",
+      "creator": "masamune-shirow",
+      "work": null,
+      "english": {
+        "lccn": "n2010023811",
+        "uri": "https://id.loc.gov/authorities/names/n2010023811",
+        "label": "Shirō, Masamune. Kōkaku Kidōtai. English",
+        "title": "Kōkaku Kidōtai",
+        "variants": [
+          "Ghost in the Shell"
+        ]
+      }
+    },
+    {
+      "slug": "gokinjo-monogatari",
+      "creator": "ai-yazawa",
+      "work": null,
+      "english": {
+        "lccn": "no2024014724",
+        "uri": "https://id.loc.gov/authorities/names/no2024014724",
+        "label": "Yazawa, Ai, 1967- Gokinjo monogatari. English",
+        "title": "Gokinjo monogatari",
+        "variants": [
+          "Neighborhood story"
+        ]
+      }
+    },
+    {
+      "slug": "golden-kamuy",
+      "creator": "satoru-noda",
+      "work": null,
+      "english": {
+        "lccn": "n2019017066",
+        "uri": "https://id.loc.gov/authorities/names/n2019017066",
+        "label": "Noda, Satoru. Gōruden kamui. English",
+        "title": "Gōruden kamui",
+        "variants": [
+          "Golden kamuy"
+        ]
+      }
+    },
+    {
+      "slug": "goodbye-eri",
+      "creator": "tatsuki-fujimoto",
+      "work": null,
+      "english": {
+        "lccn": "no2023122166",
+        "uri": "https://id.loc.gov/authorities/names/no2023122166",
+        "label": "Fujimoto, Tatsuki. Sayonara Eri. English",
+        "title": "Sayonara Eri",
+        "variants": [
+          "Goodbye, Eri"
+        ]
+      }
+    },
+    {
+      "slug": "gyo",
+      "creator": "junji-ito",
+      "work": null,
+      "english": {
+        "lccn": "no2019056245",
+        "uri": "https://id.loc.gov/authorities/names/no2019056245",
+        "label": "Itō, Junji, 1963- Gyo. English",
+        "title": "Gyo",
+        "variants": [
+          "ギョ"
+        ]
+      }
+    },
+    {
+      "slug": "haikyu",
+      "creator": "haruichi-furudate",
+      "work": null,
+      "english": {
+        "lccn": "no2018092332",
+        "uri": "https://id.loc.gov/authorities/names/no2018092332",
+        "label": "Furudate, Haruichi, 1983- Haikyū!! English",
+        "title": "Haikyū!!",
+        "variants": []
+      }
+    },
+    {
+      "slug": "hayate-the-combat-butler",
+      "creator": "kenjiro-hata",
+      "work": null,
+      "english": {
+        "lccn": "no2015022974",
+        "uri": "https://id.loc.gov/authorities/names/no2015022974",
+        "label": "Hata, Kenjirō, 1975- Hayate no gotoku! English",
+        "title": "Hayate no gotoku!",
+        "variants": [
+          "Hayate the combat butler",
+          "ハヤテのごとく!"
+        ]
+      }
+    },
+    {
+      "slug": "heavenly-delusion",
+      "creator": "masakazu-ishiguro",
+      "work": null,
+      "english": {
+        "lccn": "no2021131611",
+        "uri": "https://id.loc.gov/authorities/names/no2021131611",
+        "label": "Ishiguro, Masakazu, 1977- Tengoku daimakyo. English",
+        "title": "Tengoku daimakyo",
+        "variants": [
+          "Heavenly delusion"
+        ]
+      }
+    },
+    {
+      "slug": "hells-paradise",
+      "creator": "yuji-kaku",
+      "work": null,
+      "english": {
+        "lccn": "no2020150260",
+        "uri": "https://id.loc.gov/authorities/names/no2020150260",
+        "label": "Kaku, Yuji. Jigokuraku. English",
+        "title": "Jigokuraku",
+        "variants": [
+          "Hell's paradise",
+          "地獄楽"
+        ]
+      }
+    },
+    {
+      "slug": "hellsing",
+      "creator": "kohta-hirano",
+      "work": null,
+      "english": {
+        "lccn": "n2020003457",
+        "uri": "https://id.loc.gov/authorities/names/n2020003457",
+        "label": "Hirano, Kohta. Herushingu. English",
+        "title": "Herushingu",
+        "variants": [
+          "Hellsing"
+        ]
+      }
+    },
+    {
+      "slug": "hi-score-girl",
+      "creator": "rensuke-oshikiri",
+      "work": null,
+      "english": {
+        "lccn": "no2020056731",
+        "uri": "https://id.loc.gov/authorities/names/no2020056731",
+        "label": "Oshikiri, Rensuke, 1979- Hai sukoa garu. English",
+        "title": "Hai sukoa garu",
+        "variants": [
+          "ハイスコアガール",
+          "Hi score girl"
+        ]
+      }
+    },
+    {
+      "slug": "hikaru-no-go",
+      "creator": "yumi-hotta",
+      "work": null,
+      "english": {
+        "lccn": "no2023016473",
+        "uri": "https://id.loc.gov/authorities/names/no2023016473",
+        "label": "Hotta, Yumi. Hikaru no go. English",
+        "title": "Hikaru no go",
+        "variants": [
+          "ヒカルの碁"
+        ]
+      }
+    },
+    {
+      "slug": "honey-and-clover",
+      "creator": "chica-umino",
+      "work": null,
+      "english": {
+        "lccn": "n2019015837",
+        "uri": "https://id.loc.gov/authorities/names/n2019015837",
+        "label": "Umino, Chica. Hachimitsu to kurōbā. English",
+        "title": "Hachimitsu to kurōbā",
+        "variants": [
+          "Honey and clover"
+        ]
+      }
+    },
+    {
+      "slug": "hunter-x-hunter",
+      "creator": "yoshihiro-togashi",
+      "work": null,
+      "english": {
+        "lccn": "no2013047911",
+        "uri": "https://id.loc.gov/authorities/names/no2013047911",
+        "label": "Togashi, Yoshihiro. Hanta hanta. English",
+        "title": "Hanta hanta",
+        "variants": [
+          "ハンターx ハンター",
+          "Hunter x hunter"
+        ]
+      }
+    },
+    {
+      "slug": "i-am-a-hero",
+      "creator": "kengo-hanazawa",
+      "work": null,
+      "english": {
+        "lccn": "n2016003379",
+        "uri": "https://id.loc.gov/authorities/names/n2016003379",
+        "label": "Hanazawa, Kengo, 1974- Ai amu a hīrō. English",
+        "title": "Ai amu a hīrō",
+        "variants": [
+          "I am a hero."
+        ]
+      }
+    },
+    {
+      "slug": "initial-d",
+      "creator": "shuichi-shigeno",
+      "work": null,
+      "english": {
+        "lccn": "n2005031294",
+        "uri": "https://id.loc.gov/authorities/names/n2005031294",
+        "label": "Shigeno, Shūichi. Kashiramoji D. English",
+        "title": "Kashiramoji D",
+        "variants": [
+          "Initial D"
+        ]
+      }
+    },
+    {
+      "slug": "is",
+      "creator": "masakazu-katsura",
+      "work": null,
+      "english": {
+        "lccn": "n2019001661",
+        "uri": "https://id.loc.gov/authorities/names/n2019001661",
+        "label": "Katsura, Masakazu. Aizu. English",
+        "title": "Aizu",
+        "variants": [
+          "I\"s"
+        ]
+      }
+    },
+    {
+      "slug": "jojos-bizarre-adventure",
+      "creator": "hirohiko-araki",
+      "work": null,
+      "english": {
+        "lccn": "no2019114829",
+        "uri": "https://id.loc.gov/authorities/names/no2019114829",
+        "label": "Araki, Hirohiko, 1960- Jojo no kimyō na bōken. English (Deluxe hardcover edition)",
+        "title": "Jojo no kimyō na bōken",
+        "variants": [
+          "ジョジョの奇妙な冒険",
+          "JoJo's bizarre adventure"
+        ]
+      }
+    },
+    {
+      "slug": "jujutsu-kaisen",
+      "creator": "gege-akutami",
+      "work": {
+        "lccn": "no2025023070",
+        "uri": "https://id.loc.gov/authorities/names/no2025023070",
+        "label": "Akutami, Gege, 1992- Jujutsu kaisen",
+        "title": "Jujutsu kaisen",
+        "variants": []
+      },
+      "english": {
+        "lccn": "no2020040067",
+        "uri": "https://id.loc.gov/authorities/names/no2020040067",
+        "label": "Akutami, Gege, 1992- Jujutsu kaisen. English",
+        "title": "Jujutsu kaisen",
+        "variants": [
+          "呪術廻戦"
+        ]
+      }
+    },
+    {
+      "slug": "k-on",
+      "creator": "kakifly",
+      "work": null,
+      "english": {
+        "lccn": "no2023070425",
+        "uri": "https://id.loc.gov/authorities/names/no2023070425",
+        "label": "Kakifly (Artist). Keion! English",
+        "title": "Keion!",
+        "variants": [
+          "けいおん!",
+          "K-ON!"
+        ]
+      }
+    },
+    {
+      "slug": "kaiji",
+      "creator": "nobuyuki-fukumoto",
+      "work": null,
+      "english": {
+        "lccn": "n2022014879",
+        "uri": "https://id.loc.gov/authorities/names/n2022014879",
+        "label": "Fukumoto, Nobuyuki. Tobaku mokushiroku Kaiji. English",
+        "title": "Tobaku mokushiroku Kaiji",
+        "variants": [
+          "Gambling apocalypse Kaiji",
+          "Kaiji"
+        ]
+      }
+    },
+    {
+      "slug": "kaiju-no-8",
+      "creator": "naoya-matsumoto",
+      "work": {
+        "lccn": "no2022084063",
+        "uri": "https://id.loc.gov/authorities/names/no2022084063",
+        "label": "Matsumoto, Naoya, 1982- Kaijū 8-gō",
+        "title": "Kaijū 8-gō",
+        "variants": [
+          "Kaijū hachigō",
+          "Kaijyu 8 go",
+          "怪獣 8号"
+        ]
+      },
+      "english": {
+        "lccn": "no2022005964",
+        "uri": "https://id.loc.gov/authorities/names/no2022005964",
+        "label": "Matsumoto, Naoya, 1982- Kaijū 8-gō. English",
+        "title": "Kaijū 8-gō",
+        "variants": [
+          "Kaiju no. 8",
+          "怪獣 8号"
+        ]
+      }
+    },
+    {
+      "slug": "kamikaze-kaito-jeanne",
+      "creator": "arina-tanemura",
+      "work": null,
+      "english": {
+        "lccn": "no2014029512",
+        "uri": "https://id.loc.gov/authorities/names/no2014029512",
+        "label": "Tanemura, Arina. Kamikaze kaitō jannu. English",
+        "title": "Kamikaze kaitō jannu",
+        "variants": [
+          "神風怪盗ジャンヌ",
+          "Kamikaze Kaito Jeanne",
+          "Phantom thief Jeanne"
+        ]
+      }
+    },
+    {
+      "slug": "kamisama-kiss",
+      "creator": "julietta-suzuki",
+      "work": null,
+      "english": {
+        "lccn": "no2013084258",
+        "uri": "https://id.loc.gov/authorities/names/no2013084258",
+        "label": "Suzuki, Julietta. Kamisama hajimemashita. English",
+        "title": "Kamisama hajimemashita",
+        "variants": [
+          "Kamisama kiss"
+        ]
+      }
+    },
+    {
+      "slug": "kamui-den",
+      "creator": "sanpei-shirato",
+      "work": null,
+      "english": {
+        "lccn": "no2025048302",
+        "uri": "https://id.loc.gov/authorities/names/no2025048302",
+        "label": "Shirato, Sanpei, 1932-2021. Kamui den. English",
+        "title": "Kamui den",
+        "variants": [
+          "Legend of Kamui",
+          "カムイ伝"
+        ]
+      }
+    },
+    {
+      "slug": "kimi-ni-todoke",
+      "creator": "karuho-shiina",
+      "work": null,
+      "english": {
+        "lccn": "no2013038912",
+        "uri": "https://id.loc.gov/authorities/names/no2013038912",
+        "label": "Shiina, Karuho. Kimi ni todoke. English",
+        "title": "Kimi ni todoke",
+        "variants": [
+          "君に届け",
+          "From me to you"
+        ]
+      }
+    },
+    {
+      "slug": "kingdom",
+      "creator": "yasuhisa-hara",
+      "work": null,
+      "english": {
+        "lccn": "no2025129736",
+        "uri": "https://id.loc.gov/authorities/names/no2025129736",
+        "label": "Hara, Yasuhisa, 1975- Kingudamu. English",
+        "title": "Kingudamu",
+        "variants": [
+          "Kingdom",
+          "キングダム"
+        ]
+      }
+    },
+    {
+      "slug": "knights-of-sidonia",
+      "creator": "tsutomu-nihei",
+      "work": null,
+      "english": {
+        "lccn": "no2013066067",
+        "uri": "https://id.loc.gov/authorities/names/no2013066067",
+        "label": "Nihei, Tsutomu, 1971- Shidonia no Kishi. English",
+        "title": "Shidonia no Kishi",
+        "variants": [
+          "Knights of Sidonia",
+          "シドニアの騎士"
+        ]
+      }
+    },
+    {
+      "slug": "kurokos-basketball",
+      "creator": "tadatoshi-fujimaki",
+      "work": null,
+      "english": {
+        "lccn": "no2016159895",
+        "uri": "https://id.loc.gov/authorities/names/no2016159895",
+        "label": "Fujimaki, Tadatoshi, 1982- Kuroko no basuke. English",
+        "title": "Kuroko no basuke",
+        "variants": [
+          "黒子のバスケ",
+          "Kuroko's basketball"
+        ]
+      }
+    },
+    {
+      "slug": "land-of-the-lustrous",
+      "creator": "haruko-ichikawa",
+      "work": null,
+      "english": {
+        "lccn": "no2017138347",
+        "uri": "https://id.loc.gov/authorities/names/no2017138347",
+        "label": "Ichikawa, Haruko, 1980- Hōseki no kuni. English",
+        "title": "Hōseki no kuni",
+        "variants": [
+          "Land of the Lustrous"
+        ]
+      }
+    },
+    {
+      "slug": "lone-wolf-and-cub",
+      "creator": "kazuo-koike",
+      "work": null,
+      "english": {
+        "lccn": "no2002116587",
+        "uri": "https://id.loc.gov/authorities/names/no2002116587",
+        "label": "Koike, Kazuo, 1936-2019. Kozure ōkami. English",
+        "title": "Kozure ōkami",
+        "variants": [
+          "Lone wolf and cub"
+        ]
+      }
+    },
+    {
+      "slug": "look-back",
+      "creator": "tatsuki-fujimoto",
+      "work": null,
+      "english": {
+        "lccn": "n2025022903",
+        "uri": "https://id.loc.gov/authorities/names/n2025022903",
+        "label": "Fujimoto, Tatsuki. Rukku bakku. English",
+        "title": "Rukku bakku",
+        "variants": [
+          "Look back",
+          "ルックバック",
+          "Rukkubakku"
+        ]
+      }
+    },
+    {
+      "slug": "love-hina",
+      "creator": "ken-akamatsu",
+      "work": null,
+      "english": {
+        "lccn": "n2004143089",
+        "uri": "https://id.loc.gov/authorities/names/n2004143089",
+        "label": "Akamatsu, Ken. Rabu Hina. English",
+        "title": "Rabu Hina",
+        "variants": [
+          "Love hina"
+        ]
+      }
+    },
+    {
+      "slug": "lovely-complex",
+      "creator": "aya-nakahara",
+      "work": null,
+      "english": {
+        "lccn": "no2007158655",
+        "uri": "https://id.loc.gov/authorities/names/no2007158655",
+        "label": "Nakahara, Aya. Rabu kon. English",
+        "title": "Rabu kon",
+        "variants": [
+          "Love com."
+        ]
+      }
+    },
+    {
+      "slug": "lupin-iii",
+      "creator": "monkey-punch",
+      "work": null,
+      "english": {
+        "lccn": "n2005016047",
+        "uri": "https://id.loc.gov/authorities/names/n2005016047",
+        "label": "Monkī Panchi, 1937-2019. Rupan Sansei. English",
+        "title": "Rupan Sansei",
+        "variants": [
+          "Lupin III"
+        ]
+      }
+    },
+    {
+      "slug": "made-in-abyss",
+      "creator": "akihito-tsukushi",
+      "work": null,
+      "english": {
+        "lccn": "no2018164248",
+        "uri": "https://id.loc.gov/authorities/names/no2018164248",
+        "label": "Tsukushi, Akihito, 1979- Meido in abisu. English",
+        "title": "Meido in abisu",
+        "variants": [
+          "メイドインアビス",
+          "Made in abyss"
+        ]
+      }
+    },
+    {
+      "slug": "magi",
+      "creator": "shinobu-ohtaka",
+      "work": null,
+      "english": {
+        "lccn": "no2018001993",
+        "uri": "https://id.loc.gov/authorities/names/no2018001993",
+        "label": "Ōtaka, Shinobu. Magi. English",
+        "title": "Magi",
+        "variants": [
+          "マギ",
+          "Magi, the labyrinth of magic"
+        ]
+      }
+    },
+    {
+      "slug": "maid-sama",
+      "creator": "hiro-fujiwara",
+      "work": null,
+      "english": {
+        "lccn": "no2015133385",
+        "uri": "https://id.loc.gov/authorities/names/no2015133385",
+        "label": "Fujiwara, Hiro. Kaichō wa meido-sama! English",
+        "title": "Kaichō wa meido-sama!",
+        "variants": [
+          "会長はメイド様!",
+          "Maid-sama"
+        ]
+      }
+    },
+    {
+      "slug": "maison-ikkoku",
+      "creator": "rumiko-takahashi",
+      "work": {
+        "lccn": "n2012069918",
+        "uri": "https://id.loc.gov/authorities/names/n2012069918",
+        "label": "Takahashi, Rumiko, 1957- Mezon ikkoku",
+        "title": "Mezon ikkoku",
+        "variants": [
+          "Maison Ikkoku",
+          "めぞん一刻"
+        ]
+      },
+      "english": {
+        "lccn": "n2019062252",
+        "uri": "https://id.loc.gov/authorities/names/n2019062252",
+        "label": "Takahashi, Rumiko, 1957- Mezon ikkoku. English",
+        "title": "Mezon ikkoku",
+        "variants": [
+          "Maison ikkoku"
+        ]
+      }
+    },
+    {
+      "slug": "mao",
+      "creator": "rumiko-takahashi",
+      "work": null,
+      "english": {
+        "lccn": "no2021151482",
+        "uri": "https://id.loc.gov/authorities/names/no2021151482",
+        "label": "Takahashi, Rumiko, 1957- Mao. English",
+        "title": "Mao",
+        "variants": []
+      }
+    },
+    {
+      "slug": "march-comes-in-like-a-lion",
+      "creator": "chica-umino",
+      "work": null,
+      "english": {
+        "lccn": "no2023069280",
+        "uri": "https://id.loc.gov/authorities/names/no2023069280",
+        "label": "Umino, Chica. Sangatsu no raion. English",
+        "title": "Sangatsu no raion",
+        "variants": [
+          "March comes in like a lion",
+          "3月のライオン"
+        ]
+      }
+    },
+    {
+      "slug": "marmalade-boy",
+      "creator": "wataru-yoshizumi",
+      "work": null,
+      "english": {
+        "lccn": "n2005006885",
+        "uri": "https://id.loc.gov/authorities/names/n2005006885",
+        "label": "Yoshizumi, Wataru. Mamarēdo bōi. English",
+        "title": "Mamarēdo bōi",
+        "variants": [
+          "Marmalade boy"
+        ]
+      }
+    },
+    {
+      "slug": "mashle",
+      "creator": "hajime-komoto",
+      "work": null,
+      "english": {
+        "lccn": "no2021094388",
+        "uri": "https://id.loc.gov/authorities/names/no2021094388",
+        "label": "Komoto, Hajime. Masshuru. English",
+        "title": "Masshuru",
+        "variants": [
+          "Mashle",
+          "マッシュル-MASHLE-"
+        ]
+      }
+    },
+    {
+      "slug": "miss-kobayashis-dragon-maid",
+      "creator": "coolkyousinnjya",
+      "work": null,
+      "english": {
+        "lccn": "no2018074927",
+        "uri": "https://id.loc.gov/authorities/names/no2018074927",
+        "label": "Coolkyousinnjya (Manga author). Kobayashisanchi no meidoragon. English",
+        "title": "Kobayashisanchi no meidoragon",
+        "variants": [
+          "Miss Kobayashi's dragon maid",
+          "Kobayashi-san Chi no Maid Dragon",
+          "Maid Dragon of Kobayashi-san",
+          "小林さんちのメイドラゴン"
+        ]
+      }
+    },
+    {
+      "slug": "monster",
+      "creator": "naoki-urasawa",
+      "work": null,
+      "english": {
+        "lccn": "no2014168300",
+        "uri": "https://id.loc.gov/authorities/names/no2014168300",
+        "label": "Urasawa, Naoki, 1960- Monster kanzenban. English",
+        "title": "Monster kanzenban",
+        "variants": [
+          "Monster"
+        ]
+      }
+    },
+    {
+      "slug": "monthly-girls-nozaki-kun",
+      "creator": "izumi-tsubaki",
+      "work": null,
+      "english": {
+        "lccn": "no2015155877",
+        "uri": "https://id.loc.gov/authorities/names/no2015155877",
+        "label": "Tsubaki, Izumi. Gekkan shōjo Nozaki kun. English",
+        "title": "Gekkan shōjo Nozaki kun",
+        "variants": [
+          "月刊少女野崎くん",
+          "Monthly girls' Nozaki-kun"
+        ]
+      }
+    },
+    {
+      "slug": "mushishi",
+      "creator": "yuki-urushibara",
+      "work": null,
+      "english": {
+        "lccn": "n2009008317",
+        "uri": "https://id.loc.gov/authorities/names/n2009008317",
+        "label": "Urushibara, Yuki. Mushishi. English",
+        "title": "Mushishi",
+        "variants": [
+          "Mu shi shi"
+        ]
+      }
+    },
+    {
+      "slug": "my-dress-up-darling",
+      "creator": "shinichi-fukuda",
+      "work": null,
+      "english": {
+        "lccn": "n2021052982",
+        "uri": "https://id.loc.gov/authorities/names/n2021052982",
+        "label": "Fukuda, Shin'ichi (Manga artist). Sono bisuku dōru wa koi o suru. English",
+        "title": "Sono bisuku dōru wa koi o suru",
+        "variants": [
+          "My dress-up darling"
+        ]
+      }
+    },
+    {
+      "slug": "my-hero-academia",
+      "creator": "kohei-horikoshi",
+      "work": null,
+      "english": {
+        "lccn": "no2015122303",
+        "uri": "https://id.loc.gov/authorities/names/no2015122303",
+        "label": "Horikoshi, Kōhei, 1986- Boku no hiro akademia. English",
+        "title": "Boku no hiro akademia",
+        "variants": [
+          "Boku no hero akademia",
+          "僕のヒーローアカデミア",
+          "My hero academia"
+        ]
+      }
+    },
+    {
+      "slug": "nana",
+      "creator": "ai-yazawa",
+      "work": {
+        "lccn": "n2012069915",
+        "uri": "https://id.loc.gov/authorities/names/n2012069915",
+        "label": "Yazawa, Ai, 1967- Nana",
+        "title": "Nana",
+        "variants": []
+      },
+      "english": {
+        "lccn": "no2025133019",
+        "uri": "https://id.loc.gov/authorities/names/no2025133019",
+        "label": "Yazawa, Ai, 1967- Nana. English",
+        "title": "Nana",
+        "variants": []
+      }
+    },
+    {
+      "slug": "natsumes-book-of-friends",
+      "creator": "yuki-midorikawa",
+      "work": null,
+      "english": {
+        "lccn": "no2013094656",
+        "uri": "https://id.loc.gov/authorities/names/no2013094656",
+        "label": "Midorikawa, Yuki, 1976- Natsume yūjinchō. English",
+        "title": "Natsume yūjinchō",
+        "variants": [
+          "夏目友人帳",
+          "Natsume's book of friends"
+        ]
+      }
+    },
+    {
+      "slug": "nausicaa-of-the-valley-of-the-wind",
+      "creator": "hayao-miyazaki",
+      "work": {
+        "lccn": "n2009062458",
+        "uri": "https://id.loc.gov/authorities/names/n2009062458",
+        "label": "Miyazaki, Hayao, 1941- Kaze no Tani no Naushika",
+        "title": "Kaze no Tani no Naushika",
+        "variants": [
+          "Nausicaä of the Valley of the Wind"
+        ]
+      },
+      "english": {
+        "lccn": "nr97017624",
+        "uri": "https://id.loc.gov/authorities/names/nr97017624",
+        "label": "Miyazaki, Hayao, 1941- Kaze no Tani no Naushika. English",
+        "title": "Kaze no Tani no Naushika",
+        "variants": [
+          "Nausicaä of the Valley of Wind"
+        ]
+      }
+    },
+    {
+      "slug": "negima",
+      "creator": "ken-akamatsu",
+      "work": null,
+      "english": {
+        "lccn": "n2004042434",
+        "uri": "https://id.loc.gov/authorities/names/n2004042434",
+        "label": "Akamatsu, Ken. Mahō sensei Negima. English",
+        "title": "Mahō sensei Negima",
+        "variants": [
+          "Negima",
+          "Magister negi magi"
+        ]
+      }
+    },
+    {
+      "slug": "nichijou",
+      "creator": "keiichi-arawi",
+      "work": null,
+      "english": {
+        "lccn": "no2023048175",
+        "uri": "https://id.loc.gov/authorities/names/no2023048175",
+        "label": "Arawi, Keiichi, 1977- Nichijō. English",
+        "title": "Nichijō",
+        "variants": [
+          "Nichijou",
+          "日常",
+          "My ordinary life"
+        ]
+      }
+    },
+    {
+      "slug": "nodame-cantabile",
+      "creator": "tomoko-ninomiya",
+      "work": null,
+      "english": {
+        "lccn": "n2005036465",
+        "uri": "https://id.loc.gov/authorities/names/n2005036465",
+        "label": "Ninomiya, Tomoko. Nodame kantābirce. English",
+        "title": "Nodame kantābirce",
+        "variants": [
+          "Nodame cantabile"
+        ]
+      }
+    },
+    {
+      "slug": "noragami",
+      "creator": "adachitoka",
+      "work": null,
+      "english": {
+        "lccn": "no2014147082",
+        "uri": "https://id.loc.gov/authorities/names/no2014147082",
+        "label": "Adachi, Toka. Noragami. English",
+        "title": "Noragami",
+        "variants": [
+          "ノラガミ",
+          "Noragami, stray god"
+        ]
+      }
+    },
+    {
+      "slug": "nura-rise-of-the-yokai-clan",
+      "creator": "hiroshi-shiibashi",
+      "work": null,
+      "english": {
+        "lccn": "no2013038913",
+        "uri": "https://id.loc.gov/authorities/names/no2013038913",
+        "label": "Shiibashi, Hiroshi, 1980- Nurarihyon no mago. English",
+        "title": "Nurarihyon no mago",
+        "variants": [
+          "ぬらりひょんの孫",
+          "Nura : rise of the yokai clan"
+        ]
+      }
+    },
+    {
+      "slug": "one-piece",
+      "creator": "eiichiro-oda",
+      "work": {
+        "lccn": "no2022136912",
+        "uri": "https://id.loc.gov/authorities/names/no2022136912",
+        "label": "Oda, Eiichirō, 1975- One piece",
+        "title": "One piece",
+        "variants": [
+          "Wan pīsu",
+          "ワンピース"
+        ]
+      },
+      "english": {
+        "lccn": "no2015163258",
+        "uri": "https://id.loc.gov/authorities/names/no2015163258",
+        "label": "Oda, Eiichirō, 1975- One piece. English",
+        "title": "One piece",
+        "variants": [
+          "Wan pīsu"
+        ]
+      }
+    },
+    {
+      "slug": "ooku",
+      "creator": "fumi-yoshinaga",
+      "work": null,
+      "english": {
+        "lccn": "no2024035290",
+        "uri": "https://id.loc.gov/authorities/names/no2024035290",
+        "label": "Yoshinaga, Fumi, 1971- Ōoku. English",
+        "title": "Ōoku",
+        "variants": [
+          "大奥",
+          "Ōoku: the inner chambers"
+        ]
+      }
+    },
+    {
+      "slug": "orange",
+      "creator": "ichigo-takano",
+      "work": null,
+      "english": {
+        "lccn": "no2023106413",
+        "uri": "https://id.loc.gov/authorities/names/no2023106413",
+        "label": "Takano, Ichigo, 1986- Orange. English",
+        "title": "Orange",
+        "variants": []
+      }
+    },
+    {
+      "slug": "oshi-no-ko",
+      "creator": "aka-akasaka",
+      "work": null,
+      "english": {
+        "lccn": "no2023043995",
+        "uri": "https://id.loc.gov/authorities/names/no2023043995",
+        "label": "Akasaka, Aka. Oshi no ko. English",
+        "title": "Oshi no ko",
+        "variants": [
+          "推しの子"
+        ]
+      }
+    },
+    {
+      "slug": "ouran-high-school-host-club",
+      "creator": "bisco-hatori",
+      "work": null,
+      "english": {
+        "lccn": "n2019001125",
+        "uri": "https://id.loc.gov/authorities/names/n2019001125",
+        "label": "Hatori, Bisco. Ōran Kōkō Hosuto Kurabu. English",
+        "title": "Ōran Kōkō Hosuto Kurabu",
+        "variants": [
+          "Host club",
+          "Ouran High School Host Club"
+        ]
+      }
+    },
+    {
+      "slug": "oyasumi-punpun",
+      "creator": "inio-asano",
+      "work": null,
+      "english": {
+        "lccn": "no2017100059",
+        "uri": "https://id.loc.gov/authorities/names/no2017100059",
+        "label": "Asano, Inio, 1980- Oyasumi Punpun. English",
+        "title": "Oyasumi Punpun",
+        "variants": [
+          "Goodnight Punpun",
+          "おやすみプンプン"
+        ]
+      }
+    },
+    {
+      "slug": "pandora-hearts",
+      "creator": "jun-mochizuki",
+      "work": null,
+      "english": {
+        "lccn": "no2013048194",
+        "uri": "https://id.loc.gov/authorities/names/no2013048194",
+        "label": "Mochizuki, Jun. Pandora hātsu. English",
+        "title": "Pandora hātsu",
+        "variants": [
+          "パンドラハーツ",
+          "Pandora hearts"
+        ]
+      }
+    },
+    {
+      "slug": "paradise-kiss",
+      "creator": "ai-yazawa",
+      "work": null,
+      "english": {
+        "lccn": "n2020023290",
+        "uri": "https://id.loc.gov/authorities/names/n2020023290",
+        "label": "Yazawa, Ai, 1967- Paradaisu kisu. English",
+        "title": "Paradaisu kisu",
+        "variants": [
+          "Paradise kiss"
+        ]
+      }
+    },
+    {
+      "slug": "parasyte",
+      "creator": "hitoshi-iwaaki",
+      "work": null,
+      "english": {
+        "lccn": "n2005040958",
+        "uri": "https://id.loc.gov/authorities/names/n2005040958",
+        "label": "Iwaaki, Hitoshi. Kiseijū. English",
+        "title": "Kiseijū",
+        "variants": [
+          "Parasyte"
+        ]
+      }
+    },
+    {
+      "slug": "phoenix",
+      "creator": "osamu-tezuka",
+      "work": null,
+      "english": {
+        "lccn": "no2005049816",
+        "uri": "https://id.loc.gov/authorities/names/no2005049816",
+        "label": "Tezuka, Osamu, 1928-1989. Hi no tori. English",
+        "title": "Hi no tori",
+        "variants": [
+          "Phoenix"
+        ]
+      }
+    },
+    {
+      "slug": "ping-pong",
+      "creator": "taiyo-matsumoto",
+      "work": null,
+      "english": {
+        "lccn": "no2020148910",
+        "uri": "https://id.loc.gov/authorities/names/no2020148910",
+        "label": "Matsumoto, Taiyō, 1967- Pinpon. English",
+        "title": "Pinpon",
+        "variants": [
+          "Ping pong",
+          "Ping pong full game",
+          "ピンポン"
+        ]
+      }
+    },
+    {
+      "slug": "planetes",
+      "creator": "makoto-yukimura",
+      "work": null,
+      "english": {
+        "lccn": "n2005070459",
+        "uri": "https://id.loc.gov/authorities/names/n2005070459",
+        "label": "Yukimura, Makoto, 1976- Puranetesu. English",
+        "title": "Puranetesu",
+        "variants": [
+          "Planetes"
+        ]
+      }
+    },
+    {
+      "slug": "platinum-end",
+      "creator": "tsugumi-ohba",
+      "work": null,
+      "english": {
+        "lccn": "no2017011670",
+        "uri": "https://id.loc.gov/authorities/names/no2017011670",
+        "label": "Ōba, Tsugumi. Purachina endo. English",
+        "title": "Purachina endo",
+        "variants": [
+          "プラチナエンド",
+          "Platinum end"
+        ]
+      }
+    },
+    {
+      "slug": "pluto",
+      "creator": "naoki-urasawa",
+      "work": null,
+      "english": {
+        "lccn": "n2019061954",
+        "uri": "https://id.loc.gov/authorities/names/n2019061954",
+        "label": "Urasawa, Naoki, 1960- Purūtou. English",
+        "title": "Purūtou",
+        "variants": [
+          "Pluto"
+        ]
+      }
+    },
+    {
+      "slug": "prince-of-tennis",
+      "creator": "takeshi-konomi",
+      "work": null,
+      "english": {
+        "lccn": "n2019041975",
+        "uri": "https://id.loc.gov/authorities/names/n2019041975",
+        "label": "Konomi, Takeshi, 1970- Tenisu no Ōjisama. English",
+        "title": "Tenisu no Ōjisama",
+        "variants": [
+          "Prince of tennis"
+        ]
+      }
+    },
+    {
+      "slug": "princess-jellyfish",
+      "creator": "akiko-higashimura",
+      "work": null,
+      "english": {
+        "lccn": "no2016065923",
+        "uri": "https://id.loc.gov/authorities/names/no2016065923",
+        "label": "Higashimura, Akiko. Kuragehime. English",
+        "title": "Kuragehime",
+        "variants": [
+          "Princess Jellyfish"
+        ]
+      }
+    },
+    {
+      "slug": "princess-knight",
+      "creator": "osamu-tezuka",
+      "work": null,
+      "english": {
+        "lccn": "no2013126385",
+        "uri": "https://id.loc.gov/authorities/names/no2013126385",
+        "label": "Tezuka, Osamu, 1928-1989. Ribon no kishi. English",
+        "title": "Ribon no kishi",
+        "variants": [
+          "Princess knight",
+          "リボンの騎士"
+        ]
+      }
+    },
+    {
+      "slug": "rave-master",
+      "creator": "hiro-mashima",
+      "work": null,
+      "english": {
+        "lccn": "n2005007141",
+        "uri": "https://id.loc.gov/authorities/names/n2005007141",
+        "label": "Mashima, Hiro, 1977- Rave. English",
+        "title": "Rave",
+        "variants": [
+          "Rave master"
+        ]
+      }
+    },
+    {
+      "slug": "real",
+      "creator": "takehiko-inoue",
+      "work": null,
+      "english": {
+        "lccn": "no2013122126",
+        "uri": "https://id.loc.gov/authorities/names/no2013122126",
+        "label": "Inoue, Takehiko. Riaru. English",
+        "title": "Riaru",
+        "variants": [
+          "リアル",
+          "Real"
+        ]
+      }
+    },
+    {
+      "slug": "rin-ne",
+      "creator": "rumiko-takahashi",
+      "work": null,
+      "english": {
+        "lccn": "no2013039251",
+        "uri": "https://id.loc.gov/authorities/names/no2013039251",
+        "label": "Takahashi, Rumiko, 1957- Kyoukai no Rinne. English",
+        "title": "Kyoukai no Rinne",
+        "variants": [
+          "Kyōkai no rinne",
+          "境界のRINNE. Japanese",
+          "Rin-ne"
+        ]
+      }
+    },
+    {
+      "slug": "rurouni-kenshin",
+      "creator": "nobuhiro-watsuki",
+      "work": null,
+      "english": {
+        "lccn": "n2006029145",
+        "uri": "https://id.loc.gov/authorities/names/n2006029145",
+        "label": "Watsuki, Nobuhiro. Rurōni kenshin. English",
+        "title": "Rurōni kenshin",
+        "variants": [
+          "Rurouni kenshin",
+          "るろうに剣心"
+        ]
+      }
+    },
+    {
+      "slug": "sailor-moon",
+      "creator": "naoko-takeuchi",
+      "work": {
+        "lccn": "no98059398",
+        "uri": "https://id.loc.gov/authorities/names/no98059398",
+        "label": "Takeuchi, Naoko. Bishōjo senshi Sērā Mūn",
+        "title": "Bishōjo senshi Sērā Mūn",
+        "variants": [
+          "Sērā Mūn"
+        ]
+      },
+      "english": {
+        "lccn": "no2019044639",
+        "uri": "https://id.loc.gov/authorities/names/no2019044639",
+        "label": "Takeuchi, Naoko. Bishōjo senshi Sērā Mūn. English",
+        "title": "Bishōjo senshi Sērā Mūn",
+        "variants": [
+          "Pretty Guardian Sailor Moon",
+          "美少女戦士セーラームーン"
+        ]
+      }
+    },
+    {
+      "slug": "saint-young-men",
+      "creator": "hikaru-nakamura",
+      "work": null,
+      "english": {
+        "lccn": "no2020013541",
+        "uri": "https://id.loc.gov/authorities/names/no2020013541",
+        "label": "Nakamura, Hikaru, 1984- Seinto oniisan. English",
+        "title": "Seinto oniisan",
+        "variants": [
+          "聖(セイント)〓おにいさん",
+          "Saint young men"
+        ]
+      }
+    },
+    {
+      "slug": "sakamoto-days",
+      "creator": "yuto-suzuki",
+      "work": null,
+      "english": {
+        "lccn": "no2022140657",
+        "uri": "https://id.loc.gov/authorities/names/no2022140657",
+        "label": "Suzuki, Yūto. Sakamoto deizu. English",
+        "title": "Sakamoto deizu",
+        "variants": [
+          "Sakamoto days"
+        ]
+      }
+    },
+    {
+      "slug": "sand-land",
+      "creator": "akira-toriyama",
+      "work": null,
+      "english": {
+        "lccn": "n2019062160",
+        "uri": "https://id.loc.gov/authorities/names/n2019062160",
+        "label": "Toriyama, Akira, 1955-2024. Sando rando. English",
+        "title": "Sando rando",
+        "variants": [
+          "Sand land"
+        ]
+      }
+    },
+    {
+      "slug": "sazae-san",
+      "creator": "machiko-hasegawa",
+      "work": {
+        "lccn": "nr98025628",
+        "uri": "https://id.loc.gov/authorities/names/nr98025628",
+        "label": "Hasegawa, Machiko, 1920-1992. Sazae-san",
+        "title": "Sazae-san",
+        "variants": []
+      },
+      "english": {
+        "lccn": "n2010028447",
+        "uri": "https://id.loc.gov/authorities/names/n2010028447",
+        "label": "Hasegawa, Machiko, 1920-1992. Sazae-san. English & Japanese",
+        "title": "Sazae-san",
+        "variants": [
+          "Wonderful world of Sazae-san"
+        ]
+      }
+    },
+    {
+      "slug": "shaman-king",
+      "creator": "hiroyuki-takei",
+      "work": null,
+      "english": {
+        "lccn": "no2021064677",
+        "uri": "https://id.loc.gov/authorities/names/no2021064677",
+        "label": "Takei, Hiroyuki. Shāman kingu. English",
+        "title": "Shāman kingu",
+        "variants": [
+          "シャーマンキング",
+          "Shaman King"
+        ]
+      }
+    },
+    {
+      "slug": "silver-spoon",
+      "creator": "hiromu-arakawa",
+      "work": {
+        "lccn": "no2019052258",
+        "uri": "https://id.loc.gov/authorities/names/no2019052258",
+        "label": "Arakawa, Hiromu, 1973- Gin no saji",
+        "title": "Gin no saji",
+        "variants": []
+      },
+      "english": {
+        "lccn": "no2018039064",
+        "uri": "https://id.loc.gov/authorities/names/no2018039064",
+        "label": "Arakawa, Hiromu, 1973- Gin no saji. English",
+        "title": "Gin no saji",
+        "variants": [
+          "Silver spoon",
+          "銀の匙"
+        ]
+      }
+    },
+    {
+      "slug": "skip-and-loafer",
+      "creator": "misaki-takamatsu",
+      "work": null,
+      "english": {
+        "lccn": "no2024050684",
+        "uri": "https://id.loc.gov/authorities/names/no2024050684",
+        "label": "Takamatsu, Misaki. Sukippu to rōfā. English",
+        "title": "Sukippu to rōfā",
+        "variants": [
+          "Skip and loafer",
+          "スキップとローファー"
+        ]
+      }
+    },
+    {
+      "slug": "slam-dunk",
+      "creator": "takehiko-inoue",
+      "work": null,
+      "english": {
+        "lccn": "no2008142626",
+        "uri": "https://id.loc.gov/authorities/names/no2008142626",
+        "label": "Inoue, Takehiko. Suramu danku. English",
+        "title": "Suramu danku",
+        "variants": [
+          "Slam dunk"
+        ]
+      }
+    },
+    {
+      "slug": "snow-white-with-the-red-hair",
+      "creator": "sorata-akiduki",
+      "work": null,
+      "english": {
+        "lccn": "no2019104395",
+        "uri": "https://id.loc.gov/authorities/names/no2019104395",
+        "label": "Akiduki, Sorata. Akagami no shirayukihime. English",
+        "title": "Akagami no shirayukihime",
+        "variants": [
+          "赤髪の白雪姬",
+          "Snow White with the red hair"
+        ]
+      }
+    },
+    {
+      "slug": "solo-leveling",
+      "creator": "chugong",
+      "work": null,
+      "english": {
+        "lccn": "n2020059551",
+        "uri": "https://id.loc.gov/authorities/names/n2020059551",
+        "label": "Ch'ugong. Na honja man lebel ŏp. English",
+        "title": "Na honja man lebel ŏp",
+        "variants": [
+          "Solo leveling",
+          "Only I level up"
+        ]
+      }
+    },
+    {
+      "slug": "soul-eater",
+      "creator": "atsushi-okubo",
+      "work": null,
+      "english": {
+        "lccn": "n2011004277",
+        "uri": "https://id.loc.gov/authorities/names/n2011004277",
+        "label": "Ōkubo, Atsushi. Souruītā. English",
+        "title": "Souruītā",
+        "variants": [
+          "Soul eater"
+        ]
+      }
+    },
+    {
+      "slug": "spy-x-family",
+      "creator": "tatsuya-endo",
+      "work": null,
+      "english": {
+        "lccn": "no2020145119",
+        "uri": "https://id.loc.gov/authorities/names/no2020145119",
+        "label": "Endō, Tatsuya, 1980- Supai famiri. English",
+        "title": "Supai famiri",
+        "variants": [
+          "Spy x family",
+          "Spyxfamily"
+        ]
+      }
+    },
+    {
+      "slug": "sweetness-and-lightning",
+      "creator": "gido-amagakure",
+      "work": null,
+      "english": {
+        "lccn": "no2016126903",
+        "uri": "https://id.loc.gov/authorities/names/no2016126903",
+        "label": "Amagakure, Gido. Amāma to inazuma. English",
+        "title": "Amāma to inazuma",
+        "variants": [
+          "Ama-ama to inazuma",
+          "甘々と稲妻",
+          "Sweetness & lightning",
+          "Sweetness and lightning"
+        ]
+      }
+    },
+    {
+      "slug": "teasing-master-takagi-san",
+      "creator": "soichiro-yamamoto",
+      "work": null,
+      "english": {
+        "lccn": "no2019062246",
+        "uri": "https://id.loc.gov/authorities/names/no2019062246",
+        "label": "Yamamoto, Sōichirō. Karakaijōzu no Takagi-san. English",
+        "title": "Karakaijōzu no Takagi-san",
+        "variants": [
+          "Teasing Master Takagi-san",
+          "からかい上手の高木さん"
+        ]
+      }
+    },
+    {
+      "slug": "tegami-bachi",
+      "creator": "hiroyuki-asada",
+      "work": null,
+      "english": {
+        "lccn": "no2014153489",
+        "uri": "https://id.loc.gov/authorities/names/no2014153489",
+        "label": "Asada, Hiroyuki, 1968- Tegamibachi. English",
+        "title": "Tegamibachi",
+        "variants": [
+          "Tegami bachi",
+          "Letter Bee"
+        ]
+      }
+    },
+    {
+      "slug": "tenjho-tenge",
+      "creator": "oh-great",
+      "work": null,
+      "english": {
+        "lccn": "n2010027607",
+        "uri": "https://id.loc.gov/authorities/names/n2010027607",
+        "label": "Oh! Great. Tenjō tenje. English",
+        "title": "Tenjō tenje",
+        "variants": [
+          "Tenjho tenge"
+        ]
+      }
+    },
+    {
+      "slug": "the-ancient-magus-bride",
+      "creator": "kore-yamazaki",
+      "work": null,
+      "english": {
+        "lccn": "no2015167822",
+        "uri": "https://id.loc.gov/authorities/names/no2015167822",
+        "label": "Yamazaki, Kore. Mahōtsukai no yome. English",
+        "title": "Mahōtsukai no yome",
+        "variants": [
+          "魔法使いの嫁",
+          "Ancient magus' bride"
+        ]
+      }
+    },
+    {
+      "slug": "the-apothecary-diaries",
+      "creator": "natsu-hyuga",
+      "work": null,
+      "english": {
+        "lccn": "n2023056773",
+        "uri": "https://id.loc.gov/authorities/names/n2023056773",
+        "label": "Hyūga, Natsu. Kusuriya no hitorigoto. English",
+        "title": "Kusuriya no hitorigoto",
+        "variants": [
+          "Apothecary diaries"
+        ]
+      }
+    },
+    {
+      "slug": "the-drifting-classroom",
+      "creator": "kazuo-umezu",
+      "work": null,
+      "english": {
+        "lccn": "n2019025621",
+        "uri": "https://id.loc.gov/authorities/names/n2019025621",
+        "label": "Umezu, Kazuo, 1936-2024. Hyōryū kyōshitsu. English",
+        "title": "Hyōryū kyōshitsu",
+        "variants": [
+          "Drifting classroom"
+        ]
+      }
+    },
+    {
+      "slug": "the-flowers-of-evil",
+      "creator": "shuzo-oshimi",
+      "work": null,
+      "english": {
+        "lccn": "no2013043979",
+        "uri": "https://id.loc.gov/authorities/names/no2013043979",
+        "label": "Oshimi, Shūzō. Aku no hana. English",
+        "title": "Aku no hana",
+        "variants": [
+          "惡の華",
+          "Flowers of evil"
+        ]
+      }
+    },
+    {
+      "slug": "the-heroic-legend-of-arslan",
+      "creator": "hiromu-arakawa",
+      "work": null,
+      "english": {
+        "lccn": "no2015049265",
+        "uri": "https://id.loc.gov/authorities/names/no2015049265",
+        "label": "Arakawa, Hiromu, 1973- Arslan senki. English",
+        "title": "Arslan senki",
+        "variants": [
+          "Arusurān senki",
+          "アルスラーン戦記",
+          "Heroic legend of Arslan"
+        ]
+      }
+    },
+    {
+      "slug": "the-poe-clan",
+      "creator": "moto-hagio",
+      "work": null,
+      "english": {
+        "lccn": "n2020060914",
+        "uri": "https://id.loc.gov/authorities/names/n2020060914",
+        "label": "Hagio, Moto, 1949- Pō no ichizoku. English",
+        "title": "Pō no ichizoku",
+        "variants": [
+          "Poe clan"
+        ]
+      }
+    },
+    {
+      "slug": "the-promised-neverland",
+      "creator": "kaiu-shirai",
+      "work": null,
+      "english": {
+        "lccn": "no2018024411",
+        "uri": "https://id.loc.gov/authorities/names/no2018024411",
+        "label": "Shirai, Kaiu. Yakusoku no nebārando. English",
+        "title": "Yakusoku no nebārando",
+        "variants": [
+          "Promised neverland",
+          "Yakusoku no neverland",
+          "約束のネバーランド"
+        ]
+      }
+    },
+    {
+      "slug": "the-seven-deadly-sins",
+      "creator": "nakaba-suzuki",
+      "work": null,
+      "english": {
+        "lccn": "no2014124286",
+        "uri": "https://id.loc.gov/authorities/names/no2014124286",
+        "label": "Suzuki, Nakaba, 1977- Nanatsu no taizai. English",
+        "title": "Nanatsu no taizai",
+        "variants": [
+          "Seven deadly sins"
+        ]
+      }
+    },
+    {
+      "slug": "the-summer-hikaru-died",
+      "creator": "mokumokuren",
+      "work": null,
+      "english": {
+        "lccn": "no2023118783",
+        "uri": "https://id.loc.gov/authorities/names/no2023118783",
+        "label": "Mokumokuren. Hikaru ga shinda natsu. English",
+        "title": "Hikaru ga shinda natsu",
+        "variants": [
+          "光が死んだ夏",
+          "Summer Hikaru died"
+        ]
+      }
+    },
+    {
+      "slug": "the-way-of-the-househusband",
+      "creator": "kousuke-oono",
+      "work": null,
+      "english": {
+        "lccn": "no2019162888",
+        "uri": "https://id.loc.gov/authorities/names/no2019162888",
+        "label": "Oono, Kousuke. Gokushufudo. English",
+        "title": "Gokushufudo",
+        "variants": [
+          "極主夫道",
+          "Way of the househusband"
+        ]
+      }
+    },
+    {
+      "slug": "thermae-romae",
+      "creator": "mari-yamazaki",
+      "work": null,
+      "english": {
+        "lccn": "n2017002883",
+        "uri": "https://id.loc.gov/authorities/names/n2017002883",
+        "label": "Yamazaki, Mari, 1967- Terumae Romae. English",
+        "title": "Terumae Romae",
+        "variants": [
+          "Thermae Romae"
+        ]
+      }
+    },
+    {
+      "slug": "to-your-eternity",
+      "creator": "yoshitoki-oima",
+      "work": null,
+      "english": {
+        "lccn": "no2018017825",
+        "uri": "https://id.loc.gov/authorities/names/no2018017825",
+        "label": "Ōima, Yoshitoki. Fumetsu no anata e. English",
+        "title": "Fumetsu no anata e",
+        "variants": [
+          "不滅のあなたへ",
+          "To your eternity"
+        ]
+      }
+    },
+    {
+      "slug": "toilet-bound-hanako-kun",
+      "creator": "aidairo",
+      "work": null,
+      "english": {
+        "lccn": "no2020040536",
+        "uri": "https://id.loc.gov/authorities/names/no2020040536",
+        "label": "AidaIro (Fantasy comic writer). Jibaku shōnen Hanako-kun. English",
+        "title": "Jibaku shōnen Hanako-kun",
+        "variants": [
+          "地縛少年花子くん",
+          "Toilet-bound Hanako-kun",
+          "Jibaku shōnen hanakokun"
+        ]
+      }
+    },
+    {
+      "slug": "tokyo-ghoul",
+      "creator": "sui-ishida",
+      "work": null,
+      "english": {
+        "lccn": "no2015147957",
+        "uri": "https://id.loc.gov/authorities/names/no2015147957",
+        "label": "Ishida, Sui. Tōkyō gūru. English",
+        "title": "Tōkyō gūru",
+        "variants": [
+          "東京喰種",
+          "Tokyo ghoul"
+        ]
+      }
+    },
+    {
+      "slug": "tokyo-revengers",
+      "creator": "ken-wakui",
+      "work": null,
+      "english": {
+        "lccn": "no2022088057",
+        "uri": "https://id.loc.gov/authorities/names/no2022088057",
+        "label": "Wakui, Ken. Tokyo ribenjazu. English",
+        "title": "Tokyo ribenjazu",
+        "variants": [
+          "Tokyo revengers",
+          "東京卍リベンジャーズ"
+        ]
+      }
+    },
+    {
+      "slug": "touch",
+      "creator": "mitsuru-adachi",
+      "work": {
+        "lccn": "n2008038698",
+        "uri": "https://id.loc.gov/authorities/names/n2008038698",
+        "label": "Adachi, Mitsuru, 1951- Tatchi",
+        "title": "Tatchi",
+        "variants": []
+      },
+      "english": null
+    },
+    {
+      "slug": "trigun",
+      "creator": "yasuhiro-nightow",
+      "work": null,
+      "english": {
+        "lccn": "no2013100281",
+        "uri": "https://id.loc.gov/authorities/names/no2013100281",
+        "label": "Nightow, Yasuhiro. Toraigan. English",
+        "title": "Toraigan",
+        "variants": [
+          "ライガン",
+          "Trigun",
+          "Toraigan makishimamu",
+          "トライガン・マキシマム",
+          "Trigun maximum"
+        ]
+      }
+    },
+    {
+      "slug": "urusei-yatsura",
+      "creator": "rumiko-takahashi",
+      "work": null,
+      "english": {
+        "lccn": "no2002068332",
+        "uri": "https://id.loc.gov/authorities/names/no2002068332",
+        "label": "Takahashi, Rumiko, 1957- Urusei yatsura. English",
+        "title": "Urusei yatsura",
+        "variants": [
+          "Lum"
+        ]
+      }
+    },
+    {
+      "slug": "usagi-drop",
+      "creator": "yumi-unita",
+      "work": null,
+      "english": {
+        "lccn": "n2012050335",
+        "uri": "https://id.loc.gov/authorities/names/n2012050335",
+        "label": "Unita, Yumi, 1972- Usagi doroppu. English",
+        "title": "Usagi doroppu",
+        "variants": [
+          "Bunny drop"
+        ]
+      }
+    },
+    {
+      "slug": "vagabond",
+      "creator": "takehiko-inoue",
+      "work": null,
+      "english": {
+        "lccn": "no2016033359",
+        "uri": "https://id.loc.gov/authorities/names/no2016033359",
+        "label": "Inoue, Takehiko. Bagabondo. English",
+        "title": "Bagabondo",
+        "variants": [
+          "Vagabond"
+        ]
+      }
+    },
+    {
+      "slug": "vampire-knight",
+      "creator": "matsuri-hino",
+      "work": null,
+      "english": {
+        "lccn": "no2013122113",
+        "uri": "https://id.loc.gov/authorities/names/no2013122113",
+        "label": "Hino, Matsuri. Vanpaia naito. English",
+        "title": "Vanpaia naito",
+        "variants": [
+          "Vampire knight"
+        ]
+      }
+    },
+    {
+      "slug": "video-girl-ai",
+      "creator": "masakazu-katsura",
+      "work": null,
+      "english": {
+        "lccn": "n2019062079",
+        "uri": "https://id.loc.gov/authorities/names/n2019062079",
+        "label": "Katsura, Masakazu. Denei shōjo. English",
+        "title": "Denei shōjo",
+        "variants": [
+          "Video girl Ai"
+        ]
+      }
+    },
+    {
+      "slug": "vinland-saga",
+      "creator": "makoto-yukimura",
+      "work": null,
+      "english": {
+        "lccn": "n2014044356",
+        "uri": "https://id.loc.gov/authorities/names/n2014044356",
+        "label": "Yukimura, Makoto, 1976- Vinland saga. English",
+        "title": "Vinland saga",
+        "variants": [
+          "Binrando saga",
+          "Vinrando saga",
+          "ヴィンランド・サガ"
+        ]
+      }
+    },
+    {
+      "slug": "wandering-son",
+      "creator": "takako-shimura",
+      "work": null,
+      "english": {
+        "lccn": "no2013059480",
+        "uri": "https://id.loc.gov/authorities/names/no2013059480",
+        "label": "Shimura, Takako, 1973- Hōrō musuko. English",
+        "title": "Hōrō musuko",
+        "variants": [
+          "放浪息子",
+          "Wandering son"
+        ]
+      }
+    },
+    {
+      "slug": "what-did-you-eat-yesterday",
+      "creator": "fumi-yoshinaga",
+      "work": null,
+      "english": {
+        "lccn": "no2017112771",
+        "uri": "https://id.loc.gov/authorities/names/no2017112771",
+        "label": "Yoshinaga, Fumi, 1971- Kinō nani tabeta? English",
+        "title": "Kinō nani tabeta?",
+        "variants": [
+          "What did you eat yesterday?"
+        ]
+      }
+    },
+    {
+      "slug": "wind-breaker",
+      "creator": "satoru-nii",
+      "work": null,
+      "english": {
+        "lccn": "no2025008358",
+        "uri": "https://id.loc.gov/authorities/names/no2025008358",
+        "label": "Nii, Satoru. Uindobureikā. English",
+        "title": "Uindobureikā",
+        "variants": [
+          "Uindo bureikaa",
+          "Windo bureikā",
+          "Windobureikā",
+          "ウィンドブレイカー",
+          "Wind breaker"
+        ]
+      }
+    },
+    {
+      "slug": "witch-hat-atelier",
+      "creator": "kamome-shirahama",
+      "work": null,
+      "english": {
+        "lccn": "no2019053704",
+        "uri": "https://id.loc.gov/authorities/names/no2019053704",
+        "label": "Shirahama, Kamome. Tongari bōshi no atorie. English",
+        "title": "Tongari bōshi no atorie",
+        "variants": [
+          "Witch hat atelier",
+          "とんがり帽子のアトリエ"
+        ]
+      }
+    },
+    {
+      "slug": "yaiba",
+      "creator": "gosho-aoyama",
+      "work": null,
+      "english": {
+        "lccn": "no2025091141",
+        "uri": "https://id.loc.gov/authorities/names/no2025091141",
+        "label": "Aoyama, Gōshō. Yaiba. English",
+        "title": "Yaiba",
+        "variants": [
+          "Yaiba, samurai legend"
+        ]
+      }
+    },
+    {
+      "slug": "yona-of-the-dawn",
+      "creator": "mizuho-kusanagi",
+      "work": null,
+      "english": {
+        "lccn": "no2016165965",
+        "uri": "https://id.loc.gov/authorities/names/no2016165965",
+        "label": "Kusanagi, Mizuho, 1979- Akatsuki no Yona. English",
+        "title": "Akatsuki no Yona",
+        "variants": [
+          "暁のヨナ",
+          "Yona of the dawn"
+        ]
+      }
+    },
+    {
+      "slug": "yotsuba",
+      "creator": "kiyohiko-azuma",
+      "work": null,
+      "english": {
+        "lccn": "no2013134586",
+        "uri": "https://id.loc.gov/authorities/names/no2013134586",
+        "label": "Azuma, Kiyohiko. Yotsuba to! English",
+        "title": "Yotsuba to!",
+        "variants": [
+          "よつばと!",
+          "Yotsuba&!"
+        ]
+      }
+    },
+    {
+      "slug": "your-lie-in-april",
+      "creator": "naoshi-arakawa",
+      "work": null,
+      "english": {
+        "lccn": "no2015113415",
+        "uri": "https://id.loc.gov/authorities/names/no2015113415",
+        "label": "Arakawa, Naoshi. Shigatsu wa kimi no uso. English",
+        "title": "Shigatsu wa kimi no uso",
+        "variants": [
+          "四月は君の噓",
+          "Your lie in April"
+        ]
+      }
+    },
+    {
+      "slug": "yu-gi-oh",
+      "creator": "kazuki-takahashi",
+      "work": null,
+      "english": {
+        "lccn": "no2019129252",
+        "uri": "https://id.loc.gov/authorities/names/no2019129252",
+        "label": "Takahashi, Kazuki, 1961-2022. Yūgi-ō. English",
+        "title": "Yūgi-ō",
+        "variants": [
+          "Yu-gi-oh!",
+          "遊戲王"
+        ]
+      }
+    },
+    {
+      "slug": "yu-yu-hakusho",
+      "creator": "yoshihiro-togashi",
+      "work": null,
+      "english": {
+        "lccn": "n2019006205",
+        "uri": "https://id.loc.gov/authorities/names/n2019006205",
+        "label": "Togashi, Yoshihiro. Yū yū hakusho. English",
+        "title": "Yū yū hakusho",
+        "variants": [
+          "YuYu Hakusho"
+        ]
+      }
+    },
+    {
+      "slug": "zom-100",
+      "creator": "haro-aso",
+      "work": null,
+      "english": {
+        "lccn": "no2021095153",
+        "uri": "https://id.loc.gov/authorities/names/no2021095153",
+        "label": "Aso, Haro, 1980- Zon hyaku. English",
+        "title": "Zon hyaku",
+        "variants": [
+          "Zom 100: bucket list of the dead",
+          "ゾン100"
+        ]
+      }
+    }
+  ]
+}
