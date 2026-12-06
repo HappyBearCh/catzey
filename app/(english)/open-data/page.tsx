@@ -8,6 +8,8 @@ import {
   formatLocDate,
   LOC_RETRIEVED,
   COLLECTION_RETRIEVED,
+  getLibraryBooks,
+  LIBRARY_RETRIEVED,
   COLLECTION_GROUPS,
   locGenreTimeline,
   glossarySlugsWithLocTerms,
@@ -69,6 +71,9 @@ export default async function OpenDataPage() {
   const unmatched = creators.filter((c) => !authorities.some((a) => a.slug === c.slug));
   const objects = getAllObjects();
   const prints = objects.filter((o) => o.museum === 'cooper-hewitt').length;
+  const books = getLibraryBooks();
+  const printedBooks = books.filter((b) => b.kind === 'printed').length;
+  const booksWithCreators = books.filter((b) => b.creators.length > 0).length;
   const timeline = locGenreTimeline();
   const pairedTerms = glossarySlugsWithLocTerms().length;
   const termName = new Map(getAllGlossaryTerms().map((t) => [t.slug, t.term]));
@@ -338,13 +343,25 @@ export default async function OpenDataPage() {
           stored here. Snapshot taken {COLLECTION_RETRIEVED} by{' '}
           <code>scripts/import-smithsonian-collection.ts</code>.
         </p>
+        <p>
+          The same release carries the catalogue of the Smithsonian Libraries. From it we took{' '}
+          {books.length} records by hand — every record that mentions manga was read, because the
+          word alone also finds manganese and the Manga region of Niger: {printedBooks} picture
+          books printed under the title <em>manga</em> in the Edo and Meiji periods, and the
+          histories and exhibition catalogues of the medium. They are listed on{' '}
+          <Link href="/collections/books">Manga on the shelves</Link>. A record that names one of
+          our creators, as author or subject, in the form the Library of Congress gives that
+          creator&rsquo;s name is linked from the creator&rsquo;s page — {booksWithCreators} of
+          them do. Titles are ours to tidy; everything else is as catalogued. Snapshot taken{' '}
+          {LIBRARY_RETRIEVED} by <code>scripts/import-smithsonian-library.ts</code>.
+        </p>
 
         <h2 id="what-is-not-here">What is not here</h2>
         <p>
           The Library&rsquo;s records say what a series is called and who made it, not what is in
           it, so nothing on a series page beyond its catalogue titles comes from them. The
-          Smithsonian holds books about manga too, but catalogue records for books are not
-          pictures a reader can look at, and they were left out. No figure from either dataset
+          Smithsonian Libraries&rsquo; records describe books, not their contents, and nothing
+          is quoted from them beyond titles, names and dates. No figure from either dataset
           was used to write a sentence of prose on this site.
         </p>
       </div>

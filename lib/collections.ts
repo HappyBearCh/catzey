@@ -3,6 +3,7 @@ import locData from '@/data/loc-authorities.json';
 import locTermsData from '@/data/loc-terms.json';
 import locWorksData from '@/data/loc-works.json';
 import locDatesData from '@/data/loc-dates.json';
+import libraryData from '@/data/smithsonian-library.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
@@ -27,6 +28,9 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //                                scripts/import-loc-works.ts
 //   data/loc-dates.json         When each of those records was first made, and
 //                                by which library. scripts/import-loc-dates.ts
+//   data/smithsonian-library.json  Smithsonian Libraries catalogue records for
+//                                books titled or about manga.
+//                                scripts/import-smithsonian-library.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -346,4 +350,33 @@ export function englishRecordMakers(): { library: string; count: number }[] {
     counts.set(name, (counts.get(name) ?? 0) + 1);
   }
   return [...counts].map(([library, count]) => ({ library, count })).sort((a, b) => b.count - a.count);
+}
+
+// ── Books in the Smithsonian Libraries ───────────────────────────────────────
+
+export interface LibraryBook {
+  id: string;
+  kind: 'printed' | 'study';
+  title: string;
+  by: string | null;
+  /** A year, or the Libraries' own estimate written out; null when undated. */
+  date: string | null;
+  /** The catalogue record's title as the Libraries print it. */
+  catalogueTitle: string;
+  link: string;
+  /** This site's creators the record names, as author or as subject. */
+  creators: string[];
+}
+
+const BOOKS = libraryData.books as LibraryBook[];
+export const LIBRARY_RETRIEVED: string = libraryData.retrieved;
+
+/** The hand-picked shelf, in the order the import lists it. */
+export function getLibraryBooks(kind?: LibraryBook['kind']): LibraryBook[] {
+  return kind ? BOOKS.filter((b) => b.kind === kind) : BOOKS;
+}
+
+/** Books whose catalogue record names this creator, author or subject. */
+export function getLibraryBooksForCreator(slug: string): LibraryBook[] {
+  return BOOKS.filter((b) => b.creators.includes(slug));
 }

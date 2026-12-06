@@ -156,6 +156,21 @@ export default function CollectionsPage() {
         })}
       </div>
 
+      <Link
+        href="/collections/books"
+        className="group block max-w-reading mx-auto mb-14 manga-panel p-5 hover:bg-primary/5 transition-colors"
+      >
+        <span className="eyebrow block mb-2">From the Smithsonian Libraries</span>
+        <span className="font-display text-xl font-semibold text-ink dark:text-parchment group-hover:text-primary transition-colors">
+          Manga on the shelves
+        </span>
+        <span className="block text-sm leading-relaxed text-ink-2 dark:text-parchment/70 mt-2">
+          The books, not the pictures: Edo-period picture books printed under the title{' '}
+          <em>manga</em> — Hokusai&rsquo;s, and the imitations it set off — and the histories of
+          the medium written since.
+        </span>
+      </Link>
+
       <section className="max-w-reading mx-auto mb-12" aria-labelledby="by-shelf">
         <h2 id="by-shelf" className="chapter-title text-lg mb-4">
           <span>On the shelves</span>
