@@ -9,6 +9,8 @@ import {
   LOC_RETRIEVED,
   COLLECTION_RETRIEVED,
   getLibraryBooks,
+  getAllLocCharacters,
+  LOC_CHARACTERS_RETRIEVED,
   LIBRARY_RETRIEVED,
   COLLECTION_GROUPS,
   locGenreTimeline,
@@ -72,6 +74,9 @@ export default async function OpenDataPage() {
   const objects = getAllObjects();
   const prints = objects.filter((o) => o.museum === 'cooper-hewitt').length;
   const books = getLibraryBooks();
+  const characterLists = getAllLocCharacters();
+  const characterCount = characterLists.reduce((n, l) => n + l.characters.length, 0);
+  const characterSeries = characterLists.length;
   const printedBooks = books.filter((b) => b.kind === 'printed').length;
   const booksWithCreators = books.filter((b) => b.creators.length > 0).length;
   const timeline = locGenreTimeline();
@@ -276,6 +281,16 @@ export default async function OpenDataPage() {
           Library&rsquo;s heading instead of the title this reference uses, {sameShelf} of the{' '}
           {locWorks.length} series would stay on the same shelf; the others would move, and each
           series page says where.
+        </p>
+        <p>
+          The file also keeps headings for fictional characters — <em>Tsukino, Usagi
+          (Fictitious character)</em> — so that books about them file together. We looked for one
+          for every name our own series pages mention, and accepted a heading only when the
+          sources its cataloguer cited name the series. Where a character shares the series&rsquo;
+          name, the sources must name its creator too, which is what keeps Disney&rsquo;s Pluto off
+          Urasawa&rsquo;s <em>Pluto</em> and Marvel&rsquo;s Phoenix off Tezuka&rsquo;s. The yield is
+          small: {characterCount} characters across {characterSeries} series. Snapshot taken{' '}
+          {LOC_CHARACTERS_RETRIEVED} by <code>scripts/import-loc-characters.ts</code>.
         </p>
 
       </div>

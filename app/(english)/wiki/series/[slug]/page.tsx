@@ -11,8 +11,9 @@ import { notFound } from 'next/navigation';
 import { SafeImage } from '@/components/SafeImage';
 import { getWork, getAllWorks, workRun, getCreatorsBySlugs, getSimilarWorks, getLearnTopic, type Work, type Creator } from '@/lib/education';
 import { getGenreInfo } from '@/lib/genre-info';
-import { getLocWork } from '@/lib/collections';
+import { getLocWork, getLocCharacters } from '@/lib/collections';
 import { LocWorkPanel } from '@/components/LocWorkPanel';
+import { LocCharactersPanel } from '@/components/LocCharactersPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -333,6 +334,7 @@ export default async function WorkPage({ params }: Props) {
       />
 
       {loc && <LocWorkPanel loc={loc} title={work.title} className="mt-8" />}
+      <LocCharactersPanel characters={getLocCharacters(work.slug)} className="mt-6" />
 
       {answers.length > 0 && (
         <section className="mt-12" aria-labelledby="quick-answers">

@@ -4,6 +4,7 @@ import locTermsData from '@/data/loc-terms.json';
 import locWorksData from '@/data/loc-works.json';
 import locDatesData from '@/data/loc-dates.json';
 import libraryData from '@/data/smithsonian-library.json';
+import locCharactersData from '@/data/loc-characters.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
@@ -31,6 +32,8 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //   data/smithsonian-library.json  Smithsonian Libraries catalogue records for
 //                                books titled or about manga.
 //                                scripts/import-smithsonian-library.ts
+//   data/loc-characters.json    Library of Congress headings for series'
+//                                characters. scripts/import-loc-characters.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -379,4 +382,25 @@ export function getLibraryBooks(kind?: LibraryBook['kind']): LibraryBook[] {
 /** Books whose catalogue record names this creator, author or subject. */
 export function getLibraryBooksForCreator(slug: string): LibraryBook[] {
   return BOOKS.filter((b) => b.creators.includes(slug));
+}
+
+// ── Characters with their own heading ────────────────────────────────────────
+
+export interface LocCharacter {
+  lccn: string;
+  uri: string;
+  /** The heading without its "(Fictitious character)" qualifier. */
+  heading: string;
+  variants: string[];
+}
+
+const CHARACTERS = locCharactersData.characters as Record<string, LocCharacter[]>;
+export const LOC_CHARACTERS_RETRIEVED: string = locCharactersData.retrieved;
+
+export function getLocCharacters(seriesSlug: string): LocCharacter[] {
+  return CHARACTERS[seriesSlug] ?? [];
+}
+
+export function getAllLocCharacters(): { slug: string; characters: LocCharacter[] }[] {
+  return Object.entries(CHARACTERS).map(([slug, characters]) => ({ slug, characters }));
 }

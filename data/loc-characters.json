@@ -1,0 +1,88 @@
+{
+  "source": "Library of Congress Name Authority File, fictitious-character headings (id.loc.gov)",
+  "retrieved": "2026-12-06",
+  "characters": {
+    "astro-boy": [
+      {
+        "lccn": "n2022067064",
+        "uri": "https://id.loc.gov/authorities/names/n2022067064",
+        "heading": "Astro Boy",
+        "variants": [
+          "Astroboy",
+          "Atomu"
+        ]
+      }
+    ],
+    "black-jack": [
+      {
+        "lccn": "no2026099307",
+        "uri": "https://id.loc.gov/authorities/names/no2026099307",
+        "heading": "Black Jack",
+        "variants": [
+          "Jack, Black",
+          "Burakku Jakku",
+          "Hazama, Kuroo"
+        ]
+      },
+      {
+        "lccn": "no2026099352",
+        "uri": "https://id.loc.gov/authorities/names/no2026099352",
+        "heading": "Pinoko",
+        "variants": []
+      }
+    ],
+    "bleach": [
+      {
+        "lccn": "no2013140746",
+        "uri": "https://id.loc.gov/authorities/names/no2013140746",
+        "heading": "Kurosaki, Ichigo",
+        "variants": []
+      }
+    ],
+    "doraemon": [
+      {
+        "lccn": "no2013104775",
+        "uri": "https://id.loc.gov/authorities/names/no2013104775",
+        "heading": "Doraemon",
+        "variants": []
+      }
+    ],
+    "dragon-ball": [
+      {
+        "lccn": "no2024070504",
+        "uri": "https://id.loc.gov/authorities/names/no2024070504",
+        "heading": "Goku",
+        "variants": [
+          "Son, Goku"
+        ]
+      }
+    ],
+    "lupin-iii": [
+      {
+        "lccn": "no2023122205",
+        "uri": "https://id.loc.gov/authorities/names/no2023122205",
+        "heading": "Rupan, Sansei",
+        "variants": [
+          "Rupan, III",
+          "Lupin, III",
+          "Lupin, the Third",
+          "Lupin, the 3rd",
+          "Lupin, the IIIrd",
+          "Wolf (Fictitious character from Monkī Panchi)"
+        ]
+      }
+    ],
+    "sailor-moon": [
+      {
+        "lccn": "no2022113181",
+        "uri": "https://id.loc.gov/authorities/names/no2022113181",
+        "heading": "Tsukino, Usagi",
+        "variants": [
+          "Sailor Moon",
+          "Tsukino, Bunny",
+          "Tsukino, Serena"
+        ]
+      }
+    ]
+  }
+}
