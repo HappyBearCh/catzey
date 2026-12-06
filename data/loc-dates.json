@@ -1,0 +1,1735 @@
+{
+  "source": "Library of Congress Name Authority File, record administrative histories (id.loc.gov)",
+  "retrieved": "2026-12-05",
+  "organizations": {
+    "inu": "Indiana University",
+    "icrlf": "Follett Content Solutions, LLC",
+    "dlc": "United States, Library of Congress",
+    "nic": "Cornell University",
+    "dlcr": "United States, Library of Congress, Regional and Cooperative Cataloging Division",
+    "cfcpl": "Fresno County Public Library",
+    "uk": "British Library",
+    "cty": "Yale University, Sterling Memorial Library",
+    "curivav": "University of California, Riverside, Rivera Library, AV Cataloging Unit",
+    "vivb": "Department of Public Libraries and Information, City of Virginia Beach, Reference Department",
+    "miu": "University of Michigan",
+    "ilmchbwi": "Book Wholesalers, Inc.",
+    "cus": "University of California, San Diego, Main Library",
+    "njq": "Queens Borough Public Library",
+    "txcm": "Texas A & M University",
+    "iahccs": "Cooperative Computer Services",
+    "kylxbwib": "BWI Bibliograpic Services",
+    "iorqbi": "Quality Books Inc.",
+    "tnlvils": "Ingram Library Services",
+    "ilmppl": "Mount Prospect Public Library",
+    "cf": null,
+    "mhhy": "Harvard University, Harvard-Yenching Library",
+    "pst": "Pennsylvania State University, Pattee Library",
+    "csto": "Stockton and San Joaquin County Public Library",
+    "dnlm": "United States, National Library of Medicine",
+    "uor": "Orem City Library",
+    "dlcj": "United States, Library of Congress",
+    "gvas": "Valdosta State University",
+    "ocl": "Cleveland Public Library",
+    "ijol": "Joliet Public Library",
+    "nncea": "Columbia University, East Asiatic Library",
+    "njmf": "Fairleigh Dickinson University",
+    "cabva": null,
+    "up": "Provo Public Library",
+    "upb": "Brigham Young University, Harold B. Lee Library",
+    "kopjcav": "Johnson County Library, AV Cataloging Section",
+    "clu": "University of California, Los Angeles, Main Library",
+    "vifgm": "George Mason University",
+    "orpocip": "OCLC CIP Upgrade Unit",
+    "oo": "Oberlin College",
+    "njp": "Princeton University",
+    "ocolc": "Online Computer Library Center, Inc.",
+    "nvln": "University of Nevada",
+    "nn": "New York Public Library",
+    "nnc": "Columbia University",
+    "scu": "University of South Carolina",
+    "nncuc": "City University of New York, Central Office"
+  },
+  "dates": {
+    "n2002038002": {
+      "created": "2002-07-09",
+      "by": "dlc"
+    },
+    "n2003032078": {
+      "created": "2003-06-25",
+      "by": "dlc"
+    },
+    "n2004042432": {
+      "created": "2004-05-13",
+      "by": "dlc"
+    },
+    "n2004042434": {
+      "created": "2004-05-13",
+      "by": "dlc"
+    },
+    "n2004143071": {
+      "created": "2004-11-15",
+      "by": "dlc"
+    },
+    "n2004143089": {
+      "created": "2004-11-15",
+      "by": "dlc"
+    },
+    "n2004145094": {
+      "created": "2004-11-30",
+      "by": "dlc"
+    },
+    "n2004155565": {
+      "created": "2004-12-29",
+      "by": "dlc"
+    },
+    "n2005006590": {
+      "created": "2005-01-29",
+      "by": "dlc"
+    },
+    "n2005006885": {
+      "created": "2005-01-31",
+      "by": "dlc"
+    },
+    "n2005007141": {
+      "created": "2005-02-01",
+      "by": "dlc"
+    },
+    "n2005015645": {
+      "created": "2005-03-03",
+      "by": "dlc"
+    },
+    "n2005015830": {
+      "created": "2005-03-03",
+      "by": "dlc"
+    },
+    "n2005016047": {
+      "created": "2005-03-04",
+      "by": "dlc"
+    },
+    "n2005020042": {
+      "created": "2005-03-18",
+      "by": "dlc"
+    },
+    "n2005027754": {
+      "created": "2005-04-15",
+      "by": "dlc"
+    },
+    "n2005027758": {
+      "created": "2005-04-15",
+      "by": "dlc"
+    },
+    "n2005029885": {
+      "created": "2005-04-22",
+      "by": "dlc"
+    },
+    "n2005031289": {
+      "created": "2005-04-28",
+      "by": "dlc"
+    },
+    "n2005031294": {
+      "created": "2005-04-28",
+      "by": "dlc"
+    },
+    "n2005036463": {
+      "created": "2005-05-17",
+      "by": "dlc"
+    },
+    "n2005036465": {
+      "created": "2005-05-17",
+      "by": "dlc"
+    },
+    "n2005040958": {
+      "created": "2005-06-03",
+      "by": "dlc"
+    },
+    "n2005070458": {
+      "created": "2005-09-20",
+      "by": "dlc"
+    },
+    "n2005070459": {
+      "created": "2005-09-20",
+      "by": "dlc"
+    },
+    "n2005092850": {
+      "created": "2005-12-22",
+      "by": "dlc"
+    },
+    "n2006029145": {
+      "created": "2006-04-14",
+      "by": "dlc"
+    },
+    "n2006071037": {
+      "created": "2006-09-14",
+      "by": "dlc"
+    },
+    "n2006087051": {
+      "created": "2006-11-14",
+      "by": "dlc"
+    },
+    "n2006089256": {
+      "created": "2006-11-22",
+      "by": "dlc"
+    },
+    "n2007036517": {
+      "created": "2007-05-23",
+      "by": "dlc"
+    },
+    "n2007044192": {
+      "created": "2007-06-21",
+      "by": "dlc"
+    },
+    "n2007044235": {
+      "created": "2007-06-21",
+      "by": "dlc"
+    },
+    "n2007046591": {
+      "created": "2007-07-02",
+      "by": "dlc"
+    },
+    "n2007061996": {
+      "created": "2007-08-30",
+      "by": "dlc"
+    },
+    "n2007084019": {
+      "created": "2007-11-23",
+      "by": "dlc"
+    },
+    "n2008008440": {
+      "created": "2004-11-24",
+      "by": "dlc"
+    },
+    "n2008038698": {
+      "created": "2008-06-06",
+      "by": "dlc"
+    },
+    "n2008069347": {
+      "created": "2008-10-14",
+      "by": "dlc"
+    },
+    "n2009001364": {
+      "created": "2009-01-08",
+      "by": "dlc"
+    },
+    "n2009008317": {
+      "created": "2009-02-09",
+      "by": "dlc"
+    },
+    "n2009017648": {
+      "created": "2009-03-20",
+      "by": "dlc"
+    },
+    "n2009017832": {
+      "created": "2009-03-23",
+      "by": "dlc"
+    },
+    "n2009020781": {
+      "created": "2009-04-03",
+      "by": "dlc"
+    },
+    "n2009023808": {
+      "created": "2009-04-17",
+      "by": "dlc"
+    },
+    "n2009023831": {
+      "created": "2009-04-17",
+      "by": "dlc"
+    },
+    "n2009050714": {
+      "created": "2009-08-11",
+      "by": "dlc"
+    },
+    "n2009062458": {
+      "created": "2009-09-30",
+      "by": "dlc"
+    },
+    "n2009063361": {
+      "created": "2009-10-02",
+      "by": "dlc"
+    },
+    "n2009068773": {
+      "created": "2009-10-27",
+      "by": "dlc"
+    },
+    "n2009081812": {
+      "created": "2009-12-30",
+      "by": "dlc"
+    },
+    "n2010023811": {
+      "created": "2010-04-19",
+      "by": "dlc"
+    },
+    "n2010027607": {
+      "created": "2010-05-03",
+      "by": "dlc"
+    },
+    "n2010028447": {
+      "created": "2010-05-05",
+      "by": "dlc"
+    },
+    "n2010079915": {
+      "created": "2010-12-09",
+      "by": "dlc"
+    },
+    "n2011004277": {
+      "created": "2011-01-20",
+      "by": "dlc"
+    },
+    "n2011008067": {
+      "created": "2011-02-04",
+      "by": "dlc"
+    },
+    "n2011043217": {
+      "created": "2011-06-25",
+      "by": "dlc"
+    },
+    "n2012050335": {
+      "created": "2012-08-03",
+      "by": "dlc"
+    },
+    "n2012057294": {
+      "created": "2012-08-31",
+      "by": "dlc"
+    },
+    "n2012069915": {
+      "created": "2012-11-02",
+      "by": "dlc"
+    },
+    "n2012069918": {
+      "created": "2012-11-02",
+      "by": "dlc"
+    },
+    "n2013072001": {
+      "created": "2013-12-06",
+      "by": "dlc"
+    },
+    "n2014018346": {
+      "created": "2014-04-04",
+      "by": "dlc"
+    },
+    "n2014039985": {
+      "created": "2014-07-08",
+      "by": "dlc"
+    },
+    "n2014040101": {
+      "created": "2014-07-08",
+      "by": "dlc"
+    },
+    "n2014044356": {
+      "created": "2014-07-24",
+      "by": "dlc"
+    },
+    "n2014047102": {
+      "created": "2014-08-05",
+      "by": "dlc"
+    },
+    "n2014182947": {
+      "created": "2014-03-28",
+      "by": "dnlm"
+    },
+    "n2015042839": {
+      "created": "2015-07-09",
+      "by": "dlc"
+    },
+    "n2016003379": {
+      "created": "2016-01-20",
+      "by": "dlc"
+    },
+    "n2017002883": {
+      "created": "2017-01-18",
+      "by": "dlc"
+    },
+    "n2017020003": {
+      "created": "2017-04-07",
+      "by": "dlc"
+    },
+    "n2017020458": {
+      "created": "2017-04-10",
+      "by": "dlc"
+    },
+    "n2017040718": {
+      "created": "2017-07-10",
+      "by": "dlc"
+    },
+    "n2017068623": {
+      "created": "2017-11-15",
+      "by": "dlc"
+    },
+    "n2019001125": {
+      "created": "2019-01-08",
+      "by": "dlc"
+    },
+    "n2019001661": {
+      "created": "2019-01-10",
+      "by": "dlc"
+    },
+    "n2019006205": {
+      "created": "2019-02-04",
+      "by": "dlc"
+    },
+    "n2019015837": {
+      "created": "2019-03-26",
+      "by": "dlc"
+    },
+    "n2019017066": {
+      "created": "2019-04-01",
+      "by": "dlc"
+    },
+    "n2019017649": {
+      "created": "2019-04-03",
+      "by": "dlc"
+    },
+    "n2019017652": {
+      "created": "2019-04-03",
+      "by": "dlc"
+    },
+    "n2019025621": {
+      "created": "2019-05-06",
+      "by": "dlc"
+    },
+    "n2019041910": {
+      "created": "2019-07-17",
+      "by": "dlc"
+    },
+    "n2019041975": {
+      "created": "2019-07-17",
+      "by": "dlc"
+    },
+    "n2019061954": {
+      "created": "2019-10-16",
+      "by": "dlc"
+    },
+    "n2019062079": {
+      "created": "2019-10-16",
+      "by": "dlc"
+    },
+    "n2019062160": {
+      "created": "2019-10-16",
+      "by": "dlc"
+    },
+    "n2019062252": {
+      "created": "2019-10-17",
+      "by": "dlc"
+    },
+    "n2019062477": {
+      "created": "2019-10-17",
+      "by": "dlc"
+    },
+    "n2020003457": {
+      "created": "2020-01-22",
+      "by": "dlc"
+    },
+    "n2020023290": {
+      "created": "2020-05-07",
+      "by": "dlc"
+    },
+    "n2020058408": {
+      "created": "2020-10-15",
+      "by": "dlc"
+    },
+    "n2020059546": {
+      "created": "2020-10-22",
+      "by": "dlc"
+    },
+    "n2020059551": {
+      "created": "2020-10-22",
+      "by": "dlc"
+    },
+    "n2020060914": {
+      "created": "2020-10-28",
+      "by": "dlc"
+    },
+    "n2021052982": {
+      "created": "2021-09-23",
+      "by": "dlc"
+    },
+    "n2022014873": {
+      "created": "2022-03-22",
+      "by": "dlc"
+    },
+    "n2022014879": {
+      "created": "2022-03-22",
+      "by": "dlc"
+    },
+    "n2023027088": {
+      "created": "2023-05-03",
+      "by": "dlc"
+    },
+    "n2023031535": {
+      "created": "2023-05-23",
+      "by": "dlc"
+    },
+    "n2023056773": {
+      "created": "2023-09-22",
+      "by": "dlc"
+    },
+    "n2025022903": {
+      "created": "2025-05-22",
+      "by": "dlc"
+    },
+    "n80071448": {
+      "created": "1980-09-30",
+      "by": "dlc"
+    },
+    "n82000435": {
+      "created": "1982-03-05",
+      "by": "dlc"
+    },
+    "n82248651": {
+      "created": "1984-02-29",
+      "by": "dlc"
+    },
+    "n84050367": {
+      "created": "1984-08-10",
+      "by": "dlc"
+    },
+    "n85059657": {
+      "created": "1985-05-31",
+      "by": "dlc"
+    },
+    "n87903772": {
+      "created": "1987-12-23",
+      "by": "dlc"
+    },
+    "n88119941": {
+      "created": "1988-10-13",
+      "by": "dlc"
+    },
+    "n88135196": {
+      "created": "1988-08-19",
+      "by": "dnlm"
+    },
+    "n88273633": {
+      "created": "1989-08-18",
+      "by": "dlc"
+    },
+    "n93082010": {
+      "created": "1993-08-25",
+      "by": "dlc"
+    },
+    "n94004405": {
+      "created": "1994-01-14",
+      "by": "dlc"
+    },
+    "n95077879": {
+      "created": "1995-08-05",
+      "by": "dlc"
+    },
+    "n96105426": {
+      "created": "1996-10-30",
+      "by": "uk"
+    },
+    "nb2005020544": {
+      "created": "2005-12-22",
+      "by": "uk"
+    },
+    "nb2007009259": {
+      "created": "2007-04-12",
+      "by": "uk"
+    },
+    "nb2008003008": {
+      "created": "2008-02-05",
+      "by": "uk"
+    },
+    "nb2008006697": {
+      "created": "2008-03-25",
+      "by": "uk"
+    },
+    "nb2009008922": {
+      "created": "2009-04-09",
+      "by": "uk"
+    },
+    "no00049814": {
+      "created": "2000-07-14",
+      "by": "csto"
+    },
+    "no00066735": {
+      "created": "2000-08-17",
+      "by": "njq"
+    },
+    "no00094643": {
+      "created": "2000-11-20",
+      "by": "iahccs"
+    },
+    "no2002038401": {
+      "created": "2002-05-06",
+      "by": "orpocip"
+    },
+    "no2002068332": {
+      "created": "2002-07-31",
+      "by": "inu"
+    },
+    "no2002076583": {
+      "created": "2002-08-22",
+      "by": "curivav"
+    },
+    "no2002116587": {
+      "created": "2002-12-30",
+      "by": "iahccs"
+    },
+    "no2003034383": {
+      "created": "2003-04-07",
+      "by": "iahccs"
+    },
+    "no2003049069": {
+      "created": "2003-05-16",
+      "by": "iahccs"
+    },
+    "no2004007093": {
+      "created": "2004-01-26",
+      "by": "iahccs"
+    },
+    "no2004008382": {
+      "created": "2004-01-29",
+      "by": "tnlvils"
+    },
+    "no2004009089": {
+      "created": "2004-01-31",
+      "by": "inu"
+    },
+    "no2004018568": {
+      "created": "2004-02-27",
+      "by": "inu"
+    },
+    "no2004041916": {
+      "created": "2004-05-01",
+      "by": "inu"
+    },
+    "no2004111500": {
+      "created": "2004-11-16",
+      "by": "iahccs"
+    },
+    "no2005045149": {
+      "created": "2005-05-12",
+      "by": "inu"
+    },
+    "no2005049816": {
+      "created": "2005-05-26",
+      "by": "oo"
+    },
+    "no2005103956": {
+      "created": "2005-11-03",
+      "by": "vivb"
+    },
+    "no2005119043": {
+      "created": "2005-12-16",
+      "by": "vivb"
+    },
+    "no2006043783": {
+      "created": "2006-03-31",
+      "by": "kylxbwib"
+    },
+    "no2006057267": {
+      "created": "2006-06-01",
+      "by": "pst"
+    },
+    "no2006062352": {
+      "created": "2005-11-28",
+      "by": "cus"
+    },
+    "no2007054717": {
+      "created": "2007-05-16",
+      "by": "oo"
+    },
+    "no2007108255": {
+      "created": "2007-09-14",
+      "by": "tnlvils"
+    },
+    "no2007122207": {
+      "created": "2007-09-29",
+      "by": "cfcpl"
+    },
+    "no2007123944": {
+      "created": "2007-10-09",
+      "by": "cfcpl"
+    },
+    "no2007123959": {
+      "created": "2007-10-09",
+      "by": "cfcpl"
+    },
+    "no2007123968": {
+      "created": "2007-10-09",
+      "by": "cfcpl"
+    },
+    "no2007125360": {
+      "created": "2007-09-28",
+      "by": "nic"
+    },
+    "no2007158655": {
+      "created": "2007-12-26",
+      "by": "cfcpl"
+    },
+    "no2007158657": {
+      "created": "2007-12-26",
+      "by": "cfcpl"
+    },
+    "no2008001712": {
+      "created": "2008-01-03",
+      "by": "njmf"
+    },
+    "no2008018053": {
+      "created": "2008-02-01",
+      "by": "cfcpl"
+    },
+    "no2008022280": {
+      "created": "2008-02-12",
+      "by": "ilmppl"
+    },
+    "no2008075944": {
+      "created": "2008-05-19",
+      "by": "ocolc"
+    },
+    "no2008103584": {
+      "created": "2008-07-16",
+      "by": "tnlvils"
+    },
+    "no2008112781": {
+      "created": "2008-08-05",
+      "by": "ilmppl"
+    },
+    "no2008142626": {
+      "created": "2008-09-29",
+      "by": "scu"
+    },
+    "no2008150576": {
+      "created": "2008-10-14",
+      "by": "cfcpl"
+    },
+    "no2008158561": {
+      "created": "2008-10-28",
+      "by": "cfcpl"
+    },
+    "no2008164691": {
+      "created": "2008-11-06",
+      "by": "oo"
+    },
+    "no2008165718": {
+      "created": "2008-11-10",
+      "by": "tnlvils"
+    },
+    "no2009018092": {
+      "created": "2009-02-05",
+      "by": "cf"
+    },
+    "no2009118344": {
+      "created": "2009-07-31",
+      "by": "mhhy"
+    },
+    "no2009140526": {
+      "created": "2009-09-03",
+      "by": "ilmchbwi"
+    },
+    "no2009161247": {
+      "created": "2009-10-08",
+      "by": "ilmchbwi"
+    },
+    "no2009166792": {
+      "created": "2009-10-19",
+      "by": "upb"
+    },
+    "no2009179816": {
+      "created": "2009-11-09",
+      "by": "ilmchbwi"
+    },
+    "no2009197657": {
+      "created": "2009-12-09",
+      "by": "ilmchbwi"
+    },
+    "no2009204602": {
+      "created": "2009-12-22",
+      "by": "ilmppl"
+    },
+    "no2010004921": {
+      "created": "2010-01-11",
+      "by": "ilmchbwi"
+    },
+    "no2010012297": {
+      "created": "2010-01-23",
+      "by": "ilmchbwi"
+    },
+    "no2010057978": {
+      "created": "2010-04-07",
+      "by": "txcm"
+    },
+    "no2010074169": {
+      "created": "2010-05-04",
+      "by": "ilmchbwi"
+    },
+    "no2010085251": {
+      "created": "2010-05-24",
+      "by": "ilmchbwi"
+    },
+    "no2010104080": {
+      "created": "2010-06-25",
+      "by": "ilmchbwi"
+    },
+    "no2010108164": {
+      "created": "2010-07-06",
+      "by": "ilmchbwi"
+    },
+    "no2010127244": {
+      "created": "2010-08-05",
+      "by": "ilmchbwi"
+    },
+    "no2010132433": {
+      "created": "2010-08-13",
+      "by": "ilmchbwi"
+    },
+    "no2010154472": {
+      "created": "2010-09-22",
+      "by": "ilmchbwi"
+    },
+    "no2010189076": {
+      "created": "2010-11-19",
+      "by": "ilmchbwi"
+    },
+    "no2011021071": {
+      "created": "2011-02-09",
+      "by": "ilmchbwi"
+    },
+    "no2011067826": {
+      "created": "2011-04-29",
+      "by": "ilmchbwi"
+    },
+    "no2011095452": {
+      "created": "2011-06-20",
+      "by": "ilmchbwi"
+    },
+    "no2011114539": {
+      "created": "2011-07-26",
+      "by": "ilmchbwi"
+    },
+    "no2011118048": {
+      "created": "2011-08-02",
+      "by": "kopjcav"
+    },
+    "no2011128705": {
+      "created": "2011-08-18",
+      "by": "ilmchbwi"
+    },
+    "no2011130112": {
+      "created": "2011-08-22",
+      "by": "ilmchbwi"
+    },
+    "no2012011523": {
+      "created": "2012-01-25",
+      "by": "inu"
+    },
+    "no2012062529": {
+      "created": "2012-05-03",
+      "by": "ilmchbwi"
+    },
+    "no2012109368": {
+      "created": "2012-08-14",
+      "by": "cfcpl"
+    },
+    "no2012118381": {
+      "created": "2012-09-04",
+      "by": "ilmchbwi"
+    },
+    "no2012142583": {
+      "created": "2012-11-01",
+      "by": "ilmchbwi"
+    },
+    "no2013038564": {
+      "created": "2013-04-09",
+      "by": "icrlf"
+    },
+    "no2013038638": {
+      "created": "2013-04-09",
+      "by": "icrlf"
+    },
+    "no2013038912": {
+      "created": "2013-04-09",
+      "by": "icrlf"
+    },
+    "no2013038913": {
+      "created": "2013-04-09",
+      "by": "icrlf"
+    },
+    "no2013039251": {
+      "created": "2013-04-10",
+      "by": "icrlf"
+    },
+    "no2013043961": {
+      "created": "2013-04-23",
+      "by": "icrlf"
+    },
+    "no2013043979": {
+      "created": "2013-04-23",
+      "by": "icrlf"
+    },
+    "no2013044099": {
+      "created": "2013-04-23",
+      "by": "icrlf"
+    },
+    "no2013047911": {
+      "created": "2013-05-01",
+      "by": "icrlf"
+    },
+    "no2013048194": {
+      "created": "2013-05-02",
+      "by": "icrlf"
+    },
+    "no2013059480": {
+      "created": "2013-05-31",
+      "by": "icrlf"
+    },
+    "no2013066067": {
+      "created": "2013-06-18",
+      "by": "icrlf"
+    },
+    "no2013084258": {
+      "created": "2013-08-07",
+      "by": "icrlf"
+    },
+    "no2013089820": {
+      "created": "2013-08-22",
+      "by": "icrlf"
+    },
+    "no2013094606": {
+      "created": "2013-09-03",
+      "by": "icrlf"
+    },
+    "no2013094656": {
+      "created": "2013-09-03",
+      "by": "icrlf"
+    },
+    "no2013099862": {
+      "created": "2013-09-16",
+      "by": "icrlf"
+    },
+    "no2013100281": {
+      "created": "2013-09-16",
+      "by": "icrlf"
+    },
+    "no2013111740": {
+      "created": "2013-10-10",
+      "by": "icrlf"
+    },
+    "no2013122113": {
+      "created": "2013-11-04",
+      "by": "icrlf"
+    },
+    "no2013122126": {
+      "created": "2013-11-04",
+      "by": "icrlf"
+    },
+    "no2013126385": {
+      "created": "2013-11-12",
+      "by": "icrlf"
+    },
+    "no2013134586": {
+      "created": "2013-12-03",
+      "by": "icrlf"
+    },
+    "no2014010007": {
+      "created": "2014-01-24",
+      "by": "icrlf"
+    },
+    "no2014017214": {
+      "created": "2014-02-07",
+      "by": "icrlf"
+    },
+    "no2014029512": {
+      "created": "2014-03-05",
+      "by": "icrlf"
+    },
+    "no2014058232": {
+      "created": "2014-05-05",
+      "by": "icrlf"
+    },
+    "no2014070456": {
+      "created": "2014-05-21",
+      "by": "icrlf"
+    },
+    "no2014072680": {
+      "created": "2014-05-27",
+      "by": "icrlf"
+    },
+    "no2014124286": {
+      "created": "2014-09-20",
+      "by": "icrlf"
+    },
+    "no2014147082": {
+      "created": "2014-11-06",
+      "by": "icrlf"
+    },
+    "no2014153489": {
+      "created": "2014-11-19",
+      "by": "icrlf"
+    },
+    "no2014168300": {
+      "created": "2014-12-20",
+      "by": "icrlf"
+    },
+    "no2015000520": {
+      "created": "2015-01-05",
+      "by": "icrlf"
+    },
+    "no2015001526": {
+      "created": "2015-01-06",
+      "by": "icrlf"
+    },
+    "no2015022974": {
+      "created": "2015-02-18",
+      "by": "icrlf"
+    },
+    "no2015027172": {
+      "created": "2015-02-27",
+      "by": "icrlf"
+    },
+    "no2015027192": {
+      "created": "2015-02-27",
+      "by": "icrlf"
+    },
+    "no2015047766": {
+      "created": "2015-04-10",
+      "by": "cty"
+    },
+    "no2015049265": {
+      "created": "2015-04-14",
+      "by": "icrlf"
+    },
+    "no2015059333": {
+      "created": "2015-05-04",
+      "by": "icrlf"
+    },
+    "no2015081359": {
+      "created": "2015-06-19",
+      "by": "iahccs"
+    },
+    "no2015108592": {
+      "created": "2015-08-17",
+      "by": "icrlf"
+    },
+    "no2015108803": {
+      "created": "2015-08-17",
+      "by": "icrlf"
+    },
+    "no2015113415": {
+      "created": "2015-08-26",
+      "by": "icrlf"
+    },
+    "no2015122303": {
+      "created": "2015-09-14",
+      "by": "icrlf"
+    },
+    "no2015133385": {
+      "created": "2015-10-06",
+      "by": "icrlf"
+    },
+    "no2015147957": {
+      "created": "2015-11-04",
+      "by": "icrlf"
+    },
+    "no2015153119": {
+      "created": "2015-11-16",
+      "by": "icrlf"
+    },
+    "no2015155877": {
+      "created": "2015-11-20",
+      "by": "icrlf"
+    },
+    "no2015163258": {
+      "created": "2015-12-08",
+      "by": "icrlf"
+    },
+    "no2015167821": {
+      "created": "2015-12-17",
+      "by": "icrlf"
+    },
+    "no2015167822": {
+      "created": "2015-12-17",
+      "by": "icrlf"
+    },
+    "no2016005180": {
+      "created": "2016-01-14",
+      "by": "icrlf"
+    },
+    "no2016033359": {
+      "created": "2016-03-10",
+      "by": "nncuc"
+    },
+    "no2016052511": {
+      "created": "2016-04-18",
+      "by": "icrlf"
+    },
+    "no2016065923": {
+      "created": "2016-05-13",
+      "by": "icrlf"
+    },
+    "no2016096109": {
+      "created": "2016-07-22",
+      "by": "inu"
+    },
+    "no2016126902": {
+      "created": "2016-09-21",
+      "by": "icrlf"
+    },
+    "no2016126903": {
+      "created": "2016-09-21",
+      "by": "icrlf"
+    },
+    "no2016145424": {
+      "created": "2016-10-28",
+      "by": "icrlf"
+    },
+    "no2016145425": {
+      "created": "2016-10-28",
+      "by": "icrlf"
+    },
+    "no2016150947": {
+      "created": "2016-11-09",
+      "by": "icrlf"
+    },
+    "no2016159418": {
+      "created": "2016-11-29",
+      "by": "icrlf"
+    },
+    "no2016159895": {
+      "created": "2016-11-29",
+      "by": "icrlf"
+    },
+    "no2016165965": {
+      "created": "2016-12-12",
+      "by": "icrlf"
+    },
+    "no2017001218": {
+      "created": "2017-01-05",
+      "by": "icrlf"
+    },
+    "no2017011635": {
+      "created": "2017-01-30",
+      "by": "icrlf"
+    },
+    "no2017011670": {
+      "created": "2017-01-30",
+      "by": "icrlf"
+    },
+    "no2017012024": {
+      "created": "2017-01-30",
+      "by": "icrlf"
+    },
+    "no2017031295": {
+      "created": "2017-03-11",
+      "by": "icrlf"
+    },
+    "no2017040932": {
+      "created": "2017-03-31",
+      "by": "icrlf"
+    },
+    "no2017063809": {
+      "created": "2017-05-16",
+      "by": "icrlf"
+    },
+    "no2017064094": {
+      "created": "2017-05-16",
+      "by": "icrlf"
+    },
+    "no2017064603": {
+      "created": "2017-05-17",
+      "by": "icrlf"
+    },
+    "no2017100059": {
+      "created": "2017-08-01",
+      "by": "icrlf"
+    },
+    "no2017112771": {
+      "created": "2017-08-28",
+      "by": "nn"
+    },
+    "no2017117390": {
+      "created": "2017-09-06",
+      "by": "icrlf"
+    },
+    "no2017120930": {
+      "created": "2017-09-15",
+      "by": "icrlf"
+    },
+    "no2017124160": {
+      "created": "2017-09-22",
+      "by": "up"
+    },
+    "no2017138198": {
+      "created": "2017-10-24",
+      "by": "icrlf"
+    },
+    "no2017138347": {
+      "created": "2017-10-24",
+      "by": "icrlf"
+    },
+    "no2018001993": {
+      "created": "2018-01-05",
+      "by": "icrlf"
+    },
+    "no2018017825": {
+      "created": "2018-02-09",
+      "by": "icrlf"
+    },
+    "no2018024401": {
+      "created": "2018-02-23",
+      "by": "icrlf"
+    },
+    "no2018024411": {
+      "created": "2018-02-23",
+      "by": "icrlf"
+    },
+    "no2018024997": {
+      "created": "2018-02-26",
+      "by": "icrlf"
+    },
+    "no2018039064": {
+      "created": "2018-03-26",
+      "by": "icrlf"
+    },
+    "no2018074798": {
+      "created": "2018-06-04",
+      "by": "icrlf"
+    },
+    "no2018074927": {
+      "created": "2018-06-04",
+      "by": "icrlf"
+    },
+    "no2018076109": {
+      "created": "2018-06-06",
+      "by": "icrlf"
+    },
+    "no2018089541": {
+      "created": "2018-07-05",
+      "by": "icrlf"
+    },
+    "no2018090037": {
+      "created": "2018-07-06",
+      "by": "icrlf"
+    },
+    "no2018090954": {
+      "created": "2018-07-09",
+      "by": "icrlf"
+    },
+    "no2018092332": {
+      "created": "2018-07-11",
+      "by": "icrlf"
+    },
+    "no2018134679": {
+      "created": "2018-10-05",
+      "by": "icrlf"
+    },
+    "no2018147157": {
+      "created": "2018-10-29",
+      "by": "icrlf"
+    },
+    "no2018164227": {
+      "created": "2018-12-01",
+      "by": "icrlf"
+    },
+    "no2018164248": {
+      "created": "2018-12-01",
+      "by": "icrlf"
+    },
+    "no2018169778": {
+      "created": "2018-12-11",
+      "by": "icrlf"
+    },
+    "no2019004181": {
+      "created": "2019-01-09",
+      "by": "icrlf"
+    },
+    "no2019027938": {
+      "created": "2019-02-22",
+      "by": "icrlf"
+    },
+    "no2019028043": {
+      "created": "2019-02-22",
+      "by": "icrlf"
+    },
+    "no2019044639": {
+      "created": "2019-03-25",
+      "by": "icrlf"
+    },
+    "no2019052258": {
+      "created": "2019-04-08",
+      "by": "inu"
+    },
+    "no2019053703": {
+      "created": "2019-04-10",
+      "by": "icrlf"
+    },
+    "no2019053704": {
+      "created": "2019-04-10",
+      "by": "icrlf"
+    },
+    "no2019056245": {
+      "created": "2019-04-15",
+      "by": "icrlf"
+    },
+    "no2019062246": {
+      "created": "2019-04-25",
+      "by": "icrlf"
+    },
+    "no2019062381": {
+      "created": "2019-04-25",
+      "by": "icrlf"
+    },
+    "no2019064946": {
+      "created": "2019-04-30",
+      "by": "icrlf"
+    },
+    "no2019070334": {
+      "created": "2019-05-10",
+      "by": "icrlf"
+    },
+    "no2019074956": {
+      "created": "2019-05-20",
+      "by": "ijol"
+    },
+    "no2019104395": {
+      "created": "2019-07-17",
+      "by": "icrlf"
+    },
+    "no2019114829": {
+      "created": "2019-08-06",
+      "by": "icrlf"
+    },
+    "no2019129252": {
+      "created": "2019-09-03",
+      "by": "icrlf"
+    },
+    "no2019155421": {
+      "created": "2019-10-19",
+      "by": "uor"
+    },
+    "no2019155806": {
+      "created": "2019-10-21",
+      "by": "icrlf"
+    },
+    "no2019155914": {
+      "created": "2019-10-21",
+      "by": "icrlf"
+    },
+    "no2019162888": {
+      "created": "2019-11-04",
+      "by": "icrlf"
+    },
+    "no2020008385": {
+      "created": "2020-01-17",
+      "by": "icrlf"
+    },
+    "no2020013541": {
+      "created": "2020-01-28",
+      "by": "icrlf"
+    },
+    "no2020040067": {
+      "created": "2020-03-16",
+      "by": "icrlf"
+    },
+    "no2020040173": {
+      "created": "2020-03-16",
+      "by": "icrlf"
+    },
+    "no2020040449": {
+      "created": "2020-03-17",
+      "by": "icrlf"
+    },
+    "no2020040536": {
+      "created": "2020-03-17",
+      "by": "icrlf"
+    },
+    "no2020056300": {
+      "created": "2020-05-01",
+      "by": "icrlf"
+    },
+    "no2020056731": {
+      "created": "2020-05-01",
+      "by": "icrlf"
+    },
+    "no2020145112": {
+      "created": "2020-12-14",
+      "by": "icrlf"
+    },
+    "no2020145119": {
+      "created": "2020-12-14",
+      "by": "icrlf"
+    },
+    "no2020148910": {
+      "created": "2020-12-22",
+      "by": "icrlf"
+    },
+    "no2020150256": {
+      "created": "2020-12-29",
+      "by": "icrlf"
+    },
+    "no2020150260": {
+      "created": "2020-12-29",
+      "by": "icrlf"
+    },
+    "no2020151264": {
+      "created": "2020-12-31",
+      "by": "icrlf"
+    },
+    "no2021020196": {
+      "created": "2021-02-19",
+      "by": "icrlf"
+    },
+    "no2021028060": {
+      "created": "2021-03-09",
+      "by": "icrlf"
+    },
+    "no2021049998": {
+      "created": "2021-04-27",
+      "by": "icrlf"
+    },
+    "no2021050096": {
+      "created": "2021-04-27",
+      "by": "icrlf"
+    },
+    "no2021064677": {
+      "created": "2021-05-28",
+      "by": "icrlf"
+    },
+    "no2021090503": {
+      "created": "2021-08-03",
+      "by": "icrlf"
+    },
+    "no2021094387": {
+      "created": "2021-08-11",
+      "by": "icrlf"
+    },
+    "no2021094388": {
+      "created": "2021-08-11",
+      "by": "icrlf"
+    },
+    "no2021095151": {
+      "created": "2021-08-12",
+      "by": "icrlf"
+    },
+    "no2021095153": {
+      "created": "2021-08-12",
+      "by": "icrlf"
+    },
+    "no2021105178": {
+      "created": "2021-09-07",
+      "by": "uor"
+    },
+    "no2021121315": {
+      "created": "2021-10-13",
+      "by": "icrlf"
+    },
+    "no2021131611": {
+      "created": "2021-11-04",
+      "by": "nn"
+    },
+    "no2021139108": {
+      "created": "2021-11-19",
+      "by": "ilmppl"
+    },
+    "no2021147646": {
+      "created": "2021-12-10",
+      "by": "icrlf"
+    },
+    "no2021151482": {
+      "created": "2021-12-20",
+      "by": "icrlf"
+    },
+    "no2022005964": {
+      "created": "2022-01-17",
+      "by": "icrlf"
+    },
+    "no2022054246": {
+      "created": "2022-04-28",
+      "by": "icrlf"
+    },
+    "no2022071412": {
+      "created": "2022-06-08",
+      "by": "ocl"
+    },
+    "no2022077201": {
+      "created": "2022-06-22",
+      "by": "ijol"
+    },
+    "no2022077208": {
+      "created": "2022-06-22",
+      "by": "ijol"
+    },
+    "no2022084062": {
+      "created": "2022-07-10",
+      "by": "nncea"
+    },
+    "no2022084063": {
+      "created": "2022-07-10",
+      "by": "nncea"
+    },
+    "no2022088057": {
+      "created": "2022-07-19",
+      "by": "icrlf"
+    },
+    "no2022089811": {
+      "created": "2022-07-22",
+      "by": "icrlf"
+    },
+    "no2022136912": {
+      "created": "2022-11-10",
+      "by": "nnc"
+    },
+    "no2022140656": {
+      "created": "2022-11-18",
+      "by": "icrlf"
+    },
+    "no2022140657": {
+      "created": "2022-11-18",
+      "by": "icrlf"
+    },
+    "no2023016473": {
+      "created": "2023-02-11",
+      "by": "icrlf"
+    },
+    "no2023024113": {
+      "created": "2023-03-02",
+      "by": "njp"
+    },
+    "no2023029430": {
+      "created": "2023-03-14",
+      "by": "cabva"
+    },
+    "no2023043995": {
+      "created": "2023-04-19",
+      "by": "icrlf"
+    },
+    "no2023048175": {
+      "created": "2023-04-28",
+      "by": "icrlf"
+    },
+    "no2023069280": {
+      "created": "2023-06-18",
+      "by": "icrlf"
+    },
+    "no2023070425": {
+      "created": "2023-06-21",
+      "by": "icrlf"
+    },
+    "no2023106413": {
+      "created": "2023-09-26",
+      "by": "icrlf"
+    },
+    "no2023118217": {
+      "created": "2023-10-25",
+      "by": "gvas"
+    },
+    "no2023118782": {
+      "created": "2023-10-26",
+      "by": "icrlf"
+    },
+    "no2023118783": {
+      "created": "2023-10-26",
+      "by": "icrlf"
+    },
+    "no2023122166": {
+      "created": "2023-11-05",
+      "by": "icrlf"
+    },
+    "no2023130047": {
+      "created": "2023-11-25",
+      "by": "icrlf"
+    },
+    "no2023130048": {
+      "created": "2023-11-25",
+      "by": "icrlf"
+    },
+    "no2024001639": {
+      "created": "2024-01-05",
+      "by": "vifgm"
+    },
+    "no2024014724": {
+      "created": "2024-02-08",
+      "by": "icrlf"
+    },
+    "no2024021123": {
+      "created": "2024-02-26",
+      "by": "icrlf"
+    },
+    "no2024035290": {
+      "created": "2024-03-29",
+      "by": "icrlf"
+    },
+    "no2024050684": {
+      "created": "2024-05-06",
+      "by": "icrlf"
+    },
+    "no2024068390": {
+      "created": "2024-06-20",
+      "by": "icrlf"
+    },
+    "no2024069177": {
+      "created": "2024-06-24",
+      "by": "icrlf"
+    },
+    "no2024087671": {
+      "created": "2024-08-09",
+      "by": "upb"
+    },
+    "no2025008358": {
+      "created": "2025-01-22",
+      "by": "icrlf"
+    },
+    "no2025008359": {
+      "created": "2025-01-22",
+      "by": "icrlf"
+    },
+    "no2025023070": {
+      "created": "2025-02-25",
+      "by": "icrlf"
+    },
+    "no2025048302": {
+      "created": "2025-04-23",
+      "by": "icrlf"
+    },
+    "no2025081194": {
+      "created": "2025-07-14",
+      "by": "cabva"
+    },
+    "no2025081830": {
+      "created": "2025-07-15",
+      "by": "nvln"
+    },
+    "no2025091141": {
+      "created": "2025-08-20",
+      "by": "icrlf"
+    },
+    "no2025113435": {
+      "created": "2025-10-07",
+      "by": "icrlf"
+    },
+    "no2025129736": {
+      "created": "2025-11-14",
+      "by": "icrlf"
+    },
+    "no2025133019": {
+      "created": "2025-11-24",
+      "by": "icrlf"
+    },
+    "no2026081667": {
+      "created": "2026-07-23",
+      "by": "icrlf"
+    },
+    "no2026099217": {
+      "created": "2026-09-04",
+      "by": "icrlf"
+    },
+    "no96037358": {
+      "created": "1996-07-25",
+      "by": "ocl"
+    },
+    "no98059398": {
+      "created": "1998-02-03",
+      "by": "ocolc"
+    },
+    "no99033146": {
+      "created": "1999-05-10",
+      "by": "clu"
+    },
+    "no99045266": {
+      "created": "1999-06-24",
+      "by": "njq"
+    },
+    "nr2003011815": {
+      "created": "2003-04-03",
+      "by": "iorqbi"
+    },
+    "nr2006010019": {
+      "created": "2006-04-11",
+      "by": "iorqbi"
+    },
+    "nr90009131": {
+      "created": "1990-05-30",
+      "by": "miu"
+    },
+    "nr90010463": {
+      "created": "1990-06-15",
+      "by": "dlcj"
+    },
+    "nr92015933": {
+      "created": "1992-04-24",
+      "by": "dlcr"
+    },
+    "nr93013379": {
+      "created": "1993-04-09",
+      "by": "dlcr"
+    },
+    "nr95021887": {
+      "created": "1995-06-14",
+      "by": "dlcr"
+    },
+    "nr95046446": {
+      "created": "1995-12-18",
+      "by": "dlcr"
+    },
+    "nr96023300": {
+      "created": "1996-06-24",
+      "by": "miu"
+    },
+    "nr96027706": {
+      "created": "1996-07-30",
+      "by": "dlcr"
+    },
+    "nr96035371": {
+      "created": "1996-10-01",
+      "by": "dlcr"
+    },
+    "nr96038536": {
+      "created": "1996-10-25",
+      "by": "dlcr"
+    },
+    "nr97017624": {
+      "created": "1997-05-13",
+      "by": "nic"
+    },
+    "nr97017800": {
+      "created": "1997-05-14",
+      "by": "nic"
+    },
+    "nr98006341": {
+      "created": "1998-02-20",
+      "by": "nic"
+    },
+    "nr98007024": {
+      "created": "1998-02-25",
+      "by": "nic"
+    },
+    "nr98012758": {
+      "created": "1998-04-07",
+      "by": "nic"
+    },
+    "nr98012996": {
+      "created": "1998-04-08",
+      "by": "nic"
+    },
+    "nr98013049": {
+      "created": "1998-04-09",
+      "by": "nic"
+    },
+    "nr98013143": {
+      "created": "1998-04-09",
+      "by": "nic"
+    },
+    "nr98025628": {
+      "created": "1998-07-10",
+      "by": "dlcr"
+    },
+    "nr98029246": {
+      "created": "1998-08-05",
+      "by": "nic"
+    },
+    "nr98029288": {
+      "created": "1998-08-05",
+      "by": "nic"
+    },
+    "nr98039128": {
+      "created": "1998-10-26",
+      "by": "nic"
+    },
+    "nr99017841": {
+      "created": "1999-06-03",
+      "by": "nic"
+    }
+  }
+}

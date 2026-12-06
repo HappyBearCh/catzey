@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { titleValue } from '@/lib/number-groups';
-import { locUniformTitle, type LocWork, type LocWorkRecord } from '@/lib/collections';
+import { locUniformTitle, locRecordDate, type LocWork, type LocWorkRecord } from '@/lib/collections';
 
 /**
  * How the Library of Congress catalogues a series: the name-title records U.S.
@@ -9,30 +9,28 @@ import { locUniformTitle, type LocWork, type LocWorkRecord } from '@/lib/collect
  * shelf the Library's own title would put the series on — this reference
  * files by title, and a catalogue heading is a title too.
  */
-export function LocWorkPanel({
-  loc,
-  title,
-  className = '',
-}: {
-  loc: LocWork;
-  title: string;
-  className?: string;
-}) {
+export function LocWorkPanel({ loc, title, className = '' }: { loc: LocWork; title: string; className?: string }) {
   const uniform = locUniformTitle(loc);
   const ours = titleValue(title);
   const theirs = titleValue(uniform);
 
-  const record = (label: string, r: LocWorkRecord) => (
-    <div className="contents">
-      <dt className="text-ink-muted dark:text-parchment/55">{label}</dt>
-      <dd className="text-ink dark:text-parchment/90 break-words">
-        {r.label}{' '}
-        <a href={r.uri} rel="noopener" className="whitespace-nowrap underline decoration-dotted hover:text-gold">
-          {r.lccn} ↗
-        </a>
-      </dd>
-    </div>
-  );
+  const record = (label: string, r: LocWorkRecord) => {
+    const made = locRecordDate(r.lccn);
+    return (
+      <div className="contents">
+        <dt className="text-ink-muted dark:text-parchment/55">{label}</dt>
+        <dd className="text-ink dark:text-parchment/90 break-words">
+          {r.label}{' '}
+          <a href={r.uri} rel="noopener" className="whitespace-nowrap underline decoration-dotted hover:text-gold">
+            {r.lccn} ↗
+          </a>
+          {made && (
+            <span className="text-ink-muted dark:text-parchment/55"> · catalogued {made.created.slice(0, 4)}</span>
+          )}
+        </dd>
+      </div>
+    );
+  };
 
   const variants = [...new Set([...(loc.work?.variants ?? []), ...(loc.english?.variants ?? [])])].filter(
     (v) => v !== uniform,

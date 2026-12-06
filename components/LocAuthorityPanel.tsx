@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { formatLocDate, locYear, type LocAuthority } from '@/lib/collections';
+import { formatLocDate, locYear, locRecordDate, libraryName, BORROWED_RECORDS, type LocAuthority } from '@/lib/collections';
 
 /**
  * What the Library of Congress records about a creator, quoted from its Name
@@ -20,6 +20,8 @@ export function LocAuthorityPanel({
   const locBorn = locYear(authority.birthDate);
   const differs = bornYear && locBorn && bornYear !== locBorn;
   const roles = [...authority.occupations, ...authority.fields].slice(0, 4);
+  const made = locRecordDate(authority.lccn);
+  const borrowed = BORROWED_RECORDS[authority.lccn];
 
   const rows: [string, React.ReactNode][] = [
     ['Authorized heading', authority.heading],
@@ -28,6 +30,7 @@ export function LocAuthorityPanel({
     ...(died ? [['Died', died] as [string, string]] : []),
     ...(authority.birthPlace ? [['Birthplace', authority.birthPlace] as [string, string]] : []),
     ...(roles.length > 0 ? [['Described as', roles.join(', ')] as [string, string]] : []),
+    ...(made ? [['First catalogued', `${formatLocDate(made.created)}, by ${libraryName(made)}`] as [string, string]] : []),
     [
       'LCCN',
       <a key="lccn" href={authority.uri} rel="noopener" className="underline decoration-dotted hover:text-gold">
@@ -54,6 +57,7 @@ export function LocAuthorityPanel({
           Matched by hand on the record&rsquo;s own citation: <em>{authority.evidence}</em>.
         </p>
       )}
+      {borrowed && <p className="mt-3 text-sm text-ink-2 dark:text-parchment/75">{borrowed}</p>}
       {differs && (
         <p className="mt-3 text-sm text-ink-2 dark:text-parchment/75">
           The Library of Congress gives {locBorn} as the birth year; this profile has {bornYear}.

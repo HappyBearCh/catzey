@@ -15,7 +15,14 @@ import {
   getAllLocWorks,
   locUniformTitle,
   LOC_WORKS_RETRIEVED,
+  creatorCatalogueYears,
+  englishRecordMakers,
+  locRecordDate,
+  libraryName,
+  formatLocDate as formatDay,
+  LOC_DATES_RETRIEVED,
 } from '@/lib/collections';
+import { CatalogueYearsChart } from '@/components/CatalogueYearsChart';
 import { getAllWorks } from '@/lib/education';
 import { titleValue } from '@/lib/number-groups';
 import { getAllGlossaryTerms } from '@/lib/education';
@@ -69,6 +76,19 @@ export default async function OpenDataPage() {
   const seriesTitle = new Map(series.map((w) => [w.slug, w.title]));
   const locWorks = getAllLocWorks();
   const withOriginal = locWorks.filter((w) => w.work).length;
+  const nameOf = new Map(creators.map((c) => [c.slug, c.name]));
+  const catalogueYears = creatorCatalogueYears();
+  const chartYears = catalogueYears.map((y) => ({ ...y, names: y.creators.map((s) => nameOf.get(s) ?? s) }));
+  const dated = authorities
+    .map((a) => ({ a, d: locRecordDate(a.lccn) }))
+    .filter((x): x is { a: (typeof authorities)[number]; d: NonNullable<ReturnType<typeof locRecordDate>> } => !!x.d)
+    .sort((x, y) => x.d.created.localeCompare(y.d.created));
+  const firstDated = dated[0];
+  const early = dated.filter((x) => Number(x.d.created.slice(0, 4)) < 2004);
+  const late = dated.filter((x) => Number(x.d.created.slice(0, 4)) >= 2004);
+  const share = (xs: typeof dated) => Math.round((100 * xs.filter((x) => x.d.isLoc).length) / Math.max(xs.length, 1));
+  const makers = englishRecordMakers();
+  const englishTotal = makers.reduce((n, m) => n + m.count, 0);
   const sameShelf = locWorks.filter((w) => titleValue(locUniformTitle(w)) === titleValue(seriesTitle.get(w.slug) ?? '')).length;
 
   const ld = {
@@ -253,6 +273,52 @@ export default async function OpenDataPage() {
           series page says where.
         </p>
 
+      </div>
+
+      <section className="mb-10" aria-labelledby="when-libraries-met-manga">
+        <div className="ref-prose">
+          <h2 id="when-libraries-met-manga">When American libraries met manga</h2>
+          <p>
+            Every record in the Library&rsquo;s file keeps its own history, beginning with the day a
+            cataloguer made it and the library that did. Read across this reference&rsquo;s creators,
+            those dates show when each first needed a record — which is to say, when a library in
+            the United States first catalogued one of their books.
+          </p>
+          <p>
+            The earliest is {firstDated?.a.heading.replace(/,\s*[\d-]+$/, '')}, on{' '}
+            {firstDated && formatDay(firstDated.d.created)}, by {firstDated && libraryName(firstDated.d)}.
+            Before 2004 the Library made {share(early)}% of these records itself, mostly for books in
+            Japanese bought for its own collections. From 2004 it made {share(late)}%: the rest came
+            from public and university libraries and, above all, from the vendors that catalogue
+            books for school and public libraries as they sell them — the trace, in the catalogue, of
+            translated manga reaching American shelves.
+          </p>
+        </div>
+        <div className="mt-5">
+          <CatalogueYearsChart years={chartYears} />
+        </div>
+        <div className="ref-prose mt-6">
+          <p>
+            The English-edition series records tell the same story more sharply. Of the{' '}
+            {englishTotal} on this site,{' '}
+            {makers
+              .slice(0, 2)
+              .map((m) => `${m.count} were made by ${m.library === 'Library of Congress' ? 'the Library of Congress' : m.library}`)
+              .join(' and ')}
+            ; most were made years after the books came out, when a library needed one heading to
+            gather a series&rsquo; volumes.
+          </p>
+          <p>
+            One record was left out of the count. Naoko Takeuchi&rsquo;s was made in 1988 for a
+            namesake — the author of a 1983 handbook on blood-transfusion testing, which the record
+            still cites — and the creator of <em>Sailor Moon</em> was added to it later, so its date
+            is not hers. The dates are read from the records&rsquo; own histories; snapshot taken{' '}
+            {LOC_DATES_RETRIEVED} by <code>scripts/import-loc-dates.ts</code>.
+          </p>
+        </div>
+      </section>
+
+      <div className="ref-prose">
         <h2 id="smithsonian">Smithsonian Open Access</h2>
         <p>
           The Smithsonian, a U.S. federal trust, publishes millions of collection records and

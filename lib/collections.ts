@@ -2,6 +2,7 @@ import collectionData from '@/data/smithsonian-collection.json';
 import locData from '@/data/loc-authorities.json';
 import locTermsData from '@/data/loc-terms.json';
 import locWorksData from '@/data/loc-works.json';
+import locDatesData from '@/data/loc-dates.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
@@ -24,6 +25,8 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //   data/loc-works.json         Library of Congress name-title records — the
 //                                title each series is catalogued under.
 //                                scripts/import-loc-works.ts
+//   data/loc-dates.json         When each of those records was first made, and
+//                                by which library. scripts/import-loc-dates.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -262,4 +265,85 @@ export function getAllLocWorks(): LocWork[] {
 /** The title a series is catalogued under: the original's record, else the translation's. */
 export function locUniformTitle(w: LocWork): string {
   return (w.work ?? w.english)!.title;
+}
+
+// ── When the records were made ───────────────────────────────────────────────
+
+const DATES = locDatesData.dates as Record<string, { created: string; by: string | null }>;
+const ORGS = locDatesData.organizations as Record<string, string | null>;
+export const LOC_DATES_RETRIEVED: string = locDatesData.retrieved;
+
+/**
+ * Records first made for someone else. The Library later attached the manga
+ * creator to an existing record for a namesake, so the record's creation date
+ * belongs to the namesake. Checked by hand against the record's own citations.
+ */
+export const BORROWED_RECORDS: Record<string, string> = {
+  n88135196:
+    'The record was made in 1988 for the author of Yuketsu kensa no jitsugi, a 1983 handbook on blood-transfusion testing, and still cites that book; the creator of Sailor Moon was born in 1967 and was later added to it.',
+};
+
+export interface LocRecordDate {
+  created: string;
+  /** The library that made the record, as the Library's vocabulary names it; null when unnamed. */
+  library: string | null;
+  isLoc: boolean;
+}
+
+export function locRecordDate(lccn: string): LocRecordDate | null {
+  if (BORROWED_RECORDS[lccn]) return null;
+  const d = DATES[lccn];
+  if (!d) return null;
+  return { created: d.created, library: d.by ? (ORGS[d.by] ?? null) : null, isLoc: !!d.by?.startsWith('dlc') };
+}
+
+/** "United States, Library of Congress, Regional …" → "the Library of Congress"; others as named. */
+export function libraryName(d: LocRecordDate): string {
+  if (d.isLoc) return 'the Library of Congress';
+  return d.library ?? 'a contributing library';
+}
+
+export interface CatalogueYear {
+  year: number;
+  loc: number;
+  other: number;
+  /** Creator slugs first catalogued that year. */
+  creators: string[];
+}
+
+/**
+ * Creators by the year the Library's file first got a record for them, split
+ * by who made it. Borrowed records are left out: their year is a namesake's.
+ */
+export function creatorCatalogueYears(): CatalogueYear[] {
+  const years = new Map<number, CatalogueYear>();
+  for (const a of AUTHORITIES.values()) {
+    const d = locRecordDate(a.lccn);
+    if (!d) continue;
+    const y = Number(d.created.slice(0, 4));
+    const row = years.get(y) ?? { year: y, loc: 0, other: 0, creators: [] };
+    if (d.isLoc) row.loc++;
+    else row.other++;
+    row.creators.push(a.slug);
+    years.set(y, row);
+  }
+  const all = [...years.values()].sort((a, b) => a.year - b.year);
+  if (all.length === 0) return [];
+  // Fill the gaps so the axis is continuous.
+  const out: CatalogueYear[] = [];
+  for (let y = all[0].year; y <= all[all.length - 1].year; y++) out.push(years.get(y) ?? { year: y, loc: 0, other: 0, creators: [] });
+  return out;
+}
+
+/** Who made the English-edition series records, by library, most first. */
+export function englishRecordMakers(): { library: string; count: number }[] {
+  const counts = new Map<string, number>();
+  for (const w of WORKS.values()) {
+    if (!w.english) continue;
+    const d = locRecordDate(w.english.lccn);
+    if (!d) continue;
+    const name = d.isLoc ? 'Library of Congress' : (d.library ?? 'Unnamed library');
+    counts.set(name, (counts.get(name) ?? 0) + 1);
+  }
+  return [...counts].map(([library, count]) => ({ library, count })).sort((a, b) => b.count - a.count);
 }
