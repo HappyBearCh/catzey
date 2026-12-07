@@ -1,0 +1,117 @@
+{
+  "source": "National Endowment for the Humanities, open grant data (NEH_Grants by decade, via data.gov)",
+  "licence": "CC0",
+  "retrieved": "2026-12-07",
+  "grants": [
+    {
+      "number": "RT-20601-85",
+      "year": 1985,
+      "title": "Hokusai's Prints: A Catalogue Raisonne",
+      "institution": "Center for the Study of Japanese Prints",
+      "place": "Woodacre, CA",
+      "program": "Reference Materials - Tools",
+      "amount": 185880,
+      "director": "Roger Keyes",
+      "description": null,
+      "links": [
+        {
+          "kind": "collection",
+          "slug": "hokusai"
+        }
+      ]
+    },
+    {
+      "number": "FA-50633-04",
+      "year": 2003,
+      "title": "From \"Japonisants\" to \"Otaku\": The Anime Subculture in Global and Historical Perspective",
+      "institution": "University of Texas at Austin",
+      "place": "Austin, TX",
+      "program": "Fellowships for University Teachers",
+      "amount": 40000,
+      "director": "Susan Napier",
+      "description": "Over the last decade the rise of Japanese animation (anime) has become a global phenomenon, appearing as a challenging alternative to a perceived American domination of the world of popular culture. Anime has also spanned a rich and complex culture of fandom, both in Japan and throughout the world, whose members often style themselves as \"otaku,\" a Japanese term meaning one who is obsessively addicted to such entertainments as anime or video games. My proposed book examines the anime subculture in Japan and America in comparative and historical terms and suggests that, while having historic roots, the anime subculture may be seen as a genuinely new form of cultural interaction, arising from globalization and advanced technologies, that allows participants a new form of fantasy space in which to construct identity.",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "otaku"
+        }
+      ]
+    },
+    {
+      "number": "FA-55577-10",
+      "year": 2009,
+      "title": "A History of Japanese Woodblock Prints (Ukiyo-e)",
+      "institution": "University of Washington",
+      "place": "Seattle, WA",
+      "program": "Fellowships for University Teachers",
+      "amount": 46200,
+      "director": "Cynthea Bogel",
+      "description": "Ukiyo-e, Japanese woodblock prints of the Edo and Meiji periods (1615-1868; 1868-1912), are perhaps the most popular and most studied of any single genre within Japanese visual culture, yet there is no single book that presents the diverse cultural context for ukiyo-e, nor a book suitable for use in university courses as the primary guide to a study of ukiyo-e. I will develop an illustrated book with unprecedented emphasis on the relationships between visual culture and literature, content and audience reception (then and now), and the politics of image production in early modern Japan. The research and writing will take place in the U.S., U.K., and Japan. Existing literature comprises museum catalogues and artist monographs, not an overall survey. My book will fill a need recognized in the field for a theoretically and methodologically informed discussion of modern print culture, and break ground with the weaving of themes and historiography with traditional considerations of artists.",
+      "links": [
+        {
+          "kind": "collection",
+          "slug": "more-floating-world"
+        }
+      ]
+    },
+    {
+      "number": "FEL-263245-19",
+      "year": 2018,
+      "title": "Kabuki Actors, Print Technology, and the Theatrical Origins of Modern Media",
+      "institution": "University of Southern California",
+      "place": "Los Angeles, CA",
+      "program": "Fellowships",
+      "amount": 60000,
+      "director": "Satoko Shimazaki",
+      "description": "This project uses kabuki actors and kabuki theater more broadly as a framework to reconsider the media history of early modern (1600-1867) and Meiji and Taisho Japan (1868-1926). I argue that long before the emergence of mechanical recording technology, public fascination with actors and the theater turned woodblock print into a vehicle for the production and circulation of a communally shared sense of star actors' corporeal and vocal \"presence.\" I then turn to the early decades of the modern period to show how mechanical recordings were made to serve the same fascination with actors and the theater, and how, over time, the new technologies transformed the way actors' bodies, voices, and kabuki theater were understood by enabling machines to record what people had formerly remembered by looking at books and prints.",
+      "links": [
+        {
+          "kind": "collection",
+          "slug": "actors-and-beauties"
+        }
+      ]
+    },
+    {
+      "number": "TD-277935-21",
+      "year": 2021,
+      "title": "TEZUKA: God of Manga",
+      "institution": "Catticus Corporation",
+      "place": "Berkeley, CA",
+      "program": "Media Projects Development",
+      "amount": 75000,
+      "director": "Jason Cohn",
+      "description": "The producers seek development funding for a feature length (82 minute) documentary exploring the extraordinary life and career of Osamu Tezuka (1928-1989), known in Japan as “The God of Manga.” One of the world’s most prolific and influential storytellers, his work is universally credited with elevating Japanese comics and animation to the heights of global popular culture, including in the U.S.",
+      "links": [
+        {
+          "kind": "creator",
+          "slug": "osamu-tezuka"
+        },
+        {
+          "kind": "learn",
+          "slug": "osamu-tezuka-and-modern-manga"
+        }
+      ]
+    },
+    {
+      "number": "TR-300590-25",
+      "year": 2024,
+      "title": "Tezuka: God of Manga",
+      "institution": "Catticus Corporation",
+      "place": "Berkeley, CA",
+      "program": "Media Projects Production",
+      "amount": 600000,
+      "director": "Jason Cohn",
+      "description": "Catticus Corporation seeks production funding for a feature length (80 minute) documentary exploring the extraordinary life and career of Osamu Tezuka (1928-1989), known in Japan as “The God of Manga.” One of the world’s most prolific and influential storytellers, his work is universally credited with elevating Japanese comics and animation to the heights of global popular culture, including in the U.S.",
+      "links": [
+        {
+          "kind": "creator",
+          "slug": "osamu-tezuka"
+        },
+        {
+          "kind": "learn",
+          "slug": "osamu-tezuka-and-modern-manga"
+        }
+      ]
+    }
+  ]
+}

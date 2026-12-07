@@ -11,6 +11,9 @@ import {
   getLibraryBooks,
   getAllLocCharacters,
   LOC_CHARACTERS_RETRIEVED,
+  getAllNehGrants,
+  NEH_RETRIEVED,
+  NEH_DATASET_URL,
   LIBRARY_RETRIEVED,
   COLLECTION_GROUPS,
   locGenreTimeline,
@@ -77,6 +80,12 @@ export default async function OpenDataPage() {
   const characterLists = getAllLocCharacters();
   const characterCount = characterLists.reduce((n, l) => n + l.characters.length, 0);
   const characterSeries = characterLists.length;
+  const grants = getAllNehGrants();
+  const dollarsFmt = (n: number) => '$' + n.toLocaleString('en-US');
+  const tezukaTotal = dollarsFmt(
+    grants.filter((g) => g.links.some((l) => l.slug === 'osamu-tezuka')).reduce((n, g) => n + g.amount, 0),
+  );
+  const napierYear = grants.find((g) => g.number === 'FA-50633-04')?.year;
   const printedBooks = books.filter((b) => b.kind === 'printed').length;
   const booksWithCreators = books.filter((b) => b.creators.length > 0).length;
   const timeline = locGenreTimeline();
@@ -369,6 +378,33 @@ export default async function OpenDataPage() {
           creator&rsquo;s name is linked from the creator&rsquo;s page — {booksWithCreators} of
           them do. Titles are ours to tidy; everything else is as catalogued. Snapshot taken{' '}
           {LIBRARY_RETRIEVED} by <code>scripts/import-smithsonian-library.ts</code>.
+        </p>
+
+        <h2 id="neh-grants">Grants from the National Endowment for the Humanities</h2>
+        <p>
+          The Endowment publishes a record of every grant it has made since 1965. We read every
+          one whose title or description mentions manga, anime, Tezuka, Japanese comics or
+          animation, Hokusai, ukiyo-e or woodblock prints, and kept the {grants.length} that bear on
+          a page here; museum storage and conservation surveys were left out. Federal money for
+          manga itself is recent and small: {tezukaTotal} for a documentary on Osamu Tezuka, in
+          two grants, and before that one fellowship, in {napierYear}, for a book on anime fans.
+          Each grant appears on the page it bears on, with the Endowment&rsquo;s own description
+          where it published one.
+        </p>
+        <ul>
+          {grants.map((g) => (
+            <li key={g.number}>
+              {g.year} — <em>{g.title}</em>, {g.institution} ({dollarsFmt(g.amount)}; {g.number})
+            </li>
+          ))}
+        </ul>
+        <p>
+          Snapshot taken {NEH_RETRIEVED} by <code>scripts/import-neh-grants.ts</code> from the
+          Endowment&rsquo;s{' '}
+          <a href={NEH_DATASET_URL} rel="noopener">
+            decade files on data.gov
+          </a>
+          .
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>

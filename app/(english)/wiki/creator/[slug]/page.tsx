@@ -9,6 +9,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { LocAuthorityPanel } from '@/components/LocAuthorityPanel';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { LibraryBooksPanel } from '@/components/LibraryBooksPanel';
+import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { getLocAuthority, formatLocDate, locYear, type LocAuthority } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import { getCreator, getAllCreators, getWorksByCreator, getWorksBySlugs, getLearnTopic, type Creator, type Work } from '@/lib/education';
@@ -239,6 +240,8 @@ export default async function CreatorPage({ params }: Props) {
       <CollectionStrip kind="creators" slug={creator.slug} className="mt-10" />
 
       <LibraryBooksPanel slug={creator.slug} className="mt-8" />
+
+      <NehGrantsPanel kind="creator" slug={creator.slug} className="mt-6" />
 
       {works.length > 0 && (
         <section className="mt-10 pt-6 border-t border-site-border">

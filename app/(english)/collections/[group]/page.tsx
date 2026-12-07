@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CollectionObjectCard } from '@/components/CollectionObjectCard';
+import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { COLLECTION_GROUPS, getCollectionGroup, getObjectsInGroup, imageUrl, MUSEUMS } from '@/lib/collections';
 import { getLearnTopic, getGlossaryTerm, getCreator } from '@/lib/education';
 import { documentTitle, metaDescription } from '@/lib/seo';
@@ -138,9 +139,12 @@ export default async function CollectionGroupPage({ params }: Props) {
         ))}
       </ul>
 
+      <NehGrantsPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-10" />
+
       <p className="text-sm text-ink-muted dark:text-parchment/55 mt-10 text-center leading-relaxed">
-        Images and records: Smithsonian Open Access, National Museum of Asian Art, CC0. Each
-        picture links to its page at the museum.
+        Images and records: Smithsonian Open Access — the Freer Gallery of Art (National Museum
+        of Asian Art) and Cooper Hewitt, Smithsonian Design Museum — CC0. Each picture links to
+        its page at the museum.
       </p>
 
       <nav className="border-t border-line pt-6 mt-10" aria-label="Other groups">

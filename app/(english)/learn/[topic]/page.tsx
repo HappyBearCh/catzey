@@ -6,6 +6,7 @@ import { OnThisPage } from '@/components/OnThisPage';
 import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headings';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
+import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { notFound } from 'next/navigation';
 import {
@@ -201,6 +202,7 @@ export default async function LearnTopicPage({ params }: Props) {
         <div className="ref-prose mt-12" dangerouslySetInnerHTML={{ __html: reading }} />
       )}
 
+      <NehGrantsPanel kind="learn" slug={topic.slug} className="mt-12" />
       <CollectionStrip kind="learn" slug={topic.slug} className="mt-12" />
 
       <ShelfNeighbours

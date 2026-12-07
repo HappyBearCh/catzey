@@ -7,6 +7,7 @@ import { OnThisPage } from '@/components/OnThisPage';
 import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headings';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
+import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { LocTermsPanel } from '@/components/LocTermsPanel';
 import { getLocTerms } from '@/lib/collections';
 import { UpdatedLine } from '@/components/UpdatedLine';
@@ -225,6 +226,7 @@ export default async function GlossaryTermPage({ params }: Props) {
 
       <LocTermsPanel terms={locTerms} className="mt-10" />
 
+      <NehGrantsPanel kind="glossary" slug={term.slug} className="mt-12" />
       <CollectionStrip kind="glossary" slug={term.slug} className="mt-12" />
 
       <ShelfNeighbours

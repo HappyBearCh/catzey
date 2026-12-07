@@ -5,6 +5,7 @@ import locWorksData from '@/data/loc-works.json';
 import locDatesData from '@/data/loc-dates.json';
 import libraryData from '@/data/smithsonian-library.json';
 import locCharactersData from '@/data/loc-characters.json';
+import nehData from '@/data/neh-grants.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
@@ -34,6 +35,8 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //                                scripts/import-smithsonian-library.ts
 //   data/loc-characters.json    Library of Congress headings for series'
 //                                characters. scripts/import-loc-characters.ts
+//   data/neh-grants.json        National Endowment for the Humanities grants
+//                                bearing on our pages. scripts/import-neh-grants.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -403,4 +406,34 @@ export function getLocCharacters(seriesSlug: string): LocCharacter[] {
 
 export function getAllLocCharacters(): { slug: string; characters: LocCharacter[] }[] {
   return Object.entries(CHARACTERS).map(([slug, characters]) => ({ slug, characters }));
+}
+
+// ── National Endowment for the Humanities grants ─────────────────────────────
+
+export interface NehGrant {
+  number: string;
+  year: number;
+  title: string;
+  institution: string;
+  place: string;
+  program: string;
+  /** Outright plus matching funds awarded, in dollars. */
+  amount: number;
+  director: string | null;
+  /** The Endowment's own project description, when it published one. */
+  description: string | null;
+  links: { kind: 'creator' | 'glossary' | 'collection' | 'learn'; slug: string }[];
+}
+
+const GRANTS = nehData.grants as NehGrant[];
+export const NEH_RETRIEVED: string = nehData.retrieved;
+/** The decade files are listed on data.gov one dataset each; this search lists them all. */
+export const NEH_DATASET_URL = 'https://catalog.data.gov/dataset/?q=NEH+grant+data';
+
+export function getAllNehGrants(): NehGrant[] {
+  return GRANTS;
+}
+
+export function getNehGrantsFor(kind: NehGrant['links'][number]['kind'], slug: string): NehGrant[] {
+  return GRANTS.filter((g) => g.links.some((l) => l.kind === kind && l.slug === slug));
 }
