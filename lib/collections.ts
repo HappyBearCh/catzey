@@ -5,6 +5,7 @@ import locWorksData from '@/data/loc-works.json';
 import locDatesData from '@/data/loc-dates.json';
 import libraryData from '@/data/smithsonian-library.json';
 import locCharactersData from '@/data/loc-characters.json';
+import wikidataCharactersData from '@/data/wikidata-characters.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
 import locMagazinesData from '@/data/loc-magazines.json';
@@ -432,6 +433,28 @@ export function getLocCharacters(seriesSlug: string): LocCharacter[] {
 
 export function getAllLocCharacters(): { slug: string; characters: LocCharacter[] }[] {
   return Object.entries(CHARACTERS).map(([slug, characters]) => ({ slug, characters }));
+}
+
+// ── Characters, from Wikidata ────────────────────────────────────────────────
+
+export interface WikidataCharacter {
+  qid: string;
+  name: string;
+}
+
+const WD_CHARACTERS = wikidataCharactersData.series as Record<string, { qid: string; characters: WikidataCharacter[] }>;
+export const WIKIDATA_CHARACTERS_RETRIEVED: string = wikidataCharactersData.retrieved;
+
+/**
+ * The best-documented characters of a series, as Wikidata names them, most
+ * widely covered first (see scripts/import-wikidata-characters.ts).
+ */
+export function getWikidataCharacters(seriesSlug: string): WikidataCharacter[] {
+  return WD_CHARACTERS[seriesSlug]?.characters ?? [];
+}
+
+export function wikidataUrl(qid: string): string {
+  return `https://www.wikidata.org/wiki/${qid}`;
 }
 
 // ── National Endowment for the Humanities grants ─────────────────────────────

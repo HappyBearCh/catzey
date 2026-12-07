@@ -1,0 +1,1389 @@
+{
+  "source": "Wikidata, characters (P674) of manga items; CC0",
+  "retrieved": "2026-12-07",
+  "series": {
+    "akira": {
+      "qid": "Q91486",
+      "characters": [
+        {
+          "qid": "Q1115803",
+          "name": "Shōtarō Kaneda"
+        },
+        {
+          "qid": "Q7888845",
+          "name": "Tetsuo Shima"
+        },
+        {
+          "qid": "Q5983540",
+          "name": "Colonel Shikishima"
+        }
+      ]
+    },
+    "astro-boy": {
+      "qid": "Q673036",
+      "characters": [
+        {
+          "qid": "Q7576732",
+          "name": "Astro Boy"
+        },
+        {
+          "qid": "Q5304435",
+          "name": "Dr. Tenma"
+        }
+      ]
+    },
+    "attack-on-titan": {
+      "qid": "Q586025",
+      "characters": [
+        {
+          "qid": "Q18206694",
+          "name": "Eren Yeager"
+        },
+        {
+          "qid": "Q30311579",
+          "name": "Mikasa Ackerman"
+        },
+        {
+          "qid": "Q30311583",
+          "name": "Levi Ackerman"
+        },
+        {
+          "qid": "Q97236961",
+          "name": "Hange Zoë"
+        },
+        {
+          "qid": "Q63406576",
+          "name": "Armin Arlert"
+        },
+        {
+          "qid": "Q85977759",
+          "name": "Reiner Braun"
+        }
+      ]
+    },
+    "azumanga-daioh": {
+      "qid": "Q80873",
+      "characters": [
+        {
+          "qid": "Q425899",
+          "name": "Koyomi Mizuhara"
+        },
+        {
+          "qid": "Q497350",
+          "name": "Sakaki"
+        },
+        {
+          "qid": "Q845305",
+          "name": "Tomo Takino"
+        },
+        {
+          "qid": "Q845208",
+          "name": "Ayumu Kasuga"
+        },
+        {
+          "qid": "Q845005",
+          "name": "Chiyo Mihama"
+        },
+        {
+          "qid": "Q845724",
+          "name": "Kagura"
+        }
+      ]
+    },
+    "berserk": {
+      "qid": "Q18558978",
+      "characters": [
+        {
+          "qid": "Q2305538",
+          "name": "Guts"
+        },
+        {
+          "qid": "Q2324009",
+          "name": "Griffith"
+        },
+        {
+          "qid": "Q2940832",
+          "name": "Casca"
+        },
+        {
+          "qid": "Q3687160",
+          "name": "Conrad"
+        },
+        {
+          "qid": "Q3901680",
+          "name": "Foss"
+        },
+        {
+          "qid": "Q3757936",
+          "name": "Gambino"
+        }
+      ]
+    },
+    "black-clover": {
+      "qid": "Q20638503",
+      "characters": [
+        {
+          "qid": "Q108935450",
+          "name": "Asta"
+        }
+      ]
+    },
+    "bocchi-the-rock": {
+      "qid": "Q65235667",
+      "characters": [
+        {
+          "qid": "Q113317037",
+          "name": "Hitori Gotō"
+        },
+        {
+          "qid": "Q113317124",
+          "name": "Ikuyo Kita"
+        },
+        {
+          "qid": "Q113317122",
+          "name": "Ryō Yamada"
+        },
+        {
+          "qid": "Q115924677",
+          "name": "Akubi Hasegawa"
+        },
+        {
+          "qid": "Q115924670",
+          "name": "Eliza Shimizu"
+        },
+        {
+          "qid": "Q115924681",
+          "name": "Fūko Honjō"
+        }
+      ]
+    },
+    "bungo-stray-dogs": {
+      "qid": "Q17215635",
+      "characters": [
+        {
+          "qid": "Q65042993",
+          "name": "Atsushi Nakajima"
+        }
+      ]
+    },
+    "cardcaptor-sakura": {
+      "qid": "Q49182",
+      "characters": [
+        {
+          "qid": "Q2082802",
+          "name": "Sakura Kinomoto"
+        },
+        {
+          "qid": "Q705039",
+          "name": "Syaoran Li"
+        },
+        {
+          "qid": "Q2719427",
+          "name": "Tomoyo Daidouji"
+        },
+        {
+          "qid": "Q18414777",
+          "name": "Meiling Li"
+        },
+        {
+          "qid": "Q3045555",
+          "name": "Tōya Kinomoto"
+        },
+        {
+          "qid": "Q8777000",
+          "name": "Eriol Hiiragizawa"
+        }
+      ]
+    },
+    "chainsaw-man": {
+      "qid": "Q65240543",
+      "characters": [
+        {
+          "qid": "Q112130774",
+          "name": "Makima"
+        },
+        {
+          "qid": "Q112225524",
+          "name": "Power"
+        },
+        {
+          "qid": "Q111981867",
+          "name": "Denji"
+        },
+        {
+          "qid": "Q134454509",
+          "name": "Reze"
+        },
+        {
+          "qid": "Q136720920",
+          "name": "Aki Hayakawa"
+        }
+      ]
+    },
+    "chobits": {
+      "qid": "Q221369",
+      "characters": [
+        {
+          "qid": "Q2640168",
+          "name": "Chii"
+        }
+      ]
+    },
+    "city-hunter": {
+      "qid": "Q714064",
+      "characters": [
+        {
+          "qid": "Q3454058",
+          "name": "Ryo Saeba"
+        }
+      ]
+    },
+    "crayon-shin-chan": {
+      "qid": "Q120300",
+      "characters": [
+        {
+          "qid": "Q1134585",
+          "name": "Hiroshi Nohara"
+        },
+        {
+          "qid": "Q377368",
+          "name": "Misae Nohara"
+        },
+        {
+          "qid": "Q608166",
+          "name": "Shinnosuke Nohara"
+        },
+        {
+          "qid": "Q1134589",
+          "name": "Himawari Nohara"
+        },
+        {
+          "qid": "Q864782",
+          "name": "Action Mask"
+        },
+        {
+          "qid": "Q1048721",
+          "name": "Shiro"
+        }
+      ]
+    },
+    "dandadan": {
+      "qid": "Q108069627",
+      "characters": [
+        {
+          "qid": "Q130756012",
+          "name": "Aira Shiratori"
+        },
+        {
+          "qid": "Q130427589",
+          "name": "Ken Takakura"
+        },
+        {
+          "qid": "Q130427588",
+          "name": "Momo Ayase"
+        },
+        {
+          "qid": "Q131259447",
+          "name": "Turbo Granny"
+        }
+      ]
+    },
+    "death-note": {
+      "qid": "Q1834",
+      "characters": [
+        {
+          "qid": "Q843545",
+          "name": "Light Yagami"
+        },
+        {
+          "qid": "Q52863",
+          "name": "L"
+        },
+        {
+          "qid": "Q687038",
+          "name": "Misa Amane"
+        },
+        {
+          "qid": "Q2328583",
+          "name": "Ryuk"
+        },
+        {
+          "qid": "Q1060178",
+          "name": "Mello"
+        },
+        {
+          "qid": "Q138008",
+          "name": "Near"
+        }
+      ]
+    },
+    "demon-slayer": {
+      "qid": "Q24862683",
+      "characters": [
+        {
+          "qid": "Q85805158",
+          "name": "Tanjirō Kamado"
+        },
+        {
+          "qid": "Q109767984",
+          "name": "Nezuko Kamado"
+        },
+        {
+          "qid": "Q116252649",
+          "name": "Muzan Kibutsuji"
+        },
+        {
+          "qid": "Q130425850",
+          "name": "Giyū Tomioka"
+        },
+        {
+          "qid": "Q109321740",
+          "name": "Zenitsu Agatsuma"
+        },
+        {
+          "qid": "Q109321822",
+          "name": "Inosuke Hashibira"
+        }
+      ]
+    },
+    "detective-conan": {
+      "qid": "Q3853685",
+      "characters": [
+        {
+          "qid": "Q844697",
+          "name": "Shinichi Kudo"
+        },
+        {
+          "qid": "Q1191249",
+          "name": "Ran Mouri"
+        },
+        {
+          "qid": "Q1332798",
+          "name": "Kaito Kuroba"
+        },
+        {
+          "qid": "Q1148698",
+          "name": "Ai Haibara"
+        },
+        {
+          "qid": "Q599685",
+          "name": "Kogoro Mori"
+        },
+        {
+          "qid": "Q389206",
+          "name": "Heiji Hattori"
+        }
+      ]
+    },
+    "doraemon": {
+      "qid": "Q235311",
+      "characters": [
+        {
+          "qid": "Q1186309",
+          "name": "Doraemon"
+        },
+        {
+          "qid": "Q1367960",
+          "name": "Nobita Nobi"
+        },
+        {
+          "qid": "Q977511",
+          "name": "Shizuka Minamoto"
+        },
+        {
+          "qid": "Q1186404",
+          "name": "Suneo Honekawa"
+        },
+        {
+          "qid": "Q1134950",
+          "name": "Takeshi Goda"
+        },
+        {
+          "qid": "Q2625107",
+          "name": "Dorami"
+        }
+      ]
+    },
+    "dr-stone": {
+      "qid": "Q38275959",
+      "characters": [
+        {
+          "qid": "Q109973312",
+          "name": "Senku Ishigami"
+        }
+      ]
+    },
+    "fairy-tail": {
+      "qid": "Q18796",
+      "characters": [
+        {
+          "qid": "Q2569922",
+          "name": "Natsu Dragneel"
+        }
+      ]
+    },
+    "fire-force": {
+      "qid": "Q24636973",
+      "characters": [
+        {
+          "qid": "Q86011697",
+          "name": "Shinra Kusakabe"
+        }
+      ]
+    },
+    "frieren": {
+      "qid": "Q98642652",
+      "characters": [
+        {
+          "qid": "Q104144455",
+          "name": "Frieren"
+        },
+        {
+          "qid": "Q121302212",
+          "name": "Fern"
+        },
+        {
+          "qid": "Q121302214",
+          "name": "Stark"
+        }
+      ]
+    },
+    "fruits-basket": {
+      "qid": "Q216204",
+      "characters": [
+        {
+          "qid": "Q550184",
+          "name": "Tohru Honda"
+        }
+      ]
+    },
+    "fullmetal-alchemist": {
+      "qid": "Q189562",
+      "characters": [
+        {
+          "qid": "Q987751",
+          "name": "Edward Elric"
+        },
+        {
+          "qid": "Q661225",
+          "name": "Alphonse Elric"
+        },
+        {
+          "qid": "Q7475675",
+          "name": "Shou Tucker"
+        }
+      ]
+    },
+    "gegege-no-kitaro": {
+      "qid": "Q1368693",
+      "characters": [
+        {
+          "qid": "Q11673431",
+          "name": "Kitarō"
+        },
+        {
+          "qid": "Q10863853",
+          "name": "Ittan-Momen"
+        },
+        {
+          "qid": "Q10944137",
+          "name": "Konaki-Jijii"
+        },
+        {
+          "qid": "Q11581571",
+          "name": "Medama-Oyaji"
+        },
+        {
+          "qid": "Q11572006",
+          "name": "Neko-Musume"
+        },
+        {
+          "qid": "Q11180069",
+          "name": "Nezumi-Otoko"
+        }
+      ]
+    },
+    "haikyu": {
+      "qid": "Q326642",
+      "characters": [
+        {
+          "qid": "Q106126397",
+          "name": "Shōyō Hinata"
+        },
+        {
+          "qid": "Q108806364",
+          "name": "Tobio Kageyama"
+        }
+      ]
+    },
+    "hayate-the-combat-butler": {
+      "qid": "Q116122",
+      "characters": [
+        {
+          "qid": "Q707418",
+          "name": "Hayate Ayasaki"
+        },
+        {
+          "qid": "Q5369216",
+          "name": "Hinagiku Katsura"
+        },
+        {
+          "qid": "Q6149204",
+          "name": "Nagi Sanzenin"
+        }
+      ]
+    },
+    "heavenly-delusion": {
+      "qid": "Q65259003",
+      "characters": [
+        {
+          "qid": "Q121863275",
+          "name": "Maru"
+        }
+      ]
+    },
+    "hells-paradise": {
+      "qid": "Q65256469",
+      "characters": [
+        {
+          "qid": "Q115807208",
+          "name": "Yuzuriha"
+        },
+        {
+          "qid": "Q115806771",
+          "name": "Gabimaru"
+        },
+        {
+          "qid": "Q115806980",
+          "name": "Yamada Asaemon Sagiri"
+        }
+      ]
+    },
+    "initial-d": {
+      "qid": "Q164883",
+      "characters": [
+        {
+          "qid": "Q11623287",
+          "name": "Takumi Fujiwara"
+        },
+        {
+          "qid": "Q21837021",
+          "name": "Bunta Fujiwara"
+        },
+        {
+          "qid": "Q15901648",
+          "name": "Keisuke Takahashi"
+        },
+        {
+          "qid": "Q21837027",
+          "name": "Ryōsuke Takahashi"
+        }
+      ]
+    },
+    "inuyasha": {
+      "qid": "Q182056",
+      "characters": [
+        {
+          "qid": "Q858425",
+          "name": "Inuyasha"
+        },
+        {
+          "qid": "Q934495",
+          "name": "Kagome Higurashi"
+        },
+        {
+          "qid": "Q1069859",
+          "name": "Sesshomaru"
+        },
+        {
+          "qid": "Q497826",
+          "name": "Miroku"
+        },
+        {
+          "qid": "Q499126",
+          "name": "Sango"
+        },
+        {
+          "qid": "Q4859616",
+          "name": "Shippō"
+        }
+      ]
+    },
+    "jujutsu-kaisen": {
+      "qid": "Q55522899",
+      "characters": [
+        {
+          "qid": "Q105037411",
+          "name": "Satoru Gojo"
+        },
+        {
+          "qid": "Q105037387",
+          "name": "Yuji Itadori"
+        },
+        {
+          "qid": "Q105037399",
+          "name": "Megumi Fushiguro"
+        },
+        {
+          "qid": "Q105152624",
+          "name": "Maki Zen'in"
+        },
+        {
+          "qid": "Q105037400",
+          "name": "Nobara Kugisaki"
+        },
+        {
+          "qid": "Q109916309",
+          "name": "Yūta Okkotsu"
+        }
+      ]
+    },
+    "k-on": {
+      "qid": "Q482482",
+      "characters": [
+        {
+          "qid": "Q3858633",
+          "name": "Mio Akiyama"
+        },
+        {
+          "qid": "Q3631585",
+          "name": "Azusa Nakano"
+        },
+        {
+          "qid": "Q4023191",
+          "name": "Yui Hirasawa"
+        },
+        {
+          "qid": "Q3937809",
+          "name": "Ritsu Tainaka"
+        },
+        {
+          "qid": "Q4000019",
+          "name": "Tsumugi Kotobuki"
+        },
+        {
+          "qid": "Q15520173",
+          "name": "Ui Hirasawa"
+        }
+      ]
+    },
+    "kaguya-sama-love-is-war": {
+      "qid": "Q24867647",
+      "characters": [
+        {
+          "qid": "Q94579116",
+          "name": "Chika Fujiwara"
+        },
+        {
+          "qid": "Q94578998",
+          "name": "Kaguya Shinomiya"
+        },
+        {
+          "qid": "Q94579119",
+          "name": "Ai Hayasaka"
+        }
+      ]
+    },
+    "kimagure-orange-road": {
+      "qid": "Q1053317",
+      "characters": [
+        {
+          "qid": "Q3817749",
+          "name": "Kyōsuke Kasuga"
+        }
+      ]
+    },
+    "lupin-iii": {
+      "qid": "Q25210849",
+      "characters": [
+        {
+          "qid": "Q2294962",
+          "name": "Arsène Lupin III"
+        },
+        {
+          "qid": "Q771880",
+          "name": "Daisuke Jigen"
+        },
+        {
+          "qid": "Q3754109",
+          "name": "Fujiko Mine"
+        },
+        {
+          "qid": "Q1454316",
+          "name": "Kōichi Zenigata"
+        },
+        {
+          "qid": "Q3772786",
+          "name": "Goemon Ishikawa XIII"
+        }
+      ]
+    },
+    "maison-ikkoku": {
+      "qid": "Q862351",
+      "characters": [
+        {
+          "qid": "Q3817746",
+          "name": "Kyoko Otonashi"
+        },
+        {
+          "qid": "Q4023331",
+          "name": "Yuusaku Godai"
+        },
+        {
+          "qid": "Q3607318",
+          "name": "Akemi Roppongi"
+        },
+        {
+          "qid": "Q3791609",
+          "name": "Ibuki Yagami"
+        },
+        {
+          "qid": "Q3959853",
+          "name": "Shun Mitaka"
+        },
+        {
+          "qid": "Q4022920",
+          "name": "Yotsuya"
+        }
+      ]
+    },
+    "miss-kobayashis-dragon-maid": {
+      "qid": "Q17991408",
+      "characters": [
+        {
+          "qid": "Q107557036",
+          "name": "Kanna Kamui"
+        },
+        {
+          "qid": "Q107557034",
+          "name": "Kobayashi"
+        },
+        {
+          "qid": "Q107557092",
+          "name": "Lucoa"
+        },
+        {
+          "qid": "Q107557035",
+          "name": "Tohru"
+        }
+      ]
+    },
+    "mob-psycho-100": {
+      "qid": "Q11344543",
+      "characters": [
+        {
+          "qid": "Q55735213",
+          "name": "Shigeo Kageyama"
+        },
+        {
+          "qid": "Q55729408",
+          "name": "Arataka Reigen"
+        }
+      ]
+    },
+    "monster": {
+      "qid": "Q858384",
+      "characters": [
+        {
+          "qid": "Q3808816",
+          "name": "Johan Liebert"
+        },
+        {
+          "qid": "Q16027699",
+          "name": "Kenzo Tenma"
+        },
+        {
+          "qid": "Q3735115",
+          "name": "Eva Heinemann"
+        },
+        {
+          "qid": "Q3877053",
+          "name": "Nina Fortner"
+        },
+        {
+          "qid": "Q4020666",
+          "name": "Wolfgang Grimmer"
+        }
+      ]
+    },
+    "my-dress-up-darling": {
+      "qid": "Q65235036",
+      "characters": [
+        {
+          "qid": "Q112136813",
+          "name": "Marin Kitagawa"
+        },
+        {
+          "qid": "Q112136810",
+          "name": "Wakana Gojo"
+        }
+      ]
+    },
+    "my-hero-academia": {
+      "qid": "Q18047903",
+      "characters": [
+        {
+          "qid": "Q65037327",
+          "name": "Izuku Midoriya"
+        },
+        {
+          "qid": "Q104051327",
+          "name": "Katsuki Bakugo"
+        },
+        {
+          "qid": "Q112053248",
+          "name": "Ochaco Uraraka"
+        },
+        {
+          "qid": "Q65152141",
+          "name": "Shoto Todoroki"
+        },
+        {
+          "qid": "Q63109256",
+          "name": "All Might"
+        },
+        {
+          "qid": "Q101506971",
+          "name": "Dabi"
+        }
+      ]
+    },
+    "naruto": {
+      "qid": "Q26971382",
+      "characters": [
+        {
+          "qid": "Q931",
+          "name": "Naruto Uzumaki"
+        },
+        {
+          "qid": "Q1740",
+          "name": "Sasuke Uchiha"
+        },
+        {
+          "qid": "Q203240",
+          "name": "Sakura Haruno"
+        },
+        {
+          "qid": "Q1767",
+          "name": "Kakashi Hatake"
+        },
+        {
+          "qid": "Q1043344",
+          "name": "Itachi Uchiha"
+        },
+        {
+          "qid": "Q221196",
+          "name": "Gaara"
+        }
+      ]
+    },
+    "nausicaa-of-the-valley-of-the-wind": {
+      "qid": "Q95047",
+      "characters": [
+        {
+          "qid": "Q3337177",
+          "name": "Nausicaä"
+        }
+      ]
+    },
+    "negima": {
+      "qid": "Q642944",
+      "characters": [
+        {
+          "qid": "Q2519702",
+          "name": "Negi Springfield"
+        }
+      ]
+    },
+    "neon-genesis-evangelion": {
+      "qid": "Q1977621",
+      "characters": [
+        {
+          "qid": "Q1140524",
+          "name": "Rei Ayanami"
+        },
+        {
+          "qid": "Q1143582",
+          "name": "Shinji Ikari"
+        },
+        {
+          "qid": "Q1355816",
+          "name": "Asuka Langley Soryu"
+        },
+        {
+          "qid": "Q1203370",
+          "name": "Misato Katsuragi"
+        },
+        {
+          "qid": "Q16182993",
+          "name": "Kaworu Nagisa"
+        },
+        {
+          "qid": "Q2721109",
+          "name": "Gendo Ikari"
+        }
+      ]
+    },
+    "one-piece": {
+      "qid": "Q28667972",
+      "characters": [
+        {
+          "qid": "Q477948",
+          "name": "Monkey D. Luffy"
+        },
+        {
+          "qid": "Q858432",
+          "name": "Roronoa Zoro"
+        },
+        {
+          "qid": "Q877964",
+          "name": "Nami"
+        },
+        {
+          "qid": "Q1190653",
+          "name": "Nico Robin"
+        },
+        {
+          "qid": "Q1061765",
+          "name": "Sanji"
+        },
+        {
+          "qid": "Q1152213",
+          "name": "Tony Tony Chopper"
+        }
+      ]
+    },
+    "oshi-no-ko": {
+      "qid": "Q97310775",
+      "characters": [
+        {
+          "qid": "Q110713922",
+          "name": "Ai Hoshino"
+        },
+        {
+          "qid": "Q118062992",
+          "name": "Kana Arima"
+        },
+        {
+          "qid": "Q110713919",
+          "name": "Ruby Hoshino"
+        },
+        {
+          "qid": "Q110713918",
+          "name": "Aquamarine Hoshino"
+        }
+      ]
+    },
+    "ouran-high-school-host-club": {
+      "qid": "Q327773",
+      "characters": [
+        {
+          "qid": "Q11681989",
+          "name": "Haruhi Fujioka"
+        },
+        {
+          "qid": "Q124038550",
+          "name": "Tamaki Suoh"
+        }
+      ]
+    },
+    "princess-knight": {
+      "qid": "Q2004363",
+      "characters": [
+        {
+          "qid": "Q11304992",
+          "name": "Sapphire"
+        }
+      ]
+    },
+    "ranma-half": {
+      "qid": "Q272015",
+      "characters": [
+        {
+          "qid": "Q699792",
+          "name": "Ranma Saotome"
+        },
+        {
+          "qid": "Q2755010",
+          "name": "Akane Tendo"
+        },
+        {
+          "qid": "Q1156466",
+          "name": "Kasumi Tendo"
+        },
+        {
+          "qid": "Q611892",
+          "name": "Ryoga Hibiki"
+        },
+        {
+          "qid": "Q496871",
+          "name": "Mousse"
+        },
+        {
+          "qid": "Q6557222",
+          "name": "Nodoka Saotome"
+        }
+      ]
+    },
+    "rave-master": {
+      "qid": "Q6294066",
+      "characters": [
+        {
+          "qid": "Q113518849",
+          "name": "Haru Glory"
+        }
+      ]
+    },
+    "saiki-k": {
+      "qid": "Q11180148",
+      "characters": [
+        {
+          "qid": "Q89122679",
+          "name": "Saiki Kusuo"
+        }
+      ]
+    },
+    "sailor-moon": {
+      "qid": "Q1643098",
+      "characters": [
+        {
+          "qid": "Q757015",
+          "name": "Usagi Tsukino"
+        }
+      ]
+    },
+    "saint-seiya": {
+      "qid": "Q275956",
+      "characters": [
+        {
+          "qid": "Q2712881",
+          "name": "Andromeda Shun"
+        },
+        {
+          "qid": "Q2712873",
+          "name": "Dragon Shiryū"
+        },
+        {
+          "qid": "Q2441117",
+          "name": "Pegasus Seiya"
+        },
+        {
+          "qid": "Q2629394",
+          "name": "Saori Kido"
+        },
+        {
+          "qid": "Q2712498",
+          "name": "Cygnus Hyōga"
+        },
+        {
+          "qid": "Q2712866",
+          "name": "Phoenix Ikki"
+        }
+      ]
+    },
+    "sakamoto-days": {
+      "qid": "Q105087026",
+      "characters": [
+        {
+          "qid": "Q131351096",
+          "name": "Taro Sakamoto"
+        }
+      ]
+    },
+    "shaman-king": {
+      "qid": "Q219610",
+      "characters": [
+        {
+          "qid": "Q2618999",
+          "name": "Anna Kyoyama"
+        },
+        {
+          "qid": "Q2613152",
+          "name": "Yoh Asakura"
+        },
+        {
+          "qid": "Q822223",
+          "name": "Hao Asakura"
+        },
+        {
+          "qid": "Q3782944",
+          "name": "Hana Asakura"
+        },
+        {
+          "qid": "Q916862",
+          "name": "Lyserg Diethel"
+        },
+        {
+          "qid": "Q1751181",
+          "name": "Amidamaru"
+        }
+      ]
+    },
+    "slam-dunk": {
+      "qid": "Q714760",
+      "characters": [
+        {
+          "qid": "Q1075517",
+          "name": "Hanamichi Sakuragi"
+        },
+        {
+          "qid": "Q1075509",
+          "name": "Kaede Rukawa"
+        },
+        {
+          "qid": "Q842338",
+          "name": "Takenori Akagi"
+        },
+        {
+          "qid": "Q1041047",
+          "name": "Hisashi Mitsui"
+        },
+        {
+          "qid": "Q1041054",
+          "name": "Ryota Miyagi"
+        },
+        {
+          "qid": "Q15936055",
+          "name": "Haruko Akagi"
+        }
+      ]
+    },
+    "soul-eater": {
+      "qid": "Q537389",
+      "characters": [
+        {
+          "qid": "Q3704333",
+          "name": "Death the Kid"
+        },
+        {
+          "qid": "Q3843626",
+          "name": "Maka Albarn"
+        },
+        {
+          "qid": "Q3640766",
+          "name": "Black Star"
+        },
+        {
+          "qid": "Q3965333",
+          "name": "Soul Evans"
+        }
+      ]
+    },
+    "spy-x-family": {
+      "qid": "Q65231576",
+      "characters": [
+        {
+          "qid": "Q110177681",
+          "name": "Anya Forger"
+        },
+        {
+          "qid": "Q110177680",
+          "name": "Loid Forger"
+        },
+        {
+          "qid": "Q110177683",
+          "name": "Yor Forger"
+        },
+        {
+          "qid": "Q111806078",
+          "name": "Yuri Briar"
+        }
+      ]
+    },
+    "teasing-master-takagi-san": {
+      "qid": "Q24862454",
+      "characters": [
+        {
+          "qid": "Q110794619",
+          "name": "Takagi"
+        }
+      ]
+    },
+    "the-promised-neverland": {
+      "qid": "Q28682687",
+      "characters": [
+        {
+          "qid": "Q114243628",
+          "name": "Emma"
+        }
+      ]
+    },
+    "the-quintessential-quintuplets": {
+      "qid": "Q38277250",
+      "characters": [
+        {
+          "qid": "Q61998478",
+          "name": "Miku Nakano"
+        },
+        {
+          "qid": "Q61937796",
+          "name": "Nino Nakano"
+        },
+        {
+          "qid": "Q104664021",
+          "name": "Ichika Nakano"
+        },
+        {
+          "qid": "Q104664052",
+          "name": "Itsuki Nakano"
+        },
+        {
+          "qid": "Q104664041",
+          "name": "Yotsuba Nakano"
+        }
+      ]
+    },
+    "the-rose-of-versailles": {
+      "qid": "Q699631",
+      "characters": [
+        {
+          "qid": "Q2344687",
+          "name": "Oscar François de Jarjayes"
+        },
+        {
+          "qid": "Q6421717",
+          "name": "André Grandier"
+        },
+        {
+          "qid": "Q11350258",
+          "name": "Rosalie La Morlière"
+        },
+        {
+          "qid": "Q3847129",
+          "name": "Marie Antoinette"
+        }
+      ]
+    },
+    "the-seven-deadly-sins": {
+      "qid": "Q9048543",
+      "characters": [
+        {
+          "qid": "Q54874762",
+          "name": "Meliodas"
+        },
+        {
+          "qid": "Q54874092",
+          "name": "Diane"
+        },
+        {
+          "qid": "Q106824957",
+          "name": "Ban"
+        },
+        {
+          "qid": "Q106956305",
+          "name": "King"
+        },
+        {
+          "qid": "Q48782374",
+          "name": "Merlin"
+        }
+      ]
+    },
+    "urusei-yatsura": {
+      "qid": "Q715723",
+      "characters": [
+        {
+          "qid": "Q2300752",
+          "name": "Lum Invader"
+        },
+        {
+          "qid": "Q3627880",
+          "name": "Ataru Moroboshi"
+        },
+        {
+          "qid": "Q9303252",
+          "name": "Ryuunosuke Fujinami"
+        },
+        {
+          "qid": "Q5962441",
+          "name": "Shinobu Miyake"
+        },
+        {
+          "qid": "Q4388000",
+          "name": "Shutaro Mendo"
+        },
+        {
+          "qid": "Q3817421",
+          "name": "Kurama"
+        }
+      ]
+    },
+    "vampire-knight": {
+      "qid": "Q270595",
+      "characters": [
+        {
+          "qid": "Q15131040",
+          "name": "Yūki Cross"
+        },
+        {
+          "qid": "Q12731665",
+          "name": "Zero Kiryu"
+        }
+      ]
+    },
+    "xxxholic": {
+      "qid": "Q308035",
+      "characters": [
+        {
+          "qid": "Q2298337",
+          "name": "Yūko Ichihara"
+        },
+        {
+          "qid": "Q15630284",
+          "name": "Kimihiro Watanuki"
+        }
+      ]
+    },
+    "yotsuba": {
+      "qid": "Q390279",
+      "characters": [
+        {
+          "qid": "Q1159297",
+          "name": "Danbo"
+        },
+        {
+          "qid": "Q8056421",
+          "name": "Yotsuba Koiwai"
+        }
+      ]
+    },
+    "yu-gi-oh": {
+      "qid": "Q4023139",
+      "characters": [
+        {
+          "qid": "Q4022471",
+          "name": "Yami Yugi"
+        }
+      ]
+    },
+    "yu-yu-hakusho": {
+      "qid": "Q18225473",
+      "characters": [
+        {
+          "qid": "Q3272545",
+          "name": "Hiei"
+        },
+        {
+          "qid": "Q1122114",
+          "name": "Kurama"
+        },
+        {
+          "qid": "Q4388204",
+          "name": "Yusuke Urameshi"
+        },
+        {
+          "qid": "Q4388502",
+          "name": "Kazuma Kuwabara"
+        },
+        {
+          "qid": "Q17217577",
+          "name": "Genkai"
+        },
+        {
+          "qid": "Q18276574",
+          "name": "Koenma"
+        }
+      ]
+    }
+  }
+}

@@ -11,7 +11,7 @@ import { notFound } from 'next/navigation';
 import { SafeImage } from '@/components/SafeImage';
 import { getWork, getAllWorks, workRun, getCreatorsBySlugs, getSimilarWorks, getLearnTopic, type Work, type Creator } from '@/lib/education';
 import { getGenreInfo } from '@/lib/genre-info';
-import { getLocWork, getLocCharacters } from '@/lib/collections';
+import { getLocWork, getLocCharacters, getWikidataCharacters, wikidataUrl } from '@/lib/collections';
 import { LocWorkPanel } from '@/components/LocWorkPanel';
 import { LocCharactersPanel } from '@/components/LocCharactersPanel';
 
@@ -142,6 +142,21 @@ function quickAnswers(work: Work, creators: Creator[]): { question: string; answ
     qa.push({ question: `Who created ${t}?`, answer });
   }
 
+  const cast = getWikidataCharacters(work.slug);
+  if (cast.length > 1) {
+    // Ranked by how many Wikipedias cover each, so the answer says so rather
+    // than claiming to know who matters most to the story.
+    qa.push({
+      question: `Who are the main characters in ${t}?`,
+      answer: `The characters of ${t} with the widest coverage, by Wikidata's count of encyclopedia articles, are ${list(cast.map((c) => c.name))}.`,
+    });
+  } else if (cast.length === 1) {
+    qa.push({
+      question: `Who is the main character of ${t}?`,
+      answer: `Of the characters of ${t}, the one with encyclopedia articles of their own, by Wikidata's count, is ${cast[0].name}.`,
+    });
+  }
+
   if (work.magazine) {
     // Several magazines means the series moved, in the order recorded — not
     // that it ran in all of them at once.
@@ -175,6 +190,7 @@ export default async function WorkPage({ params }: Props) {
   const creators = await getCreatorsBySlugs(work.creatorSlugs);
   const run = workRun(work);
   const answers = quickAnswers(work, creators);
+  const cast = getWikidataCharacters(work.slug);
   const similar = getSimilarWorks(work);
   const loc = getLocWork(work.slug);
   const split = splitReading(work.body);
@@ -215,6 +231,9 @@ export default async function WorkPage({ params }: Props) {
         name: c.name,
         url: `${BASE}/wiki/creator/${c.slug}`,
       })),
+    }),
+    ...(cast.length > 0 && {
+      character: cast.map((c) => ({ '@type': 'Person', name: c.name, sameAs: wikidataUrl(c.qid) })),
     }),
     inLanguage: 'ja',
     // The Library of Congress's record for the original is the same work; the
