@@ -1,0 +1,162 @@
+{
+  "source": "Library of Congress Name Authority File, magazine, department and series records (id.loc.gov)",
+  "retrieved": "2026-12-07",
+  "magazines": {
+    "weekly-shonen-jump": [
+      {
+        "lccn": "nr95028041",
+        "uri": "https://id.loc.gov/authorities/names/nr95028041",
+        "role": "magazine",
+        "heading": "Shōnen janpu",
+        "native": "少年ジャンプ",
+        "created": "1995-08-01",
+        "madeBy": "United States, Library of Congress, Regional and Cooperative Cataloging Division",
+        "isLoc": true,
+        "citedFrom": "Nishimura, S. Saraba waga seishun no \"Shōnen janpu\", 1994",
+        "citedSeries": null
+      },
+      {
+        "lccn": "no2025038712",
+        "uri": "https://id.loc.gov/authorities/names/no2025038712",
+        "role": "department",
+        "heading": "Shūkan Shōnen Janpu Henshūbu",
+        "native": "週刊少年ジャンプ編集部",
+        "created": "2025-04-01",
+        "madeBy": "Duke University",
+        "isLoc": false,
+        "citedFrom": "Kakitai o shinjiru, 2021",
+        "citedSeries": null
+      },
+      {
+        "lccn": "no2023051007",
+        "uri": "https://id.loc.gov/authorities/names/no2023051007",
+        "role": "department",
+        "heading": "Weekly Shonen Jump (Firm)",
+        "native": null,
+        "created": "2023-05-05",
+        "madeBy": "Follett Content Solutions, LLC",
+        "isLoc": false,
+        "citedFrom": "The Shonen jump guide to making manga, c2022",
+        "citedSeries": null
+      },
+      {
+        "lccn": "nr98006112",
+        "uri": "https://id.loc.gov/authorities/names/nr98006112",
+        "role": "line",
+        "heading": "Jump comics",
+        "native": "ジャンプ・コミックス",
+        "created": "1998-02-19",
+        "madeBy": "Cornell University",
+        "isLoc": false,
+        "citedFrom": "Dokutā Suranpu, 1980-1985",
+        "citedSeries": "dr-slump"
+      }
+    ],
+    "shonen-jump-plus": [
+      {
+        "lccn": "no2022140554",
+        "uri": "https://id.loc.gov/authorities/names/no2022140554",
+        "role": "line",
+        "heading": "Jump comics+",
+        "native": null,
+        "created": "2022-11-18",
+        "madeBy": "Follett Content Solutions, LLC",
+        "isLoc": false,
+        "citedFrom": "Endō, Tatsuya. Spy x family. 2, 2019",
+        "citedSeries": "spy-x-family"
+      }
+    ],
+    "weekly-shonen-magazine": [
+      {
+        "lccn": "no2009187825",
+        "uri": "https://id.loc.gov/authorities/names/no2009187825",
+        "role": "magazine",
+        "heading": "Shōnen magajin",
+        "native": "週刊少年マガジン",
+        "created": "2009-11-20",
+        "madeBy": "Indiana University",
+        "isLoc": false,
+        "citedFrom": "Mizuki Shigeru yōkai daigahō, 2008",
+        "citedSeries": null
+      },
+      {
+        "lccn": "n2007056774",
+        "uri": "https://id.loc.gov/authorities/names/n2007056774",
+        "role": "department",
+        "heading": "Kōdansha. Shūkan Shōnen Magajin Henshūbu",
+        "native": null,
+        "created": "2007-08-10",
+        "madeBy": "United States, Library of Congress",
+        "isLoc": true,
+        "citedFrom": "CLAMP (Mangaka group). Tsubasa. Character guide, c2006",
+        "citedSeries": null
+      },
+      {
+        "lccn": "no2023069925",
+        "uri": "https://id.loc.gov/authorities/names/no2023069925",
+        "role": "line",
+        "heading": "Kōdansha komikkusu shūkan shōnen magajin",
+        "native": "講談社コミックス週刊少年マガジン",
+        "created": "2023-06-20",
+        "madeBy": "Follett Content Solutions, LLC",
+        "isLoc": false,
+        "citedFrom": "Wakui, Ken. [Tokyo ribenjazu]. 1 = Tokyo revengers. 1, 2017",
+        "citedSeries": "tokyo-revengers"
+      }
+    ],
+    "weekly-shonen-sunday": [
+      {
+        "lccn": "nr98012769",
+        "uri": "https://id.loc.gov/authorities/names/nr98012769",
+        "role": "line",
+        "heading": "Shōnen Sandē komikkusu",
+        "native": "少年サンデーコミックス",
+        "created": "1998-04-07",
+        "madeBy": "Cornell University",
+        "isLoc": false,
+        "citedFrom": "Tatchi, 1981-1987",
+        "citedSeries": "touch"
+      }
+    ],
+    "weekly-shonen-champion": [
+      {
+        "lccn": "no2024042865",
+        "uri": "https://id.loc.gov/authorities/names/no2024042865",
+        "role": "line",
+        "heading": "Shōnen chanpion komikkusu",
+        "native": "少年チャンピオン・コミックス",
+        "created": "2024-04-17",
+        "madeBy": "Brigham Young University, Harold B. Lee Library",
+        "isLoc": false,
+        "citedFrom": "Burakku jakku, 2004-2005",
+        "citedSeries": "black-jack"
+      }
+    ],
+    "monthly-afternoon": [
+      {
+        "lccn": "no2004037256",
+        "uri": "https://id.loc.gov/authorities/names/no2004037256",
+        "role": "line",
+        "heading": "Afutanūn KC derakkusu",
+        "native": null,
+        "created": "2004-04-19",
+        "madeBy": "Indiana University",
+        "isLoc": false,
+        "citedFrom": "Kiiroi hon, 2002",
+        "citedSeries": null
+      },
+      {
+        "lccn": "no2015002680",
+        "uri": "https://id.loc.gov/authorities/names/no2015002680",
+        "role": "line",
+        "heading": "Afternoon KC",
+        "native": null,
+        "created": "2015-01-08",
+        "madeBy": "Columbia University, East Asiatic Library",
+        "isLoc": false,
+        "citedFrom": "Hajimari no haru, 2013-",
+        "citedSeries": null
+      }
+    ]
+  }
+}

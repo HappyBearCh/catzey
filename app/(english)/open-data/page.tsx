@@ -13,6 +13,8 @@ import {
   LOC_CHARACTERS_RETRIEVED,
   getAllNehGrants,
   getLocClasses,
+  getAllLocMagazineRecords,
+  LOC_MAGAZINES_RETRIEVED,
   LOC_CLASSES_RETRIEVED,
   classMonth,
   timelineKey,
@@ -84,6 +86,11 @@ export default async function OpenDataPage() {
   const characterLists = getAllLocCharacters();
   const characterCount = characterLists.reduce((n, l) => n + l.characters.length, 0);
   const characterSeries = characterLists.length;
+  const magazineLists = getAllLocMagazineRecords();
+  const magazineEntries = magazineLists.length;
+  const withMagazineRecord = magazineLists.filter((m) => m.records.some((r) => r.role === 'magazine')).length;
+  const magazineRecordCount = magazineLists.reduce((n, m) => n + m.records.length, 0);
+  const magazineSeriesLinks = magazineLists.reduce((n, m) => n + m.records.filter((r) => r.citedSeries).length, 0);
   const grants = getAllNehGrants();
   const dollarsFmt = (n: number) => '$' + n.toLocaleString('en-US');
   const tezukaTotal = dollarsFmt(
@@ -334,6 +341,16 @@ export default async function OpenDataPage() {
           Urasawa&rsquo;s <em>Pluto</em> and Marvel&rsquo;s Phoenix off Tezuka&rsquo;s. The yield is
           small: {characterCount} characters across {characterSeries} series. Snapshot taken{' '}
           {LOC_CHARACTERS_RETRIEVED} by <code>scripts/import-loc-characters.ts</code>.
+        </p>
+        <p>
+          The magazines our series ran in are filed too, though rarely as magazines. Of the{' '}
+          {magazineEntries} magazines in our glossary with any record, only {withMagazineRecord}{' '}
+          have one for the magazine itself; for the rest the Library files the paperback line —{' '}
+          <em>Shōnen Sandē komikkusu</em>, <em>Afternoon KC</em> — because the paperbacks are what
+          American libraries buy. Each record shows when it was made, by which library, and the
+          book the cataloguer had in hand, which is often one of our series:{' '}
+          {magazineSeriesLinks} of the {magazineRecordCount} records were made from one. Picked by
+          hand and read {LOC_MAGAZINES_RETRIEVED} by <code>scripts/import-loc-magazines.ts</code>.
         </p>
 
       </div>

@@ -7,6 +7,7 @@ import libraryData from '@/data/smithsonian-library.json';
 import locCharactersData from '@/data/loc-characters.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
+import locMagazinesData from '@/data/loc-magazines.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
@@ -40,6 +41,8 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //                                bearing on our pages. scripts/import-neh-grants.ts
 //   data/loc-classes.json       Library of Congress Classification numbers that
 //                                shelve manga. scripts/import-loc-classes.ts
+//   data/loc-magazines.json     Library of Congress records for manga magazines
+//                                and their paperback lines. scripts/import-loc-magazines.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -480,4 +483,32 @@ export function timelineKey(date: string): number {
   return /^\d{4}-\d{2}-\d{2}/.test(date)
     ? Number(date.slice(0, 4)) * 10000 + Number(date.slice(5, 7)) * 100 + Number(date.slice(8, 10))
     : monthKey(date) * 100;
+}
+
+// ── How the Library files the magazines ──────────────────────────────────────
+
+export interface LocMagazineRecord {
+  lccn: string;
+  uri: string;
+  role: 'magazine' | 'department' | 'line';
+  heading: string;
+  native: string | null;
+  created: string | null;
+  madeBy: string | null;
+  isLoc: boolean;
+  /** The first source the cataloguer cited: usually the book in hand. */
+  citedFrom: string | null;
+  /** That book, when it is one of this site's series. */
+  citedSeries: string | null;
+}
+
+const MAGAZINES = locMagazinesData.magazines as Record<string, LocMagazineRecord[]>;
+export const LOC_MAGAZINES_RETRIEVED: string = locMagazinesData.retrieved;
+
+export function getLocMagazineRecords(glossarySlug: string): LocMagazineRecord[] {
+  return MAGAZINES[glossarySlug] ?? [];
+}
+
+export function getAllLocMagazineRecords(): { slug: string; records: LocMagazineRecord[] }[] {
+  return Object.entries(MAGAZINES).map(([slug, records]) => ({ slug, records }));
 }
