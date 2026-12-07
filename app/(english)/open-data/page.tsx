@@ -19,6 +19,9 @@ import {
   classMonth,
   timelineKey,
   NEH_RETRIEVED,
+  IMLS_RETRIEVED,
+  IMLS_DATASET_URL,
+  getAllImlsGrants,
   NEH_DATASET_URL,
   LIBRARY_RETRIEVED,
   COLLECTION_GROUPS,
@@ -92,6 +95,8 @@ export default async function OpenDataPage() {
   const magazineRecordCount = magazineLists.reduce((n, m) => n + m.records.length, 0);
   const magazineSeriesLinks = magazineLists.reduce((n, m) => n + m.records.filter((r) => r.citedSeries).length, 0);
   const grants = getAllNehGrants();
+  // The one IMLS award that full-text searches for "manga" return; the prose below is written for it.
+  const mangaStudy = getAllImlsGrants().find((g) => g.logNumber === 'RE-254943-OLS-23')!;
   const dollarsFmt = (n: number) => '$' + n.toLocaleString('en-US');
   const tezukaTotal = dollarsFmt(
     grants.filter((g) => g.links.some((l) => l.slug === 'osamu-tezuka')).reduce((n, g) => n + g.amount, 0),
@@ -174,6 +179,12 @@ export default async function OpenDataPage() {
         url: NEH_DATASET_URL,
         license: 'https://creativecommons.org/publicdomain/zero/1.0/',
         creator: { '@type': 'Organization', name: 'National Endowment for the Humanities' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Institute of Museum and Library Services awarded grants',
+        url: IMLS_DATASET_URL,
+        creator: { '@type': 'Organization', name: 'Institute of Museum and Library Services' },
       },
     ],
   };
@@ -467,6 +478,25 @@ export default async function OpenDataPage() {
           Endowment&rsquo;s{' '}
           <a href={NEH_DATASET_URL} rel="noopener">
             decade files on data.gov
+          </a>
+          .
+        </p>
+
+        <h2 id="imls-grants">Awards from the Institute of Museum and Library Services</h2>
+        <p>
+          The Institute is the federal agency that funds America&rsquo;s libraries and museums.
+          A full-text search of its awards for &ldquo;manga&rdquo; returns one:{' '}
+          {dollarsFmt(mangaStudy.amount)} in {mangaStudy.fiscalYear} to {mangaStudy.institution} (
+          {mangaStudy.logNumber}), for a three-year study, with Manga in Libraries, of why BIPOC
+          teens read manga and how librarians can serve them. It appears on{' '}
+          <Link href="/learn/where-to-read-manga-legally">Where to Read Manga Legally</Link>, which
+          sends readers to their library, and on the glossary entry{' '}
+          <Link href="/glossary/manga">manga</Link>. Searches for comics, graphic novels, Japanese
+          art and woodblock prints found awards about comics in general, Iroquois art and modern
+          printmaking — none tied to a page here, so none is shown. Snapshot taken{' '}
+          {IMLS_RETRIEVED} by <code>scripts/import-imls-grants.ts</code> from the{' '}
+          <a href={IMLS_DATASET_URL} rel="noopener">
+            Institute&rsquo;s award records
           </a>
           .
         </p>

@@ -7,6 +7,7 @@ import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headin
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
+import { ImlsGrantsPanel } from '@/components/ImlsGrantsPanel';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { notFound } from 'next/navigation';
 import {
@@ -203,6 +204,7 @@ export default async function LearnTopicPage({ params }: Props) {
       )}
 
       <NehGrantsPanel kind="learn" slug={topic.slug} className="mt-12" />
+      <ImlsGrantsPanel kind="learn" slug={topic.slug} className="mt-6" />
       <CollectionStrip kind="learn" slug={topic.slug} className="mt-12" />
 
       <ShelfNeighbours

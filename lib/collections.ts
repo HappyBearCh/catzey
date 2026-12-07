@@ -6,6 +6,7 @@ import locDatesData from '@/data/loc-dates.json';
 import libraryData from '@/data/smithsonian-library.json';
 import locCharactersData from '@/data/loc-characters.json';
 import wikidataCharactersData from '@/data/wikidata-characters.json';
+import imlsData from '@/data/imls-grants.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
 import locMagazinesData from '@/data/loc-magazines.json';
@@ -485,6 +486,34 @@ export function getAllNehGrants(): NehGrant[] {
 
 export function getNehGrantsFor(kind: NehGrant['links'][number]['kind'], slug: string): NehGrant[] {
   return GRANTS.filter((g) => g.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── Institute of Museum and Library Services awards ─────────────────────────
+
+export interface ImlsGrant {
+  logNumber: string;
+  program: string;
+  fiscalYear: number;
+  amount: number;
+  institution: string;
+  city: string;
+  state: string;
+  description: string;
+  url: string;
+  links: { kind: 'learn' | 'glossary'; slug: string }[];
+}
+
+const IMLS_GRANTS = imlsData.grants as ImlsGrant[];
+export const IMLS_RETRIEVED: string = imlsData.retrieved;
+/** IMLS's award search, as data.gov lists it. */
+export const IMLS_DATASET_URL = 'https://catalog.data.gov/dataset/search-awarded-grants';
+
+export function getAllImlsGrants(): ImlsGrant[] {
+  return IMLS_GRANTS;
+}
+
+export function getImlsGrantsFor(kind: ImlsGrant['links'][number]['kind'], slug: string): ImlsGrant[] {
+  return IMLS_GRANTS.filter((g) => g.links.some((l) => l.kind === kind && l.slug === slug));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────
