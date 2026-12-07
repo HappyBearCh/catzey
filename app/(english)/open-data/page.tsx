@@ -536,7 +536,11 @@ export default async function OpenDataPage() {
         <p>
           NASA&rsquo;s purchase of science manga appears on the glossary entry{' '}
           <Link href="/glossary/educational-manga">educational manga</Link>, which notes that
-          government bodies use manga to explain things; the Tezuka documentary and the Queens
+          government bodies use manga to explain things. Beside it is the manga NASA published
+          itself, <em>Raindrop Tales: GPM Meets Mizu-Chan</em> (2016), described from NASA&rsquo;s
+          own pages by <code>scripts/import-nasa-manga.ts</code>, which checks every fact we state
+          against the words on those pages. Nothing ties that comic to the purchase, and we do not
+          suggest it. Of the other awards, the Tezuka documentary and the Queens
           College study appear on their pages through their own agencies&rsquo; data. The rest —
           a Navy contract recorded only as &ldquo;Manga project,&rdquo; State Department money for
           a manga contest in Okinawa, and three arts grants — touch no page here. Snapshot taken{' '}

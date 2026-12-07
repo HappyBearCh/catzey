@@ -1,0 +1,42 @@
+{
+  "source": "NASA, Global Precipitation Measurement mission education pages",
+  "retrieved": "2026-12-07",
+  "pages": {
+    "comic": "https://gpm.nasa.gov/education/comics",
+    "makingOf": "https://gpm.nasa.gov/education/node/304",
+    "feature": "https://www.nasa.gov/technology/gpm-making-science-fun-for-kids-through-comics/"
+  },
+  "manga": [
+    {
+      "title": "Raindrop Tales: GPM Meets Mizu-Chan",
+      "published": "2016-01-27",
+      "mission": "Global Precipitation Measurement (GPM)",
+      "partner": "Japan Aerospace Exploration Agency (JAXA)",
+      "writers": [
+        "Kristen Weaver",
+        "Ellen Gray"
+      ],
+      "artist": "Aja Moore",
+      "characters": [
+        {
+          "name": "GPM",
+          "designer": "Yuki Kiriga",
+          "note": "a personification of the satellite"
+        },
+        {
+          "name": "Mizu-chan",
+          "designer": "Sabrynne Buchholz, then 14",
+          "note": "a personification of water"
+        }
+      ],
+      "why": "The style was chosen because the mission is a collaboration with JAXA, Japan’s space agency.",
+      "url": "https://gpm.nasa.gov/education/comics",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "educational-manga"
+        }
+      ]
+    }
+  ]
+}

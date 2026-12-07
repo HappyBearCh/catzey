@@ -8,6 +8,7 @@ import locCharactersData from '@/data/loc-characters.json';
 import wikidataCharactersData from '@/data/wikidata-characters.json';
 import imlsData from '@/data/imls-grants.json';
 import federalData from '@/data/federal-awards.json';
+import nasaMangaData from '@/data/nasa-manga.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
 import locMagazinesData from '@/data/loc-magazines.json';
@@ -547,6 +548,29 @@ export function getAllFederalAwards(): FederalAward[] {
 
 export function getFederalAwardsFor(kind: FederalAward['links'][number]['kind'], slug: string): FederalAward[] {
   return FEDERAL_AWARDS.filter((a) => a.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── NASA's own manga ─────────────────────────────────────────────────────────
+
+export interface NasaManga {
+  title: string;
+  published: string;
+  mission: string;
+  partner: string;
+  writers: string[];
+  artist: string;
+  characters: { name: string; designer: string; note: string }[];
+  why: string;
+  url: string;
+  links: { kind: 'glossary' | 'learn'; slug: string }[];
+}
+
+const NASA_MANGA = nasaMangaData.manga as NasaManga[];
+export const NASA_MANGA_PAGES = nasaMangaData.pages;
+export const NASA_MANGA_RETRIEVED: string = nasaMangaData.retrieved;
+
+export function getNasaMangaFor(kind: NasaManga['links'][number]['kind'], slug: string): NasaManga[] {
+  return NASA_MANGA.filter((m) => m.links.some((l) => l.kind === kind && l.slug === slug));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────
