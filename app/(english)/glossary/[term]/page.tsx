@@ -9,6 +9,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { LocTermsPanel } from '@/components/LocTermsPanel';
+import { LocClassesPanel } from '@/components/LocClassesPanel';
 import { getLocTerms } from '@/lib/collections';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { notFound } from 'next/navigation';
@@ -225,6 +226,7 @@ export default async function GlossaryTermPage({ params }: Props) {
       )}
 
       <LocTermsPanel terms={locTerms} className="mt-10" />
+      <LocClassesPanel slug={term.slug} className="mt-6" />
 
       <NehGrantsPanel kind="glossary" slug={term.slug} className="mt-12" />
       <CollectionStrip kind="glossary" slug={term.slug} className="mt-12" />

@@ -6,6 +6,7 @@ import locDatesData from '@/data/loc-dates.json';
 import libraryData from '@/data/smithsonian-library.json';
 import locCharactersData from '@/data/loc-characters.json';
 import nehData from '@/data/neh-grants.json';
+import locClassesData from '@/data/loc-classes.json';
 import { COLLECTION_GROUPS, type CollectionGroup } from '@/lib/collection-groups';
 import { reduce } from '@/lib/numerology';
 import { titleValue, titleNumbers } from '@/lib/number-groups';
@@ -37,6 +38,8 @@ import { titleValue, titleNumbers } from '@/lib/number-groups';
 //                                characters. scripts/import-loc-characters.ts
 //   data/neh-grants.json        National Endowment for the Humanities grants
 //                                bearing on our pages. scripts/import-neh-grants.ts
+//   data/loc-classes.json       Library of Congress Classification numbers that
+//                                shelve manga. scripts/import-loc-classes.ts
 
 export { COLLECTION_GROUPS, type CollectionGroup };
 
@@ -436,4 +439,45 @@ export function getAllNehGrants(): NehGrant[] {
 
 export function getNehGrantsFor(kind: NehGrant['links'][number]['kind'], slug: string): NehGrant[] {
   return GRANTS.filter((g) => g.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── Where the Library shelves manga ──────────────────────────────────────────
+
+export interface LocClass {
+  code: string;
+  uri: string;
+  label: string;
+  /** The number's place in the schedule, broadest first. */
+  hierarchy: string[];
+  /** "2024-01-17": the day the number was created. */
+  created: string | null;
+  glossary: string[];
+  role: string;
+}
+
+const CLASSES = locClassesData.classes as LocClass[];
+export const LOC_CLASSES_RETRIEVED: string = locClassesData.retrieved;
+
+export function getLocClasses(): LocClass[] {
+  return CLASSES;
+}
+
+export function getLocClassesForGlossary(slug: string): LocClass[] {
+  return CLASSES.filter((c) => c.glossary.includes(slug));
+}
+
+/** "2024-01-17" → "January 2024", the form the genre timeline uses. */
+export function classMonth(created: string): string {
+  const [y, m] = created.split('-').map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+}
+
+/**
+ * Sort key shared by genre terms ("January 2024", a month) and class numbers
+ * ("2024-01-17", a day). A month sorts before the days inside it.
+ */
+export function timelineKey(date: string): number {
+  return /^\d{4}-\d{2}-\d{2}/.test(date)
+    ? Number(date.slice(0, 4)) * 10000 + Number(date.slice(5, 7)) * 100 + Number(date.slice(8, 10))
+    : monthKey(date) * 100;
 }

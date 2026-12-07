@@ -1,0 +1,58 @@
+{
+  "source": "Library of Congress Classification (id.loc.gov)",
+  "retrieved": "2026-12-07",
+  "classes": [
+    {
+      "code": "PN8291-PN8294",
+      "uri": "https://id.loc.gov/authorities/classification/PN8291-PN8294",
+      "label": "Japan",
+      "hierarchy": [
+        "Language And Literature",
+        "Collections of general literature",
+        "Comic books, strips, etc.",
+        "Other regions or countries",
+        "Asia",
+        "By region or country, A-Z",
+        "Japan"
+      ],
+      "created": "2024-01-17",
+      "glossary": [
+        "manga"
+      ],
+      "role": "Where collections of Japanese comics stand"
+    },
+    {
+      "code": "PN6800-PN9682",
+      "uri": "https://id.loc.gov/authorities/classification/PN6800-PN9682",
+      "label": "Other regions or countries",
+      "hierarchy": [
+        "Language And Literature",
+        "Collections of general literature",
+        "Comic books, strips, etc.",
+        "Other regions or countries"
+      ],
+      "created": "2024-01-10",
+      "glossary": [],
+      "role": "The range that gave each country’s comics numbers of its own"
+    },
+    {
+      "code": "Z692.G7",
+      "uri": "https://id.loc.gov/authorities/classification/Z692.G7",
+      "label": "Graphic novels. Comic books, strips, etc. Manga",
+      "hierarchy": [
+        "Bibliography. Library Science. Information Resources",
+        "Libraries",
+        "Library science. Information science",
+        "The collections. The books",
+        "Special classes of materials",
+        "Other classes, A-Z",
+        "Graphic novels. Comic books, strips, etc. Manga"
+      ],
+      "created": "2020-01-10",
+      "glossary": [
+        "manga"
+      ],
+      "role": "Where books on running a library’s manga collection stand"
+    }
+  ]
+}

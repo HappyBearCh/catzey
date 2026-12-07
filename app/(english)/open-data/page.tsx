@@ -12,6 +12,10 @@ import {
   getAllLocCharacters,
   LOC_CHARACTERS_RETRIEVED,
   getAllNehGrants,
+  getLocClasses,
+  LOC_CLASSES_RETRIEVED,
+  classMonth,
+  timelineKey,
   NEH_RETRIEVED,
   NEH_DATASET_URL,
   LIBRARY_RETRIEVED,
@@ -89,6 +93,15 @@ export default async function OpenDataPage() {
   const printedBooks = books.filter((b) => b.kind === 'printed').length;
   const booksWithCreators = books.filter((b) => b.creators.length > 0).length;
   const timeline = locGenreTimeline();
+  type TimelineRow =
+    | ({ kind: 'term'; key: number } & (typeof timeline)[number])
+    | { kind: 'class'; key: number; c: ReturnType<typeof getLocClasses>[number] };
+  const timelineRows: TimelineRow[] = [
+    ...timeline.map((t) => ({ kind: 'term' as const, key: timelineKey(t.term.established!), ...t })),
+    ...getLocClasses()
+      .filter((c) => c.created)
+      .map((c) => ({ kind: 'class' as const, key: timelineKey(c.created!), c })),
+  ].sort((a, b) => a.key - b.key);
   const pairedTerms = glossarySlugsWithLocTerms().length;
   const termName = new Map(getAllGlossaryTerms().map((t) => [t.slug, t.term]));
   const series = await getAllWorks();
@@ -238,31 +251,52 @@ export default async function OpenDataPage() {
 
       <section className="mt-6 mb-10" aria-labelledby="timeline">
         <h3 id="timeline" className="chapter-title text-lg mb-4">
-          <span>When the Library named manga&rsquo;s genres</span>
+          <span>When the Library named manga&rsquo;s genres, and gave it shelves</span>
         </h3>
+        <p className="text-sm text-ink-2 dark:text-parchment/75 mb-4 leading-relaxed">
+          Genre terms name a kind of book; class numbers decide where it stands. The Library of
+          Congress Classification has had a range for collections of comics since at least 1993,
+          but the numbers that give each country&rsquo;s comics a place of their own were made in
+          January 2024 — Japan&rsquo;s a week after the range that holds them. Class numbers are
+          marked below; the rest are genre terms. Class records read {LOC_CLASSES_RETRIEVED} by{' '}
+          <code>scripts/import-loc-classes.ts</code>.
+        </p>
         <ol className="manga-panel divide-y divide-line">
-          {timeline.map(({ term, glossary }) => (
-            <li key={term.id} className="flex gap-4 p-3 text-sm">
-              <span className="w-32 shrink-0 font-display font-semibold text-gold">{term.established}</span>
-              <span>
-                <a href={term.uri} rel="noopener" className="font-semibold hover:text-gold">
-                  {term.label}
-                </a>
-                <span className="text-ink-muted dark:text-parchment/60">
-                  {' '}
-                  — glossary:{' '}
-                  {glossary.map((g, i) => (
-                    <span key={g}>
-                      {i > 0 && ', '}
-                      <Link href={`/glossary/${g}`} className="underline decoration-dotted hover:text-gold">
-                        {termName.get(g) ?? g}
-                      </Link>
-                    </span>
-                  ))}
+          {timelineRows.map((row) =>
+            row.kind === 'class' ? (
+              <li key={row.c.code} className="flex gap-4 p-3 text-sm">
+                <span className="w-32 shrink-0 font-display font-semibold text-gold">{classMonth(row.c.created!)}</span>
+                <span>
+                  <span className="eyebrow mr-2">Class number</span>
+                  <a href={row.c.uri} rel="noopener" className="font-semibold hover:text-gold">
+                    {row.c.code.replace('-', '–')}
+                  </a>
+                  <span className="text-ink-muted dark:text-parchment/60"> — {row.c.role}</span>
                 </span>
-              </span>
-            </li>
-          ))}
+              </li>
+            ) : (
+              <li key={row.term.id} className="flex gap-4 p-3 text-sm">
+                <span className="w-32 shrink-0 font-display font-semibold text-gold">{row.term.established}</span>
+                <span>
+                  <a href={row.term.uri} rel="noopener" className="font-semibold hover:text-gold">
+                    {row.term.label}
+                  </a>
+                  <span className="text-ink-muted dark:text-parchment/60">
+                    {' '}
+                    — glossary:{' '}
+                    {row.glossary.map((g, i) => (
+                      <span key={g}>
+                        {i > 0 && ', '}
+                        <Link href={`/glossary/${g}`} className="underline decoration-dotted hover:text-gold">
+                          {termName.get(g) ?? g}
+                        </Link>
+                      </span>
+                    ))}
+                  </span>
+                </span>
+              </li>
+            ),
+          )}
         </ol>
       </section>
 
