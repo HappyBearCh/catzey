@@ -46,7 +46,7 @@ export const revalidate = false;
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 const TITLE = 'Open Data: U.S. Public Datasets Behind Catzye';
 const DESCRIPTION =
-  'How Catzye uses the Library of Congress Name Authority File and Smithsonian Open Access: what was taken, how it was matched, and what was left out.';
+  'How Catzye uses U.S. public data — Library of Congress records, Smithsonian Open Access, NEH grants: what was taken, how it was matched, what was left out.';
 
 export const metadata: Metadata = {
   title: documentTitle(TITLE),
@@ -161,6 +161,19 @@ export default async function OpenDataPage() {
         url: 'https://www.si.edu/openaccess',
         license: 'https://creativecommons.org/publicdomain/zero/1.0/',
         creator: { '@type': 'Organization', name: 'Smithsonian Institution' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Library of Congress Classification',
+        url: 'https://id.loc.gov/authorities/classification.html',
+        creator: { '@type': 'Organization', name: 'Library of Congress' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'National Endowment for the Humanities grant data',
+        url: NEH_DATASET_URL,
+        license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+        creator: { '@type': 'Organization', name: 'National Endowment for the Humanities' },
       },
     ],
   };

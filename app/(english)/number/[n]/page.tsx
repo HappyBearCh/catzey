@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { getObjectsOnShelf, imageUrl } from '@/lib/collections';
+import { getObjectsOnShelf, imageUrl, objectHref } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import {
   GROUP_NUMBERS,
@@ -33,7 +33,8 @@ export async function generateMetadata({
   const n = parseGroupParam((await params).n);
   if (!n) return { title: 'Not found' };
   const group = getGroup(n);
-  const title = `${n} — ${group.shelf}`;
+  // "7 — The Inquiry" told a searcher nothing; say what the page holds.
+  const title = `Manga Filed Under ${n}: ${group.shelf}`;
   const description = `Every text on Catzye whose title reduces to ${n}: ${group.tagline}. ${group.howToRead}`;
   return {
     title,
@@ -233,7 +234,7 @@ export default async function ShelfPage({ params }: { params: Promise<{ n: strin
           <ul className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
             {pictures.slice(0, 12).map((o) => (
               <li key={o.id}>
-                <Link href={`/collections/${o.group}#${o.accession}`} className="group block">
+                <Link href={objectHref(o)} className="group block">
                   {/* eslint-disable-next-line @next/next/no-img-element -- scaled by the Smithsonian's image service */}
                   <img
                     src={imageUrl(o, 240)}

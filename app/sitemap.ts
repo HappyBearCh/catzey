@@ -4,6 +4,7 @@ import { ARCHIVE_CATEGORIES } from '@/lib/types';
 import { GROUP_NUMBERS } from '@/lib/number-groups';
 import { getAllNumberedSets } from '@/lib/numbered-sets';
 import { COLLECTION_GROUPS } from '@/lib/collection-groups';
+import { groupPageCount, groupPageHref } from '@/lib/collections';
 import { getAllGuides } from '@/lib/guides';
 import { getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { getAllGenres } from '@/lib/genre-info';
@@ -42,7 +43,7 @@ const MAX_PAGINATED_PAGES = 50;
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let articles: { slug: string; updatedAt: Date; tags: string[]; entities: string[]; imageUrl: string | null; generated?: boolean }[] = [];
   let entityRows: { entity: string; last: Date }[] = [];
-  let categoryStats: { category: string; count: number; last: Date | null }[] = [];
+  let categoryStats: { category: string; count: number; pagesOf: number; last: Date | null }[] = [];
   let seriesList: { id: string; slug: string; updatedAt: Date }[] = [];
 
   try {
@@ -95,9 +96,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       _count: { _all: true },
       _max: { updatedAt: true },
     });
+    // The archive pages list every published article, generated ones included,
+    // so their number comes from the full count; whether a category is listed
+    // at all still depends on its hand-written texts.
+    const allGrouped = await prisma.article.groupBy({
+      by: ['category'],
+      where: { published: true },
+      _count: { _all: true },
+    });
     categoryStats = grouped.map((g) => ({
       category: g.category,
       count: g._count._all,
+      pagesOf: allGrouped.find((a) => a.category === g.category)?._count._all ?? g._count._all,
       last: g._max.updatedAt,
     }));
 
@@ -161,11 +171,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/numbers`, lastModified: referenceUpdated, changeFrequency: 'weekly' as const, priority: 0.85 },
     { url: `${BASE}/sets`, changeFrequency: 'monthly' as const, priority: 0.85 },
     { url: `${BASE}/collections`, changeFrequency: 'monthly' as const, priority: 0.8 },
-    ...COLLECTION_GROUPS.map((g) => ({
-      url: `${BASE}/collections/${g.slug}`,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    })),
+    ...COLLECTION_GROUPS.flatMap((g) =>
+      Array.from({ length: groupPageCount(g.slug) }, (_, i) => ({
+        url: `${BASE}${groupPageHref(g.slug, i + 1)}`,
+        changeFrequency: 'monthly' as const,
+        priority: i === 0 ? 0.7 : 0.4,
+      })),
+    ),
+    { url: `${BASE}/collections/books`, changeFrequency: 'monthly' as const, priority: 0.6 },
     { url: `${BASE}/open-data`, changeFrequency: 'monthly' as const, priority: 0.4 },
     { url: `${BASE}/guides`, changeFrequency: 'monthly' as const, priority: 0.7 },
     { url: `${BASE}/numerology`, changeFrequency: 'monthly' as const, priority: 0.6 },
@@ -205,7 +218,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     });
     const totalPages = Math.min(
-      Math.ceil((stats?.count ?? 0) / CATEGORY_PAGE_SIZE),
+      Math.ceil((stats?.pagesOf ?? 0) / CATEGORY_PAGE_SIZE),
       MAX_PAGINATED_PAGES,
     );
     for (let p = 2; p <= totalPages; p++) {

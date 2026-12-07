@@ -17,7 +17,7 @@ export const revalidate = false; // the snapshot is baked in at build time
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 const TITLE = 'Before Manga: Hokusai and Ukiyo-e in the Smithsonian';
 const DESCRIPTION =
-  'Over 350 open-access Edo-period paintings and woodblock prints from the Smithsonian’s Freer Gallery of Art and Cooper Hewitt — Hokusai, the picture-book makers, Itchō — read alongside the history of manga.';
+  'Over 350 Edo-period paintings and prints from the Smithsonian’s Freer and Cooper Hewitt — Hokusai, the picture-book makers, Itchō — read beside the history of manga.';
 
 export const metadata: Metadata = {
   title: documentTitle(TITLE),

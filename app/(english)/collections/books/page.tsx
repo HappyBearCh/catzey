@@ -11,7 +11,7 @@ export const revalidate = false;
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 const TITLE = 'Manga on the Shelves of the Smithsonian Libraries';
 const DESCRIPTION =
-  'Edo-period picture books printed under the title “manga” — Hokusai, Hokkei, Kōrin, Kyōsai — and the histories and exhibition catalogues of the medium held by the Smithsonian Libraries.';
+  'Edo picture books printed as “manga” — Hokusai, Hokkei, Kōrin, Kyōsai — and the histories of the medium, as held by the Smithsonian Libraries.';
 
 export const metadata: Metadata = {
   title: documentTitle(TITLE),

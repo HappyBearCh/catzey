@@ -119,6 +119,26 @@ export function getObjectsInGroup(slug: string): CollectionObject[] {
 }
 
 /**
+ * Pictures per group page. 175 Hokusai cards on one page made a 800 KB
+ * document with some 4,000 elements; sixty keeps each page light.
+ */
+export const COLLECTION_PAGE_SIZE = 60;
+
+export function groupPageCount(slug: string): number {
+  return Math.max(1, Math.ceil(getObjectsInGroup(slug).length / COLLECTION_PAGE_SIZE));
+}
+
+export function groupPageHref(slug: string, page: number): string {
+  return page <= 1 ? `/collections/${slug}` : `/collections/${slug}/page/${page}`;
+}
+
+/** The page of its group a picture appears on, with its card's anchor. */
+export function objectHref(o: CollectionObject): string {
+  const i = getObjectsInGroup(o.group).findIndex((x) => x.id === o.id);
+  return `${groupPageHref(o.group, Math.floor(Math.max(0, i) / COLLECTION_PAGE_SIZE) + 1)}#${o.accession}`;
+}
+
+/**
  * The year a picture was made, when the museum records exactly one ("1839").
  * "ca. 1814-1815", ranges and centuries give none: a figure has to be the
  * work's own, not an estimate of it.
