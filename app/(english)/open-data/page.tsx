@@ -20,6 +20,9 @@ import {
   timelineKey,
   NEH_RETRIEVED,
   IMLS_RETRIEVED,
+  FEDERAL_RETRIEVED,
+  USASPENDING_URL,
+  getAllFederalAwards,
   IMLS_DATASET_URL,
   getAllImlsGrants,
   NEH_DATASET_URL,
@@ -95,6 +98,10 @@ export default async function OpenDataPage() {
   const magazineRecordCount = magazineLists.reduce((n, m) => n + m.records.length, 0);
   const magazineSeriesLinks = magazineLists.reduce((n, m) => n + m.records.filter((r) => r.citedSeries).length, 0);
   const grants = getAllNehGrants();
+  const federal = getAllFederalAwards();
+  const federalTotal = federal.reduce((sum, a) => sum + a.amount, 0);
+  const federalYears = federal.map((a) => Number(a.date.slice(0, 4)));
+  const federalAgencies = new Set(federal.map((a) => a.agency.replace(/ \(.*\)$/, ''))).size;
   // The one IMLS award that full-text searches for "manga" return; the prose below is written for it.
   const mangaStudy = getAllImlsGrants().find((g) => g.logNumber === 'RE-254943-OLS-23')!;
   const dollarsFmt = (n: number) => '$' + n.toLocaleString('en-US');
@@ -185,6 +192,12 @@ export default async function OpenDataPage() {
         name: 'Institute of Museum and Library Services awarded grants',
         url: IMLS_DATASET_URL,
         creator: { '@type': 'Organization', name: 'Institute of Museum and Library Services' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'USAspending.gov federal award data',
+        url: 'https://www.usaspending.gov',
+        creator: { '@type': 'Organization', name: 'U.S. Department of the Treasury' },
       },
     ],
   };
@@ -497,6 +510,39 @@ export default async function OpenDataPage() {
           {IMLS_RETRIEVED} by <code>scripts/import-imls-grants.ts</code> from the{' '}
           <a href={IMLS_DATASET_URL} rel="noopener">
             Institute&rsquo;s award records
+          </a>
+          .
+        </p>
+
+        <h2 id="federal-awards">Every federal award that names manga</h2>
+        <p>
+          USAspending.gov, the Treasury&rsquo;s record of federal spending, holds the
+          government&rsquo;s grants and contracts. We searched it for manga, anime, mangaka, otaku, cosplay,
+          Hokusai, ukiyo-e, Tezuka and a few titles, and read every award whose description uses
+          one of those as a word. Most do not mean comics — the &ldquo;MaNGA&rdquo; galaxy survey,
+          manganese, a Colorado mountain pass — and {federal.length} do: {dollarsFmt(federalTotal)}{' '}
+          from {federalAgencies} agencies, {Math.min(...federalYears)} to {Math.max(...federalYears)}. The search is not exhaustive: it
+          missed the Endowment&rsquo;s $600,000 grant for the Tezuka documentary, whose record
+          we found by its number, so there may be others.
+        </p>
+        <ul>
+          {federal.map((a) => (
+            <li key={a.id}>
+              {a.date.slice(0, 4)} — {a.summary} · {a.recipient}, from the {a.agency.replace(/ \(.*\)$/, '')} (
+              {dollarsFmt(a.amount)}; <a href={a.url} rel="noopener">{a.piid}</a>)
+            </li>
+          ))}
+        </ul>
+        <p>
+          NASA&rsquo;s purchase of science manga appears on the glossary entry{' '}
+          <Link href="/glossary/educational-manga">educational manga</Link>, which notes that
+          government bodies use manga to explain things; the Tezuka documentary and the Queens
+          College study appear on their pages through their own agencies&rsquo; data. The rest —
+          a Navy contract recorded only as &ldquo;Manga project,&rdquo; State Department money for
+          a manga contest in Okinawa, and three arts grants — touch no page here. Snapshot taken{' '}
+          {FEDERAL_RETRIEVED} by <code>scripts/import-federal-awards.ts</code> from{' '}
+          <a href={USASPENDING_URL} rel="noopener">
+            USAspending.gov
           </a>
           .
         </p>
