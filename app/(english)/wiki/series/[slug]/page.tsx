@@ -16,6 +16,7 @@ import { LocWorkPanel } from '@/components/LocWorkPanel';
 import { LocCharactersPanel } from '@/components/LocCharactersPanel';
 import { UraaNoticesPanel } from '@/components/UraaNoticesPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
+import { CopyrightRecordsPanel } from '@/components/CopyrightRecordsPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -363,6 +364,7 @@ export default async function WorkPage({ params }: Props) {
         run={{ start: work.startYear, end: work.endYear }}
         className="mt-6"
       />
+      <CopyrightRecordsPanel slug={work.slug} className="mt-6" />
 
       {answers.length > 0 && (
         <section className="mt-12" aria-labelledby="quick-answers">

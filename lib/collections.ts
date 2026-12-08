@@ -10,6 +10,7 @@ import imlsData from '@/data/imls-grants.json';
 import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
+import copyrightData from '@/data/copyright-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
 import nehData from '@/data/neh-grants.json';
@@ -646,6 +647,31 @@ export function getAllPubmedStudies(): PubmedStudy[] {
 
 export function getPubmedStudiesFor(kind: PubmedStudy['links'][number]['kind'], slug: string): PubmedStudy[] {
   return PUBMED_STUDIES.filter((s) => s.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── U.S. Copyright Office records ───────────────────────────────────────────
+
+export interface CopyrightRecord {
+  slug: string;
+  number: string;
+  date: string;
+  years: number[] | null;
+  kind: string;
+  title: string;
+  claimants: string | null;
+  sameDay: number | null;
+  url: string;
+}
+
+const COPYRIGHT_RECORDS = copyrightData.records as CopyrightRecord[];
+export const COPYRIGHT_RETRIEVED: string = copyrightData.retrieved;
+
+export function getAllCopyrightRecords(): CopyrightRecord[] {
+  return COPYRIGHT_RECORDS;
+}
+
+export function getCopyrightRecordsFor(slug: string): CopyrightRecord[] {
+  return COPYRIGHT_RECORDS.filter((r) => r.slug === slug).sort((a, b) => a.date.localeCompare(b.date));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────

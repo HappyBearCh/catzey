@@ -24,6 +24,8 @@ import {
   URAA_RETRIEVED,
   ERIC_RETRIEVED,
   PUBMED_RETRIEVED,
+  COPYRIGHT_RETRIEVED,
+  getAllCopyrightRecords,
   getAllPubmedStudies,
   getAllEricStudies,
   getAllUraaNotices,
@@ -108,6 +110,8 @@ export default async function OpenDataPage() {
   const uraa = getAllUraaNotices();
   const eric = getAllEricStudies();
   const pubmed = getAllPubmedStudies();
+  const copyright = getAllCopyrightRecords();
+  const copyrightSeries = new Set(copyright.map((r) => r.slug)).size;
   const ericPlaced = eric.filter((s) => s.links.length > 0).length;
   const federalTotal = federal.reduce((sum, a) => sum + a.amount, 0);
   const federalYears = federal.map((a) => Number(a.date.slice(0, 4)));
@@ -220,6 +224,12 @@ export default async function OpenDataPage() {
         name: 'ERIC (Education Resources Information Center)',
         url: 'https://eric.ed.gov',
         creator: { '@type': 'Organization', name: 'Institute of Education Sciences' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Copyright Public Records System',
+        url: 'https://publicrecords.copyright.gov',
+        creator: { '@type': 'Organization', name: 'U.S. Copyright Office' },
       },
       {
         '@type': 'Dataset',
@@ -619,6 +629,23 @@ export default async function OpenDataPage() {
           out: Mangas Coloradas, the Apache leader; a school in Donon Manga, Chad; and papers on
           language pragmatics and fan motivation that touch no page here. Snapshot taken{' '}
           {ERIC_RETRIEVED} by <code>scripts/import-eric-studies.ts</code>.
+        </p>
+
+        <h2 id="copyright-records">Copyright registrations</h2>
+        <p>
+          The Copyright Office&rsquo;s public records hold registrations and recorded documents —
+          transfers, licences — for works American and foreign. Manga published abroad need not be registered to be protected, so most
+          volumes never are, and what is there is what a rights holder chose to file. We searched
+          creators&rsquo; names and series titles, read the results — a name search for one
+          creator returns a paper on bacteriorhodopsin — and placed {copyright.length} records on{' '}
+          {copyrightSeries} series pages. Among them: the 1980 <em>Gen of Hiroshima</em>, claimed
+          by <Link href="/wiki/series/barefoot-gen">Barefoot Gen</Link>&rsquo;s creator and Project
+          Gen; <Link href="/wiki/series/akira">Akira</Link> under a single serial number from 1988;
+          seventeen volumes of <em>Tetsuwan atomu</em> registered by Tezuka Productions on one day
+          in December 1996; and the ten original <Link href="/wiki/series/parasyte">Parasyte</Link>{' '}
+          volumes, registered by Kodansha in 2009 with their Japanese publication dates. Titles and
+          names are copied as recorded. Snapshot taken {COPYRIGHT_RETRIEVED} by{' '}
+          <code>scripts/import-copyright-records.ts</code>.
         </p>
 
         <h2 id="medical-research">Medical and scientific research</h2>
