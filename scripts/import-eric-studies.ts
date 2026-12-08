@@ -26,7 +26,7 @@ import path from 'path';
 const OUT = path.join(process.cwd(), 'data', 'eric-studies.json');
 const CHECK = process.argv.includes('--check');
 
-type Link = { kind: 'learn' | 'glossary' | 'series'; slug: string };
+type Link = { kind: 'learn' | 'glossary' | 'series' | 'creator'; slug: string };
 
 const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> = {
   EJ1377051: {
@@ -112,6 +112,11 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     expect: 'Tracing "My Hero Academia" Fandom Composing Practices',
     summary: 'Three seventh-graders who wrote My Hero Academia fan fiction carried its habits — building character decks, re-pairing couples, writing together — into a class superhero story.',
     links: [{ kind: 'series', slug: 'my-hero-academia' }],
+  },
+  EJ1252057: {
+    expect: 'Fluid Mechanics Education Using Japanese Anime',
+    summary: 'Physics instructors use scenes from Miyazaki’s Castle in the Sky to teach fluid mechanics to students raised on visual pop culture.',
+    links: [{ kind: 'creator', slug: 'hayao-miyazaki' }],
   },
   ED525756: {
     expect: 'Manga High: Literacy, Identity, and Coming of Age in an Urban High School',
