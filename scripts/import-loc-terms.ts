@@ -70,6 +70,19 @@ const PAIRS: Record<string, [string, Relation][]> = {
   yurei: [['sh2009125922', 'nearest']],
   exorcist: [['sh85046394', 'nearest']],
   mangaka: [['sh85020532', 'nearest']],
+  kaidan: [['sh85054818', 'same'], ['gf2018026038', 'nearest']],
+  honorifics: [['sh2008122235', 'same']],
+  'psychological-manga': [['gf2019026048', 'nearest']],
+  'martial-arts-manga': [['gf2024026004', 'nearest']],
+  'animal-manga': [['gf2022026076', 'nearest']],
+  'essay-manga': [['gf2014026229', 'nearest']],
+  seishun: [['gf2017026107', 'nearest']],
+  kaiju: [['gf2019026104', 'nearest']],
+  'dark-fantasy': [['gf2014026331', 'nearest']],
+  mecha: [['sh2010006115', 'nearest']],
+  doujinshi: [['sh85047176', 'nearest'], ['gf2014026330', 'nearest']],
+  scanlation: [['sh2016000757', 'nearest']],
+  'delinquent-manga': [['sh85071174', 'nearest']],
 };
 
 export interface LocTerm {

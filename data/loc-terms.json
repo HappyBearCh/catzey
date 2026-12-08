@@ -1,6 +1,6 @@
 {
   "source": "Library of Congress Genre/Form Terms and Subject Headings (id.loc.gov)",
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-08",
   "terms": {
     "manga": [
       {
@@ -1485,6 +1485,392 @@
           {
             "id": "dg2022060155",
             "label": "Editorial cartoonists"
+          }
+        ]
+      }
+    ],
+    "kaidan": [
+      {
+        "id": "sh85054818",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85054818",
+        "label": "Ghost stories, Japanese",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Japanese ghost stories"
+        ],
+        "broader": [
+          {
+            "id": "sh85069626",
+            "label": "Japanese fiction"
+          }
+        ],
+        "narrower": []
+      },
+      {
+        "id": "gf2018026038",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2018026038",
+        "label": "Ghost comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026468",
+            "label": "Paranormal comics"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "honorifics": [
+      {
+        "id": "sh2008122235",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2008122235",
+        "label": "Japanese language--Honorific",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [],
+        "narrower": []
+      }
+    ],
+    "psychological-manga": [
+      {
+        "id": "gf2019026048",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2019026048",
+        "label": "Psychological comics",
+        "relation": "nearest",
+        "note": "Comics in which the thoughts, feelings, and motivations of the characters are of equal or greater interest than the external action of the narrative.",
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "martial-arts-manga": [
+      {
+        "id": "gf2024026004",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2024026004",
+        "label": "Martial arts comics",
+        "relation": "nearest",
+        "note": null,
+        "established": "April 2024",
+        "altLabels": [
+          "Kung fu comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "animal-manga": [
+      {
+        "id": "gf2022026076",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2022026076",
+        "label": "Animal comics",
+        "relation": "nearest",
+        "note": "Comics that feature stories about animals. For comics that feature anthropomorphic animals see [Funny animal comics.]",
+        "established": "February 2023",
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "essay-manga": [
+      {
+        "id": "gf2014026229",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026229",
+        "label": "Autobiographical comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Autobio comics",
+          "Autobiographic comics",
+          "Graphic memoirs"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026047",
+            "label": "Autobiographies"
+          },
+          {
+            "id": "gf2014026244",
+            "label": "Biographical comics"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "seishun": [
+      {
+        "id": "gf2017026107",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2017026107",
+        "label": "Coming-of-age comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "kaiju": [
+      {
+        "id": "gf2019026104",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2019026104",
+        "label": "Monster comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2018026021",
+            "label": "Vampire comics"
+          },
+          {
+            "id": "gf2018026037",
+            "label": "Zombie comics"
+          },
+          {
+            "id": "gf2018026039",
+            "label": "Werewolf comics"
+          }
+        ]
+      }
+    ],
+    "dark-fantasy": [
+      {
+        "id": "gf2014026331",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026331",
+        "label": "Fantasy comics",
+        "relation": "nearest",
+        "note": "Comics in which magic and extraordinary characters are integral to the story.",
+        "established": null,
+        "altLabels": [
+          "Fantastic comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2023026025",
+            "label": "Fairy tale comics"
+          },
+          {
+            "id": "gf2023026122",
+            "label": "Isekai manga"
+          }
+        ]
+      }
+    ],
+    "mecha": [
+      {
+        "id": "sh2010006115",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2010006115",
+        "label": "Mecha (Vehicles)",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Mechs (Vehicles)",
+          "Meka (Vehicles)"
+        ],
+        "broader": [
+          {
+            "id": "sh85142539",
+            "label": "Vehicles, Remotely piloted"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "doujinshi": [
+      {
+        "id": "sh85047176",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85047176",
+        "label": "Fan magazines",
+        "relation": "nearest",
+        "note": "Here are entered works on professionally and nonprofessionally published magazines that are intended for the fans of a particular aspect of popular culture.",
+        "established": null,
+        "altLabels": [
+          "Fanzines"
+        ],
+        "broader": [
+          {
+            "id": "sh85099890",
+            "label": "Periodicals"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2021005899",
+            "label": "Libraries--Special collections--Fan magazines"
+          }
+        ]
+      },
+      {
+        "id": "gf2014026330",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026330",
+        "label": "Fan fiction",
+        "relation": "nearest",
+        "note": "Fiction that incorporates characters and/or settings of books, television programs, etc., of which the authors are fans.",
+        "established": null,
+        "altLabels": [
+          "Fanfic"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026339",
+            "label": "Fiction"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "scanlation": [
+      {
+        "id": "sh2016000757",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2016000757",
+        "label": "Fansubbing",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Amateur subtitling",
+          "Fan subtitling",
+          "Subtitling, Amateur",
+          "Subtitling, Fan"
+        ],
+        "broader": [
+          {
+            "id": "sh85088110",
+            "label": "Motion pictures--Titling"
+          },
+          {
+            "id": "sh85133609",
+            "label": "Television programs--Titling"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "delinquent-manga": [
+      {
+        "id": "sh85071174",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85071174",
+        "label": "Juvenile delinquents",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Delinquents",
+          "Delinquents, Juvenile",
+          "Juvenile offenders",
+          "Offenders, Juvenile",
+          "Offenders, Youthful",
+          "Young offenders",
+          "Youthful offenders"
+        ],
+        "broader": [
+          {
+            "id": "sh85036577",
+            "label": "Criminals"
+          },
+          {
+            "id": "sh85149310",
+            "label": "Youth"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2007001746",
+            "label": "Child sex offenders"
+          },
+          {
+            "id": "sh2011005300",
+            "label": "Libraries and juvenile delinquents"
+          },
+          {
+            "id": "sh85025801",
+            "label": "Church work with juvenile delinquents"
+          },
+          {
+            "id": "sh85036576",
+            "label": "Female juvenile delinquents"
+          },
+          {
+            "id": "sh85053026",
+            "label": "Gangs"
+          },
+          {
+            "id": "sh85124091",
+            "label": "Social work with juvenile delinquents"
+          },
+          {
+            "id": "sh85127608",
+            "label": "Status offenders"
+          },
+          {
+            "id": "sh88003729",
+            "label": "Teenage sex offenders"
+          },
+          {
+            "id": "sh95004225",
+            "label": "Juvenile recidivists"
+          },
+          {
+            "id": "sh98001310",
+            "label": "Male juvenile delinquents"
           }
         ]
       }
