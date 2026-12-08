@@ -11,7 +11,8 @@
  * cataloguer cited when making it.
  *
  * Candidates are the capitalized names in each series' own text on this site
- * (its title included). A heading is accepted only when
+ * (its title included), and the character names Wikidata gives for it. A
+ * heading is accepted only when
  *   1. it is a character heading itself, not a title filed under one
  *      ("Sanji (Fictitious character). Sanji no manpuku gohan");
  *   2. its name, or one of the variants the Library records, has exactly the
@@ -129,9 +130,20 @@ async function citations(lccn: string): Promise<string> {
   return citationCache.get(lccn)!;
 }
 
+/** Character names Wikidata gives for each series (data/wikidata-characters.json). */
+const WIKIDATA_NAMES: Record<string, string[]> = Object.fromEntries(
+  Object.entries(
+    (JSON.parse(fs.readFileSync(path.join(DATA, 'wikidata-characters.json'), 'utf8')) as {
+      series: Record<string, { characters: { name: string }[] }>;
+    }).series,
+  ).map(([slug, v]) => [slug, v.characters.map((c) => c.name)]),
+);
+
 function candidates(w: WorkRow, creatorNames: Set<string>): string[] {
   const text = `${w.body ?? ''} ${w.synopsis}`.replace(/<[^>]+>/g, ' ');
-  const names = new Set<string>([w.title]);
+  // Wikidata's character names are candidates too: a name still has to pass
+  // the same three tests below, the record's own citations included.
+  const names = new Set<string>([w.title, ...(WIKIDATA_NAMES[w.slug] ?? [])]);
   for (const m of text.matchAll(/\b([A-Z][a-zōūāī]+(?:[ -][A-Z][a-zōūāī]+){0,2})\b/g)) {
     const parts = m[1].split(/[ -]/);
     if (parts.some((p) => STOP.has(p)) || creatorNames.has(words(m[1]))) continue;
