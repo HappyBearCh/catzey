@@ -168,6 +168,36 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'In a survey of 300 people, identifying with anime, idol or hip-hop culture went with more anxiety, aggression and depressive symptoms, fashion and sports identities did not, and perceived reputation carried much of the effect.',
     links: [{ kind: 'glossary', slug: 'idol' }],
   },
+  // A fifth search, by glossary term (kawaii, yaoi/boys' love, webtoon,
+  // kamishibai, light novel, doujinshi, isekai and others).
+  '29902228': {
+    expect: 'Loving the love of boys: Motives for consuming yaoi media',
+    summary: 'An online survey of 724 yaoi readers — 58% of them men — measures nine motives for reading it, building a questionnaire on earlier interview research.',
+    links: [
+      { kind: 'glossary', slug: 'yaoi' },
+      { kind: 'glossary', slug: 'boys-love' },
+    ],
+  },
+  '39849633': {
+    expect: "Boy's love fans versus non-fans",
+    summary: 'A survey of young women in boys’ love fandom finds diverse sexual orientations and psychological genders among them, and a brain-imaging study compares fans’ and non-fans’ responses to BL and heterosexual images.',
+    links: [{ kind: 'glossary', slug: 'boys-love' }],
+  },
+  '39035797': {
+    expect: 'Work Environment and Depressive Symptoms of Webtoon Writers',
+    summary: 'Surveying 312 Korean webtoon writers finds long hours, heavy workloads, little control over their work, hostile reader comments, and a high rate of depressive symptoms.',
+    links: [{ kind: 'glossary', slug: 'webtoon' }],
+  },
+  '42535498': {
+    expect: 'Association of Malicious Comments and Mental Health in Webtoon Creators',
+    summary: 'Paid Korean webtoon creators who had received malicious comments — about their work or about them — were more likely to have a diagnosed psychiatric disorder.',
+    links: [{ kind: 'glossary', slug: 'webtoon' }],
+  },
+  '35189739': {
+    expect: 'The Kamishibai theatre in work with children with intellectual disability',
+    summary: 'Argues that kamishibai, the illustrated-board storytelling, is a strong method for teaching children with intellectual disabilities, and looks at the teacher’s role in it.',
+    links: [{ kind: 'glossary', slug: 'kamishibai' }],
+  },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
     summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',

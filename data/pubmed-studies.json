@@ -124,6 +124,27 @@
       ]
     },
     {
+      "id": "42535498",
+      "title": "Association of Malicious Comments and Mental Health in Webtoon Creators",
+      "authors": [
+        "Lee YM",
+        "Lee J",
+        "Min J",
+        "Park MY",
+        "Kim HR"
+      ],
+      "year": 2026,
+      "source": "Journal of interpersonal violence",
+      "summary": "Paid Korean webtoon creators who had received malicious comments — about their work or about them — were more likely to have a diagnosed psychiatric disorder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42535498/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "webtoon"
+        }
+      ]
+    },
+    {
       "id": "42693376",
       "title": "Integration of Religious Humor into Therapeutic Practices: Perspectives from the Philosophy of Erich Fromm and Seinto Oniisan",
       "authors": [
@@ -156,6 +177,30 @@
         {
           "kind": "creator",
           "slug": "hayao-miyazaki"
+        }
+      ]
+    },
+    {
+      "id": "39849633",
+      "title": "Boy's love fans versus non-fans in the sexual identity and neural response in the digital age's young females",
+      "authors": [
+        "Ao N",
+        "Jiang X",
+        "Chen Y",
+        "Du F",
+        "Chen Y",
+        "Niu H",
+        "Hu S",
+        "Wang M"
+      ],
+      "year": 2025,
+      "source": "BMC psychology",
+      "summary": "A survey of young women in boys’ love fandom finds diverse sexual orientations and psychological genders among them, and a brain-imaging study compares fans’ and non-fans’ responses to BL and heterosexual images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39849633/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "boys-love"
         }
       ]
     },
@@ -244,6 +289,45 @@
       ]
     },
     {
+      "id": "39035797",
+      "title": "Work Environment and Depressive Symptoms of Webtoon Writers",
+      "authors": [
+        "Lee J",
+        "Min J",
+        "Lee YM",
+        "Park MY",
+        "Kim HR"
+      ],
+      "year": 2024,
+      "source": "Safety and health at work",
+      "summary": "Surveying 312 Korean webtoon writers finds long hours, heavy workloads, little control over their work, hostile reader comments, and a high rate of depressive symptoms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39035797/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "webtoon"
+        }
+      ]
+    },
+    {
+      "id": "35189739",
+      "title": "The Kamishibai theatre in work with children with intellectual disability",
+      "authors": [
+        "Marciniak A",
+        "Dobińska G"
+      ],
+      "year": 2023,
+      "source": "Journal of intellectual disabilities : JOID",
+      "summary": "Argues that kamishibai, the illustrated-board storytelling, is a strong method for teaching children with intellectual disabilities, and looks at the teacher’s role in it.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35189739/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "kamishibai"
+        }
+      ]
+    },
+    {
       "id": "36158100",
       "title": "Does anime, idol culture bring depression? Structural analysis and deep learning on subcultural identity and various psychological outcomes",
       "authors": [
@@ -316,6 +400,32 @@
         {
           "kind": "glossary",
           "slug": "shonen"
+        }
+      ]
+    },
+    {
+      "id": "29902228",
+      "title": "Loving the love of boys: Motives for consuming yaoi media",
+      "authors": [
+        "Zsila Á",
+        "Pagliassotti D",
+        "Urbán R",
+        "Orosz G",
+        "Király O",
+        "Demetrovics Z"
+      ],
+      "year": 2018,
+      "source": "PloS one",
+      "summary": "An online survey of 724 yaoi readers — 58% of them men — measures nine motives for reading it, building a questionnaire on earlier interview research.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29902228/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "yaoi"
+        },
+        {
+          "kind": "glossary",
+          "slug": "boys-love"
         }
       ]
     },
