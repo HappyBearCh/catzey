@@ -612,7 +612,7 @@ export interface EricStudy {
   peerReviewed: boolean;
   summary: string;
   url: string;
-  links: { kind: 'learn' | 'glossary' | 'series' | 'collection'; slug: string }[];
+  links: { kind: 'learn' | 'glossary' | 'series' | 'collection' | 'creator'; slug: string }[];
 }
 
 const ERIC_STUDIES = ericData.studies as EricStudy[];
@@ -636,7 +636,7 @@ export interface PubmedStudy {
   source: string;
   summary: string;
   url: string;
-  links: { kind: 'learn' | 'glossary' | 'series' | 'collection'; slug: string }[];
+  links: { kind: 'learn' | 'glossary' | 'series' | 'collection' | 'creator'; slug: string }[];
 }
 
 const PUBMED_STUDIES = pubmedData.studies as PubmedStudy[];

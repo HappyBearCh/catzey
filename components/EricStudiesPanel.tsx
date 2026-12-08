@@ -1,6 +1,6 @@
 import { getEricStudiesFor, getPubmedStudiesFor } from '@/lib/collections';
 
-type Kind = 'learn' | 'glossary' | 'series' | 'collection';
+type Kind = 'learn' | 'glossary' | 'series' | 'collection' | 'creator';
 
 const names = (a: string[]) => {
   const last = a.map((n) => n.split(/,| /)[0].trim());

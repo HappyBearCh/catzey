@@ -27,7 +27,7 @@ import path from 'path';
 const OUT = path.join(process.cwd(), 'data', 'pubmed-studies.json');
 const CHECK = process.argv.includes('--check');
 
-type Link = { kind: 'learn' | 'glossary' | 'series' | 'collection'; slug: string };
+type Link = { kind: 'learn' | 'glossary' | 'series' | 'collection' | 'creator'; slug: string };
 
 const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> = {
   '42331604': {
@@ -139,6 +139,13 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     expect: 'Seinto Oniisan',
     summary: 'A philosophical proposal for a humor therapy, drawing on Erich Fromm, that would use the anime of Saint Young Men as one of its texts.',
     links: [{ kind: 'series', slug: 'saint-young-men' }],
+  },
+  // A fourth search, for creators' names, found mostly namesakes and
+  // studies of anime films; one bears on a creator's page.
+  '42932081': {
+    expect: 'Film as Ethical Experience in Engineering Education',
+    summary: 'Engineering master’s students in Sweden watched Hayao Miyazaki’s The Wind Rises and wrote 76 reflections on the ethical questions it raised; the study sorts their engagement into three modes.',
+    links: [{ kind: 'creator', slug: 'hayao-miyazaki' }],
   },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
