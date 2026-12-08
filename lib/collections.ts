@@ -748,7 +748,7 @@ export function timelineKey(date: string): number {
 export interface LocMagazineRecord {
   lccn: string;
   uri: string;
-  role: 'magazine' | 'department' | 'line';
+  role: 'magazine' | 'department' | 'line' | 'organization';
   heading: string;
   native: string | null;
   created: string | null;
@@ -767,6 +767,9 @@ export function getLocMagazineRecords(glossarySlug: string): LocMagazineRecord[]
   return MAGAZINES[glossarySlug] ?? [];
 }
 
+/** The magazines only: entries whose records are not organizations. */
 export function getAllLocMagazineRecords(): { slug: string; records: LocMagazineRecord[] }[] {
-  return Object.entries(MAGAZINES).map(([slug, records]) => ({ slug, records }));
+  return Object.entries(MAGAZINES)
+    .filter(([, records]) => records.every((r) => r.role !== 'organization'))
+    .map(([slug, records]) => ({ slug, records }));
 }

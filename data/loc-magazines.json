@@ -253,6 +253,48 @@
         "citedFrom": "Taiwaroku gendai manga erejī, 1970",
         "citedSeries": null
       }
+    ],
+    "takarazuka": [
+      {
+        "lccn": "n82010728",
+        "uri": "https://id.loc.gov/authorities/names/n82010728",
+        "role": "organization",
+        "heading": "Takarazuka Kagekidan",
+        "native": "宝使歌劇団",
+        "created": "1982-03-26",
+        "madeBy": "United States, Library of Congress",
+        "isLoc": true,
+        "citedFrom": "Yume o egaite hanayaka ni, 1994",
+        "citedSeries": null
+      }
+    ],
+    "comiket": [
+      {
+        "lccn": "nr98038301",
+        "uri": "https://id.loc.gov/authorities/names/nr98038301",
+        "role": "organization",
+        "heading": "Komikku Māketto Junbikai",
+        "native": "コミックマーケット準備会",
+        "created": "1998-10-19",
+        "madeBy": "Cornell University",
+        "isLoc": false,
+        "citedFrom": "Manga no tatsujin, 1993",
+        "citedSeries": null
+      }
+    ],
+    "tokiwa-so": [
+      {
+        "lccn": "no2022000836",
+        "uri": "https://id.loc.gov/authorities/names/no2022000836",
+        "role": "organization",
+        "heading": "Tokiwasō Manga Myūjiamu",
+        "native": "トキワ荘マンガミュージアム",
+        "created": "2022-01-04",
+        "madeBy": "Columbia University, East Asiatic Library",
+        "isLoc": false,
+        "citedFrom": "Tokiwasō Manga Myūjiamu WWW home page, Jan. 4, 2022",
+        "citedSeries": null
+      }
     ]
   }
 }

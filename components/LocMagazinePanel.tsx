@@ -6,6 +6,7 @@ const ROLE: Record<LocMagazineRecord['role'], string> = {
   magazine: 'The magazine',
   department: 'Its editors',
   line: 'Its paperback line',
+  organization: 'Its heading',
 };
 
 /**
@@ -17,7 +18,7 @@ const ROLE: Record<LocMagazineRecord['role'], string> = {
 export function LocMagazinePanel({ slug, className = '' }: { slug: string; className?: string }) {
   const records = getLocMagazineRecords(slug);
   if (records.length === 0) return null;
-  const hasMagazine = records.some((r) => r.role === 'magazine');
+  const hasMagazine = records.some((r) => r.role === 'magazine' || r.role === 'organization');
 
   return (
     <section className={`manga-panel p-5 ${className}`} aria-labelledby="loc-magazine">

@@ -23,7 +23,8 @@ const CHECK = process.argv.includes('--check');
 const MADS = 'http://www.loc.gov/mads/rdf/v1#';
 const RI = 'http://id.loc.gov/ontologies/RecordInfo#';
 
-type Role = 'magazine' | 'department' | 'line';
+/** `organization`: a glossary entry that is a body, not a magazine — a theatre company, a fair's organizers, a museum. */
+type Role = 'magazine' | 'department' | 'line' | 'organization';
 
 const PICKS: Record<string, { lccn: string; role: Role }[]> = {
   'weekly-shonen-jump': [
@@ -53,6 +54,10 @@ const PICKS: Record<string, { lccn: string; role: Role }[]> = {
     { lccn: 'no2024001012', role: 'magazine' },
     { lccn: 'no2021074501', role: 'department' },
   ],
+  // Organizations with glossary entries, filed the same way.
+  takarazuka: [{ lccn: 'n82010728', role: 'organization' }],
+  comiket: [{ lccn: 'nr98038301', role: 'organization' }],
+  'tokiwa-so': [{ lccn: 'no2022000836', role: 'organization' }],
 };
 
 /**
@@ -147,7 +152,7 @@ async function main() {
       const citedFrom =
         nodes
           .flatMap((n) => (n[`${MADS}citationSource`] ?? []).map((c) => c['@value'] ?? ''))
-          .find((c) => c && !/^(OCLC|NDL|Wikipedia|LC database)/i.test(c))
+          .find((c) => c && !/^(OCLC|NDL|Wikipedia|LC database|Information from)/i.test(c))
           ?.replace(/\s*:\s*$/, '') ?? null;
       const cited = citedFrom ? fold(citedFrom) : '';
       const citedSeries = titles.find((t) => cited.startsWith(t.t) || cited.includes(t.t))?.slug ?? null;
