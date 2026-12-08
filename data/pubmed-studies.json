@@ -1,0 +1,321 @@
+{
+  "source": "PubMed, National Library of Medicine (NIH)",
+  "retrieved": "2026-12-08",
+  "studies": [
+    {
+      "id": "41527716",
+      "title": "Substance use depictions in top-selling Shōnen and Seinen manga",
+      "authors": [
+        "Lee YH",
+        "Agley J",
+        "Macy JT",
+        "Sherwood-Laughlin C",
+        "Mowatt R",
+        "DeJong W"
+      ],
+      "year": 2026,
+      "source": "Journal of ethnicity in substance abuse",
+      "summary": "Compares substance use in 500 randomly chosen chapters of top-selling shōnen and seinen manga.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41527716/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "shonen"
+        },
+        {
+          "kind": "glossary",
+          "slug": "seinen"
+        }
+      ]
+    },
+    {
+      "id": "42234622",
+      "title": "Manga reading on paper vs. digital devices: Prospective effects on core and supportive integration processes in the brain",
+      "authors": [
+        "Umejima K",
+        "Sunada Y",
+        "Sakai KL"
+      ],
+      "year": 2026,
+      "source": "PloS one",
+      "summary": "An MRI study of whether reading the first half of a manga story on paper rather than on a tablet changes how the brain takes in the second half — a test of why paper is reported to aid comprehension.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42234622/",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "how-manga-went-digital"
+        }
+      ]
+    },
+    {
+      "id": "42331604",
+      "title": "Smoking depictions in the manga 'ONE PIECE' over its 27-year serialisation: a segmented time series analysis of Sanji",
+      "authors": [
+        "Tobari H",
+        "Shimizu C",
+        "Kawamura S",
+        "Kondo R",
+        "Aizawa M"
+      ],
+      "year": 2026,
+      "source": "Tobacco control",
+      "summary": "Counting panels in volumes 1–110, smoking appears in 4.7% of them and declines over the 27 years; Sanji, the one smoker among the ten core characters, accounts for 54% of the 5,076 smoking panels.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42331604/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "one-piece"
+        }
+      ]
+    },
+    {
+      "id": "37267131",
+      "title": "Shading-Guided Manga Screening From Reference",
+      "authors": [
+        "Wu H",
+        "Ma Z",
+        "Wu W",
+        "Liu X",
+        "Li C",
+        "Wen Z"
+      ],
+      "year": 2024,
+      "source": "IEEE transactions on visualization and computer graphics",
+      "summary": "Screening — laying screentone onto line art — is still costly hand work; this method learns it from a reference page and the artist’s shading.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37267131/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "screentone"
+        },
+        {
+          "kind": "learn",
+          "slug": "screentone-hatching-and-black-and-white-art"
+        }
+      ]
+    },
+    {
+      "id": "31919708",
+      "title": "Self-Injury in Japanese Manga: A Content Analysis",
+      "authors": [
+        "Seko Y",
+        "Kikuchi M"
+      ],
+      "year": 2021,
+      "source": "The Journal of medical humanities",
+      "summary": "Forty scenes of self-injury in fifteen slice-of-life manga (2000–2017) mostly repeat the stereotype of a young girl cutting to cope, with friends supportive and parents not.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31919708/",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "disability-and-illness-in-manga"
+        }
+      ]
+    },
+    {
+      "id": "31364585",
+      "title": "A tuberculosis outbreak at an insecure, temporary housing facility, manga café, Tokyo, Japan, 2016-2017",
+      "authors": [
+        "Endo M",
+        "Ota M",
+        "Kayebeta A",
+        "Takahashi I",
+        "Nagata Y"
+      ],
+      "year": 2019,
+      "source": "Epidemiology and infection",
+      "summary": "Traces a 2016–17 tuberculosis outbreak from a woman who had lived for a year in a Tokyo manga café — studied as the makeshift housing such cafés became.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31364585/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "manga-cafe"
+        }
+      ]
+    },
+    {
+      "id": "31621514",
+      "title": "Depictions of Tobacco and Alcohol Use in Contemporary Japanese Shōnen Manga: A Content Analysis",
+      "authors": [
+        "Lee YH",
+        "DeJong W"
+      ],
+      "year": 2019,
+      "source": "Journal of health communication",
+      "summary": "Many characters in a sample of shōnen manga smoke and drink, especially adult men and “good” characters, though chapters from 2011–16 show less smoking than the same series’ early chapters.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31621514/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "shonen"
+        }
+      ]
+    },
+    {
+      "id": "26863665",
+      "title": "Manga Vectorization and Manipulation with Procedural Simple Screentone",
+      "authors": [
+        "Yao CY",
+        "Hung SH",
+        "Li GW",
+        "Chen IY",
+        "Adhitya R",
+        "Lai YC"
+      ],
+      "year": 2017,
+      "source": "IEEE transactions on visualization and computer graphics",
+      "summary": "A method for turning scanned manga into resolution-free vector art, detecting screentone and rebuilding simple patterns procedurally.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26863665/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "screentone"
+        },
+        {
+          "kind": "learn",
+          "slug": "screentone-hatching-and-black-and-white-art"
+        }
+      ]
+    },
+    {
+      "id": "27540773",
+      "title": "Fight for Your Right to Fruit: Psychosocial Outcomes of a Manga Comic Promoting Fruit Consumption in Middle-School Youth",
+      "authors": [
+        "Leung MM",
+        "Green MC",
+        "Tate DF",
+        "Cai J",
+        "Wyka K",
+        "Ammerman AS"
+      ],
+      "year": 2017,
+      "source": "Health communication",
+      "summary": "A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27540773/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "educational-manga"
+        }
+      ]
+    },
+    {
+      "id": "24844530",
+      "title": "Effects of an Internet-based cognitive behavioral therapy (iCBT) program in Manga format on improving subthreshold depressive symptoms among healthy workers: a randomized controlled trial",
+      "authors": [
+        "Imamura K",
+        "Kawakami N",
+        "Furukawa TA",
+        "Matsuyama Y",
+        "Shimazu A",
+        "Umanodan R",
+        "Kawakami S",
+        "Kasai K"
+      ],
+      "year": 2014,
+      "source": "PloS one",
+      "summary": "A randomized controlled trial of an online cognitive behavioral therapy course told in manga, for 762 Japanese office workers with mild depressive symptoms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24844530/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "educational-manga"
+        }
+      ]
+    },
+    {
+      "id": "25059843",
+      "title": "Serial changes of humor comprehension for four-frame comic Manga: an fMRI study",
+      "authors": [
+        "Osaka M",
+        "Yaoi K",
+        "Minamoto T",
+        "Osaka N"
+      ],
+      "year": 2014,
+      "source": "Scientific reports",
+      "summary": "Brain scans follow a four-panel gag frame by frame: activity moves with the setup and the turn, and the punch line lights the medial prefrontal cortex.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25059843/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "yonkoma"
+        }
+      ]
+    },
+    {
+      "id": "24213739",
+      "title": "Drawing disability in Japanese manga: visual politics, embodied masculinity, and wheelchair basketball in Inoue Takehiko's REAL",
+      "authors": [
+        "Wood A"
+      ],
+      "year": 2013,
+      "source": "Culture, medicine and psychiatry",
+      "summary": "Reads Takehiko Inoue’s REAL as a sports manga that departs from the genre’s able-bodied heroes, and asks how it draws disability and masculinity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24213739/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "real"
+        },
+        {
+          "kind": "learn",
+          "slug": "disability-and-illness-in-manga"
+        }
+      ]
+    },
+    {
+      "id": "21660790",
+      "title": "Internet-based survey on medical manga in Japan",
+      "authors": [
+        "Kishi Y",
+        "Matsumura T",
+        "Murishige N",
+        "Kodama Y",
+        "Hatanaka N",
+        "Takita M",
+        "Sakamoto K",
+        "Hamaki T",
+        "Kusumi E",
+        "Kobayashi K",
+        "Yuji K",
+        "Narimatsu H",
+        "Kami M"
+      ],
+      "year": 2011,
+      "source": "Health communication",
+      "summary": "Counts 173 medical manga published in Japan by 2008 — a steady trickle after Osamu Tezuka’s first in 1970, then a rapid rise from the mid-1980s; most of their heroes are doctors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21660790/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "black-jack"
+        },
+        {
+          "kind": "learn",
+          "slug": "disability-and-illness-in-manga"
+        }
+      ]
+    },
+    {
+      "id": "20125056",
+      "title": "Implied motion because of instability in Hokusai Manga activates the human motion-sensitive extrastriate visual cortex: an fMRI study of the impact of visual art",
+      "authors": [
+        "Osaka N",
+        "Matsuyoshi D",
+        "Ikeda T",
+        "Osaka M"
+      ],
+      "year": 2010,
+      "source": "Neuroreport",
+      "summary": "In brain scans, Hokusai Manga figures caught in unstable, straining postures activated the brain’s motion-sensitive visual cortex, though the pictures do not move.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20125056/",
+      "links": [
+        {
+          "kind": "collection",
+          "slug": "hokusai"
+        }
+      ]
+    }
+  ]
+}

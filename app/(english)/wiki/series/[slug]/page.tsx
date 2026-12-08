@@ -15,6 +15,7 @@ import { getLocWork, getLocCharacters, getWikidataCharacters, wikidataUrl } from
 import { LocWorkPanel } from '@/components/LocWorkPanel';
 import { LocCharactersPanel } from '@/components/LocCharactersPanel';
 import { UraaNoticesPanel } from '@/components/UraaNoticesPanel';
+import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -355,6 +356,7 @@ export default async function WorkPage({ params }: Props) {
 
       {loc && <LocWorkPanel loc={loc} title={work.title} className="mt-8" />}
       <LocCharactersPanel characters={getLocCharacters(work.slug)} className="mt-6" />
+      <EricStudiesPanel kind="series" slug={work.slug} className="mt-6" />
       <UraaNoticesPanel
         kind="series"
         slug={work.slug}

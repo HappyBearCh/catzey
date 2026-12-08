@@ -1,0 +1,178 @@
+/**
+ * Medical and scientific studies of manga in PubMed, from the National
+ * Library of Medicine, written to data/pubmed-studies.json.
+ *
+ *   npx tsx scripts/import-pubmed-studies.ts          # fetch and write
+ *   npx tsx scripts/import-pubmed-studies.ts --check  # fetch and report only
+ *
+ * Source: PubMed (National Library of Medicine, NIH), through the keyless
+ * E-utilities API.
+ *
+ * PubMed was searched for "manga" in titles (51 records) and the abstracts
+ * read. Most are place names — Changa Manga Forest, La Manga del Mar Menor,
+ * Manga in Burkina Faso — or the "Manga report" on chiropractic, or the
+ * MaNGA algorithm. Kept: journal articles whose findings bear on a page
+ * here. Letters and editorials are left out, as are studies that would
+ * repeat a panel (a third eye-tracking study; a third and fourth trial of
+ * health-education manga).
+ *
+ * `summary` is ours, one sentence from the abstract, with its figures as
+ * the abstract gives them; abstracts are not reproduced. The script checks
+ * each record's title against `expect`.
+ */
+
+import fs from 'fs';
+import path from 'path';
+
+const OUT = path.join(process.cwd(), 'data', 'pubmed-studies.json');
+const CHECK = process.argv.includes('--check');
+
+type Link = { kind: 'learn' | 'glossary' | 'series' | 'collection'; slug: string };
+
+const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> = {
+  '42331604': {
+    expect: "Smoking depictions in the manga 'ONE PIECE'",
+    summary: 'Counting panels in volumes 1–110, smoking appears in 4.7% of them and declines over the 27 years; Sanji, the one smoker among the ten core characters, accounts for 54% of the 5,076 smoking panels.',
+    links: [{ kind: 'series', slug: 'one-piece' }],
+  },
+  '31364585': {
+    expect: 'A tuberculosis outbreak at an insecure, temporary housing facility, manga caf',
+    summary: 'Traces a 2016–17 tuberculosis outbreak from a woman who had lived for a year in a Tokyo manga café — studied as the makeshift housing such cafés became.',
+    links: [{ kind: 'glossary', slug: 'manga-cafe' }],
+  },
+  '24213739': {
+    expect: "wheelchair basketball in Inoue Takehiko's REAL",
+    summary: 'Reads Takehiko Inoue’s REAL as a sports manga that departs from the genre’s able-bodied heroes, and asks how it draws disability and masculinity.',
+    links: [
+      { kind: 'series', slug: 'real' },
+      { kind: 'learn', slug: 'disability-and-illness-in-manga' },
+    ],
+  },
+  '21660790': {
+    expect: 'Internet-based survey on medical manga in Japan',
+    summary: 'Counts 173 medical manga published in Japan by 2008 — a steady trickle after Osamu Tezuka’s first in 1970, then a rapid rise from the mid-1980s; most of their heroes are doctors.',
+    links: [
+      { kind: 'series', slug: 'black-jack' },
+      { kind: 'learn', slug: 'disability-and-illness-in-manga' },
+    ],
+  },
+  '31919708': {
+    expect: 'Self-Injury in Japanese Manga: A Content Analysis',
+    summary: 'Forty scenes of self-injury in fifteen slice-of-life manga (2000–2017) mostly repeat the stereotype of a young girl cutting to cope, with friends supportive and parents not.',
+    links: [{ kind: 'learn', slug: 'disability-and-illness-in-manga' }],
+  },
+  '20125056': {
+    expect: 'Implied motion because of instability in Hokusai Manga',
+    summary: 'In brain scans, Hokusai Manga figures caught in unstable, straining postures activated the brain’s motion-sensitive visual cortex, though the pictures do not move.',
+    links: [{ kind: 'collection', slug: 'hokusai' }],
+  },
+  '26863665': {
+    expect: 'Manga Vectorization and Manipulation with Procedural Simple Screentone',
+    summary: 'A method for turning scanned manga into resolution-free vector art, detecting screentone and rebuilding simple patterns procedurally.',
+    links: [
+      { kind: 'glossary', slug: 'screentone' },
+      { kind: 'learn', slug: 'screentone-hatching-and-black-and-white-art' },
+    ],
+  },
+  '37267131': {
+    expect: 'Shading-Guided Manga Screening From Reference',
+    summary: 'Screening — laying screentone onto line art — is still costly hand work; this method learns it from a reference page and the artist’s shading.',
+    links: [
+      { kind: 'glossary', slug: 'screentone' },
+      { kind: 'learn', slug: 'screentone-hatching-and-black-and-white-art' },
+    ],
+  },
+  '42234622': {
+    expect: 'Manga reading on paper vs. digital devices',
+    summary: 'An MRI study of whether reading the first half of a manga story on paper rather than on a tablet changes how the brain takes in the second half — a test of why paper is reported to aid comprehension.',
+    links: [{ kind: 'learn', slug: 'how-manga-went-digital' }],
+  },
+  '31621514': {
+    expect: 'Depictions of Tobacco and Alcohol Use in Contemporary Japanese Sh',
+    summary: 'Many characters in a sample of shōnen manga smoke and drink, especially adult men and “good” characters, though chapters from 2011–16 show less smoking than the same series’ early chapters.',
+    links: [{ kind: 'glossary', slug: 'shonen' }],
+  },
+  '41527716': {
+    expect: 'Substance use depictions in top-selling Sh',
+    summary: 'Compares substance use in 500 randomly chosen chapters of top-selling shōnen and seinen manga.',
+    links: [
+      { kind: 'glossary', slug: 'shonen' },
+      { kind: 'glossary', slug: 'seinen' },
+    ],
+  },
+  '25059843': {
+    expect: 'Serial changes of humor comprehension for four-frame comic Manga',
+    summary: 'Brain scans follow a four-panel gag frame by frame: activity moves with the setup and the turn, and the punch line lights the medial prefrontal cortex.',
+    links: [{ kind: 'glossary', slug: 'yonkoma' }],
+  },
+  '27540773': {
+    expect: 'Fight for Your Right to Fruit',
+    summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',
+    links: [{ kind: 'glossary', slug: 'educational-manga' }],
+  },
+  '24844530': {
+    expect: 'Internet-based cognitive behavioral therapy (iCBT) program in Manga format',
+    summary: 'A randomized controlled trial of an online cognitive behavioral therapy course told in manga, for 762 Japanese office workers with mild depressive symptoms.',
+    links: [{ kind: 'glossary', slug: 'educational-manga' }],
+  },
+};
+
+export interface PubmedStudy {
+  id: string;
+  title: string;
+  authors: string[];
+  year: number;
+  source: string;
+  summary: string;
+  url: string;
+  links: Link[];
+}
+
+const unescape = (s: string) =>
+  s
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&amp;/g, '&');
+
+async function main() {
+  const ids = Object.keys(PICKS);
+  const res = await fetch(
+    `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=${ids.join(',')}&retmode=json&tool=catzye-data-import`,
+  );
+  if (!res.ok) throw new Error(`PubMed answered ${res.status}`);
+  const result = (await res.json()).result;
+  const out: PubmedStudy[] = [];
+  for (const id of ids) {
+    const r = result[id];
+    if (!r) throw new Error(`${id}: not returned`);
+    const title = unescape(r.title).replace(/\.$/, '');
+    if (!title.includes(PICKS[id].expect)) throw new Error(`${id}: title is now "${title}"`);
+    out.push({
+      id,
+      title,
+      authors: (r.authors ?? []).filter((a: { authtype: string }) => a.authtype === 'Author').map((a: { name: string }) => a.name),
+      year: Number(String(r.pubdate).slice(0, 4)),
+      source: r.fulljournalname ?? r.source,
+      summary: PICKS[id].summary,
+      url: `https://pubmed.ncbi.nlm.nih.gov/${id}/`,
+      links: PICKS[id].links,
+    });
+    console.log(`${id} ${String(r.pubdate).slice(0, 4)} ${title.slice(0, 80)}`);
+  }
+  out.sort((a, b) => b.year - a.year);
+  if (CHECK) return;
+  const doc = {
+    source: 'PubMed, National Library of Medicine (NIH)',
+    retrieved: new Date().toISOString().slice(0, 10),
+    studies: out,
+  };
+  fs.writeFileSync(OUT, JSON.stringify(doc, null, 2) + '\n');
+  console.log(`wrote ${path.relative(process.cwd(), OUT)}`);
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

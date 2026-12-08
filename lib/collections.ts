@@ -11,6 +11,7 @@ import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
 import ericData from '@/data/eric-studies.json';
+import pubmedData from '@/data/pubmed-studies.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
 import locMagazinesData from '@/data/loc-magazines.json';
@@ -621,6 +622,30 @@ export function getAllEricStudies(): EricStudy[] {
 
 export function getEricStudiesFor(kind: EricStudy['links'][number]['kind'], slug: string): EricStudy[] {
   return ERIC_STUDIES.filter((s) => s.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── Medical and scientific research (PubMed) ────────────────────────────────
+
+export interface PubmedStudy {
+  id: string;
+  title: string;
+  authors: string[];
+  year: number;
+  source: string;
+  summary: string;
+  url: string;
+  links: { kind: 'learn' | 'glossary' | 'series' | 'collection'; slug: string }[];
+}
+
+const PUBMED_STUDIES = pubmedData.studies as PubmedStudy[];
+export const PUBMED_RETRIEVED: string = pubmedData.retrieved;
+
+export function getAllPubmedStudies(): PubmedStudy[] {
+  return PUBMED_STUDIES;
+}
+
+export function getPubmedStudiesFor(kind: PubmedStudy['links'][number]['kind'], slug: string): PubmedStudy[] {
+  return PUBMED_STUDIES.filter((s) => s.links.some((l) => l.kind === kind && l.slug === slug));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────

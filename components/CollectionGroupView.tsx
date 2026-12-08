@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CollectionObjectCard } from '@/components/CollectionObjectCard';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
+import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 import {
   COLLECTION_GROUPS,
   COLLECTION_PAGE_SIZE,
@@ -144,7 +145,8 @@ export function CollectionGroupView({ g, page }: { g: CollectionGroup; page: num
 
       {pager}
 
-      {page === 1 && <NehGrantsPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-10" />}
+      {page === 1 && <EricStudiesPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-10" />}
+      {page === 1 && <NehGrantsPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-6" />}
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 mt-10 text-center leading-relaxed">
         Images and records: Smithsonian Open Access — the Freer Gallery of Art (National Museum

@@ -23,6 +23,8 @@ import {
   FEDERAL_RETRIEVED,
   URAA_RETRIEVED,
   ERIC_RETRIEVED,
+  PUBMED_RETRIEVED,
+  getAllPubmedStudies,
   getAllEricStudies,
   getAllUraaNotices,
   USASPENDING_URL,
@@ -105,6 +107,7 @@ export default async function OpenDataPage() {
   const federal = getAllFederalAwards();
   const uraa = getAllUraaNotices();
   const eric = getAllEricStudies();
+  const pubmed = getAllPubmedStudies();
   const ericPlaced = eric.filter((s) => s.links.length > 0).length;
   const federalTotal = federal.reduce((sum, a) => sum + a.amount, 0);
   const federalYears = federal.map((a) => Number(a.date.slice(0, 4)));
@@ -217,6 +220,12 @@ export default async function OpenDataPage() {
         name: 'ERIC (Education Resources Information Center)',
         url: 'https://eric.ed.gov',
         creator: { '@type': 'Organization', name: 'Institute of Education Sciences' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'PubMed',
+        url: 'https://pubmed.ncbi.nlm.nih.gov',
+        creator: { '@type': 'Organization', name: 'National Library of Medicine' },
       },
     ],
   };
@@ -607,6 +616,22 @@ export default async function OpenDataPage() {
           out: Mangas Coloradas, the Apache leader; a school in Donon Manga, Chad; and papers on
           language pragmatics and fan motivation that touch no page here. Snapshot taken{' '}
           {ERIC_RETRIEVED} by <code>scripts/import-eric-studies.ts</code>.
+        </p>
+
+        <h2 id="medical-research">Medical and scientific research</h2>
+        <p>
+          PubMed, the National Library of Medicine&rsquo;s index, holds 51 records with
+          &ldquo;manga&rdquo; in the title. Most are not about comics — Changa Manga Forest in
+          Pakistan, La Manga del Mar Menor, the &ldquo;Manga report&rdquo; on chiropractic. We
+          read the rest and placed {pubmed.length} journal articles where they bear: a count of
+          smoking panels in <Link href="/wiki/series/one-piece">One Piece</Link>, a tuberculosis
+          outbreak traced through a <Link href="/glossary/manga-cafe">manga café</Link>, disability
+          in <Link href="/wiki/series/real">Real</Link>, brain scans of{' '}
+          <Link href="/collections/hokusai">Hokusai&rsquo;s figures</Link> and of{' '}
+          <Link href="/glossary/yonkoma">four-panel gags</Link>, substance use in shōnen and seinen,
+          and the automation of screentone. They share a panel with the ERIC studies. Letters and
+          editorials were left out. The summaries are ours, with figures as the abstracts give
+          them. Snapshot taken {PUBMED_RETRIEVED} by <code>scripts/import-pubmed-studies.ts</code>.
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>
