@@ -89,6 +89,16 @@ const PAIRS: Record<string, [string, Relation][]> = {
   comiket: [['sh2014000695', 'nearest']],
   serialization: [['gf2014026537', 'nearest'], ['sh85120229', 'nearest']],
   rabukome: [['gf2014026515', 'nearest']],
+  gakuen: [['gf2019026088', 'same']],
+  'occult-manga': [['gf2014026468', 'nearest']],
+  kami: [['sh85055641', 'same']],
+  demon: [['sh85036663', 'nearest']],
+  'alien-invasion': [['sh2007000255', 'nearest']],
+  'phantom-thief': [['sh85134855', 'nearest']],
+  esper: [['sh85046587', 'nearest']],
+  maid: [['sh85038950', 'nearest']],
+  'parenting-manga': [['sh85098009', 'nearest']],
+  spokon: [['gf2014026553', 'nearest']],
 };
 
 export interface LocTerm {

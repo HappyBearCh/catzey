@@ -2022,6 +2022,482 @@
         ],
         "narrower": []
       }
+    ],
+    "gakuen": [
+      {
+        "id": "gf2019026088",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2019026088",
+        "label": "School comics",
+        "relation": "same",
+        "note": "Comics that feature the interactions of students and school personnel.",
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "occult-manga": [
+      {
+        "id": "gf2014026468",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026468",
+        "label": "Paranormal comics",
+        "relation": "nearest",
+        "note": "Comics that feature human characters that are often involved with the occult, witchcraft, spiritualism, psychic phenomena, vodou, etc., and interact with supernatural beings.",
+        "established": null,
+        "altLabels": [
+          "Occult comics",
+          "Supernatural comics",
+          "Supernaturalist comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2018026021",
+            "label": "Vampire comics"
+          },
+          {
+            "id": "gf2018026037",
+            "label": "Zombie comics"
+          },
+          {
+            "id": "gf2018026038",
+            "label": "Ghost comics"
+          },
+          {
+            "id": "gf2018026039",
+            "label": "Werewolf comics"
+          },
+          {
+            "id": "gf2019026129",
+            "label": "Witch comics"
+          }
+        ]
+      }
+    ],
+    "kami": [
+      {
+        "id": "sh85055641",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85055641",
+        "label": "Gods, Shinto",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85121492",
+            "label": "Shinto"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2002005836",
+            "label": "Ōmononushi no Kami (Shinto deity)"
+          },
+          {
+            "id": "sh2005005288",
+            "label": "Takamimusuhi no Kami (Shinto deity)"
+          },
+          {
+            "id": "sh85055628",
+            "label": "Gods, Japanese"
+          },
+          {
+            "id": "sh85058169",
+            "label": "Hachiman (Shinto deity)"
+          },
+          {
+            "id": "sh85094493",
+            "label": "Ōkuninushi no kami"
+          },
+          {
+            "id": "sh85095914",
+            "label": "Oshira-sama"
+          },
+          {
+            "id": "sh87007482",
+            "label": "Konpira (Shinto deity)"
+          },
+          {
+            "id": "sh91004024",
+            "label": "Hikohohodemi no Mikoto (Shinto deity)"
+          },
+          {
+            "id": "sh91004025",
+            "label": "Honosusori no Mikoto (Shinto deity)"
+          },
+          {
+            "id": "sh98005916",
+            "label": "Sarutahiko no Kami (Shinto deity)"
+          }
+        ]
+      }
+    ],
+    "demon": [
+      {
+        "id": "sh85036663",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85036663",
+        "label": "Demonology",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Demonology--Comparative studies",
+          "Demonology, Christian",
+          "Demons",
+          "Evil spirits"
+        ],
+        "broader": [
+          {
+            "id": "sh85126749",
+            "label": "Spirits"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2009007027",
+            "label": "Succubi"
+          },
+          {
+            "id": "sh85004685",
+            "label": "Amulets"
+          },
+          {
+            "id": "sh85022700",
+            "label": "Charms"
+          },
+          {
+            "id": "sh85034850",
+            "label": "Curetes"
+          },
+          {
+            "id": "sh85036661",
+            "label": "Demoniac possession"
+          },
+          {
+            "id": "sh85036665",
+            "label": "Buddhist demonology"
+          },
+          {
+            "id": "sh85036666",
+            "label": "Islamic demonology"
+          },
+          {
+            "id": "sh85037376",
+            "label": "Devil"
+          },
+          {
+            "id": "sh85038314",
+            "label": "Discernment of spirits"
+          },
+          {
+            "id": "sh85046021",
+            "label": "Evil eye"
+          },
+          {
+            "id": "sh85046394",
+            "label": "Exorcism"
+          },
+          {
+            "id": "sh85064809",
+            "label": "Incubi"
+          }
+        ]
+      }
+    ],
+    "alien-invasion": [
+      {
+        "id": "sh2007000255",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2007000255",
+        "label": "Extraterrestrial beings",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Alien beings (Extraterrestrials)",
+          "Aliens (Extraterrestrial beings)",
+          "Extraterrestrial intelligence",
+          "Extraterrestrials"
+        ],
+        "broader": [
+          {
+            "id": "sh85076830",
+            "label": "Life on other planets"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2010012822",
+            "label": "Grays (Extraterrestrial beings)"
+          },
+          {
+            "id": "sh96010159",
+            "label": "Martians"
+          },
+          {
+            "id": "sh96011191",
+            "label": "Men in black (UFO phenomenon)"
+          }
+        ]
+      }
+    ],
+    "phantom-thief": [
+      {
+        "id": "sh85134855",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85134855",
+        "label": "Thieves",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Robbers"
+        ],
+        "broader": [
+          {
+            "id": "sh85036577",
+            "label": "Criminals"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2022005388",
+            "label": "Bank robbers"
+          },
+          {
+            "id": "sh2023001457",
+            "label": "Safecrackers"
+          },
+          {
+            "id": "sh85008089",
+            "label": "Art thieves"
+          },
+          {
+            "id": "sh85010196",
+            "label": "Automobile thieves"
+          },
+          {
+            "id": "sh85016911",
+            "label": "Brigands and robbers"
+          },
+          {
+            "id": "sh85070191",
+            "label": "Jewel thieves"
+          },
+          {
+            "id": "sh85101969",
+            "label": "Pickpockets"
+          },
+          {
+            "id": "sh93008824",
+            "label": "Burglars"
+          },
+          {
+            "id": "sh2025000077",
+            "label": "Horse thieves"
+          }
+        ]
+      }
+    ],
+    "esper": [
+      {
+        "id": "sh85046587",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85046587",
+        "label": "Extrasensory perception",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Cryptesthesia",
+          "ESP (Extrasensory perception)",
+          "Perception, Extrasensory",
+          "Sense, Sixth",
+          "Sixth sense"
+        ],
+        "broader": [
+          {
+            "id": "sh85108405",
+            "label": "Parapsychology"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85026534",
+            "label": "Clairaudience"
+          },
+          {
+            "id": "sh85026536",
+            "label": "Clairvoyance"
+          },
+          {
+            "id": "sh85106236",
+            "label": "Precognition"
+          },
+          {
+            "id": "sh85133364",
+            "label": "Telepathy"
+          },
+          {
+            "id": "sh97000412",
+            "label": "Retrocognition"
+          }
+        ]
+      }
+    ],
+    "maid": [
+      {
+        "id": "sh85038950",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85038950",
+        "label": "Household employees",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Domestic employees",
+          "Domestic service employees",
+          "Domestic service workers",
+          "Domestics",
+          "Household staff",
+          "Household workers",
+          "Servants",
+          "Service employees, Domestic",
+          "Service workers, Domestic"
+        ],
+        "broader": [
+          {
+            "id": "sh87002489",
+            "label": "Employees"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh2016000138",
+            "label": "Paid companions (Household employees)"
+          },
+          {
+            "id": "sh2018002024",
+            "label": "Live-in household employees"
+          },
+          {
+            "id": "sh85018367",
+            "label": "Butlers"
+          },
+          {
+            "id": "sh85043476",
+            "label": "English language--Conversation and phrase books (for household employees)"
+          },
+          {
+            "id": "sh85141839",
+            "label": "Valets"
+          },
+          {
+            "id": "sh85147520",
+            "label": "Women household employees"
+          },
+          {
+            "id": "sh97003592",
+            "label": "Housekeepers"
+          },
+          {
+            "id": "sh98000555",
+            "label": "Lady's maids"
+          },
+          {
+            "id": "dg2015060461",
+            "label": "Housekeepers"
+          },
+          {
+            "id": "dg2015060462",
+            "label": "Butlers"
+          },
+          {
+            "id": "dg2015060463",
+            "label": "Valets"
+          }
+        ]
+      }
+    ],
+    "parenting-manga": [
+      {
+        "id": "sh85098009",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85098009",
+        "label": "Parenting",
+        "relation": "nearest",
+        "note": "Here are entered works on the skills, attributes and attitudes needed for parenthood. Works on the methods and techniques of raising children are entered under [Child rearing.] Works on the psycho-social interaction between parents and their minor children are entered under [Parent and child.]",
+        "established": null,
+        "altLabels": [
+          "Parent behavior",
+          "Parental behavior in humans"
+        ],
+        "broader": [
+          {
+            "id": "sh85023387",
+            "label": "Child rearing"
+          },
+          {
+            "id": "sh85097980",
+            "label": "Parent and child"
+          },
+          {
+            "id": "sh85098008",
+            "label": "Parenthood"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85070646",
+            "label": "Joint custody of children"
+          },
+          {
+            "id": "sh85098014",
+            "label": "Parenting, Part-time"
+          },
+          {
+            "id": "sh88005988",
+            "label": "Grandparenting"
+          }
+        ]
+      }
+    ],
+    "spokon": [
+      {
+        "id": "gf2014026553",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026553",
+        "label": "Sports comics",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Sport comics",
+          "Sporting comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
     ]
   }
 }
