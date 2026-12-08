@@ -25,6 +25,8 @@ import {
   ERIC_RETRIEVED,
   PUBMED_RETRIEVED,
   COPYRIGHT_RETRIEVED,
+  COURT_RETRIEVED,
+  getAllCourtRecords,
   getAllCopyrightRecords,
   getAllPubmedStudies,
   getAllEricStudies,
@@ -111,6 +113,7 @@ export default async function OpenDataPage() {
   const eric = getAllEricStudies();
   const pubmed = getAllPubmedStudies();
   const copyright = getAllCopyrightRecords();
+  const courts = getAllCourtRecords();
   const copyrightSeries = new Set(copyright.map((r) => r.slug)).size;
   const ericPlaced = eric.filter((s) => s.links.length > 0).length;
   const federalTotal = federal.reduce((sum, a) => sum + a.amount, 0);
@@ -224,6 +227,12 @@ export default async function OpenDataPage() {
         name: 'ERIC (Education Resources Information Center)',
         url: 'https://eric.ed.gov',
         creator: { '@type': 'Organization', name: 'Institute of Education Sciences' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'United States Courts Opinions (GovInfo)',
+        url: 'https://www.govinfo.gov/app/collection/uscourts',
+        creator: { '@type': 'Organization', name: 'U.S. Government Publishing Office' },
       },
       {
         '@type': 'Dataset',
@@ -646,6 +655,22 @@ export default async function OpenDataPage() {
           volumes, registered by Kodansha in 2009 with their Japanese publication dates. Titles and
           names are copied as recorded. Snapshot taken {COPYRIGHT_RETRIEVED} by{' '}
           <code>scripts/import-copyright-records.ts</code>.
+        </p>
+
+        <h2 id="court-records">In the federal courts</h2>
+        <p>
+          GovInfo, the Government Publishing Office&rsquo;s library, publishes opinions and orders
+          from the federal courts. Searching case titles for manga and anime publishers returns 29
+          records — patent suits against streaming services, a dispute with a former law firm, and{' '}
+          {courts.length} orders on Shueisha&rsquo;s requests for evidence in the Northern District
+          of California: two citing the statute that lets parties to foreign proceedings seek
+          evidence here, one authorizing &ldquo;foreign discovery,&rdquo; and one on a DMCA subpoena
+          to Cloudflare. Those {courts.length} are on the{' '}
+          <Link href="/learn/scanlation-how-it-works-and-why-it-is-contested">scanlation guide</Link>{' '}
+          and the <Link href="/glossary/scanlation">scanlation entry</Link>, with the court&rsquo;s
+          docket line quoted and a sentence of ours on the procedure. The docket lines do not name
+          the sites concerned, and we do not either. Snapshot taken {COURT_RETRIEVED} by{' '}
+          <code>scripts/import-court-records.ts</code>.
         </p>
 
         <h2 id="medical-research">Medical and scientific research</h2>

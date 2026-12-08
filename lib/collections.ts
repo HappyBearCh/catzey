@@ -11,6 +11,7 @@ import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
 import copyrightData from '@/data/copyright-records.json';
+import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
 import nehData from '@/data/neh-grants.json';
@@ -672,6 +673,31 @@ export function getAllCopyrightRecords(): CopyrightRecord[] {
 
 export function getCopyrightRecordsFor(slug: string): CopyrightRecord[] {
   return COPYRIGHT_RECORDS.filter((r) => r.slug === slug).sort((a, b) => a.date.localeCompare(b.date));
+}
+
+// ── Federal court records (GovInfo) ─────────────────────────────────────────
+
+export interface CourtRecord {
+  id: string;
+  title: string;
+  date: string;
+  court: string;
+  caseNumber: string;
+  docket: string;
+  gloss: string;
+  url: string;
+  links: { kind: 'learn' | 'glossary'; slug: string }[];
+}
+
+const COURT_RECORDS = courtData.records as CourtRecord[];
+export const COURT_RETRIEVED: string = courtData.retrieved;
+
+export function getAllCourtRecords(): CourtRecord[] {
+  return COURT_RECORDS;
+}
+
+export function getCourtRecordsFor(kind: CourtRecord['links'][number]['kind'], slug: string): CourtRecord[] {
+  return COURT_RECORDS.filter((r) => r.links.some((l) => l.kind === kind && l.slug === slug));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────

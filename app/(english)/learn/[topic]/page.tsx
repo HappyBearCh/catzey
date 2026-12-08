@@ -8,6 +8,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
+import { CourtRecordsPanel } from '@/components/CourtRecordsPanel';
 import { ImlsGrantsPanel } from '@/components/ImlsGrantsPanel';
 import { FederalAwardsPanel } from '@/components/FederalAwardsPanel';
 import { NasaMangaPanel } from '@/components/NasaMangaPanel';
@@ -207,6 +208,7 @@ export default async function LearnTopicPage({ params }: Props) {
       )}
 
       <EricStudiesPanel kind="learn" slug={topic.slug} className="mt-12" />
+      <CourtRecordsPanel kind="learn" slug={topic.slug} className="mt-6" />
       <NehGrantsPanel kind="learn" slug={topic.slug} className="mt-6" />
       <ImlsGrantsPanel kind="learn" slug={topic.slug} className="mt-6" />
       <NasaMangaPanel kind="learn" slug={topic.slug} className="mt-6" />

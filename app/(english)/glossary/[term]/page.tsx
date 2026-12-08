@@ -9,6 +9,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
+import { CourtRecordsPanel } from '@/components/CourtRecordsPanel';
 import { ImlsGrantsPanel } from '@/components/ImlsGrantsPanel';
 import { FederalAwardsPanel } from '@/components/FederalAwardsPanel';
 import { NasaMangaPanel } from '@/components/NasaMangaPanel';
@@ -235,6 +236,7 @@ export default async function GlossaryTermPage({ params }: Props) {
       <LocMagazinePanel slug={term.slug} className="mt-6" />
 
       <EricStudiesPanel kind="glossary" slug={term.slug} className="mt-12" />
+      <CourtRecordsPanel kind="glossary" slug={term.slug} className="mt-6" />
       <NehGrantsPanel kind="glossary" slug={term.slug} className="mt-6" />
       <ImlsGrantsPanel kind="glossary" slug={term.slug} className="mt-6" />
       <NasaMangaPanel kind="glossary" slug={term.slug} className="mt-6" />

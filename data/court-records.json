@@ -1,0 +1,86 @@
+{
+  "source": "GovInfo, U.S. Government Publishing Office: United States Courts Opinions",
+  "retrieved": "2026-12-08",
+  "records": [
+    {
+      "id": "USCOURTS-cand-5_21-mc-80255-0",
+      "title": "In re Ex Parte Application of Shueisha Inc.",
+      "date": "2021-11-12",
+      "court": "U.S. District Court, Northern District of California",
+      "caseNumber": "5:21-mc-80255",
+      "docket": "Order by Magistrate Judge Virginia K. DeMarchi granting 1 Ex Parte Application for Order Pursuant to 28 U.S.C. § 1782.",
+      "gloss": "Section 1782 of the U.S. Code lets a party to proceedings abroad ask an American court to order evidence from people in the United States.",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-cand-5_21-mc-80255/USCOURTS-cand-5_21-mc-80255-0",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "scanlation"
+        },
+        {
+          "kind": "learn",
+          "slug": "scanlation-how-it-works-and-why-it-is-contested"
+        }
+      ]
+    },
+    {
+      "id": "USCOURTS-cand-3_22-mc-80273-0",
+      "title": "In Re Ex Parte Application of Shueisha Inc. et al v. PayPal Holdings, Inc. et al",
+      "date": "2023-02-27",
+      "court": "U.S. District Court, Northern District of California",
+      "caseNumber": "3:22-mc-80273",
+      "docket": "ORDER RE: § 1782 DISCOVERY REQUEST. Signed by Judge Jacqueline Scott Corley on 2/27/2023.",
+      "gloss": "A second Section 1782 request, this one naming PayPal.",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-cand-3_22-mc-80273/USCOURTS-cand-3_22-mc-80273-0",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "scanlation"
+        },
+        {
+          "kind": "learn",
+          "slug": "scanlation-how-it-works-and-why-it-is-contested"
+        }
+      ]
+    },
+    {
+      "id": "USCOURTS-cand-5_24-mc-80263-0",
+      "title": "Shueisha Inc.",
+      "date": "2024-10-29",
+      "court": "U.S. District Court, Northern District of California",
+      "caseNumber": "5:24-mc-80263",
+      "docket": "ORDER GRANTING 1 EX PARTE APPLICATION TO AUTHORIZE FOREIGN DISCOVERY. Signed by Judge Beth Labson Freeman on October 29, 2024.",
+      "gloss": "A third application for evidence to use abroad.",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-cand-5_24-mc-80263/USCOURTS-cand-5_24-mc-80263-0",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "scanlation"
+        },
+        {
+          "kind": "learn",
+          "slug": "scanlation-how-it-works-and-why-it-is-contested"
+        }
+      ]
+    },
+    {
+      "id": "USCOURTS-cand-4_25-mc-80147-0",
+      "title": "Shueisha Inc. v. DMCA Subpoena to Cloudflare, Inc.",
+      "date": "2025-11-24",
+      "court": "U.S. District Court, Northern District of California",
+      "caseNumber": "4:25-mc-80147",
+      "docket": "Discovery Order re: 16 Joint Discovery Letter Brief re: Protective Order. The parties shall meet and confer and file within 14 days either: (1) a stipulated protective order, or (2) a joint discovery letter brief and competing proposed protective orders. Signed by Judge Thomas S. Hixson on 11/24/2025.",
+      "gloss": "A DMCA subpoena asks a service provider to identify someone a copyright owner says is infringing. This one was served on Cloudflare; an anonymous John Doe is a party to it, as movant.",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-cand-4_25-mc-80147/USCOURTS-cand-4_25-mc-80147-0",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "scanlation"
+        },
+        {
+          "kind": "learn",
+          "slug": "scanlation-how-it-works-and-why-it-is-contested"
+        }
+      ]
+    }
+  ]
+}
