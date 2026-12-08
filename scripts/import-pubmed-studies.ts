@@ -118,6 +118,28 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'An online survey of 1,115 people in Japan found otaku more inclined than others to problematic internet use and pessimistic thinking, and reporting less social support.',
     links: [{ kind: 'glossary', slug: 'otaku' }],
   },
+  // Found by a third search: every series title in title or abstract,
+  // alongside manga, anime or comics (most hits are the plain words).
+  '42028720': {
+    expect: 'Naruto Run in Children',
+    summary: 'Eight unrelated children seen at a child-neurology clinic ran with the posture of the anime’s Naruto — all of them watched it — and doctors are warned it is a cultural meme, not a gait disorder, so as to avoid needless tests.',
+    links: [{ kind: 'series', slug: 'naruto' }],
+  },
+  '42718548': {
+    expect: 'Dual Reproduction of Characters and Abjection in Manga Dragon Ball',
+    summary: 'Reads Toriyama’s characters as vessels for shape-shifting ink lines that multiply without sex — a grotesque proliferation the muscular battles cover over.',
+    links: [{ kind: 'series', slug: 'dragon-ball' }],
+  },
+  '20527294': {
+    expect: 'Drugs and pharmaceutical episodes in "Sazae-San"',
+    summary: 'Counts 111 Sazae-san strips from 1945–74 that mention drugs: pharmacies and disinfectants early on, environmental problems, food additives and farm chemicals later.',
+    links: [{ kind: 'series', slug: 'sazae-san' }],
+  },
+  '42693376': {
+    expect: 'Seinto Oniisan',
+    summary: 'A philosophical proposal for a humor therapy, drawing on Erich Fromm, that would use the anime of Saint Young Men as one of its texts.',
+    links: [{ kind: 'series', slug: 'saint-young-men' }],
+  },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
     summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',
@@ -160,7 +182,13 @@ async function main() {
   for (const id of ids) {
     const r = result[id];
     if (!r) throw new Error(`${id}: not returned`);
-    const title = unescape(r.title).replace(/\.$/, '');
+    // PubMed brackets a title translated into English and keeps any quotes
+    // an author wrapped the whole title in; the panel quotes titles itself.
+    const title = unescape(r.title)
+      .replace(/\.$/, '')
+      .replace(/^\[(.*)\]$/, '$1')
+      .replace(/^"(.*)"$/, '$1')
+      .replace(/\.$/, '');
     if (!title.includes(PICKS[id].expect)) throw new Error(`${id}: title is now "${title}"`);
     out.push({
       id,

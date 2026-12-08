@@ -29,6 +29,23 @@
       ]
     },
     {
+      "id": "42028720",
+      "title": "Naruto Run in Children: A Cultural Meme Presenting as a Disorder of Running Gait",
+      "authors": [
+        "Brown WD"
+      ],
+      "year": 2026,
+      "source": "Movement disorders clinical practice",
+      "summary": "Eight unrelated children seen at a child-neurology clinic ran with the posture of the anime’s Naruto — all of them watched it — and doctors are warned it is a cultural meme, not a gait disorder, so as to avoid needless tests.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42028720/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "naruto"
+        }
+      ]
+    },
+    {
       "id": "42074379",
       "title": "A Comparative Study of Factors Associated with Depression Between \"Otaku\" and \"Non-Otaku\" College Students in Korea",
       "authors": [
@@ -86,6 +103,23 @@
       ]
     },
     {
+      "id": "42693376",
+      "title": "Integration of Religious Humor into Therapeutic Practices: Perspectives from the Philosophy of Erich Fromm and Seinto Oniisan",
+      "authors": [
+        "Hernandez CJD"
+      ],
+      "year": 2026,
+      "source": "Journal of religion and health",
+      "summary": "A philosophical proposal for a humor therapy, drawing on Erich Fromm, that would use the anime of Saint Young Men as one of its texts.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693376/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "saint-young-men"
+        }
+      ]
+    },
+    {
       "id": "40405800",
       "title": "The distinct internet addiction of otaku with maladaptive cognition and social support",
       "authors": [
@@ -102,6 +136,23 @@
         {
           "kind": "glossary",
           "slug": "otaku"
+        }
+      ]
+    },
+    {
+      "id": "42718548",
+      "title": "Crush of Plasmatic Flesh: Dual Reproduction of Characters and Abjection in Manga Dragon Ball",
+      "authors": [
+        "Watabe K"
+      ],
+      "year": 2025,
+      "source": "F1000Research",
+      "summary": "Reads Toriyama’s characters as vessels for shape-shifting ink lines that multiply without sex — a grotesque proliferation the muscular battles cover over.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42718548/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "dragon-ball"
         }
       ]
     },
@@ -351,6 +402,23 @@
         {
           "kind": "collection",
           "slug": "hokusai"
+        }
+      ]
+    },
+    {
+      "id": "20527294",
+      "title": "Drugs and pharmaceutical episodes in \"Sazae-San\": Japanese comic strips in 1940s-1970s",
+      "authors": [
+        "Goino M"
+      ],
+      "year": 2009,
+      "source": "Yakushigaku zasshi",
+      "summary": "Counts 111 Sazae-san strips from 1945–74 that mention drugs: pharmacies and disinfectants early on, environmental problems, food additives and farm chemicals later.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20527294/",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "sazae-san"
         }
       ]
     }
