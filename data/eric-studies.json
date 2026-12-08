@@ -1,0 +1,198 @@
+{
+  "source": "ERIC, Institute of Education Sciences, U.S. Department of Education",
+  "retrieved": "2026-12-08",
+  "studies": [
+    {
+      "id": "EJ1377051",
+      "title": "Consistency and Stability of Gaze Behavior When Reading Manga",
+      "authors": [
+        "Wada, Yuichi"
+      ],
+      "year": 2023,
+      "source": "Applied Cognitive Psychology",
+      "peerReviewed": true,
+      "summary": "Two eye-tracking experiments find that a reader’s eye movements over manga are consistent from one work to another and stable over time.",
+      "url": "https://eric.ed.gov/?id=EJ1377051",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "how-to-read-manga-right-to-left"
+        }
+      ]
+    },
+    {
+      "id": "EJ1339496",
+      "title": "A School Librarian’s Journey through Manga Collection Development",
+      "authors": [
+        "Jillian Rudes"
+      ],
+      "year": 2022,
+      "source": "Knowledge Quest",
+      "peerReviewed": true,
+      "summary": "A school librarian’s guide to starting a manga collection: what manga is, how it connects to literacy, programming, and titles by age group.",
+      "url": "https://eric.ed.gov/?id=EJ1339496",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "where-to-read-manga-legally"
+        }
+      ]
+    },
+    {
+      "id": "EJ1281888",
+      "title": "Analysis of Popular Educational Manga on World War II for Students in Japan",
+      "authors": [
+        "Monobe, Gumiko",
+        "Ruan, Jiening"
+      ],
+      "year": 2020,
+      "source": "Journal of Peace Education",
+      "peerReviewed": true,
+      "summary": "Reads three educational manga for Japanese schoolchildren on the Second World War, asking whose perspectives they give and whose they leave out, in their treatment of Nanjing and the U.S. attacks on Japan.",
+      "url": "https://eric.ed.gov/?id=EJ1281888",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "educational-manga"
+        },
+        {
+          "kind": "learn",
+          "slug": "manga-about-war-and-the-atomic-bomb"
+        }
+      ]
+    },
+    {
+      "id": "EJ1175949",
+      "title": "Presenting Safety Topics Using a Graphic Novel, \"Manga,\" to Effectively Teach Chemical Safety to Students in Japan, Taiwan, and Thailand",
+      "authors": [
+        "Kumasaki, Mieko",
+        "Shoji, Takuro",
+        "Wu, Tsung-Chih",
+        "Soontarapa, Khantong",
+        "Arai, Mitsuru",
+        "Mizutani, Takaaki",
+        "Okada, Ken",
+        "Shimizu, Yoshitada",
+        "Sugano, Yasuhiro"
+      ],
+      "year": 2018,
+      "source": "Journal of Chemical Education",
+      "peerReviewed": true,
+      "summary": "University students in Japan, Taiwan and Thailand spotted more laboratory hazards in a photograph after reading a manga about fires and explosions.",
+      "url": "https://eric.ed.gov/?id=EJ1175949",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "educational-manga"
+        }
+      ]
+    },
+    {
+      "id": "EJ903309",
+      "title": "Japanese Manga in Translation and American Graphic Novels: A Preliminary Examination of the Collections in 44 Academic Libraries",
+      "authors": [
+        "Masuchika, Glenn",
+        "Boldt, Gail"
+      ],
+      "year": 2010,
+      "source": "Journal of Academic Librarianship",
+      "peerReviewed": true,
+      "summary": "A survey of 44 U.S. university libraries finds translated manga collected at a consistently lower rate than American graphic novels.",
+      "url": "https://eric.ed.gov/?id=EJ903309",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "where-to-read-manga-legally"
+        }
+      ]
+    },
+    {
+      "id": "ED525756",
+      "title": "Manga High: Literacy, Identity, and Coming of Age in an Urban High School",
+      "authors": [
+        "Bitz, Michael"
+      ],
+      "year": 2009,
+      "source": "Harvard Education Press",
+      "peerReviewed": false,
+      "summary": "A four-year study of students at a Manhattan high school who wrote, drew and published their own manga.",
+      "url": "https://eric.ed.gov/?id=ED525756",
+      "links": []
+    },
+    {
+      "id": "EJ749398",
+      "title": "Understanding the Manga Hype: Uncovering the Multimodality of Comic-Book Literacies",
+      "authors": [
+        "Schwartz, Adam",
+        "Rubinstein-Avila, Eliane"
+      ],
+      "year": 2006,
+      "source": "Journal of Adolescent & Adult Literacy",
+      "peerReviewed": true,
+      "summary": "An introduction to manga for American teachers — what the word does and does not cover — and why its words-and-pictures reading deserves their attention.",
+      "url": "https://eric.ed.gov/?id=EJ749398",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "what-is-manga"
+        }
+      ]
+    },
+    {
+      "id": "EJ728323",
+      "title": "Reading Manga: Patterns of Personal Literacies among Adolescents",
+      "authors": [
+        "Allen, Kate",
+        "Ingulsrud, John E."
+      ],
+      "year": 2005,
+      "source": "Language and Education",
+      "peerReviewed": true,
+      "summary": "Adolescents teach themselves to read manga outside the classroom, and belonging to a community of readers is how they learn.",
+      "url": "https://eric.ed.gov/?id=EJ728323",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "how-to-start-reading-manga"
+        }
+      ]
+    },
+    {
+      "id": "EJ665983",
+      "title": "\"Manga\" Literacy: Popular Culture and the Reading Habits of Japanese College Students",
+      "authors": [
+        "Allen, Kate",
+        "Ingulsrud, John E."
+      ],
+      "year": 2003,
+      "source": "Journal of Adolescent & Adult Literacy",
+      "peerReviewed": true,
+      "summary": "A survey of 297 Japanese college students describes the skills manga reading takes and finds many manga readers to be motivated, strategic readers.",
+      "url": "https://eric.ed.gov/?id=EJ665983",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "how-to-start-reading-manga"
+        }
+      ]
+    },
+    {
+      "id": "EJ598027",
+      "title": "Learning Biochemistry through Manga--Helping Students Learn and Remember, and Making Lectures More Exciting",
+      "authors": [
+        "Nagata, Ryoichi"
+      ],
+      "year": 1999,
+      "source": "Biochemical Education",
+      "peerReviewed": true,
+      "summary": "A lecturer illustrated biochemistry classes with manga panels and found students remembered more of what they had learned.",
+      "url": "https://eric.ed.gov/?id=EJ598027",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "educational-manga"
+        }
+      ]
+    }
+  ]
+}

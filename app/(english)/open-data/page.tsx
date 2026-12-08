@@ -22,6 +22,8 @@ import {
   IMLS_RETRIEVED,
   FEDERAL_RETRIEVED,
   URAA_RETRIEVED,
+  ERIC_RETRIEVED,
+  getAllEricStudies,
   getAllUraaNotices,
   USASPENDING_URL,
   getAllFederalAwards,
@@ -102,6 +104,8 @@ export default async function OpenDataPage() {
   const grants = getAllNehGrants();
   const federal = getAllFederalAwards();
   const uraa = getAllUraaNotices();
+  const eric = getAllEricStudies();
+  const ericPlaced = eric.filter((s) => s.links.length > 0).length;
   const federalTotal = federal.reduce((sum, a) => sum + a.amount, 0);
   const federalYears = federal.map((a) => Number(a.date.slice(0, 4)));
   const federalAgencies = new Set(federal.map((a) => a.agency.replace(/ \(.*\)$/, ''))).size;
@@ -207,6 +211,12 @@ export default async function OpenDataPage() {
         name: 'Federal Register: lists of Notices of Intent to Enforce restored copyrights',
         url: 'https://www.federalregister.gov/developers/documentation/api/v1',
         creator: { '@type': 'Organization', name: 'U.S. Copyright Office' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'ERIC (Education Resources Information Center)',
+        url: 'https://eric.ed.gov',
+        creator: { '@type': 'Organization', name: 'Institute of Education Sciences' },
       },
     ],
   };
@@ -578,6 +588,25 @@ export default async function OpenDataPage() {
           say no more than it does. Snapshot taken {URAA_RETRIEVED} by{' '}
           <code>scripts/import-uraa-notices.ts</code>, which checks each title is printed under its
           owner.
+        </p>
+
+        <h2 id="education-research">Education research</h2>
+        <p>
+          ERIC, the Department of Education&rsquo;s index of education research, holds 29 records
+          with &ldquo;manga&rdquo; in the title. We read every abstract and placed {ericPlaced}{' '}
+          studies beside the guides they bear on — an eye-tracking study of manga reading on{' '}
+          <Link href="/learn/how-to-read-manga-right-to-left">reading right to left</Link>, studies
+          of teaching chemistry, biochemistry and history with manga on{' '}
+          <Link href="/glossary/educational-manga">educational manga</Link>, and surveys of how
+          libraries collect it on{' '}
+          <Link href="/learn/where-to-read-manga-legally">Where to Read Manga Legally</Link>. Michael
+          Bitz&rsquo;s book <em>Manga High</em> (2009), a four-year study of Manhattan high-school
+          students making their own manga, touches no page here and is recorded only in the data;
+          it shares its title with the documentary in the federal awards above, but neither record
+          names the other. The one-sentence summaries are ours; the abstracts are not reproduced. Left
+          out: Mangas Coloradas, the Apache leader; a school in Donon Manga, Chad; and papers on
+          language pragmatics and fan motivation that touch no page here. Snapshot taken{' '}
+          {ERIC_RETRIEVED} by <code>scripts/import-eric-studies.ts</code>.
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>

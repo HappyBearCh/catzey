@@ -8,6 +8,7 @@ import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headin
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
+import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 import { ImlsGrantsPanel } from '@/components/ImlsGrantsPanel';
 import { FederalAwardsPanel } from '@/components/FederalAwardsPanel';
 import { NasaMangaPanel } from '@/components/NasaMangaPanel';
@@ -233,7 +234,8 @@ export default async function GlossaryTermPage({ params }: Props) {
       <LocClassesPanel slug={term.slug} className="mt-6" />
       <LocMagazinePanel slug={term.slug} className="mt-6" />
 
-      <NehGrantsPanel kind="glossary" slug={term.slug} className="mt-12" />
+      <EricStudiesPanel kind="glossary" slug={term.slug} className="mt-12" />
+      <NehGrantsPanel kind="glossary" slug={term.slug} className="mt-6" />
       <ImlsGrantsPanel kind="glossary" slug={term.slug} className="mt-6" />
       <NasaMangaPanel kind="glossary" slug={term.slug} className="mt-6" />
       <FederalAwardsPanel kind="glossary" slug={term.slug} className="mt-6" />

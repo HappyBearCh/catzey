@@ -7,6 +7,7 @@ import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headin
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
+import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 import { ImlsGrantsPanel } from '@/components/ImlsGrantsPanel';
 import { FederalAwardsPanel } from '@/components/FederalAwardsPanel';
 import { NasaMangaPanel } from '@/components/NasaMangaPanel';
@@ -205,7 +206,8 @@ export default async function LearnTopicPage({ params }: Props) {
         <div className="ref-prose mt-12" dangerouslySetInnerHTML={{ __html: reading }} />
       )}
 
-      <NehGrantsPanel kind="learn" slug={topic.slug} className="mt-12" />
+      <EricStudiesPanel kind="learn" slug={topic.slug} className="mt-12" />
+      <NehGrantsPanel kind="learn" slug={topic.slug} className="mt-6" />
       <ImlsGrantsPanel kind="learn" slug={topic.slug} className="mt-6" />
       <NasaMangaPanel kind="learn" slug={topic.slug} className="mt-6" />
       <FederalAwardsPanel kind="learn" slug={topic.slug} className="mt-6" />

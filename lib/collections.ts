@@ -10,6 +10,7 @@ import imlsData from '@/data/imls-grants.json';
 import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
+import ericData from '@/data/eric-studies.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
 import locMagazinesData from '@/data/loc-magazines.json';
@@ -595,6 +596,31 @@ export function getAllUraaNotices(): UraaNotice[] {
 
 export function getUraaNoticesFor(kind: UraaNotice['links'][number]['kind'], slug: string): UraaNotice[] {
   return URAA_NOTICES.filter((n) => n.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── Education research (ERIC) ────────────────────────────────────────────────
+
+export interface EricStudy {
+  id: string;
+  title: string;
+  authors: string[];
+  year: number;
+  source: string;
+  peerReviewed: boolean;
+  summary: string;
+  url: string;
+  links: { kind: 'learn' | 'glossary'; slug: string }[];
+}
+
+const ERIC_STUDIES = ericData.studies as EricStudy[];
+export const ERIC_RETRIEVED: string = ericData.retrieved;
+
+export function getAllEricStudies(): EricStudy[] {
+  return ERIC_STUDIES;
+}
+
+export function getEricStudiesFor(kind: EricStudy['links'][number]['kind'], slug: string): EricStudy[] {
+  return ERIC_STUDIES.filter((s) => s.links.some((l) => l.kind === kind && l.slug === slug));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────
