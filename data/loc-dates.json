@@ -1,33 +1,33 @@
 {
   "source": "Library of Congress Name Authority File, record administrative histories (id.loc.gov)",
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-08",
   "organizations": {
+    "dlc": "United States, Library of Congress",
     "inu": "Indiana University",
     "icrlf": "Follett Content Solutions, LLC",
-    "dlc": "United States, Library of Congress",
     "nic": "Cornell University",
     "dlcr": "United States, Library of Congress, Regional and Cooperative Cataloging Division",
     "cfcpl": "Fresno County Public Library",
     "uk": "British Library",
-    "cty": "Yale University, Sterling Memorial Library",
     "curivav": "University of California, Riverside, Rivera Library, AV Cataloging Unit",
-    "vivb": "Department of Public Libraries and Information, City of Virginia Beach, Reference Department",
+    "cty": "Yale University, Sterling Memorial Library",
     "miu": "University of Michigan",
     "ilmchbwi": "Book Wholesalers, Inc.",
-    "cus": "University of California, San Diego, Main Library",
-    "njq": "Queens Borough Public Library",
+    "vivb": "Department of Public Libraries and Information, City of Virginia Beach, Reference Department",
     "txcm": "Texas A & M University",
-    "iahccs": "Cooperative Computer Services",
     "kylxbwib": "BWI Bibliograpic Services",
+    "njq": "Queens Borough Public Library",
+    "cus": "University of California, San Diego, Main Library",
     "iorqbi": "Quality Books Inc.",
+    "iahccs": "Cooperative Computer Services",
     "tnlvils": "Ingram Library Services",
     "ilmppl": "Mount Prospect Public Library",
     "cf": null,
     "mhhy": "Harvard University, Harvard-Yenching Library",
     "pst": "Pennsylvania State University, Pattee Library",
-    "csto": "Stockton and San Joaquin County Public Library",
-    "dnlm": "United States, National Library of Medicine",
     "uor": "Orem City Library",
+    "dnlm": "United States, National Library of Medicine",
+    "csto": "Stockton and San Joaquin County Public Library",
     "dlcj": "United States, Library of Congress",
     "gvas": "Valdosta State University",
     "ocl": "Cleveland Public Library",
@@ -42,8 +42,8 @@
     "vifgm": "George Mason University",
     "orpocip": "OCLC CIP Upgrade Unit",
     "oo": "Oberlin College",
-    "njp": "Princeton University",
     "ocolc": "Online Computer Library Center, Inc.",
+    "njp": "Princeton University",
     "nvln": "University of Nevada",
     "nn": "New York Public Library",
     "nnc": "Columbia University",
@@ -595,6 +595,10 @@
       "created": "2004-05-01",
       "by": "inu"
     },
+    "no2004102338": {
+      "created": "2004-10-22",
+      "by": "nic"
+    },
     "no2004111500": {
       "created": "2004-11-16",
       "by": "iahccs"
@@ -677,6 +681,10 @@
     },
     "no2008075944": {
       "created": "2008-05-19",
+      "by": "ocolc"
+    },
+    "no2008075998": {
+      "created": "2008-05-21",
       "by": "ocolc"
     },
     "no2008103584": {
@@ -935,6 +943,10 @@
       "created": "2014-03-05",
       "by": "icrlf"
     },
+    "no2014056171": {
+      "created": "2014-04-30",
+      "by": "icrlf"
+    },
     "no2014058232": {
       "created": "2014-05-05",
       "by": "icrlf"
@@ -1023,7 +1035,19 @@
       "created": "2015-11-04",
       "by": "icrlf"
     },
+    "no2015151984": {
+      "created": "2015-11-12",
+      "by": "icrlf"
+    },
+    "no2015152165": {
+      "created": "2015-11-12",
+      "by": "icrlf"
+    },
     "no2015153119": {
+      "created": "2015-11-16",
+      "by": "icrlf"
+    },
+    "no2015153178": {
       "created": "2015-11-16",
       "by": "icrlf"
     },
@@ -1215,6 +1239,10 @@
       "created": "2018-10-05",
       "by": "icrlf"
     },
+    "no2018142322": {
+      "created": "2018-10-19",
+      "by": "icrlf"
+    },
     "no2018147157": {
       "created": "2018-10-29",
       "by": "icrlf"
@@ -1229,6 +1257,14 @@
     },
     "no2018169778": {
       "created": "2018-12-11",
+      "by": "icrlf"
+    },
+    "no2018171033": {
+      "created": "2018-12-12",
+      "by": "icrlf"
+    },
+    "no2018176008": {
+      "created": "2018-12-21",
       "by": "icrlf"
     },
     "no2019004181": {
@@ -1311,6 +1347,10 @@
       "created": "2019-11-04",
       "by": "icrlf"
     },
+    "no2019189496": {
+      "created": "2019-12-20",
+      "by": "icrlf"
+    },
     "no2020008385": {
       "created": "2020-01-17",
       "by": "icrlf"
@@ -1385,6 +1425,14 @@
     },
     "no2021064677": {
       "created": "2021-05-28",
+      "by": "icrlf"
+    },
+    "no2021086330": {
+      "created": "2021-07-22",
+      "by": "icrlf"
+    },
+    "no2021086733": {
+      "created": "2021-07-23",
       "by": "icrlf"
     },
     "no2021090503": {
@@ -1561,6 +1609,10 @@
     },
     "no2024069177": {
       "created": "2024-06-24",
+      "by": "icrlf"
+    },
+    "no2024071077": {
+      "created": "2024-06-27",
       "by": "icrlf"
     },
     "no2024087671": {
