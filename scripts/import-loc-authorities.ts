@@ -115,8 +115,9 @@ function queries(c: CreatorRow): string[] {
   return [...new Set(out)];
 }
 
-async function suggest(q: string): Promise<Hit[]> {
-  const url = `${ENDPOINT}?q=${encodeURIComponent(q)}&searchtype=keyword&rdftype=PersonalName&count=20`;
+/** `anyType` drops the personal-name filter: a reviewed group such as CLAMP is filed as a corporate name. */
+async function suggest(q: string, anyType = false): Promise<Hit[]> {
+  const url = `${ENDPOINT}?q=${encodeURIComponent(q)}&searchtype=keyword${anyType ? '' : '&rdftype=PersonalName'}&count=20`;
   for (let attempt = 0; attempt < 3; attempt++) {
     const res = await fetch(url, { headers: { Accept: 'application/json' } });
     if (res.ok) return ((await res.json()) as { hits?: Hit[] }).hits ?? [];
@@ -202,7 +203,8 @@ const RANK: Record<LocAuthority['matchedBy'], number> = {
  * hand against the record's own source notes. Each names the citation that
  * settles it, quoted from the record. Used only when no rule matched.
  */
-const REVIEWED: Record<string, { lccn: string; evidence: string }> = {
+/** `query`, when given, is the heading search that reaches the record. */
+const REVIEWED: Record<string, { lccn: string; evidence: string; query?: string }> = {
   'yoichi-takahashi': { lccn: 'nr98013143', evidence: 'Kyaputen tsubasa, 1982-1989; comics artist, b. 1960' },
   'tsukasa-hojo': { lccn: 'nr98013049', evidence: 'Shitī hantā, 1986-1992; comics artist, b. 1959' },
   'karuho-shiina': { lccn: 'no2010085251', evidence: 'Kimi no todoke, 2010' },
@@ -222,6 +224,10 @@ const REVIEWED: Record<string, { lccn: string; evidence: string }> = {
   'haro-aso': { lccn: 'no2010154472', evidence: 'Hyde & Closer, 2010; Shonen Sunday' },
   adachitoka: { lccn: 'n2007061996', evidence: 'Alive, 2007-; joint pseudonym of two manga artists' },
   'aki-hamaji': { lccn: 'no2023130047', evidence: 'Bocchi the Rock! 1, 2023' },
+  one: { lccn: 'no2015151984', evidence: 'One-punch man. 01, 2015 (story by ONE); b. 1986', query: 'ONE, 1986-' },
+  clamp: { lccn: 'no2004102338', evidence: 'Chobittsu, 2001-; pen name of Ōkawa Nanase, Nekoi Mick, Mokona Apapa and Igarashi Satsuki', query: 'CLAMP (Mangaka group)' },
+  hero: { lccn: 'no2015153178', evidence: 'Horimiya. 01, 2015 (Hero X Daisuke Hagiwara)', query: 'Hero (Manga author)' },
+  'suu-morishita': { lccn: 'no2018142322', evidence: 'Shortcake cake, 2018; creator duo Makiro and Nachiyan', query: 'suu Morishita (Mangaka group)' },
 };
 
 async function main() {
@@ -255,11 +261,11 @@ async function main() {
       await new Promise((r) => setTimeout(r, 250));
     }
     if (!match && REVIEWED[c.slug]) {
-      const { lccn, evidence } = REVIEWED[c.slug];
+      const { lccn, evidence, query } = REVIEWED[c.slug];
       // The record is fetched by the heading search and picked out by its
       // LCCN, so a withdrawn or renumbered record fails loudly here.
-      for (const q of queries(c)) {
-        const hit = (await suggest(q)).find((h) => h.token === lccn);
+      for (const q of query ? [query, ...queries(c)] : queries(c)) {
+        const hit = (await suggest(q, true)).find((h) => h.token === lccn);
         if (hit) {
           match = { ...toAuthority(c, hit, 'reviewed'), evidence };
           break;

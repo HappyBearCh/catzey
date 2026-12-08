@@ -65,6 +65,21 @@
       }
     },
     {
+      "slug": "a-sign-of-affection",
+      "creator": "suu-morishita",
+      "work": null,
+      "english": {
+        "lccn": "no2021086733",
+        "uri": "https://id.loc.gov/authorities/names/no2021086733",
+        "label": "suu Morishita (Mangaka group). Yubisaki to renren. English",
+        "title": "Yubisaki to renren",
+        "variants": [
+          "Sign of affection",
+          "ゆびさきと恋々"
+        ]
+      }
+    },
+    {
       "slug": "a-silent-voice",
       "creator": "yoshitoki-oima",
       "work": null,
@@ -500,6 +515,22 @@
       }
     },
     {
+      "slug": "cardcaptor-sakura",
+      "creator": "clamp",
+      "work": null,
+      "english": {
+        "lccn": "no2019189496",
+        "uri": "https://id.loc.gov/authorities/names/no2019189496",
+        "label": "CLAMP (Mangaka group). Kado kyaputa sakura. English",
+        "title": "Kado kyaputa sakura",
+        "variants": [
+          "Kādokyaputā Sakura",
+          "カードキャプターさくら",
+          "Cardcaptor Sakura"
+        ]
+      }
+    },
+    {
       "slug": "cats-eye",
       "creator": "tsukasa-hojo",
       "work": null,
@@ -578,6 +609,21 @@
         "variants": [
           "Chiizu suiito houmu",
           "Chi's sweet home"
+        ]
+      }
+    },
+    {
+      "slug": "chobits",
+      "creator": "clamp",
+      "work": null,
+      "english": {
+        "lccn": "no2021086330",
+        "uri": "https://id.loc.gov/authorities/names/no2021086330",
+        "label": "CLAMP (Mangaka group). Chobittsu. English",
+        "title": "Chobittsu",
+        "variants": [
+          "Chobits",
+          "ちょびっツ"
         ]
       }
     },
@@ -1239,6 +1285,22 @@
       }
     },
     {
+      "slug": "horimiya",
+      "creator": "hero",
+      "work": null,
+      "english": {
+        "lccn": "no2018171033",
+        "uri": "https://id.loc.gov/authorities/names/no2018171033",
+        "label": "Hero (Manga author). Horimiya. English",
+        "title": "Horimiya",
+        "variants": [
+          "ホリミヤ",
+          "Hori-san to Miyamura-kun",
+          "堀さんと宮村くん"
+        ]
+      }
+    },
+    {
       "slug": "hunter-x-hunter",
       "creator": "yoshihiro-togashi",
       "work": null,
@@ -1607,6 +1669,22 @@
       }
     },
     {
+      "slug": "magic-knight-rayearth",
+      "creator": "clamp",
+      "work": null,
+      "english": {
+        "lccn": "no2024071077",
+        "uri": "https://id.loc.gov/authorities/names/no2024071077",
+        "label": "CLAMP (Mangaka group). Majikku naito reiāsu. English",
+        "title": "Majikku naito reiāsu",
+        "variants": [
+          "Majikku naito reiaasu",
+          "魔法騎士(マジックナイト)レイアース",
+          "Magic Knight Rayearth"
+        ]
+      }
+    },
+    {
       "slug": "maid-sama",
       "creator": "hiro-fujiwara",
       "work": null,
@@ -1714,6 +1792,22 @@
           "Kobayashi-san Chi no Maid Dragon",
           "Maid Dragon of Kobayashi-san",
           "小林さんちのメイドラゴン"
+        ]
+      }
+    },
+    {
+      "slug": "mob-psycho-100",
+      "creator": "one",
+      "work": null,
+      "english": {
+        "lccn": "no2018176008",
+        "uri": "https://id.loc.gov/authorities/names/no2018176008",
+        "label": "ONE, 1986- Mobu saiko hyaku. English",
+        "title": "Mobu saiko hyaku",
+        "variants": [
+          "Mob psycho 100",
+          "Onehundred MobPsycho",
+          "モブサイコ100"
         ]
       }
     },
@@ -1940,6 +2034,21 @@
         "title": "One piece",
         "variants": [
           "Wan pīsu"
+        ]
+      }
+    },
+    {
+      "slug": "one-punch-man",
+      "creator": "one",
+      "work": null,
+      "english": {
+        "lccn": "no2015152165",
+        "uri": "https://id.loc.gov/authorities/names/no2015152165",
+        "label": "ONE, 1986- Wanpanman. English",
+        "title": "Wanpanman",
+        "variants": [
+          "ワンパンマン",
+          "One-Punch Man"
         ]
       }
     },
@@ -2902,6 +3011,21 @@
         "variants": [
           "Witch hat atelier",
           "とんがり帽子のアトリエ"
+        ]
+      }
+    },
+    {
+      "slug": "xxxholic",
+      "creator": "clamp",
+      "work": null,
+      "english": {
+        "lccn": "no2014056171",
+        "uri": "https://id.loc.gov/authorities/names/no2014056171",
+        "label": "CLAMP (Mangaka group). xxx horikku. English",
+        "title": "xxx horikku",
+        "variants": [
+          "XXX ホリック",
+          "xxxHolic"
         ]
       }
     },
