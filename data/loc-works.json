@@ -1,6 +1,6 @@
 {
   "source": "Library of Congress Name Authority File, name-title records (id.loc.gov)",
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-08",
   "works": [
     {
       "slug": "20th-century-boys",
@@ -352,6 +352,18 @@
         "variants": [
           "Blame!"
         ]
+      }
+    },
+    {
+      "slug": "bleach",
+      "creator": "tite-kubo",
+      "work": null,
+      "english": {
+        "lccn": "no2008075998",
+        "uri": "https://id.loc.gov/authorities/names/no2008075998",
+        "label": "Kubo, Tite. Bleach (VIZ Media)",
+        "title": "Bleach",
+        "variants": []
       }
     },
     {

@@ -88,6 +88,8 @@ async function suggest(q: string): Promise<Hit[]> {
  * "Botchi za rokku! English", "Kozure ōkami. English. (Lewis)".
  */
 const ENGLISH = /(?:[.!?]\s*|\s+)English\b.*$/;
+const ENGLISH_PUBLISHER =
+  /^(.*?)\s*\((?:VIZ Media|Viz Media|VIZ|Tokyopop|TOKYOPOP|Dark Horse(?: Comics)?|Kodansha (?:USA|Comics)|Yen Press|Seven Seas(?: Entertainment)?|Vertical(?:, Inc\.)?|Del Rey)\)$/;
 const stripEnglish = (s: string) => s.replace(ENGLISH, (m) => (m.startsWith('!') || m.startsWith('?') ? m[0] : '')).trim();
 
 function record(hit: Hit, heading: string, title: string): LocWorkRecord {
@@ -138,8 +140,13 @@ async function main() {
       for (const h of seen.values()) {
         const part = titlePart(h.aLabel, a.heading);
         if (!part) continue;
-        const isEnglish = ENGLISH.test(part);
-        const base = isEnglish ? stripEnglish(part) : part;
+        // An English edition can also be filed under its publisher's name
+        // instead of ". English": "Kubo, Tite. Bleach (VIZ Media)". Only the
+        // English-language manga publishers count; a Japanese publisher in
+        // brackets marks a reissue series, which stays out (below).
+        const byPublisher = part.match(ENGLISH_PUBLISHER);
+        const isEnglish = ENGLISH.test(part) || !!byPublisher;
+        const base = byPublisher ? byPublisher[1] : isEnglish ? stripEnglish(part) : part;
         // Other translations ("… French") are not the work.
         if (!isEnglish && /\.\s*(French|German|Spanish|Italian|Chinese|Korean|Portuguese|Polish|Thai|Indonesian|Vietnamese)\b/.test(part)) continue;
         // Collections ("Short stories. Selections") and publishers' reissue series

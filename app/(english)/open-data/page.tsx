@@ -389,7 +389,9 @@ export default async function OpenDataPage() {
           Library lists beside it equals one of ours. Equality, not resemblance: spin-offs, fan
           books and art books share most of a title with the series and are left out, and so are
           the collections and publishers&rsquo; reissue lines that list a series among their
-          variants. Snapshot taken {LOC_WORKS_RETRIEVED} by <code>scripts/import-loc-works.ts</code>.
+          variants. An English edition is sometimes filed under its American publisher rather
+          than as a translation — <em>Kubo, Tite. Bleach (VIZ Media)</em> — and is taken as one;
+          a Japanese publisher in brackets marks a reissue and is not. Snapshot taken {LOC_WORKS_RETRIEVED} by <code>scripts/import-loc-works.ts</code>.
         </p>
         <p>
           A catalogue heading is a title, so it can be shelved like one. Filed by the
