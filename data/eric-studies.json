@@ -3,6 +3,25 @@
   "retrieved": "2026-12-08",
   "studies": [
     {
+      "id": "EJ1500155",
+      "title": "Tracing \"My Hero Academia\" Fandom Composing Practices in a Seventh-Grade Superhero Storytelling Project",
+      "authors": [
+        "Beth Krone",
+        "Patricia Enciso"
+      ],
+      "year": 2026,
+      "source": "Contemporary Issues in Technology and Teacher Education (CITE Journal)",
+      "peerReviewed": true,
+      "summary": "Three seventh-graders who wrote My Hero Academia fan fiction carried its habits — building character decks, re-pairing couples, writing together — into a class superhero story.",
+      "url": "https://eric.ed.gov/?id=EJ1500155",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "my-hero-academia"
+        }
+      ]
+    },
+    {
       "id": "EJ1455726",
       "title": "Attack on Titan Anime Memes: Possible Meanings and Interpretations by Young Adults",
       "authors": [

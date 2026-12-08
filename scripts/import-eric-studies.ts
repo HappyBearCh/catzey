@@ -108,6 +108,11 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Three cosplayers in the Arab world describe designing costumes as a way to express several identities while keeping to family and cultural principles.',
     links: [{ kind: 'glossary', slug: 'cosplay' }],
   },
+  EJ1500155: {
+    expect: 'Tracing "My Hero Academia" Fandom Composing Practices',
+    summary: 'Three seventh-graders who wrote My Hero Academia fan fiction carried its habits — building character decks, re-pairing couples, writing together — into a class superhero story.',
+    links: [{ kind: 'series', slug: 'my-hero-academia' }],
+  },
   ED525756: {
     expect: 'Manga High: Literacy, Identity, and Coming of Age in an Urban High School',
     summary: 'A four-year study of students at a Manhattan high school who wrote, drew and published their own manga.',
