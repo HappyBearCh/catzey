@@ -97,6 +97,28 @@
       ]
     },
     {
+      "id": "EJ1296610",
+      "title": "Care as a Border-Crossing Language: The Webtoon Reader Discussion Forum as Mediascape",
+      "authors": [
+        "Jeon, Ahrum"
+      ],
+      "year": 2021,
+      "source": "Journal of Adolescent & Adult Literacy",
+      "peerReviewed": true,
+      "summary": "Young readers around the world, commenting in a Webtoon discussion forum, built a cross-cultural community around care — standing up for others and raising questions of social justice.",
+      "url": "https://eric.ed.gov/?id=EJ1296610",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "webtoon"
+        },
+        {
+          "kind": "learn",
+          "slug": "how-webtoons-differ-from-manga"
+        }
+      ]
+    },
+    {
       "id": "EJ1281888",
       "title": "Analysis of Popular Educational Manga on World War II for Students in Japan",
       "authors": [
@@ -116,6 +138,25 @@
         {
           "kind": "learn",
           "slug": "manga-about-war-and-the-atomic-bomb"
+        }
+      ]
+    },
+    {
+      "id": "EJ1277635",
+      "title": "Innovative Practice as Interpretative Negotiation. A Case-Study on the Kamishibai in Kindergarten",
+      "authors": [
+        "Vermeir, Karen",
+        "Kelchtermans, Geert"
+      ],
+      "year": 2020,
+      "source": "Teachers and Teaching: Theory and Practice",
+      "peerReviewed": true,
+      "summary": "One kindergarten teacher brought in a kamishibai, and it spread to the whole school; interviews and observation trace how colleagues reinterpreted it along the way.",
+      "url": "https://eric.ed.gov/?id=EJ1277635",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "kamishibai"
         }
       ]
     },
@@ -166,6 +207,25 @@
       ]
     },
     {
+      "id": "EJ1201226",
+      "title": "Connected Learning Ecologies as an Emerging Opportunity through Cosplay",
+      "authors": [
+        "Bender, Sophia",
+        "Peppler, Kylie"
+      ],
+      "year": 2019,
+      "source": "Comunicar: Media Education Research Journal",
+      "peerReviewed": true,
+      "summary": "Two case studies of cosplayers show how caring mentors, a hard first challenge and the economic opportunities of cosplay linked a hobby to learning and careers outside school.",
+      "url": "https://eric.ed.gov/?id=EJ1201226",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "cosplay"
+        }
+      ]
+    },
+    {
       "id": "EJ1175949",
       "title": "Presenting Safety Topics Using a Graphic Novel, \"Manga,\" to Effectively Teach Chemical Safety to Students in Japan, Taiwan, and Thailand",
       "authors": [
@@ -188,6 +248,28 @@
         {
           "kind": "glossary",
           "slug": "educational-manga"
+        }
+      ]
+    },
+    {
+      "id": "EJ1143353",
+      "title": "Online Fan Practices and CALL",
+      "authors": [
+        "Sauro, Shannon"
+      ],
+      "year": 2017,
+      "source": "CALICO Journal",
+      "peerReviewed": true,
+      "summary": "A review of research on online fan practices in language learning — fan fiction, and fan subtitling and scanlation by individuals and teams — and on bringing them into the classroom.",
+      "url": "https://eric.ed.gov/?id=EJ1143353",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "scanlation"
+        },
+        {
+          "kind": "learn",
+          "slug": "scanlation-how-it-works-and-why-it-is-contested"
         }
       ]
     },
@@ -295,6 +377,24 @@
         {
           "kind": "learn",
           "slug": "how-to-start-reading-manga"
+        }
+      ]
+    },
+    {
+      "id": "EJ664289",
+      "title": "Kamishibai: A Vehicle to Multiple Literacies",
+      "authors": [
+        "Lee, Gretchen"
+      ],
+      "year": 2003,
+      "source": "Voices from the Middle",
+      "peerReviewed": true,
+      "summary": "The author and a fellow history teacher had students make kamishibai storyboards for a unit on ancient Egypt, combining textbook reading, web research, art and oral presentation.",
+      "url": "https://eric.ed.gov/?id=EJ664289",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "kamishibai"
         }
       ]
     },

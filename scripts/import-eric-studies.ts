@@ -108,6 +108,38 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Three cosplayers in the Arab world describe designing costumes as a way to express several identities while keeping to family and cultural principles.',
     links: [{ kind: 'glossary', slug: 'cosplay' }],
   },
+  // A search by glossary term: kamishibai, webtoon, scanlation, cosplay.
+  EJ664289: {
+    expect: 'Kamishibai: A Vehicle to Multiple Literacies',
+    summary: 'The author and a fellow history teacher had students make kamishibai storyboards for a unit on ancient Egypt, combining textbook reading, web research, art and oral presentation.',
+    links: [{ kind: 'glossary', slug: 'kamishibai' }],
+  },
+  EJ1277635: {
+    expect: 'A Case-Study on the Kamishibai in Kindergarten',
+    summary: 'One kindergarten teacher brought in a kamishibai, and it spread to the whole school; interviews and observation trace how colleagues reinterpreted it along the way.',
+    links: [{ kind: 'glossary', slug: 'kamishibai' }],
+  },
+  EJ1296610: {
+    expect: 'The Webtoon Reader Discussion Forum as Mediascape',
+    summary: 'Young readers around the world, commenting in a Webtoon discussion forum, built a cross-cultural community around care — standing up for others and raising questions of social justice.',
+    links: [
+      { kind: 'glossary', slug: 'webtoon' },
+      { kind: 'learn', slug: 'how-webtoons-differ-from-manga' },
+    ],
+  },
+  EJ1143353: {
+    expect: 'Online Fan Practices and CALL',
+    summary: 'A review of research on online fan practices in language learning — fan fiction, and fan subtitling and scanlation by individuals and teams — and on bringing them into the classroom.',
+    links: [
+      { kind: 'glossary', slug: 'scanlation' },
+      { kind: 'learn', slug: 'scanlation-how-it-works-and-why-it-is-contested' },
+    ],
+  },
+  EJ1201226: {
+    expect: 'Connected Learning Ecologies as an Emerging Opportunity through Cosplay',
+    summary: 'Two case studies of cosplayers show how caring mentors, a hard first challenge and the economic opportunities of cosplay linked a hobby to learning and careers outside school.',
+    links: [{ kind: 'glossary', slug: 'cosplay' }],
+  },
   EJ1500155: {
     expect: 'Tracing "My Hero Academia" Fandom Composing Practices',
     summary: 'Three seventh-graders who wrote My Hero Academia fan fiction carried its habits — building character decks, re-pairing couples, writing together — into a class superhero story.',
