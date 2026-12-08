@@ -62,6 +62,18 @@ const PICKS: Pick[] = [
     sameDay: 'Fist of the North Star',
   },
   { slug: 'death-note', number: 'VA0001931368', expect: 'DEATH NOTE: vol.1' },
+  // Second pass: early English editions from Dark Horse and Tokyopop.
+  { slug: 'ah-my-goddess', number: 'CSN0117630', expect: 'Oh My Goddess!', serial: true },
+  { slug: 'blade-of-the-immortal', number: 'CSN0116396', expect: 'Blade of the Immortal', serial: true },
+  { slug: 'blade-of-the-immortal', number: 'VA0000834061', expect: 'Blade of the immortal :no. 5' },
+  { slug: 'love-hina', number: 'TX0005638619', expect: 'Love Hina :vol. 3' },
+  { slug: 'magic-knight-rayearth', number: 'TX0005952371', expect: 'Magic knight Rayearth :2' },
+  { slug: 'cardcaptor-sakura', number: 'TXu000992857', expect: 'Cardcaptor Sakura :ser. 4' },
+  { slug: 'marmalade-boy', number: 'TX0005926907', expect: 'Marmalade Boy :1' },
+  { slug: 'paradise-kiss', number: 'TX0005926913', expect: 'Paradise kiss :1' },
+  { slug: 'initial-d', number: 'TX0005984168', expect: 'Initial D :vol. 2' },
+  { slug: 'rave-master', number: 'TX0005966285', expect: 'Rave master :vol. 1' },
+  { slug: 'cyborg-009', number: 'TX0005828466', expect: 'Cyborg 009 :vol. 1' },
 ];
 
 interface Hit {
