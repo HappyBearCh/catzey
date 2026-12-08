@@ -372,6 +372,50 @@
       "claimants": "TOKYOPOP, Inc. (employer for hire of translation to English)",
       "sameDay": null,
       "url": "https://publicrecords.copyright.gov/detailed-record/voyager_16143746"
+    },
+    {
+      "slug": "chobits",
+      "number": "TX0005926909",
+      "date": "2002-06-03",
+      "years": null,
+      "kind": "Text",
+      "title": "Chobits :[vol. 1] /by Clamp",
+      "claimants": "Tokyopop, Inc. (formerly knowns as Mixx Entertainment, Inc. (employer for hire)",
+      "sameDay": null,
+      "url": "https://publicrecords.copyright.gov/detailed-record/voyager_16203336"
+    },
+    {
+      "slug": "negima",
+      "number": "TX0007055867",
+      "date": "2008-02-27",
+      "years": null,
+      "kind": "Text",
+      "title": "NEGIMA! 6 [by Ken Akamatsu, translated by Toshifumi Yoshida, adapted by Trish Ledoux]",
+      "claimants": "Ken Akamatsu",
+      "sameDay": null,
+      "url": "https://publicrecords.copyright.gov/detailed-record/voyager_23292293"
+    },
+    {
+      "slug": "black-butler",
+      "number": "TX0007166434",
+      "date": "2010-04-12",
+      "years": null,
+      "kind": "Text",
+      "title": "Black Butler, Vol. 1",
+      "claimants": "Square Enix Co., Ltd.",
+      "sameDay": null,
+      "url": "https://publicrecords.copyright.gov/detailed-record/voyager_23638390"
+    },
+    {
+      "slug": "xxxholic",
+      "number": "V15040D373",
+      "date": "2025-11-25",
+      "years": null,
+      "kind": "Recorded document",
+      "title": "XXXHOLIC ;GRAPHIC NOVEL/ CLAMP",
+      "claimants": null,
+      "sameDay": null,
+      "url": "https://publicrecords.copyright.gov/detailed-record/rmm_voyager_V01504037300003"
     }
   ]
 }

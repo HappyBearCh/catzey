@@ -74,6 +74,11 @@ const PICKS: Pick[] = [
   { slug: 'initial-d', number: 'TX0005984168', expect: 'Initial D :vol. 2' },
   { slug: 'rave-master', number: 'TX0005966285', expect: 'Rave master :vol. 1' },
   { slug: 'cyborg-009', number: 'TX0005828466', expect: 'Cyborg 009 :vol. 1' },
+  // Third pass: series begun 1995-2011.
+  { slug: 'chobits', number: 'TX0005926909', expect: 'Chobits :[vol. 1]' },
+  { slug: 'negima', number: 'TX0007055867', expect: 'NEGIMA! 6 [by Ken Akamatsu' },
+  { slug: 'black-butler', number: 'TX0007166434', expect: 'Black Butler, Vol. 1' },
+  { slug: 'xxxholic', number: 'V15040D373', expect: 'XXXHOLIC ;GRAPHIC NOVEL' },
 ];
 
 interface Hit {
