@@ -624,7 +624,8 @@ export default async function OpenDataPage() {
           PubMed, the National Library of Medicine&rsquo;s index, holds 51 records with
           &ldquo;manga&rdquo; in the title. Most are not about comics — Changa Manga Forest in
           Pakistan, La Manga del Mar Menor, the &ldquo;Manga report&rdquo; on chiropractic. We
-          read the rest and placed {pubmed.length} journal articles where they bear: a count of
+          read the rest, and a second search for anime, Pokémon, otaku and cosplay, and placed{' '}
+          {pubmed.length} journal articles where they bear: a count of
           smoking panels in <Link href="/wiki/series/one-piece">One Piece</Link>, a tuberculosis
           outbreak traced through a <Link href="/glossary/manga-cafe">manga café</Link>, disability
           in <Link href="/wiki/series/real">Real</Link>, brain scans of{' '}

@@ -29,6 +29,23 @@
       ]
     },
     {
+      "id": "42074379",
+      "title": "A Comparative Study of Factors Associated with Depression Between \"Otaku\" and \"Non-Otaku\" College Students in Korea",
+      "authors": [
+        "Jang H"
+      ],
+      "year": 2026,
+      "source": "International journal of environmental research and public health",
+      "summary": "Among 206 Korean college students, those who scored as otaku reported less depression than the rest, even after allowing for self-esteem, stress and money.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42074379/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "otaku"
+        }
+      ]
+    },
+    {
       "id": "42234622",
       "title": "Manga reading on paper vs. digital devices: Prospective effects on core and supportive integration processes in the brain",
       "authors": [
@@ -65,6 +82,26 @@
         {
           "kind": "series",
           "slug": "one-piece"
+        }
+      ]
+    },
+    {
+      "id": "40405800",
+      "title": "The distinct internet addiction of otaku with maladaptive cognition and social support",
+      "authors": [
+        "Yamagami N",
+        "Saito T",
+        "Ogai Y",
+        "Morita N"
+      ],
+      "year": 2025,
+      "source": "Transcultural psychiatry",
+      "summary": "An online survey of 1,115 people in Japan found otaku more inclined than others to problematic internet use and pessimistic thinking, and reporting less social support.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40405800/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "otaku"
         }
       ]
     },

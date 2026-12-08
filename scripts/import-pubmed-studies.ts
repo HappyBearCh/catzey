@@ -105,6 +105,19 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Brain scans follow a four-panel gag frame by frame: activity moves with the setup and the turn, and the punch line lights the medial prefrontal cortex.',
     links: [{ kind: 'glossary', slug: 'yonkoma' }],
   },
+  // Found by a second search: anime, Pokémon, otaku, cosplay, Tezuka,
+  // "Japanese comics/animation" (222 records, most on Pokémon GO; the
+  // 1997 Pokémon seizure studies have no page here to sit on).
+  '42074379': {
+    expect: 'Factors Associated with Depression Between "Otaku" and "Non-Otaku" College Students in Korea',
+    summary: 'Among 206 Korean college students, those who scored as otaku reported less depression than the rest, even after allowing for self-esteem, stress and money.',
+    links: [{ kind: 'glossary', slug: 'otaku' }],
+  },
+  '40405800': {
+    expect: 'The distinct internet addiction of otaku',
+    summary: 'An online survey of 1,115 people in Japan found otaku more inclined than others to problematic internet use and pessimistic thinking, and reporting less social support.',
+    links: [{ kind: 'glossary', slug: 'otaku' }],
+  },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
     summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',
