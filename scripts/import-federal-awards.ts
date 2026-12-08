@@ -17,6 +17,12 @@
  * Pokemon, part numbers, and State Department travel to Bucaramanga
  * ("B/MANGA"). What is left is below, each read and kept by hand.
  *
+ * USAspending starts in fiscal 2008, so the National Science Foundation's own
+ * award search (keyless, public domain) was searched as well, for the same
+ * words and for fansub, "Japanese popular culture", Studio Ghibli and
+ * Miyazaki. Besides the MaNGA survey it holds one: "Global Anime" (2006).
+ * NSF awards are listed in NSF_PICKS and read from that API.
+ *
  * `links` places an award on a page here only where the page is about what
  * the award paid for; the rest appear on /open-data alone. The NEH and IMLS
  * awards already have their own panels and are listed for the totals only.
@@ -124,6 +130,8 @@ export interface FederalAward {
   url: string;
   links: Link[];
   shownElsewhere?: 'neh' | 'imls';
+  /** Where the record is read from: USAspending unless marked. */
+  source?: 'nsf';
 }
 
 const firstWord = (s: string) => s.toLowerCase().replace(/^the\s+/, '').match(/[a-z]+/)?.[0];
@@ -153,8 +161,54 @@ async function fetchAward(id: string): Promise<FederalAward> {
   };
 }
 
+/** NSF award number → our account of it, as for PICKS. */
+const NSF_PICKS: Record<string, { recipient: string; summary: string; links: Link[] }> = {
+  // Cultural Anthropology grant; Ian R. Condry is the principal investigator.
+  '0618008': {
+    recipient: 'Massachusetts Institute of Technology',
+    summary:
+      'Ethnographic fieldwork on how anime went global — with its studios in Tokyo, its American distributors, and the fans who circulate it online',
+    links: [],
+  },
+};
+
+async function fetchNsfAward(id: string): Promise<FederalAward> {
+  const fields = 'id,title,startDate,awardeeName,awardeeCity,awardeeStateCode,fundsObligatedAmt,dirAbbr,divAbbr,fundProgramName';
+  const res = await fetch(`https://api.nsf.gov/services/v1/awards/${id}.json?printFields=${fields}`, {
+    headers: { 'User-Agent': 'catzye-data-import/1.0' },
+  });
+  if (!res.ok) throw new Error(`${id}: NSF answered ${res.status}`);
+  const a = (await res.json()).response?.award?.[0];
+  if (!a) throw new Error(`${id}: no such NSF award`);
+  const [m, d, y] = String(a.startDate).split('/');
+  return {
+    id: `NSF_${id}`,
+    piid: id,
+    kind: 'grant',
+    agency: 'National Science Foundation',
+    office: a.fundProgramName ?? null,
+    recordedRecipient: a.awardeeName,
+    place: [a.awardeeCity, a.awardeeStateCode].filter(Boolean).join(', '),
+    amount: Number(a.fundsObligatedAmt),
+    date: `${y}-${m}-${d}`,
+    description: a.title,
+    url: `https://www.nsf.gov/awardsearch/showAward?AWD_ID=${id}`,
+    source: 'nsf',
+    ...NSF_PICKS[id],
+  };
+}
+
 async function main() {
   const awards: FederalAward[] = [];
+  for (const id of Object.keys(NSF_PICKS)) {
+    const a = await fetchNsfAward(id);
+    if (!Number.isFinite(a.amount) || !/^\d{4}-\d{2}-\d{2}$/.test(a.date) || !a.recordedRecipient) throw new Error(`${id}: incomplete record`);
+    if (firstWord(a.recipient) !== firstWord(a.recordedRecipient))
+      throw new Error(`${id}: "${a.recipient}" does not match "${a.recordedRecipient}"`);
+    awards.push(a);
+    console.log(`${a.date} · NSF · ${a.recipient} · $${a.amount.toLocaleString('en-US')}
+  ${a.summary}`);
+  }
   for (const id of Object.keys(PICKS)) {
     const a = await fetchAward(id);
     if (!Number.isFinite(a.amount) || !a.date || !a.recordedRecipient) throw new Error(`${id}: incomplete record`);
@@ -169,7 +223,7 @@ async function main() {
   awards.sort((a, b) => a.date.localeCompare(b.date));
   if (CHECK) return;
   const doc = {
-    source: 'USAspending.gov, award search and award records',
+    source: 'USAspending.gov, award search and award records; NSF Award Search API',
     retrieved: new Date().toISOString().slice(0, 10),
     awards,
   };

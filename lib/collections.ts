@@ -541,6 +541,8 @@ export interface FederalAward {
   url: string;
   links: { kind: 'glossary' | 'learn'; slug: string }[];
   shownElsewhere?: 'neh' | 'imls';
+  /** Where the record is read from: USAspending unless marked. */
+  source?: 'nsf';
 }
 
 const FEDERAL_AWARDS = federalData.awards as FederalAward[];

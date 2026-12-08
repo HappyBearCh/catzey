@@ -1,7 +1,24 @@
 {
-  "source": "USAspending.gov, award search and award records",
-  "retrieved": "2026-12-07",
+  "source": "USAspending.gov, award search and award records; NSF Award Search API",
+  "retrieved": "2026-12-08",
   "awards": [
+    {
+      "id": "NSF_0618008",
+      "piid": "0618008",
+      "kind": "grant",
+      "agency": "National Science Foundation",
+      "office": "Cultural Anthropology",
+      "recordedRecipient": "Massachusetts Institute of Technology",
+      "place": "CAMBRIDGE, MA",
+      "amount": 47655,
+      "date": "2006-08-01",
+      "description": "Global Anime",
+      "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0618008",
+      "source": "nsf",
+      "recipient": "Massachusetts Institute of Technology",
+      "summary": "Ethnographic fieldwork on how anime went global — with its studios in Tokyo, its American distributors, and the fans who circulate it online",
+      "links": []
+    },
     {
       "id": "CONT_AWD_N6264907P0879_9700_-NONE-_-NONE-",
       "piid": "N6264907P0879",

@@ -36,7 +36,7 @@ export function FederalAwardsPanel({
             <span className="block mt-1 text-xs text-ink-muted dark:text-parchment/55">
               Recorded as &ldquo;{a.description}&rdquo; ·{' '}
               <a href={a.url} rel="noopener" className="underline decoration-dotted hover:text-gold">
-                {a.piid} on USAspending ↗
+                {a.piid} on {a.source === 'nsf' ? 'NSF' : 'USAspending'} ↗
               </a>
             </span>
           </li>

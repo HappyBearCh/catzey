@@ -568,7 +568,9 @@ export default async function OpenDataPage() {
           USAspending.gov, the Treasury&rsquo;s record of federal spending, holds the
           government&rsquo;s grants and contracts. We searched it for manga, anime, mangaka, otaku, cosplay,
           Hokusai, ukiyo-e, Tezuka and a few titles, and read every award whose description uses
-          one of those as a word. Most do not mean comics — the &ldquo;MaNGA&rdquo; galaxy survey,
+          one of those as a word. Its records start in 2008, so we searched the National Science
+          Foundation&rsquo;s own award database too, which added Ian Condry&rsquo;s 2006 fieldwork
+          grant, &ldquo;Global Anime.&rdquo; Most results do not mean comics — the &ldquo;MaNGA&rdquo; galaxy survey,
           manganese, a Colorado mountain pass — and {federal.length} do: {dollarsFmt(federalTotal)}{' '}
           from {federalAgencies} agencies, {Math.min(...federalYears)} to {Math.max(...federalYears)}. The search is not exhaustive: it
           missed the Endowment&rsquo;s $600,000 grant for the Tezuka documentary, whose record
