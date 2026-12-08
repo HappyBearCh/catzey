@@ -650,9 +650,9 @@ export default async function OpenDataPage() {
           {copyrightSeries} series pages. Among them: the 1980 <em>Gen of Hiroshima</em>, claimed
           by <Link href="/wiki/series/barefoot-gen">Barefoot Gen</Link>&rsquo;s creator and Project
           Gen; <Link href="/wiki/series/akira">Akira</Link> under a single serial number from 1988;
-          seventeen volumes of <em>Tetsuwan atomu</em> registered by Tezuka Productions on one day
-          in December 1996; and the ten original <Link href="/wiki/series/parasyte">Parasyte</Link>{' '}
-          volumes, registered by Kodansha in 2009 with their Japanese publication dates. Titles and
+          seventeen registrations of <em>Tetsuwan atomu</em> made by Tezuka Productions on one day
+          in December 1996; and ten numbered issues of <Link href="/wiki/series/parasyte">Parasyte</Link>{' '}
+          registered by Kodansha in 2009, each with a Japanese publication date from 1990 to 1995. Titles and
           names are copied as recorded. Snapshot taken {COPYRIGHT_RETRIEVED} by{' '}
           <code>scripts/import-copyright-records.ts</code>.
         </p>
