@@ -83,6 +83,12 @@ const PAIRS: Record<string, [string, Relation][]> = {
   doujinshi: [['sh85047176', 'nearest'], ['gf2014026330', 'nearest']],
   scanlation: [['sh2016000757', 'nearest']],
   'delinquent-manga': [['sh85071174', 'nearest']],
+  // LoC records "Love triangles" as a variant of this heading.
+  'love-triangle': [['sh96008285', 'same']],
+  otaku: [['sh99003632', 'nearest']],
+  comiket: [['sh2014000695', 'nearest']],
+  serialization: [['gf2014026537', 'nearest'], ['sh85120229', 'nearest']],
+  rabukome: [['gf2014026515', 'nearest']],
 };
 
 export interface LocTerm {

@@ -1874,6 +1874,154 @@
           }
         ]
       }
+    ],
+    "love-triangle": [
+      {
+        "id": "sh96008285",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh96008285",
+        "label": "Triangles (Interpersonal relations)",
+        "relation": "same",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Love triangles",
+          "Ménage à trois",
+          "Ménages à trois",
+          "Sex triangles",
+          "Three-way sex",
+          "Threesome sex",
+          "Threeway sex",
+          "Triads (Interpersonal relations)",
+          "Vees (Interpersonal relations)"
+        ],
+        "broader": [
+          {
+            "id": "sh00003586",
+            "label": "Non-monogamous relationships"
+          },
+          {
+            "id": "sh2007003246",
+            "label": "Triads (Sociology)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "otaku": [
+      {
+        "id": "sh99003632",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh99003632",
+        "label": "Comic book fans",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85047108",
+            "label": "Fans (Persons)"
+          }
+        ],
+        "narrower": []
+      }
+    ],
+    "comiket": [
+      {
+        "id": "sh2014000695",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh2014000695",
+        "label": "Comic books, strips, etc.--Congresses",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [
+          "Comic book conventions",
+          "Comic book festivals",
+          "Comic cons",
+          "Comic conventions",
+          "Comiccons",
+          "Comicons",
+          "Comics conventions",
+          "Comics festivals"
+        ],
+        "broader": [],
+        "narrower": []
+      }
+    ],
+    "serialization": [
+      {
+        "id": "gf2014026537",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026537",
+        "label": "Serialized fiction",
+        "relation": "nearest",
+        "note": "Fiction published as successive installments in a newspaper, magazine or other periodical.",
+        "established": null,
+        "altLabels": [
+          "Feuilletons (Serialized fiction)",
+          "Roman-feuilletons",
+          "Romans-feuilleton",
+          "Serialised fiction"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026339",
+            "label": "Fiction"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "gf2023026010",
+            "label": "Cronicas"
+          }
+        ]
+      },
+      {
+        "id": "sh85120229",
+        "scheme": "subjects",
+        "uri": "https://id.loc.gov/authorities/subjects/sh85120229",
+        "label": "Serialized fiction",
+        "relation": "nearest",
+        "note": null,
+        "established": null,
+        "altLabels": [],
+        "broader": [
+          {
+            "id": "sh85048050",
+            "label": "Fiction"
+          }
+        ],
+        "narrower": [
+          {
+            "id": "sh85047988",
+            "label": "Feuilletons"
+          }
+        ]
+      }
+    ],
+    "rabukome": [
+      {
+        "id": "gf2014026515",
+        "scheme": "genreForms",
+        "uri": "https://id.loc.gov/authorities/genreForms/gf2014026515",
+        "label": "Romance comics",
+        "relation": "nearest",
+        "note": "Comics that primarily depict romantic love.",
+        "established": null,
+        "altLabels": [
+          "Love comics",
+          "Romantic comics"
+        ],
+        "broader": [
+          {
+            "id": "gf2014026266",
+            "label": "Comics (Graphic works)"
+          }
+        ],
+        "narrower": []
+      }
     ]
   }
 }
