@@ -421,7 +421,8 @@ export default async function OpenDataPage() {
         <p>
           The file also keeps headings for fictional characters — <em>Tsukino, Usagi
           (Fictitious character)</em> — so that books about them file together. We looked for one
-          for every name our own series pages mention, and accepted a heading only when the
+          for every name our own series pages mention and every character Wikidata lists for them,
+          and accepted a heading only when the
           sources its cataloguer cited name the series. Where a character shares the series&rsquo;
           name, the sources must name its creator too, which is what keeps Disney&rsquo;s Pluto off
           Urasawa&rsquo;s <em>Pluto</em> and Marvel&rsquo;s Phoenix off Tezuka&rsquo;s. The yield is

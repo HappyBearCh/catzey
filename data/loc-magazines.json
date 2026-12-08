@@ -1,6 +1,6 @@
 {
   "source": "Library of Congress Name Authority File, magazine, department and series records (id.loc.gov)",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-08",
   "magazines": {
     "weekly-shonen-jump": [
       {
@@ -155,6 +155,102 @@
         "madeBy": "Columbia University, East Asiatic Library",
         "isLoc": false,
         "citedFrom": "Hajimari no haru, 2013-",
+        "citedSeries": null
+      }
+    ],
+    "morning": [
+      {
+        "lccn": "nr99006777",
+        "uri": "https://id.loc.gov/authorities/names/nr99006777",
+        "role": "line",
+        "heading": "Mōningu KC",
+        "native": "モーニングKC",
+        "created": "1999-02-26",
+        "madeBy": "Cornell University",
+        "isLoc": false,
+        "citedFrom": "Natsuko no sake, 1989-1991",
+        "citedSeries": null
+      }
+    ],
+    "big-comic-spirits": [
+      {
+        "lccn": "nr98039117",
+        "uri": "https://id.loc.gov/authorities/names/nr98039117",
+        "role": "line",
+        "heading": "Big spirits comics special",
+        "native": "ビッグスピリッツコミックススペシャル",
+        "created": "1998-10-26",
+        "madeBy": "Cornell University",
+        "isLoc": false,
+        "citedFrom": "A un, 2014-",
+        "citedSeries": null
+      }
+    ],
+    "ribon": [
+      {
+        "lccn": "nr98007340",
+        "uri": "https://id.loc.gov/authorities/names/nr98007340",
+        "role": "line",
+        "heading": "Ribon mascot comics",
+        "native": null,
+        "created": "1998-02-27",
+        "madeBy": "Cornell University",
+        "isLoc": false,
+        "citedFrom": "Chibi Maruko-chan, 1987-",
+        "citedSeries": "chibi-maruko-chan"
+      }
+    ],
+    "margaret": [
+      {
+        "lccn": "nr91004546",
+        "uri": "https://id.loc.gov/authorities/names/nr91004546",
+        "role": "line",
+        "heading": "Māgaretto komikkusu",
+        "native": null,
+        "created": "1991-02-08",
+        "madeBy": "United States, Library of Congress, Regional and Cooperative Cataloging Division",
+        "isLoc": true,
+        "citedFrom": "Hanamura, E. Kiri no naka no shōjo, 1968",
+        "citedSeries": null
+      }
+    ],
+    "monthly-gfantasy": [
+      {
+        "lccn": "no2026036844",
+        "uri": "https://id.loc.gov/authorities/names/no2026036844",
+        "role": "line",
+        "heading": "G fantasy comics",
+        "native": null,
+        "created": "2026-04-02",
+        "madeBy": "Follett Content Solutions, LLC",
+        "isLoc": false,
+        "citedFrom": "Hero (Manga author). Horimiya. 17, 2023",
+        "citedSeries": "horimiya"
+      }
+    ],
+    "garo": [
+      {
+        "lccn": "no2024001012",
+        "uri": "https://id.loc.gov/authorities/names/no2024001012",
+        "role": "magazine",
+        "heading": "Garo (Seirindō)",
+        "native": "月刊漫画ガロ",
+        "created": "2024-01-04",
+        "madeBy": "Yale University, Sterling Memorial Library",
+        "isLoc": false,
+        "citedFrom": "La révolution Garo, 2023",
+        "citedSeries": null
+      },
+      {
+        "lccn": "no2021074501",
+        "uri": "https://id.loc.gov/authorities/names/no2021074501",
+        "role": "department",
+        "heading": "Seirindō. Henshūbu",
+        "native": "青林堂. 編集部",
+        "created": "2021-06-22",
+        "madeBy": "Duke University",
+        "isLoc": false,
+        "citedFrom": "Taiwaroku gendai manga erejī, 1970",
         "citedSeries": null
       }
     ]

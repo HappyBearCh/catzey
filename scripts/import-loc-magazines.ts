@@ -44,6 +44,15 @@ const PICKS: Record<string, { lccn: string; role: Role }[]> = {
     { lccn: 'no2004037256', role: 'line' },
     { lccn: 'no2015002680', role: 'line' },
   ],
+  morning: [{ lccn: 'nr99006777', role: 'line' }],
+  'big-comic-spirits': [{ lccn: 'nr98039117', role: 'line' }],
+  ribon: [{ lccn: 'nr98007340', role: 'line' }],
+  margaret: [{ lccn: 'nr91004546', role: 'line' }],
+  'monthly-gfantasy': [{ lccn: 'no2026036844', role: 'line' }],
+  garo: [
+    { lccn: 'no2024001012', role: 'magazine' },
+    { lccn: 'no2021074501', role: 'department' },
+  ],
 };
 
 /**
