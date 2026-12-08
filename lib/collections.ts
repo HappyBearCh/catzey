@@ -610,7 +610,7 @@ export interface EricStudy {
   peerReviewed: boolean;
   summary: string;
   url: string;
-  links: { kind: 'learn' | 'glossary'; slug: string }[];
+  links: { kind: 'learn' | 'glossary' | 'series' | 'collection'; slug: string }[];
 }
 
 const ERIC_STUDIES = ericData.studies as EricStudy[];

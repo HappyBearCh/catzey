@@ -602,7 +602,8 @@ export default async function OpenDataPage() {
         <h2 id="education-research">Education research</h2>
         <p>
           ERIC, the Department of Education&rsquo;s index of education research, holds 29 records
-          with &ldquo;manga&rdquo; in the title. We read every abstract and placed {ericPlaced}{' '}
+          with &ldquo;manga&rdquo; in the title and 26 more for anime, otaku, cosplay, scanlation
+          and &ldquo;Japanese comics.&rdquo; We read every abstract and placed {ericPlaced}{' '}
           studies beside the guides they bear on — an eye-tracking study of manga reading on{' '}
           <Link href="/learn/how-to-read-manga-right-to-left">reading right to left</Link>, studies
           of teaching chemistry, biochemistry and history with manga on{' '}

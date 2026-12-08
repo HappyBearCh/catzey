@@ -8,7 +8,8 @@
  * Source: ERIC (Education Resources Information Center), run by the
  * Institute of Education Sciences; keyless API at api.ies.ed.gov/eric.
  *
- * ERIC was searched for "manga" in titles (29 records) and each abstract
+ * ERIC was searched for "manga" in titles (29 records), then for anime,
+ * otaku, cosplay, scanlation and "Japanese comics" (26), and each abstract
  * read. Kept: studies of reading, teaching with or collecting manga that
  * bear on a page here. Left out: the Apache chief Mangas Coloradas, a
  * school in Donon Manga, and pieces on Japanese-language pragmatics and
@@ -25,7 +26,7 @@ import path from 'path';
 const OUT = path.join(process.cwd(), 'data', 'eric-studies.json');
 const CHECK = process.argv.includes('--check');
 
-type Link = { kind: 'learn' | 'glossary'; slug: string };
+type Link = { kind: 'learn' | 'glossary' | 'series'; slug: string };
 
 const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> = {
   EJ1377051: {
@@ -75,6 +76,37 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     expect: 'Manga Collection Development',
     summary: 'A school librarian’s guide to starting a manga collection: what manga is, how it connects to literacy, programming, and titles by age group.',
     links: [{ kind: 'learn', slug: 'where-to-read-manga-legally' }],
+  },
+  ED463675: {
+    expect: 'Strategy and Style in English and French Translations of Japanese Comic Books',
+    summary: 'Comparing English and French versions of the same Japanese comics, finds the American translators naturalized them — changing names, adding American references, giving characters stereotyped dialects.',
+    links: [
+      { kind: 'learn', slug: 'manga-lettering-and-translation-choices' },
+      { kind: 'learn', slug: 'manga-in-france' },
+    ],
+  },
+  EJ1204934: {
+    expect: 'Fan Translation of Games, Anime, and Fanfiction',
+    summary: 'Follows three fan translators — of games, of anime as fansubs, of fan fiction — to see how translating for a fandom teaches them languages and online collaboration.',
+    links: [
+      { kind: 'glossary', slug: 'scanlation' },
+      { kind: 'learn', slug: 'scanlation-how-it-works-and-why-it-is-contested' },
+    ],
+  },
+  EJ1455726: {
+    expect: 'Attack on Titan Anime Memes',
+    summary: 'Interviews with ten young adults about Attack on Titan memes find that the memes normalize sexualization, violence and struggles such as suicidal thoughts, and travel beyond the fans who make them.',
+    links: [{ kind: 'series', slug: 'attack-on-titan' }],
+  },
+  EJ705709: {
+    expect: 'A Layman',
+    summary: 'A short glossary of manga and anime terms for librarians new to the form.',
+    links: [{ kind: 'learn', slug: 'manga-fandom-vocabulary' }],
+  },
+  EJ1320015: {
+    expect: 'Cosplay as a Remixed Literacy Practice',
+    summary: 'Three cosplayers in the Arab world describe designing costumes as a way to express several identities while keeping to family and cultural principles.',
+    links: [{ kind: 'glossary', slug: 'cosplay' }],
   },
   ED525756: {
     expect: 'Manga High: Literacy, Identity, and Coming of Age in an Urban High School',

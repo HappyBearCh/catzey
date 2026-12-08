@@ -14,9 +14,7 @@ const names = (a: string[]) => {
  */
 export function EricStudiesPanel({ kind, slug, className = '' }: { kind: Kind; slug: string; className?: string }) {
   const studies = [
-    ...(kind === 'learn' || kind === 'glossary'
-      ? getEricStudiesFor(kind, slug).map((s) => ({ ...s, index: 'ERIC' as const, label: `${s.id} in ERIC` }))
-      : []),
+    ...getEricStudiesFor(kind, slug).map((s) => ({ ...s, index: 'ERIC' as const, label: `${s.id} in ERIC` })),
     ...getPubmedStudiesFor(kind, slug).map((s) => ({
       ...s,
       peerReviewed: false,

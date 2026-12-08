@@ -3,6 +3,26 @@
   "retrieved": "2026-12-08",
   "studies": [
     {
+      "id": "EJ1455726",
+      "title": "Attack on Titan Anime Memes: Possible Meanings and Interpretations by Young Adults",
+      "authors": [
+        "Yee-Lin Teo",
+        "Sze Seau Lee",
+        "Xin Jie Lim"
+      ],
+      "year": 2024,
+      "source": "Journal of Media Literacy Education",
+      "peerReviewed": true,
+      "summary": "Interviews with ten young adults about Attack on Titan memes find that the memes normalize sexualization, violence and struggles such as suicidal thoughts, and travel beyond the fans who make them.",
+      "url": "https://eric.ed.gov/?id=EJ1455726",
+      "links": [
+        {
+          "kind": "series",
+          "slug": "attack-on-titan"
+        }
+      ]
+    },
+    {
       "id": "EJ1377051",
       "title": "Consistency and Stability of Gaze Behavior When Reading Manga",
       "authors": [
@@ -39,6 +59,25 @@
       ]
     },
     {
+      "id": "EJ1320015",
+      "title": "\"There Is No Such Thing as Copying in Cosplay\": Cosplay as a Remixed Literacy Practice",
+      "authors": [
+        "Aljanahi, Mona Humaid",
+        "Alsheikh, Negmeldin"
+      ],
+      "year": 2021,
+      "source": "Journal of Adolescent & Adult Literacy",
+      "peerReviewed": true,
+      "summary": "Three cosplayers in the Arab world describe designing costumes as a way to express several identities while keeping to family and cultural principles.",
+      "url": "https://eric.ed.gov/?id=EJ1320015",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "cosplay"
+        }
+      ]
+    },
+    {
       "id": "EJ1281888",
       "title": "Analysis of Popular Educational Manga on World War II for Students in Japan",
       "authors": [
@@ -58,6 +97,31 @@
         {
           "kind": "learn",
           "slug": "manga-about-war-and-the-atomic-bomb"
+        }
+      ]
+    },
+    {
+      "id": "EJ1204934",
+      "title": "Fan Translation of Games, Anime, and Fanfiction",
+      "authors": [
+        "Vazquez-Calvo, Boris",
+        "Zhang, Leticia Tian",
+        "Pascual, Mariona",
+        "Cassany, Daniel"
+      ],
+      "year": 2019,
+      "source": "Language Learning & Technology",
+      "peerReviewed": true,
+      "summary": "Follows three fan translators — of games, of anime as fansubs, of fan fiction — to see how translating for a fandom teaches them languages and online collaboration.",
+      "url": "https://eric.ed.gov/?id=EJ1204934",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "scanlation"
+        },
+        {
+          "kind": "learn",
+          "slug": "scanlation-how-it-works-and-why-it-is-contested"
         }
       ]
     },
@@ -158,6 +222,24 @@
       ]
     },
     {
+      "id": "EJ705709",
+      "title": "A Layman's Lexicon of Manga and Anime",
+      "authors": [
+        "Bunche, Steve"
+      ],
+      "year": 2004,
+      "source": "School Library Journal",
+      "peerReviewed": false,
+      "summary": "A short glossary of manga and anime terms for librarians new to the form.",
+      "url": "https://eric.ed.gov/?id=EJ705709",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "manga-fandom-vocabulary"
+        }
+      ]
+    },
+    {
       "id": "EJ665983",
       "title": "\"Manga\" Literacy: Popular Culture and the Reading Habits of Japanese College Students",
       "authors": [
@@ -173,6 +255,28 @@
         {
           "kind": "learn",
           "slug": "how-to-start-reading-manga"
+        }
+      ]
+    },
+    {
+      "id": "ED463675",
+      "title": "Strategy and Style in English and French Translations of Japanese Comic Books",
+      "authors": [
+        "Howell, Peter"
+      ],
+      "year": 2001,
+      "source": "Edinburgh Working Papers in Applied Linguistics",
+      "peerReviewed": false,
+      "summary": "Comparing English and French versions of the same Japanese comics, finds the American translators naturalized them — changing names, adding American references, giving characters stereotyped dialects.",
+      "url": "https://eric.ed.gov/?id=ED463675",
+      "links": [
+        {
+          "kind": "learn",
+          "slug": "manga-lettering-and-translation-choices"
+        },
+        {
+          "kind": "learn",
+          "slug": "manga-in-france"
         }
       ]
     },
