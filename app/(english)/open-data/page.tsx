@@ -678,14 +678,17 @@ export default async function OpenDataPage() {
           PubMed, the National Library of Medicine&rsquo;s index, holds 51 records with
           &ldquo;manga&rdquo; in the title. Most are not about comics — Changa Manga Forest in
           Pakistan, La Manga del Mar Menor, the &ldquo;Manga report&rdquo; on chiropractic. We
-          read the rest, and a second search for anime, Pokémon, otaku and cosplay, and placed{' '}
+          read the rest, and later searches for anime, Pokémon, otaku and cosplay, for glossary terms, and
+          for the cognitive study of comics, and placed{' '}
           {pubmed.length} journal articles where they bear: a count of
           smoking panels in <Link href="/wiki/series/one-piece">One Piece</Link>, a tuberculosis
           outbreak traced through a <Link href="/glossary/manga-cafe">manga café</Link>, disability
           in <Link href="/wiki/series/real">Real</Link>, brain scans of{' '}
           <Link href="/collections/hokusai">Hokusai&rsquo;s figures</Link> and of{' '}
           <Link href="/glossary/yonkoma">four-panel gags</Link>, substance use in shōnen and seinen,
-          and the automation of screentone. They share a panel with the ERIC studies. Letters and
+          the automation of screentone, how manga lay out their{' '}
+          <Link href="/glossary/panel">panels</Link>, and how readers take in{' '}
+          <Link href="/glossary/speed-lines">speed lines</Link>. They share a panel with the ERIC studies. Letters and
           editorials were left out. The summaries are ours, with figures as the abstracts give
           them. Snapshot taken {PUBMED_RETRIEVED} by <code>scripts/import-pubmed-studies.ts</code>.
         </p>
