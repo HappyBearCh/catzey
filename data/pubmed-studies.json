@@ -63,6 +63,27 @@
       ]
     },
     {
+      "id": "42087251",
+      "title": "Factors influencing anime-generated parasocial relationships: a systematic review",
+      "authors": [
+        "Archana V",
+        "Arora A",
+        "Saha PKR",
+        "Pandey V",
+        "Jyothiswarup G"
+      ],
+      "year": 2026,
+      "source": "BMC psychology",
+      "summary": "A systematic review of what leads viewers to form one-sided emotional bonds with anime characters, and of the theories used to explain them.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42087251/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "waifu"
+        }
+      ]
+    },
+    {
       "id": "42234622",
       "title": "Manga reading on paper vs. digital devices: Prospective effects on core and supportive integration processes in the brain",
       "authors": [
@@ -159,6 +180,27 @@
       ]
     },
     {
+      "id": "41333306",
+      "title": "Anime tourists traveling to Japan: pilgrimage behaviors patterns and the formation of homologous emotions",
+      "authors": [
+        "Zheng R",
+        "Zhen S",
+        "Cai A",
+        "Li S",
+        "Liu H"
+      ],
+      "year": 2025,
+      "source": "Frontiers in psychology",
+      "summary": "Chinese anime tourists in Japan, studied by survey, interview and observation, are young and well educated; their pilgrimages are symbolic and ritualized, and shared feeling forms in five stages.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41333306/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "seichi-junrei"
+        }
+      ]
+    },
+    {
       "id": "42718548",
       "title": "Crush of Plasmatic Flesh: Dual Reproduction of Characters and Abjection in Manga Dragon Ball",
       "authors": [
@@ -198,6 +240,25 @@
         {
           "kind": "learn",
           "slug": "screentone-hatching-and-black-and-white-art"
+        }
+      ]
+    },
+    {
+      "id": "36158100",
+      "title": "Does anime, idol culture bring depression? Structural analysis and deep learning on subcultural identity and various psychological outcomes",
+      "authors": [
+        "Liu Y",
+        "Liu Y",
+        "Wen J"
+      ],
+      "year": 2022,
+      "source": "Heliyon",
+      "summary": "In a survey of 300 people, identifying with anime, idol or hip-hop culture went with more anxiety, aggression and depressive symptoms, fashion and sports identities did not, and perceived reputation carried much of the effect.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36158100/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "idol"
         }
       ]
     },
@@ -368,6 +429,25 @@
         {
           "kind": "learn",
           "slug": "disability-and-illness-in-manga"
+        }
+      ]
+    },
+    {
+      "id": "23015794",
+      "title": "Framing attention in Japanese and american comics: cross-cultural differences in attentional structure",
+      "authors": [
+        "Cohn N",
+        "Taylor-Weiner A",
+        "Grossman S"
+      ],
+      "year": 2012,
+      "source": "Frontiers in psychology",
+      "summary": "Comparing panels, American comics frame whole scenes as often as single characters, while manga panels pick out individual characters and parts of a scene — read as a cultural difference in where attention goes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23015794/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "panel"
         }
       ]
     },

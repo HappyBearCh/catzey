@@ -147,6 +147,27 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Engineering master’s students in Sweden watched Hayao Miyazaki’s The Wind Rises and wrote 76 reflections on the ethical questions it raised; the study sorts their engagement into three modes.',
     links: [{ kind: 'creator', slug: 'hayao-miyazaki' }],
   },
+  // From the second (anime) search, read again against the glossary.
+  '23015794': {
+    expect: 'Framing attention in Japanese and american comics',
+    summary: 'Comparing panels, American comics frame whole scenes as often as single characters, while manga panels pick out individual characters and parts of a scene — read as a cultural difference in where attention goes.',
+    links: [{ kind: 'glossary', slug: 'panel' }],
+  },
+  '42087251': {
+    expect: 'Factors influencing anime-generated parasocial relationships',
+    summary: 'A systematic review of what leads viewers to form one-sided emotional bonds with anime characters, and of the theories used to explain them.',
+    links: [{ kind: 'glossary', slug: 'waifu' }],
+  },
+  '41333306': {
+    expect: 'Anime tourists traveling to Japan',
+    summary: 'Chinese anime tourists in Japan, studied by survey, interview and observation, are young and well educated; their pilgrimages are symbolic and ritualized, and shared feeling forms in five stages.',
+    links: [{ kind: 'glossary', slug: 'seichi-junrei' }],
+  },
+  '36158100': {
+    expect: 'Does anime, idol culture bring depression',
+    summary: 'In a survey of 300 people, identifying with anime, idol or hip-hop culture went with more anxiety, aggression and depressive symptoms, fashion and sports identities did not, and perceived reputation carried much of the effect.',
+    links: [{ kind: 'glossary', slug: 'idol' }],
+  },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
     summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',
