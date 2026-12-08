@@ -21,6 +21,8 @@ import {
   NEH_RETRIEVED,
   IMLS_RETRIEVED,
   FEDERAL_RETRIEVED,
+  URAA_RETRIEVED,
+  getAllUraaNotices,
   USASPENDING_URL,
   getAllFederalAwards,
   IMLS_DATASET_URL,
@@ -99,6 +101,7 @@ export default async function OpenDataPage() {
   const magazineSeriesLinks = magazineLists.reduce((n, m) => n + m.records.filter((r) => r.citedSeries).length, 0);
   const grants = getAllNehGrants();
   const federal = getAllFederalAwards();
+  const uraa = getAllUraaNotices();
   const federalTotal = federal.reduce((sum, a) => sum + a.amount, 0);
   const federalYears = federal.map((a) => Number(a.date.slice(0, 4)));
   const federalAgencies = new Set(federal.map((a) => a.agency.replace(/ \(.*\)$/, ''))).size;
@@ -198,6 +201,12 @@ export default async function OpenDataPage() {
         name: 'USAspending.gov federal award data',
         url: 'https://www.usaspending.gov',
         creator: { '@type': 'Organization', name: 'U.S. Department of the Treasury' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Federal Register: lists of Notices of Intent to Enforce restored copyrights',
+        url: 'https://www.federalregister.gov/developers/documentation/api/v1',
+        creator: { '@type': 'Organization', name: 'U.S. Copyright Office' },
       },
     ],
   };
@@ -549,6 +558,26 @@ export default async function OpenDataPage() {
             USAspending.gov
           </a>
           .
+        </p>
+
+        <h2 id="restored-copyrights">Copyrights restored in 1996</h2>
+        <p>
+          The Uruguay Round Agreements Act gave back U.S. copyright, from 1996, to foreign works
+          that had fallen into the public domain here. Owners who meant to enforce it against
+          people already using a work filed a Notice of Intent to Enforce, and the Copyright
+          Office printed the lists in the Federal Register, owner by owner. We searched those
+          lists for the title of every series here and for Japanese studios and publishers. Tezuka
+          Productions filed for <em>Tetsuwan atom</em> (1952–1968) — the years of the manga — and
+          <em> Janguru taitei</em>; Mushi Productions, separately, for their 1960s television
+          series; Toei Animation for {uraa.find((n) => n.owner.startsWith('Toei'))?.titles.length}{' '}
+          <em>Dragon Ball</em> titles; Toho and its partners for films of <em>Phoenix</em>,{' '}
+          <em>Touch</em> and <em>Lupin III</em>. Each notice appears on its series page, and the
+          Tezuka notices on <Link href="/wiki/creator/osamu-tezuka">Tezuka&rsquo;s</Link>.
+          Mitsuteru Yokoyama filed in his own name for <em>Tetsujin niju hachi go</em>; he has no
+          page here. A notice names a title and an owner, not an edition or an episode, and we
+          say no more than it does. Snapshot taken {URAA_RETRIEVED} by{' '}
+          <code>scripts/import-uraa-notices.ts</code>, which checks each title is printed under its
+          owner.
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>

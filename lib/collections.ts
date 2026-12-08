@@ -9,6 +9,7 @@ import wikidataCharactersData from '@/data/wikidata-characters.json';
 import imlsData from '@/data/imls-grants.json';
 import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
+import uraaData from '@/data/uraa-notices.json';
 import nehData from '@/data/neh-grants.json';
 import locClassesData from '@/data/loc-classes.json';
 import locMagazinesData from '@/data/loc-magazines.json';
@@ -571,6 +572,29 @@ export const NASA_MANGA_RETRIEVED: string = nasaMangaData.retrieved;
 
 export function getNasaMangaFor(kind: NasaManga['links'][number]['kind'], slug: string): NasaManga[] {
   return NASA_MANGA.filter((m) => m.links.some((l) => l.kind === kind && l.slug === slug));
+}
+
+// ── Restored U.S. copyrights (URAA notices) ──────────────────────────────────
+
+export interface UraaNotice {
+  doc: string;
+  date: string;
+  citation: string;
+  url: string;
+  owner: string;
+  titles: string[];
+  links: { kind: 'series' | 'creator'; slug: string }[];
+}
+
+const URAA_NOTICES = uraaData.notices as UraaNotice[];
+export const URAA_RETRIEVED: string = uraaData.retrieved;
+
+export function getAllUraaNotices(): UraaNotice[] {
+  return URAA_NOTICES;
+}
+
+export function getUraaNoticesFor(kind: UraaNotice['links'][number]['kind'], slug: string): UraaNotice[] {
+  return URAA_NOTICES.filter((n) => n.links.some((l) => l.kind === kind && l.slug === slug));
 }
 
 // ── Where the Library shelves manga ──────────────────────────────────────────
