@@ -198,6 +198,46 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Argues that kamishibai, the illustrated-board storytelling, is a strong method for teaching children with intellectual disabilities, and looks at the teacher’s role in it.',
     links: [{ kind: 'glossary', slug: 'kamishibai' }],
   },
+  // A sixth search: the cognitive study of comics, by panel, layout,
+  // motion lines and sound words.
+  '40179483': {
+    expect: 'The influence of writing systems on comics layouts',
+    summary: 'Across 1,030 comics from 144 countries, page layouts read in the direction of their writing system — but manga go further, favouring right-to-left “S-paths” and stacked vertical columns more than writing direction alone explains.',
+    links: [
+      { kind: 'glossary', slug: 'right-to-left-reading' },
+      { kind: 'learn', slug: 'how-to-read-manga-right-to-left' },
+    ],
+  },
+  '42205590': {
+    expect: 'The properties of panels in global comics',
+    summary: 'Counting 76,000 panels in 1,030 comics from 144 countries, panel count and size vary with drawing style, region, language and year, but everywhere the trade-off holds: the fewer panels on a page, the bigger they are.',
+    links: [{ kind: 'glossary', slug: 'panel' }],
+  },
+  '37313037': {
+    expect: 'Point-of-view in a cross-cultural analysis of comics',
+    summary: 'In over 300 comics from Asia, Europe and the United States, more manga than other comics use panels shown from a character’s own point of view, as their reputation for “subjective” storytelling predicts — though Chinese, French and American comics use many too.',
+    links: [{ kind: 'glossary', slug: 'panel' }],
+  },
+  '38144414': {
+    expect: 'Background check: cross-cultural differences in the spatial context of comic scenes',
+    summary: 'Japanese and Chinese comics leave the setting of a scene more implicit than American or Spanish ones; Russian comics follow the manga pattern and Nigerian ones the American.',
+    links: [{ kind: 'glossary', slug: 'panel' }],
+  },
+  '25601006': {
+    expect: 'The notion of the motion: the neurocognition of motion lines',
+    summary: 'Readers looked at comic panels with normal motion lines for less time than at panels with none or with lines reversed, and brain responses told the missing and the wrong lines apart.',
+    links: [{ kind: 'glossary', slug: 'speed-lines' }],
+  },
+  '39803172': {
+    expect: 'Are We Moving Too Fast?: Representation of Speed in Static Images',
+    summary: 'Three experiments compare how fast trailing motion lines, lines replacing a moving part and streaked backgrounds make a mover seem; the cues differ, and experience reading manga shifts the result.',
+    links: [{ kind: 'glossary', slug: 'speed-lines' }],
+  },
+  '35242304': {
+    expect: 'Japanese sound-symbolic words in global contexts',
+    summary: 'Follows Japanese sound and mimetic words from modern poetry to manga, the trouble of translating them, and the hybrid onomatopoeia they have bred in comics around the world.',
+    links: [{ kind: 'glossary', slug: 'onomatopoeia' }],
+  },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
     summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',

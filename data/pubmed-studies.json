@@ -84,6 +84,46 @@
       ]
     },
     {
+      "id": "42205590",
+      "title": "The properties of panels in global comics: frequency and size of 76 K panels in 1,030 comics from 144 countries",
+      "authors": [
+        "Cohn N",
+        "Hendrickson AT",
+        "Cardoso B",
+        "Klomberg B",
+        "Hacımusaoğlu I",
+        "Krajinović A",
+        "van der Gouw S",
+        "Atilla F",
+        "Simons A",
+        "Hankart T",
+        "van Noord N",
+        "Titarsolej S",
+        "Martínez FC",
+        "Altamirano TG",
+        "Pagkratidou M",
+        "Szawerna M",
+        "Verstappen N",
+        "Fenkl HI",
+        "Kruszielski L",
+        "Marini AM",
+        "Singh G",
+        "Stamenković D",
+        "Tasić M",
+        "Yum YN"
+      ],
+      "year": 2026,
+      "source": "Language resources and evaluation",
+      "summary": "Counting 76,000 panels in 1,030 comics from 144 countries, panel count and size vary with drawing style, region, language and year, but everywhere the trade-off holds: the fewer panels on a page, the bigger they are.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42205590/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "panel"
+        }
+      ]
+    },
+    {
       "id": "42234622",
       "title": "Manga reading on paper vs. digital devices: Prospective effects on core and supportive integration processes in the brain",
       "authors": [
@@ -181,6 +221,24 @@
       ]
     },
     {
+      "id": "39803172",
+      "title": "Are We Moving Too Fast?: Representation of Speed in Static Images",
+      "authors": [
+        "Hacımusaoğlu I",
+        "Cohn N"
+      ],
+      "year": 2025,
+      "source": "Journal of cognition",
+      "summary": "Three experiments compare how fast trailing motion lines, lines replacing a moving part and streaked backgrounds make a mover seem; the cues differ, and experience reading manga shifts the result.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39803172/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "speed-lines"
+        }
+      ]
+    },
+    {
       "id": "39849633",
       "title": "Boy's love fans versus non-fans in the sexual identity and neural response in the digital age's young females",
       "authors": [
@@ -201,6 +259,30 @@
         {
           "kind": "glossary",
           "slug": "boys-love"
+        }
+      ]
+    },
+    {
+      "id": "40179483",
+      "title": "The influence of writing systems on comics layouts",
+      "authors": [
+        "Cohn N",
+        "Atilla F",
+        "Lichtenberg L",
+        "Cardoso B"
+      ],
+      "year": 2025,
+      "source": "Cognition",
+      "summary": "Across 1,030 comics from 144 countries, page layouts read in the direction of their writing system — but manga go further, favouring right-to-left “S-paths” and stacked vertical columns more than writing direction alone explains.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40179483/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "right-to-left-reading"
+        },
+        {
+          "kind": "learn",
+          "slug": "how-to-read-manga-right-to-left"
         }
       ]
     },
@@ -328,6 +410,45 @@
       ]
     },
     {
+      "id": "37313037",
+      "title": "The framing of subjectivity: Point-of-view in a cross-cultural analysis of comics",
+      "authors": [
+        "Cohn N",
+        "Hacımusaoğlu I",
+        "Klomberg B"
+      ],
+      "year": 2023,
+      "source": "Journal of graphic novels & comics",
+      "summary": "In over 300 comics from Asia, Europe and the United States, more manga than other comics use panels shown from a character’s own point of view, as their reputation for “subjective” storytelling predicts — though Chinese, French and American comics use many too.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37313037/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "panel"
+        }
+      ]
+    },
+    {
+      "id": "38144414",
+      "title": "Background check: cross-cultural differences in the spatial context of comic scenes",
+      "authors": [
+        "Atilla F",
+        "Klomberg B",
+        "Cardoso B",
+        "Cohn N"
+      ],
+      "year": 2023,
+      "source": "Multimodal communication",
+      "summary": "Japanese and Chinese comics leave the setting of a scene more implicit than American or Spanish ones; Russian comics follow the manga pattern and Nigerian ones the American.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38144414/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "panel"
+        }
+      ]
+    },
+    {
       "id": "36158100",
       "title": "Does anime, idol culture bring depression? Structural analysis and deep learning on subcultural identity and various psychological outcomes",
       "authors": [
@@ -361,6 +482,23 @@
         {
           "kind": "learn",
           "slug": "disability-and-illness-in-manga"
+        }
+      ]
+    },
+    {
+      "id": "35242304",
+      "title": "Japanese sound-symbolic words in global contexts: from translation to hybridization",
+      "authors": [
+        "Hiraishi N"
+      ],
+      "year": 2021,
+      "source": "F1000Research",
+      "summary": "Follows Japanese sound and mimetic words from modern poetry to manga, the trouble of translating them, and the hybrid onomatopoeia they have bred in comics around the world.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35242304/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "onomatopoeia"
         }
       ]
     },
@@ -474,6 +612,24 @@
         {
           "kind": "glossary",
           "slug": "educational-manga"
+        }
+      ]
+    },
+    {
+      "id": "25601006",
+      "title": "The notion of the motion: the neurocognition of motion lines in visual narratives",
+      "authors": [
+        "Cohn N",
+        "Maher S"
+      ],
+      "year": 2015,
+      "source": "Brain research",
+      "summary": "Readers looked at comic panels with normal motion lines for less time than at panels with none or with lines reversed, and brain responses told the missing and the wrong lines apart.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25601006/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "speed-lines"
         }
       ]
     },
