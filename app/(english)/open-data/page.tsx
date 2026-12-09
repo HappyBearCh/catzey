@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { getAllCreators } from '@/lib/education';
+import { getAllCreators, getWork } from '@/lib/education';
 import {
   getAllLocAuthorities,
   getAllObjects,
@@ -25,6 +25,8 @@ import {
   ERIC_RETRIEVED,
   PUBMED_RETRIEVED,
   COPYRIGHT_RETRIEVED,
+  SEATTLE_RETRIEVED,
+  getAllSeattleCheckouts,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
   getAllWikidataCreatorAwards,
@@ -118,6 +120,8 @@ export default async function OpenDataPage() {
   const eric = getAllEricStudies();
   const pubmed = getAllPubmedStudies();
   const copyright = getAllCopyrightRecords();
+  const seattle = getAllSeattleCheckouts().sort((a, b) => b.data.total - a.data.total);
+  const seattleTotal = seattle.reduce((n, s) => n + s.data.total, 0);
   const wdAwards = getAllWikidataAwards();
   const wdAwardCount = wdAwards.reduce((n, s) => n + s.awards.length, 0);
   const wdCreatorAwards = getAllWikidataCreatorAwards();
@@ -730,6 +734,29 @@ export default async function OpenDataPage() {
           <Link href="/glossary/speed-lines">speed lines</Link>. They share a panel with the ERIC studies. Letters and
           editorials were left out. The summaries are ours, with figures as the abstracts give
           them. Snapshot taken {PUBMED_RETRIEVED} by <code>scripts/import-pubmed-studies.ts</code>.
+        </p>
+
+        <h2 id="seattle-checkouts">Borrowed from the Seattle Public Library</h2>
+        <p>
+          The City of Seattle publishes how often every title in its public library was checked
+          out, month by month, since April 2005 — the library&rsquo;s own books and discs, and the
+          e-books and audiobooks it lends through its digital vendors. We counted, for each series,
+          the books and e-books whose title names the series and whose creator is one of its
+          creators: the catalogue gives creators in their Library of Congress form, which we
+          already hold, and that test is what keeps Urasawa&rsquo;s <em>Monster</em> apart from
+          every other book of that name. Discs and audiobooks are left out, and so are series with
+          fewer than 50 checkouts. {seattle.length} series pass, with{' '}
+          {seattleTotal.toLocaleString('en-US')} checkouts between them; the most borrowed are{' '}
+          {seattle.slice(0, 3).map((s, i) => (
+            <span key={s.slug}>
+              {i > 0 && (i === 2 ? ' and ' : ', ')}
+              <Link href={`/wiki/series/${s.slug}`}>{getWork(s.slug)?.title ?? s.slug}</Link> (
+              {s.data.total.toLocaleString('en-US')})
+            </span>
+          ))}
+          . One library is not the country, and a series the library catalogues under another
+          title is undercounted. Snapshot taken {SEATTLE_RETRIEVED} by{' '}
+          <code>scripts/import-seattle-checkouts.ts</code>.
         </p>
 
         <h2 id="wikidata-awards">Awards, from Wikidata</h2>

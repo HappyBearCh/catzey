@@ -13,6 +13,7 @@ import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
 import copyrightData from '@/data/copyright-records.json';
 import smithsonianObjectsData from '@/data/smithsonian-objects.json';
+import seattleData from '@/data/seattle-checkouts.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -750,6 +751,26 @@ export function getAllSmithsonianObjects(): SmithsonianObject[] {
 
 export function getSmithsonianObjectsFor(slug: string): SmithsonianObject[] {
   return SMITHSONIAN_OBJECTS.filter((o) => o.slug === slug);
+}
+
+// ── Seattle Public Library checkouts (City of Seattle open data) ────────────
+
+export interface SeattleCheckouts {
+  total: number;
+  years: Record<string, number>;
+  books: number;
+  ebooks: number;
+}
+
+const SEATTLE = seattleData.series as Record<string, SeattleCheckouts>;
+export const SEATTLE_RETRIEVED: string = seattleData.retrieved;
+
+export function getSeattleCheckouts(slug: string): SeattleCheckouts | null {
+  return SEATTLE[slug] ?? null;
+}
+
+export function getAllSeattleCheckouts(): { slug: string; data: SeattleCheckouts }[] {
+  return Object.entries(SEATTLE).map(([slug, data]) => ({ slug, data }));
 }
 
 // ── Federal court records (GovInfo) ─────────────────────────────────────────

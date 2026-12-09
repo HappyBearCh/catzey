@@ -19,6 +19,7 @@ import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 import { CopyrightRecordsPanel } from '@/components/CopyrightRecordsPanel';
 import { SmithsonianObjectsPanel } from '@/components/SmithsonianObjectsPanel';
 import { WikidataAwardsPanel } from '@/components/WikidataAwardsPanel';
+import { SeattleCheckoutsPanel } from '@/components/SeattleCheckoutsPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -367,6 +368,7 @@ export default async function WorkPage({ params }: Props) {
         className="mt-6"
       />
       <WikidataAwardsPanel slug={work.slug} className="mt-6" />
+      <SeattleCheckoutsPanel slug={work.slug} className="mt-6" />
       <CopyrightRecordsPanel slug={work.slug} className="mt-6" />
       <SmithsonianObjectsPanel slug={work.slug} className="mt-6" />
 
