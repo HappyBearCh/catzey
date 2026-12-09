@@ -317,9 +317,19 @@ export default async function OpenDataPage() {
         </ul>
         <p>
           Kanji variants (薰 and 薫, 澤 and 沢) and katakana against hiragana are treated as the
-          same name. Everything else is left unmatched rather than guessed, which is why{' '}
-          {unmatched.length} creators — mostly those who publish under a single romanized word,
-          like ONE or CLAMP — have no record shown.
+          same name. Everything else is left unmatched rather than guessed. Names too short or
+          too common for these rules — ONE, CLAMP, HERO, suu Morishita — were matched by hand,
+          each from the books its record cites, and {unmatched.length} creators still have no
+          record shown.
+        </p>
+        <p>
+          As a check, we compared our matches with the Library of Congress identifiers Wikidata
+          gives for manga artists, in December 2026. They agreed on 185 creators and differed on
+          five. In three, Wikidata points to the record for a real name or another pen name
+          (Fujiko F. Fujio&rsquo;s real name, Fujimoto Hiroshi; Ikki Kajiwara&rsquo;s other pen
+          name, Asao Takamori). In two, it points to a different person of the same name: the
+          record its Tsukasa Abe gives cites a book on food additives, not{' '}
+          <em>Frieren</em>. We kept ours in all five.
         </p>
         <p>
           The panels quote the Library rather than correct it, and the profiles were not
