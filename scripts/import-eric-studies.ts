@@ -140,6 +140,14 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Two case studies of cosplayers show how caring mentors, a hard first challenge and the economic opportunities of cosplay linked a hobby to learning and careers outside school.',
     links: [{ kind: 'glossary', slug: 'cosplay' }],
   },
+  EJ1244807: {
+    expect: 'Transcendental Monsters, Animism and the Critique of Hyperobjects',
+    summary: 'A philosophical essay that reads Japan’s yokai and yūrei, and Inoue Enryō’s Meiji-era defence of reason against them, as a guide for environmental education facing the climate crisis.',
+    links: [
+      { kind: 'glossary', slug: 'yokai' },
+      { kind: 'glossary', slug: 'yurei' },
+    ],
+  },
   EJ1478131: {
     expect: 'The Cross-Cultural Interplay of Visual Attention and Artistic Design in Comics',
     summary: 'Eye tracking finds that on comics pages shown from outside, American readers look longer at the main figure and Japanese readers more at the background; on pages drawn from a character’s point of view, Japanese readers look at the main figure more than American readers do.',
