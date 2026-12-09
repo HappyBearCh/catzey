@@ -522,7 +522,8 @@ export default async function OpenDataPage() {
         <p>
           The Endowment publishes a record of every grant it has made since 1965. We read every
           one whose title or description mentions manga, anime, Tezuka, Japanese comics or
-          animation, Hokusai, ukiyo-e or woodblock prints, and kept the {grants.length} that bear on
+          animation, Hokusai, ukiyo-e or woodblock prints — and, later, Japanese ghosts, film,
+          theater and popular culture — and kept the {grants.length} that bear on
           a page here; museum storage and conservation surveys were left out. Federal money for
           manga itself is recent and small: {tezukaTotal} for a documentary on Osamu Tezuka, in
           two grants, and before that one fellowship, in {napierYear}, for a book on anime fans.

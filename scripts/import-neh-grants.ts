@@ -11,7 +11,8 @@
  *
  * Selection is by grant number, below, after reading every grant whose title
  * or description mentions manga, anime, Tezuka, Japanese comics or animation,
- * Hokusai, ukiyo-e or woodblock prints. "Manga" alone mostly finds
+ * Hokusai, ukiyo-e or woodblock prints; a second reading added Japanese
+ * ghosts, film, theater and popular culture. "Manga" alone mostly finds
  * manganese. Grants are kept when they bear on a page this site has; the
  * rest — museum storage, conservation surveys — are left out.
  */
@@ -36,6 +37,16 @@ const PICKS: Record<string, Link[]> = {
     { kind: 'learn', slug: 'osamu-tezuka-and-modern-manga' },
   ],
   'FA-50633-04': [{ kind: 'glossary', slug: 'otaku' }],
+  // Japan's ghosts and monsters: Stephen Addiss's museum exhibition, and a
+  // teaching fellowship for a course on them.
+  'GM-22343-85': [
+    { kind: 'glossary', slug: 'yurei' },
+    { kind: 'glossary', slug: 'yokai' },
+  ],
+  'FW-50228-10': [
+    { kind: 'glossary', slug: 'yokai' },
+    { kind: 'glossary', slug: 'yurei' },
+  ],
   'RT-20601-85': [{ kind: 'collection', slug: 'hokusai' }],
   'FEL-263245-19': [{ kind: 'collection', slug: 'actors-and-beauties' }],
   'FA-55577-10': [{ kind: 'collection', slug: 'more-floating-world' }],

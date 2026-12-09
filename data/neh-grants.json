@@ -1,8 +1,29 @@
 {
   "source": "National Endowment for the Humanities, open grant data (NEH_Grants by decade, via data.gov)",
   "licence": "CC0",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-09",
   "grants": [
+    {
+      "number": "GM-22343-85",
+      "year": 1984,
+      "title": "Japanese Ghosts and Spirits: The Supernatural in Life and Art",
+      "institution": "University of Kansas, Lawrence",
+      "place": "Lawrence, KS",
+      "program": "Humanities Projects in Museums and Historical Organizations",
+      "amount": 87208,
+      "director": "Stephen Addiss",
+      "description": null,
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "yurei"
+        },
+        {
+          "kind": "glossary",
+          "slug": "yokai"
+        }
+      ]
+    },
     {
       "number": "RT-20601-85",
       "year": 1985,
@@ -51,6 +72,27 @@
         {
           "kind": "collection",
           "slug": "more-floating-world"
+        }
+      ]
+    },
+    {
+      "number": "FW-50228-10",
+      "year": 2010,
+      "title": "Creating Contexts for Japanese Ghosts and Monsters: Translations, Images, and Cultural Background",
+      "institution": "Beloit College",
+      "place": "Beloit, WI",
+      "program": "Teaching Development Fellowships",
+      "amount": 21000,
+      "director": "Scott Lineberger",
+      "description": "In order to overcome the challenges of teaching Japanese Ghosts and Monsters, I propose to use the tenure of the grant funding to collect relevant materials, translate key documents, and organize disperse texts into workable lesson plans. In this course students examine a broad range of Japanese texts (myths, prose fiction, drama, oral history, woodblock prints, and films) in order to investigate the cultural, social, and historical significance of supernatural Japanese creatures. We survey these materials in chronological order and consider how the changing depictions of the supernatural relate to transformations in Japanese society, culture, and religion. As depictions of the supernatural often function as forums in which societies present and work through their deepest fears and highest hopes, this course provides an opportunity to analyze issues in Japanese culture such as systems of defining and maintaining social roles (gender, class, race, and nationality), the relationship between native and imported religions, and the political functions of texts.",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "yokai"
+        },
+        {
+          "kind": "glossary",
+          "slug": "yurei"
         }
       ]
     },
