@@ -99,6 +99,15 @@ const PAIRS: Record<string, [string, Relation][]> = {
   maid: [['sh85038950', 'nearest']],
   'parenting-manga': [['sh85098009', 'nearest']],
   spokon: [['gf2014026553', 'nearest']],
+  editor: [['sh85040976', 'nearest']],
+  inaka: [['sh85033462', 'nearest']],
+  shinigami: [['sh2005008604', 'nearest']],
+  koshien: [['sh85012026', 'nearest']],
+  'cooking-manga': [['sh85050279', 'nearest']],
+  licensing: [['sh85032501', 'nearest']],
+  'otome-game': [['sh2023000244', 'nearest']],
+  oshi: [['sh85047108', 'nearest']],
+  fujoshi: [['sh99003632', 'nearest']],
 };
 
 export interface LocTerm {
