@@ -1,0 +1,225 @@
+{
+  "source": "Wikidata, award received (P166) of manga items; CC0",
+  "retrieved": "2026-12-09",
+  "series": {
+    "a-drifting-life": {
+      "qid": "Q4033131",
+      "awards": [
+        {
+          "qid": "Q56354340",
+          "label": "Eisner Award for Best Reality-Based Work",
+          "year": 2010,
+          "entry": null
+        }
+      ]
+    },
+    "akira": {
+      "qid": "Q91486",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1984,
+          "entry": "kodansha-manga-award"
+        }
+      ]
+    },
+    "attack-on-titan": {
+      "qid": "Q586025",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 2011,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q18420297",
+          "label": "Attilio Micheluzzi Award",
+          "year": 2014,
+          "entry": null
+        },
+        {
+          "qid": "Q512814",
+          "label": "Harvey Awards",
+          "year": 2014,
+          "entry": null
+        }
+      ]
+    },
+    "berserk": {
+      "qid": "Q18558978",
+      "awards": [
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": 2002,
+          "entry": "tezuka-osamu-cultural-prize"
+        }
+      ]
+    },
+    "billy-bat": {
+      "qid": "Q594758",
+      "awards": [
+        {
+          "qid": "Q132823818",
+          "label": "Grand Prix de l'Imaginaire for Best Manga",
+          "year": 2013,
+          "entry": null
+        }
+      ]
+    },
+    "blood-on-the-tracks": {
+      "qid": "Q55526248",
+      "awards": [
+        {
+          "qid": "Q16034489",
+          "label": "Angoulême International Comics Festival Prize for a Series",
+          "year": 2023,
+          "entry": null
+        }
+      ]
+    },
+    "chainsaw-man": {
+      "qid": "Q65240543",
+      "awards": [
+        {
+          "qid": "Q512814",
+          "label": "Harvey Awards",
+          "year": 2021,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 2021,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q512814",
+          "label": "Harvey Awards",
+          "year": 2022,
+          "entry": null
+        },
+        {
+          "qid": "Q3162226",
+          "label": "Japan Expo Awards",
+          "year": 2022,
+          "entry": null
+        },
+        {
+          "qid": "Q512814",
+          "label": "Harvey Awards",
+          "year": 2023,
+          "entry": null
+        },
+        {
+          "qid": "Q3162226",
+          "label": "Japan Expo Awards",
+          "year": 2023,
+          "entry": null
+        }
+      ]
+    },
+    "great-teacher-onizuka": {
+      "qid": "Q457981",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1998,
+          "entry": "kodansha-manga-award"
+        }
+      ]
+    },
+    "kaiju-no-8": {
+      "qid": "Q103888159",
+      "awards": [
+        {
+          "qid": "Q28690140",
+          "label": "Next Manga Award",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "ooku": {
+      "qid": "Q1049771",
+      "awards": [
+        {
+          "qid": "Q1681198",
+          "label": "Otherwise Award",
+          "year": 2009,
+          "entry": null
+        }
+      ]
+    },
+    "oshi-no-ko": {
+      "qid": "Q97310775",
+      "awards": [
+        {
+          "qid": "Q28690140",
+          "label": "Next Manga Award",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "parasyte": {
+      "qid": "Q945730",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1993,
+          "entry": "kodansha-manga-award"
+        }
+      ]
+    },
+    "pluto": {
+      "qid": "Q1197216",
+      "awards": [
+        {
+          "qid": "Q11499815",
+          "label": "Japan Media Arts Festival Manga Division",
+          "year": null,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "the-summer-hikaru-died": {
+      "qid": "Q114494831",
+      "awards": [
+        {
+          "qid": "Q28690140",
+          "label": "Next Manga Award",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "vagabond": {
+      "qid": "Q1244799",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": null,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": null,
+          "entry": "tezuka-osamu-cultural-prize"
+        }
+      ]
+    }
+  }
+}

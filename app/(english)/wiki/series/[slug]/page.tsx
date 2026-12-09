@@ -18,6 +18,7 @@ import { UraaNoticesPanel } from '@/components/UraaNoticesPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 import { CopyrightRecordsPanel } from '@/components/CopyrightRecordsPanel';
 import { SmithsonianObjectsPanel } from '@/components/SmithsonianObjectsPanel';
+import { WikidataAwardsPanel } from '@/components/WikidataAwardsPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -365,6 +366,7 @@ export default async function WorkPage({ params }: Props) {
         run={{ start: work.startYear, end: work.endYear }}
         className="mt-6"
       />
+      <WikidataAwardsPanel slug={work.slug} className="mt-6" />
       <CopyrightRecordsPanel slug={work.slug} className="mt-6" />
       <SmithsonianObjectsPanel slug={work.slug} className="mt-6" />
 

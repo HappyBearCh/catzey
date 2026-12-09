@@ -16,6 +16,7 @@ import { NasaMangaPanel } from '@/components/NasaMangaPanel';
 import { LocTermsPanel } from '@/components/LocTermsPanel';
 import { LocClassesPanel } from '@/components/LocClassesPanel';
 import { LocMagazinePanel } from '@/components/LocMagazinePanel';
+import { AwardWinnersPanel } from '@/components/WikidataAwardsPanel';
 import { getLocTerms } from '@/lib/collections';
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { notFound } from 'next/navigation';
@@ -234,6 +235,7 @@ export default async function GlossaryTermPage({ params }: Props) {
       <LocTermsPanel terms={locTerms} className="mt-10" />
       <LocClassesPanel slug={term.slug} className="mt-6" />
       <LocMagazinePanel slug={term.slug} className="mt-6" />
+      <AwardWinnersPanel entry={term.slug} className="mt-6" />
 
       <EricStudiesPanel kind="glossary" slug={term.slug} className="mt-12" />
       <CourtRecordsPanel kind="glossary" slug={term.slug} className="mt-6" />

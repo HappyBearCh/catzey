@@ -25,6 +25,8 @@ import {
   ERIC_RETRIEVED,
   PUBMED_RETRIEVED,
   COPYRIGHT_RETRIEVED,
+  WIKIDATA_AWARDS_RETRIEVED,
+  getAllWikidataAwards,
   SMITHSONIAN_OBJECTS_RETRIEVED,
   getAllSmithsonianObjects,
   COURT_RETRIEVED,
@@ -115,6 +117,8 @@ export default async function OpenDataPage() {
   const eric = getAllEricStudies();
   const pubmed = getAllPubmedStudies();
   const copyright = getAllCopyrightRecords();
+  const wdAwards = getAllWikidataAwards();
+  const wdAwardCount = wdAwards.reduce((n, s) => n + s.awards.length, 0);
   const museumObjects = getAllSmithsonianObjects();
   const courts = getAllCourtRecords();
   const copyrightSeries = new Set(copyright.map((r) => r.slug)).size;
@@ -242,6 +246,12 @@ export default async function OpenDataPage() {
         name: 'Copyright Public Records System',
         url: 'https://publicrecords.copyright.gov',
         creator: { '@type': 'Organization', name: 'U.S. Copyright Office' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Wikidata',
+        url: 'https://www.wikidata.org',
+        creator: { '@type': 'Organization', name: 'Wikimedia Foundation' },
       },
       {
         '@type': 'Dataset',
@@ -707,6 +717,21 @@ export default async function OpenDataPage() {
           <Link href="/glossary/speed-lines">speed lines</Link>. They share a panel with the ERIC studies. Letters and
           editorials were left out. The summaries are ours, with figures as the abstracts give
           them. Snapshot taken {PUBMED_RETRIEVED} by <code>scripts/import-pubmed-studies.ts</code>.
+        </p>
+
+        <h2 id="wikidata-awards">Awards, from Wikidata</h2>
+        <p>
+          Wikidata, the open knowledge base behind Wikipedia, records awards a manga received.
+          We matched its manga items to our series by title and creator, as for characters, and
+          kept only statements that cite a source: the unsourced ones include at least one
+          nomination entered as a win. That leaves {wdAwardCount} awards on {wdAwards.length}{' '}
+          series pages, linked to our glossary entries for the{' '}
+          <Link href="/glossary/kodansha-manga-award">Kodansha</Link>,{' '}
+          <Link href="/glossary/shogakukan-manga-award">Shogakukan</Link> and{' '}
+          <Link href="/glossary/tezuka-osamu-cultural-prize">Tezuka</Link> prizes, which in turn
+          list the winners we have pages for. Wikidata&rsquo;s coverage is partial, and the pages
+          say so. Snapshot taken {WIKIDATA_AWARDS_RETRIEVED} by{' '}
+          <code>scripts/import-wikidata-awards.ts</code>.
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>

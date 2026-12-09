@@ -6,6 +6,7 @@ import locDatesData from '@/data/loc-dates.json';
 import libraryData from '@/data/smithsonian-library.json';
 import locCharactersData from '@/data/loc-characters.json';
 import wikidataCharactersData from '@/data/wikidata-characters.json';
+import wikidataAwardsData from '@/data/wikidata-awards.json';
 import imlsData from '@/data/imls-grants.json';
 import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
@@ -464,6 +465,35 @@ export function getWikidataCharacters(seriesSlug: string): WikidataCharacter[] {
 
 export function wikidataUrl(qid: string): string {
   return `https://www.wikidata.org/wiki/${qid}`;
+}
+
+// ── Awards, from Wikidata ────────────────────────────────────────────────────
+
+export interface WikidataAward {
+  qid: string;
+  label: string;
+  year: number | null;
+  /** The glossary entry for the award, when there is one. */
+  entry: string | null;
+}
+
+const WD_AWARDS = wikidataAwardsData.series as Record<string, { qid: string; awards: WikidataAward[] }>;
+export const WIKIDATA_AWARDS_RETRIEVED: string = wikidataAwardsData.retrieved;
+
+/** The Wikidata item and referenced awards of a series (see scripts/import-wikidata-awards.ts). */
+export function getWikidataAwards(seriesSlug: string): { qid: string; awards: WikidataAward[] } | null {
+  return WD_AWARDS[seriesSlug] ?? null;
+}
+
+/** Series here that Wikidata records as winning the award with this glossary entry. */
+export function getAwardWinners(entry: string): { slug: string; year: number | null }[] {
+  return Object.entries(WD_AWARDS)
+    .flatMap(([slug, v]) => v.awards.filter((a) => a.entry === entry).map((a) => ({ slug, year: a.year })))
+    .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.slug.localeCompare(b.slug));
+}
+
+export function getAllWikidataAwards(): { slug: string; qid: string; awards: WikidataAward[] }[] {
+  return Object.entries(WD_AWARDS).map(([slug, v]) => ({ slug, ...v }));
 }
 
 // ── National Endowment for the Humanities grants ─────────────────────────────
