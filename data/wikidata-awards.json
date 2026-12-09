@@ -441,7 +441,7 @@
           "qid": "Q2621589",
           "label": "Tezuka Award",
           "year": null,
-          "entry": null
+          "entry": "manga-newcomer-award"
         }
       ]
     },
@@ -800,7 +800,7 @@
           "qid": "Q254870",
           "label": "Akatsuka Award",
           "year": null,
-          "entry": null
+          "entry": "manga-newcomer-award"
         },
         {
           "qid": "Q836736",
@@ -899,7 +899,7 @@
           "qid": "Q11274130",
           "label": "Nakayoshi Shinjin Manga Award",
           "year": 1986,
-          "entry": null
+          "entry": "manga-newcomer-award"
         },
         {
           "qid": "Q39174",

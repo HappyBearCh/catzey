@@ -39,6 +39,11 @@ const AWARD_ENTRIES: Record<string, string> = {
   Q2071714: 'manga-taisho',
   Q1336528: 'tezuka-osamu-cultural-prize',
   Q11266651: 'kono-manga-ga-sugoi',
+  // Publishers' prizes for new artists: Shueisha's Tezuka and Akatsuka
+  // awards, Kodansha's Nakayoshi newcomer award.
+  Q2621589: 'manga-newcomer-award',
+  Q254870: 'manga-newcomer-award',
+  Q11274130: 'manga-newcomer-award',
 };
 
 const QUERY = `SELECT ?w ?wLabel ?ja ?authLabel ?a ?aLabel ?year ?ref WHERE {
