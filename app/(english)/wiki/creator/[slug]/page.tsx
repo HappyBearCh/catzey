@@ -12,6 +12,7 @@ import { LibraryBooksPanel } from '@/components/LibraryBooksPanel';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { UraaNoticesPanel } from '@/components/UraaNoticesPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
+import { WikidataAwardsPanel } from '@/components/WikidataAwardsPanel';
 import { getLocAuthority, formatLocDate, locYear, type LocAuthority } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import { getCreator, getAllCreators, getWorksByCreator, getWorksBySlugs, getLearnTopic, type Creator, type Work } from '@/lib/education';
@@ -244,6 +245,7 @@ export default async function CreatorPage({ params }: Props) {
       <LibraryBooksPanel slug={creator.slug} className="mt-8" />
 
       <NehGrantsPanel kind="creator" slug={creator.slug} className="mt-6" />
+      <WikidataAwardsPanel kind="creator" slug={creator.slug} className="mt-6" />
       <UraaNoticesPanel kind="creator" slug={creator.slug} className="mt-6" />
       <EricStudiesPanel kind="creator" slug={creator.slug} className="mt-6" />
 

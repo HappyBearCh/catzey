@@ -1,5 +1,5 @@
 {
-  "source": "Wikidata, award received (P166) of manga items; CC0",
+  "source": "Wikidata, award received (P166) of manga items and manga artists; CC0",
   "retrieved": "2026-12-09",
   "series": {
     "a-drifting-life": {
@@ -218,6 +218,1121 @@
           "label": "Tezuka Osamu Cultural Prize",
           "year": null,
           "entry": "tezuka-osamu-cultural-prize"
+        }
+      ]
+    }
+  },
+  "creators": {
+    "akira-toriyama": {
+      "qid": "Q208582",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 1981,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q13452528",
+          "label": "Chevalier des Arts et des Lettres",
+          "year": 2019,
+          "entry": null
+        }
+      ]
+    },
+    "boichi": {
+      "qid": "Q624839",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 2019,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "chica-umino": {
+      "qid": "Q271610",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": null,
+          "entry": "kodansha-manga-award"
+        }
+      ]
+    },
+    "clamp": {
+      "qid": "Q334471",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2001,
+          "entry": null
+        }
+      ]
+    },
+    "fumi-yoshinaga": {
+      "qid": "Q1065383",
+      "awards": [
+        {
+          "qid": "Q1681198",
+          "label": "Otherwise Award",
+          "year": 2009,
+          "entry": null
+        }
+      ]
+    },
+    "go-nagai": {
+      "qid": "Q551359",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1980,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q57516482",
+          "label": "Romics d'Oro",
+          "year": 2016,
+          "entry": null
+        }
+      ]
+    },
+    "goseki-kojima": {
+      "qid": "Q614514",
+      "awards": [
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2004,
+          "entry": null
+        }
+      ]
+    },
+    "gosho-aoyama": {
+      "qid": "Q313945",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": null,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "hajime-isayama": {
+      "qid": "Q3782468",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": null,
+          "entry": "kodansha-manga-award"
+        }
+      ]
+    },
+    "hayao-miyazaki": {
+      "qid": "Q55400",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1995,
+          "entry": null
+        },
+        {
+          "qid": "Q8025998",
+          "label": "Winsor McCay Award",
+          "year": 1996,
+          "entry": null
+        },
+        {
+          "qid": "Q20649162",
+          "label": "Nikkan Sports Film Award for Best Director",
+          "year": 1997,
+          "entry": null
+        },
+        {
+          "qid": "Q4769231",
+          "label": "Annie Award for Directing in a Feature Production",
+          "year": 2002,
+          "entry": null
+        },
+        {
+          "qid": "Q4769236",
+          "label": "Annie Award for Writing in a Feature Production",
+          "year": 2002,
+          "entry": null
+        },
+        {
+          "qid": "Q154590",
+          "label": "Golden Bear",
+          "year": 2002,
+          "entry": null
+        },
+        {
+          "qid": "Q106800",
+          "label": "Academy Award for Best Animated Feature",
+          "year": 2003,
+          "entry": null
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2009,
+          "entry": null
+        },
+        {
+          "qid": "Q2545449",
+          "label": "Person of Cultural Merit",
+          "year": 2012,
+          "entry": null
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2014,
+          "entry": null
+        },
+        {
+          "qid": "Q106800",
+          "label": "Academy Award for Best Animated Feature",
+          "year": 2024,
+          "entry": null
+        },
+        {
+          "qid": "Q732997",
+          "label": "British Academy Film Awards",
+          "year": 2024,
+          "entry": null
+        },
+        {
+          "qid": "Q878902",
+          "label": "Golden Globe Award for Best Animated Feature Film",
+          "year": 2024,
+          "entry": null
+        },
+        {
+          "qid": "Q13452528",
+          "label": "Chevalier des Arts et des Lettres",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "hiromu-arakawa": {
+      "qid": "Q230962",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2011,
+          "entry": null
+        }
+      ]
+    },
+    "hiroyuki-takei": {
+      "qid": "Q534001",
+      "awards": [
+        {
+          "qid": "Q2621589",
+          "label": "Tezuka Award",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "hitoshi-iwaaki": {
+      "qid": "Q1191638",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1993,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1996,
+          "entry": null
+        },
+        {
+          "qid": "Q1371522",
+          "label": "Japan Media Arts Festival",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": 2012,
+          "entry": "tezuka-osamu-cultural-prize"
+        }
+      ]
+    },
+    "inio-asano": {
+      "qid": "Q600217",
+      "awards": [
+        {
+          "qid": "Q18420297",
+          "label": "Attilio Micheluzzi Award",
+          "year": 2018,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 2020,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q1371522",
+          "label": "Japan Media Arts Festival",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "jiro-taniguchi": {
+      "qid": "Q723853",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 1992,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": 1998,
+          "entry": "tezuka-osamu-cultural-prize"
+        },
+        {
+          "qid": "Q20106093",
+          "label": "Best foreign work published in Spain",
+          "year": 2004,
+          "entry": null
+        },
+        {
+          "qid": "Q13452528",
+          "label": "Chevalier des Arts et des Lettres",
+          "year": 2011,
+          "entry": null
+        }
+      ]
+    },
+    "junji-ito": {
+      "qid": "Q744237",
+      "awards": [
+        {
+          "qid": "Q25449425",
+          "label": "Eisner Award for Best Writer/Artist",
+          "year": 2021,
+          "entry": null
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2025,
+          "entry": null
+        }
+      ]
+    },
+    "kaiu-shirai": {
+      "qid": "Q30930794",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 2018,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "katsuhiro-otomo": {
+      "qid": "Q378710",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1982,
+          "entry": null
+        },
+        {
+          "qid": "Q10311458",
+          "label": "Nihon SF Taisho Award",
+          "year": 1983,
+          "entry": null
+        },
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1984,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1984,
+          "entry": null
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2012,
+          "entry": null
+        },
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 2013,
+          "entry": null
+        },
+        {
+          "qid": "Q8025998",
+          "label": "Winsor McCay Award",
+          "year": 2013,
+          "entry": null
+        },
+        {
+          "qid": "Q13452524",
+          "label": "Officer of Arts and Letters",
+          "year": 2014,
+          "entry": null
+        },
+        {
+          "qid": "Q13452528",
+          "label": "Chevalier des Arts et des Lettres",
+          "year": null,
+          "entry": null
+        }
+      ]
+    },
+    "kazuhiro-fujita": {
+      "qid": "Q958449",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1997,
+          "entry": null
+        }
+      ]
+    },
+    "kazuki-takahashi": {
+      "qid": "Q240225",
+      "awards": [
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2015,
+          "entry": null
+        }
+      ]
+    },
+    "kazuo-koike": {
+      "qid": "Q967455",
+      "awards": [
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2004,
+          "entry": null
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2006,
+          "entry": null
+        }
+      ]
+    },
+    "kazuo-umezu": {
+      "qid": "Q1141948",
+      "awards": [
+        {
+          "qid": "Q2111308",
+          "label": "Angoulême International Comics Festival Prize for Inheritance",
+          "year": 2018,
+          "entry": null
+        }
+      ]
+    },
+    "keiji-nakazawa": {
+      "qid": "Q959193",
+      "awards": [
+        {
+          "qid": "Q3405341",
+          "label": "Prix Tournesol",
+          "year": 2004,
+          "entry": null
+        }
+      ]
+    },
+    "kentaro-miura": {
+      "qid": "Q715725",
+      "awards": [
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": 2002,
+          "entry": "tezuka-osamu-cultural-prize"
+        }
+      ]
+    },
+    "leiji-matsumoto": {
+      "qid": "Q431443",
+      "awards": [
+        {
+          "qid": "Q11632219",
+          "label": "Kōdansha Cultural Award",
+          "year": 1972,
+          "entry": null
+        },
+        {
+          "qid": "Q145234",
+          "label": "Seiun Awards",
+          "year": 1975,
+          "entry": null
+        },
+        {
+          "qid": "Q6156545",
+          "label": "Japan Cartoonists Association Award",
+          "year": 1978,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 1978,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 2001,
+          "entry": null
+        },
+        {
+          "qid": "Q55339174",
+          "label": "The Order of the Rising Sun, Gold Rays with Rosette",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q13452528",
+          "label": "Chevalier des Arts et des Lettres",
+          "year": 2012,
+          "entry": null
+        }
+      ]
+    },
+    "machiko-hasegawa": {
+      "qid": "Q265148",
+      "awards": [
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 1982,
+          "entry": null
+        },
+        {
+          "qid": "Q905670",
+          "label": "People's Honour Award",
+          "year": 1992,
+          "entry": null
+        }
+      ]
+    },
+    "makoto-yukimura": {
+      "qid": "Q1269354",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2002,
+          "entry": null
+        }
+      ]
+    },
+    "masakazu-ishiguro": {
+      "qid": "Q11587335",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2018,
+          "entry": null
+        }
+      ]
+    },
+    "masamune-shirow": {
+      "qid": "Q442602",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1986,
+          "entry": null
+        }
+      ]
+    },
+    "mitsuru-adachi": {
+      "qid": "Q351742",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": null,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "mitsutoshi-shimabukuro": {
+      "qid": "Q1040463",
+      "awards": [
+        {
+          "qid": "Q254870",
+          "label": "Akatsuka Award",
+          "year": null,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": null,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "moto-hagio": {
+      "qid": "Q265061",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1980,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1983,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1985,
+          "entry": null
+        },
+        {
+          "qid": "Q10311458",
+          "label": "Nihon SF Taisho Award",
+          "year": 2006,
+          "entry": null
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 2012,
+          "entry": null
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2022,
+          "entry": null
+        },
+        {
+          "qid": "Q84322878",
+          "label": "Fauve d'honneur",
+          "year": 2024,
+          "entry": null
+        }
+      ]
+    },
+    "naoki-urasawa": {
+      "qid": "Q348436",
+      "awards": [
+        {
+          "qid": "Q16034489",
+          "label": "Angoulême International Comics Festival Prize for a Series",
+          "year": 2004,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2008,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q132823818",
+          "label": "Grand Prix de l'Imaginaire for Best Manga",
+          "year": 2013,
+          "entry": null
+        }
+      ]
+    },
+    "naoko-takeuchi": {
+      "qid": "Q229724",
+      "awards": [
+        {
+          "qid": "Q11274130",
+          "label": "Nakayoshi Shinjin Manga Award",
+          "year": 1986,
+          "entry": null
+        },
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 1993,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 1998,
+          "entry": null
+        }
+      ]
+    },
+    "osamu-akimoto": {
+      "qid": "Q1321466",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2017,
+          "entry": null
+        },
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 2019,
+          "entry": null
+        }
+      ]
+    },
+    "osamu-tezuka": {
+      "qid": "Q193300",
+      "awards": [
+        {
+          "qid": "Q28069010",
+          "label": "Iwaya Sazanami Award",
+          "year": 1979,
+          "entry": null
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 1980,
+          "entry": null
+        },
+        {
+          "qid": "Q8025998",
+          "label": "Winsor McCay Award",
+          "year": 1990,
+          "entry": null
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2002,
+          "entry": null
+        },
+        {
+          "qid": "Q842614",
+          "label": "Eisner Award",
+          "year": null,
+          "entry": null
+        },
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": null,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q1066052",
+          "label": "Order of the Sacred Treasure",
+          "year": null,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": null,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "posuka-demizu": {
+      "qid": "Q30930791",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 2018,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "riyoko-ikeda": {
+      "qid": "Q256425",
+      "awards": [
+        {
+          "qid": "Q10855271",
+          "label": "Knight of the Legion of Honour",
+          "year": 2009,
+          "entry": null
+        }
+      ]
+    },
+    "rumiko-takahashi": {
+      "qid": "Q219948",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 1981,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1987,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 1989,
+          "entry": null
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 1994,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 2002,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2018,
+          "entry": null
+        },
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 2020,
+          "entry": null
+        },
+        {
+          "qid": "Q13452528",
+          "label": "Chevalier des Arts et des Lettres",
+          "year": 2023,
+          "entry": null
+        }
+      ]
+    },
+    "shigeru-mizuki": {
+      "qid": "Q669049",
+      "awards": [
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 1991,
+          "entry": null
+        },
+        {
+          "qid": "Q720434",
+          "label": "Asahi Prize",
+          "year": 2008,
+          "entry": null
+        },
+        {
+          "qid": "Q987080",
+          "label": "honorary citizenship",
+          "year": 2008,
+          "entry": null
+        },
+        {
+          "qid": "Q2111308",
+          "label": "Angoulême International Comics Festival Prize for Inheritance",
+          "year": 2009,
+          "entry": null
+        },
+        {
+          "qid": "Q2545449",
+          "label": "Person of Cultural Merit",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q11415597",
+          "label": "honorary citizen of Tokyo",
+          "year": 2011,
+          "entry": null
+        },
+        {
+          "qid": "Q36460247",
+          "label": "Will Eisner Hall of Fame",
+          "year": 2025,
+          "entry": null
+        }
+      ]
+    },
+    "shotaro-ishinomori": {
+      "qid": "Q471103",
+      "awards": [
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": null,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "shuzo-oshimi": {
+      "qid": "Q11497712",
+      "awards": [
+        {
+          "qid": "Q16034489",
+          "label": "Angoulême International Comics Festival Prize for a Series",
+          "year": 2023,
+          "entry": null
+        }
+      ]
+    },
+    "takao-saito": {
+      "qid": "Q2661273",
+      "awards": [
+        {
+          "qid": "Q11605748",
+          "label": "Medal with Purple Ribbon",
+          "year": 2003,
+          "entry": null
+        },
+        {
+          "qid": "Q55339174",
+          "label": "The Order of the Rising Sun, Gold Rays with Rosette",
+          "year": 2010,
+          "entry": null
+        }
+      ]
+    },
+    "takashi-nagasaki": {
+      "qid": "Q3514203",
+      "awards": [
+        {
+          "qid": "Q132823818",
+          "label": "Grand Prix de l'Imaginaire for Best Manga",
+          "year": 2013,
+          "entry": null
+        }
+      ]
+    },
+    "tetsuya-chiba": {
+      "qid": "Q2339941",
+      "awards": [
+        {
+          "qid": "Q11632217",
+          "label": "Kōdansha Children's Manga Award",
+          "year": 1962,
+          "entry": null
+        },
+        {
+          "qid": "Q11632219",
+          "label": "Kōdansha Cultural Award",
+          "year": 1976,
+          "entry": null
+        },
+        {
+          "qid": "Q6156545",
+          "label": "Japan Cartoonists Association Award",
+          "year": 1977,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": 1977,
+          "entry": "shogakukan-manga-award"
+        },
+        {
+          "qid": "Q6156545",
+          "label": "Japan Cartoonists Association Award",
+          "year": 2001,
+          "entry": null
+        },
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": 2009,
+          "entry": "kodansha-manga-award"
+        },
+        {
+          "qid": "Q55339174",
+          "label": "The Order of the Rising Sun, Gold Rays with Rosette",
+          "year": 2012,
+          "entry": null
+        },
+        {
+          "qid": "Q2545449",
+          "label": "Person of Cultural Merit",
+          "year": 2014,
+          "entry": null
+        },
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": 2018,
+          "entry": "tezuka-osamu-cultural-prize"
+        },
+        {
+          "qid": "Q1000104",
+          "label": "Kikuchi Kan Prize",
+          "year": 2024,
+          "entry": null
+        },
+        {
+          "qid": "Q530124",
+          "label": "Order of Culture",
+          "year": 2024,
+          "entry": null
+        }
+      ]
+    },
+    "tite-kubo": {
+      "qid": "Q295073",
+      "awards": [
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2008,
+          "entry": null
+        },
+        {
+          "qid": "Q836736",
+          "label": "Shogakukan Manga Award",
+          "year": null,
+          "entry": "shogakukan-manga-award"
+        }
+      ]
+    },
+    "toru-fujisawa": {
+      "qid": "Q463346",
+      "awards": [
+        {
+          "qid": "Q39174",
+          "label": "Kodansha Manga Award",
+          "year": null,
+          "entry": "kodansha-manga-award"
+        }
+      ]
+    },
+    "tsukasa-hojo": {
+      "qid": "Q467415",
+      "awards": [
+        {
+          "qid": "Q57516482",
+          "label": "Romics d'Oro",
+          "year": 2018,
+          "entry": null
+        }
+      ]
+    },
+    "tsutomu-nihei": {
+      "qid": "Q504482",
+      "awards": [
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2016,
+          "entry": null
+        },
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2016,
+          "entry": null
+        }
+      ]
+    },
+    "yasuhiro-nightow": {
+      "qid": "Q1335515",
+      "awards": [
+        {
+          "qid": "Q85196003",
+          "label": "Seiun Award for Best Comic",
+          "year": 2009,
+          "entry": null
+        }
+      ]
+    },
+    "yoshihiro-tatsumi": {
+      "qid": "Q672903",
+      "awards": [
+        {
+          "qid": "Q6156545",
+          "label": "Japan Cartoonists Association Award",
+          "year": 1972,
+          "entry": null
+        },
+        {
+          "qid": "Q2687578",
+          "label": "Inkpot Award",
+          "year": 2006,
+          "entry": null
+        },
+        {
+          "qid": "Q1336528",
+          "label": "Tezuka Osamu Cultural Prize",
+          "year": 2009,
+          "entry": "tezuka-osamu-cultural-prize"
+        },
+        {
+          "qid": "Q56354340",
+          "label": "Eisner Award for Best Reality-Based Work",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q104921458",
+          "label": "Eisner Award for Best U.S. Edition of International Material-Asia",
+          "year": 2010,
+          "entry": null
+        },
+        {
+          "qid": "Q3406058",
+          "label": "Worldview Award",
+          "year": 2012,
+          "entry": null
         }
       ]
     }

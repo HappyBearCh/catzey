@@ -478,6 +478,23 @@ export interface WikidataAward {
 }
 
 const WD_AWARDS = wikidataAwardsData.series as Record<string, { qid: string; awards: WikidataAward[] }>;
+const WD_CREATOR_AWARDS = wikidataAwardsData.creators as Record<string, { qid: string; awards: WikidataAward[] }>;
+
+/** The Wikidata item and referenced awards of a creator. */
+export function getWikidataCreatorAwards(creatorSlug: string): { qid: string; awards: WikidataAward[] } | null {
+  return WD_CREATOR_AWARDS[creatorSlug] ?? null;
+}
+
+/** Creators here that Wikidata records as receiving the award with this glossary entry. */
+export function getAwardCreatorWinners(entry: string): { slug: string; year: number | null }[] {
+  return Object.entries(WD_CREATOR_AWARDS)
+    .flatMap(([slug, v]) => v.awards.filter((a) => a.entry === entry).map((a) => ({ slug, year: a.year })))
+    .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.slug.localeCompare(b.slug));
+}
+
+export function getAllWikidataCreatorAwards(): { slug: string; qid: string; awards: WikidataAward[] }[] {
+  return Object.entries(WD_CREATOR_AWARDS).map(([slug, v]) => ({ slug, ...v }));
+}
 export const WIKIDATA_AWARDS_RETRIEVED: string = wikidataAwardsData.retrieved;
 
 /** The Wikidata item and referenced awards of a series (see scripts/import-wikidata-awards.ts). */

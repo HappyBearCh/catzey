@@ -18,6 +18,9 @@
  *     list of everything a series won. The pages say so.
  *   - Only statements that cite a reference are kept. Unreferenced ones
  *     include at least one nomination entered as a win.
+ *   - Creators are matched too: a Wikidata person whose occupation is manga
+ *     artist (P106 = Q191633) and whose English or Japanese label equals a
+ *     creator's name or native name here.
  *   - An award with a glossary entry here is linked to it (AWARD_ENTRIES).
  */
 
@@ -47,6 +50,31 @@ const QUERY = `SELECT ?w ?wLabel ?ja ?authLabel ?a ?aLabel ?year ?ref WHERE {
   OPTIONAL { ?w wdt:P50 ?auth }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }`;
+
+const PEOPLE_QUERY = `SELECT ?p ?pLabel ?ja ?a ?aLabel ?year ?ref WHERE {
+  ?p wdt:P106 wd:Q191633 ; p:P166 ?st .
+  ?st ps:P166 ?a .
+  OPTIONAL { ?st pq:P585 ?t . BIND(YEAR(?t) AS ?year) }
+  OPTIONAL { ?st prov:wasDerivedFrom ?ref }
+  OPTIONAL { ?p rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}`;
+
+async function sparql(query: string): Promise<Binding[]> {
+  const res = await fetch(`${ENDPOINT}?query=${encodeURIComponent(query)}`, {
+    headers: { Accept: 'application/sparql-results+json', 'User-Agent': 'catzye-data-import/1.0' },
+  });
+  if (!res.ok) throw new Error(`Wikidata answered ${res.status}`);
+  return (await res.json()).results.bindings;
+}
+
+/** Dated statements make an undated one for the same award redundant; sort by year. */
+function tidyAwards(pool: Iterable<WikidataAward>): WikidataAward[] {
+  const all = [...pool];
+  return all
+    .filter((a) => a.year !== null || !all.some((b) => b.qid === a.qid && b.year !== null))
+    .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.label.localeCompare(b.label));
+}
 
 interface WorkRow {
   slug: string;
@@ -99,11 +127,7 @@ async function main() {
   for (const slug of Object.values(AWARD_ENTRIES)) if (!glossary.has(slug)) throw new Error(`No glossary entry ${slug}`);
   const creatorBySlug = new Map(creators.map((c) => [c.slug, c]));
 
-  const res = await fetch(`${ENDPOINT}?query=${encodeURIComponent(QUERY)}`, {
-    headers: { Accept: 'application/sparql-results+json', 'User-Agent': 'catzye-data-import/1.0' },
-  });
-  if (!res.ok) throw new Error(`Wikidata answered ${res.status}`);
-  const rows: Binding[] = (await res.json()).results.bindings;
+  const rows = await sparql(QUERY);
 
   const items = new Map<string, { titles: Set<string>; authors: Set<string>; awards: Map<string, WikidataAward> }>();
   for (const r of rows) {
@@ -141,23 +165,48 @@ async function main() {
     if (matches.length === 0) continue;
     const pool = new Map<string, WikidataAward>();
     for (const [, it] of matches) for (const [k, v] of it.awards) pool.set(k, v);
-    // A dated statement makes an undated one for the same award redundant.
-    const awards = [...pool.values()]
-      .filter((a) => a.year !== null || ![...pool.values()].some((b) => b.qid === a.qid && b.year !== null))
-      .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.label.localeCompare(b.label));
+    const awards = tidyAwards(pool.values());
     if (awards.length === 0) continue;
     const main = matches.sort((a, b) => b[1].awards.size - a[1].awards.size)[0][0];
     out[work.slug] = { qid: main, awards };
     report.push(`${work.slug} (${main}): ${awards.map((a) => `${a.label}${a.year ? ` ${a.year}` : ''}`).join('; ')}`);
   }
 
+  // Creators.
+  const byName = new Map<string, string>();
+  for (const c of creators) {
+    byName.set(fold(c.name), c.slug);
+    if (c.nativeName) byName.set(fold(c.nativeName), c.slug);
+  }
+  const people = new Map<string, { qid: string; awards: Map<string, WikidataAward> }>();
+  for (const r of await sparql(PEOPLE_QUERY)) {
+    const slug = byName.get(fold(r.pLabel!.value)) ?? (r.ja ? byName.get(fold(r.ja.value)) : undefined);
+    if (!slug || !r.ref) continue;
+    const a = qid(r.a!.value);
+    const label = r.aLabel!.value;
+    if (label === a) continue;
+    const p = qid(r.p!.value);
+    if (!people.has(slug)) people.set(slug, { qid: p, awards: new Map() });
+    const entry = people.get(slug)!;
+    if (entry.qid !== p) throw new Error(`${slug} matches both ${entry.qid} and ${p}`);
+    const year = r.year ? Number(r.year.value) : null;
+    const key = `${a}-${year ?? ''}`;
+    if (!entry.awards.has(key)) entry.awards.set(key, { qid: a, label, year, entry: AWARD_ENTRIES[a] ?? null });
+  }
+  const creatorsOut: Record<string, WikidataSeriesAwards> = {};
+  for (const [slug, v] of [...people.entries()].sort(([a], [b]) => a.localeCompare(b))) {
+    creatorsOut[slug] = { qid: v.qid, awards: tidyAwards(v.awards.values()) };
+    report.push(`creator ${slug} (${v.qid}): ${creatorsOut[slug].awards.map((a) => `${a.label}${a.year ? ` ${a.year}` : ''}`).join('; ')}`);
+  }
+
   console.log(report.join('\n'));
-  console.log(`\n${Object.keys(out).length} of ${works.length} series`);
+  console.log(`\n${Object.keys(out).length} of ${works.length} series; ${Object.keys(creatorsOut).length} creators`);
   if (CHECK) return;
   const doc = {
-    source: 'Wikidata, award received (P166) of manga items; CC0',
+    source: 'Wikidata, award received (P166) of manga items and manga artists; CC0',
     retrieved: new Date().toISOString().slice(0, 10),
     series: Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b))),
+    creators: creatorsOut,
   };
   fs.writeFileSync(OUT, JSON.stringify(doc, null, 2) + '\n');
   console.log(`wrote ${path.relative(process.cwd(), OUT)}`);

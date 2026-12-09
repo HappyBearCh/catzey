@@ -27,6 +27,7 @@ import {
   COPYRIGHT_RETRIEVED,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
+  getAllWikidataCreatorAwards,
   SMITHSONIAN_OBJECTS_RETRIEVED,
   getAllSmithsonianObjects,
   COURT_RETRIEVED,
@@ -119,6 +120,8 @@ export default async function OpenDataPage() {
   const copyright = getAllCopyrightRecords();
   const wdAwards = getAllWikidataAwards();
   const wdAwardCount = wdAwards.reduce((n, s) => n + s.awards.length, 0);
+  const wdCreatorAwards = getAllWikidataCreatorAwards();
+  const wdCreatorAwardCount = wdCreatorAwards.reduce((n, s) => n + s.awards.length, 0);
   const museumObjects = getAllSmithsonianObjects();
   const courts = getAllCourtRecords();
   const copyrightSeries = new Set(copyright.map((r) => r.slug)).size;
@@ -725,11 +728,14 @@ export default async function OpenDataPage() {
           We matched its manga items to our series by title and creator, as for characters, and
           kept only statements that cite a source: the unsourced ones include at least one
           nomination entered as a win. That leaves {wdAwardCount} awards on {wdAwards.length}{' '}
-          series pages, linked to our glossary entries for the{' '}
+          series pages. People Wikidata lists as manga artists are matched to our creators by their English or
+          Japanese name, which adds{' '}
+          {wdCreatorAwardCount} awards and honours on {wdCreatorAwards.length} creator pages. Awards
+          are linked to our glossary entries for the{' '}
           <Link href="/glossary/kodansha-manga-award">Kodansha</Link>,{' '}
           <Link href="/glossary/shogakukan-manga-award">Shogakukan</Link> and{' '}
           <Link href="/glossary/tezuka-osamu-cultural-prize">Tezuka</Link> prizes, which in turn
-          list the winners we have pages for. Wikidata&rsquo;s coverage is partial, and the pages
+          list the winners — series and creators — we have pages for. Wikidata&rsquo;s coverage is partial, and the pages
           say so. Snapshot taken {WIKIDATA_AWARDS_RETRIEVED} by{' '}
           <code>scripts/import-wikidata-awards.ts</code>.
         </p>
