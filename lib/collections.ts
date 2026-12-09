@@ -15,6 +15,7 @@ import copyrightData from '@/data/copyright-records.json';
 import smithsonianObjectsData from '@/data/smithsonian-objects.json';
 import congressionalRecordData from '@/data/congressional-record.json';
 import seattleData from '@/data/seattle-checkouts.json';
+import restoredData from '@/data/restored-copyrights.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -772,6 +773,31 @@ export function getSeattleCheckouts(slug: string): SeattleCheckouts | null {
 
 export function getAllSeattleCheckouts(): { slug: string; data: SeattleCheckouts }[] {
   return Object.entries(SEATTLE).map(([slug, data]) => ({ slug, data }));
+}
+
+// ── Restored copyrights (Federal Register, GovInfo) ─────────────────────────
+
+export interface RestoredCopyrightNotice {
+  slug: string;
+  filer: string;
+  entries: string[];
+  count: number;
+  summary: string;
+  list: string;
+  date: string;
+  citation: string;
+  url: string;
+}
+
+const RESTORED = restoredData.notices as RestoredCopyrightNotice[];
+export const RESTORED_RETRIEVED: string = restoredData.retrieved;
+
+export function getRestoredCopyrightsFor(slug: string): RestoredCopyrightNotice[] {
+  return RESTORED.filter((n) => n.slug === slug);
+}
+
+export function getAllRestoredCopyrights(): RestoredCopyrightNotice[] {
+  return RESTORED;
 }
 
 // ── The Congressional Record (GovInfo) ──────────────────────────────────────

@@ -20,6 +20,7 @@ import { CopyrightRecordsPanel } from '@/components/CopyrightRecordsPanel';
 import { SmithsonianObjectsPanel } from '@/components/SmithsonianObjectsPanel';
 import { WikidataAwardsPanel } from '@/components/WikidataAwardsPanel';
 import { CongressionalRecordPanel } from '@/components/CongressionalRecordPanel';
+import { RestoredCopyrightsPanel } from '@/components/RestoredCopyrightsPanel';
 import { SeattleCheckoutsPanel } from '@/components/SeattleCheckoutsPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
@@ -373,6 +374,7 @@ export default async function WorkPage({ params }: Props) {
       <CopyrightRecordsPanel slug={work.slug} className="mt-6" />
       <SmithsonianObjectsPanel slug={work.slug} className="mt-6" />
       <CongressionalRecordPanel slug={work.slug} className="mt-6" />
+      <RestoredCopyrightsPanel slug={work.slug} className="mt-6" />
 
       {answers.length > 0 && (
         <section className="mt-12" aria-labelledby="quick-answers">
