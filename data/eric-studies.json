@@ -1,6 +1,6 @@
 {
   "source": "ERIC, Institute of Education Sciences, U.S. Department of Education",
-  "retrieved": "2026-12-08",
+  "retrieved": "2026-12-09",
   "studies": [
     {
       "id": "EJ1500155",
@@ -18,6 +18,28 @@
         {
           "kind": "series",
           "slug": "my-hero-academia"
+        }
+      ]
+    },
+    {
+      "id": "EJ1478131",
+      "title": "The Cross-Cultural Interplay of Visual Attention and Artistic Design in Comics: Insights from Eye-Tracking Evidence on American and Japanese Readers",
+      "authors": [
+        "Yuki Shimizu",
+        "Motohiro Kozawa",
+        "Keiichi Watanuki",
+        "James S. Uleman",
+        "Honami Arihara"
+      ],
+      "year": 2025,
+      "source": "Cognitive Science",
+      "peerReviewed": true,
+      "summary": "Eye tracking finds that on comics pages shown from outside, American readers look longer at the main figure and Japanese readers more at the background; on pages drawn from a character’s point of view, Japanese readers look at the main figure more than American readers do.",
+      "url": "https://eric.ed.gov/?id=EJ1478131",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "panel"
         }
       ]
     },

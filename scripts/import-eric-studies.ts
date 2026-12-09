@@ -140,6 +140,11 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Two case studies of cosplayers show how caring mentors, a hard first challenge and the economic opportunities of cosplay linked a hobby to learning and careers outside school.',
     links: [{ kind: 'glossary', slug: 'cosplay' }],
   },
+  EJ1478131: {
+    expect: 'The Cross-Cultural Interplay of Visual Attention and Artistic Design in Comics',
+    summary: 'Eye tracking finds that on comics pages shown from outside, American readers look longer at the main figure and Japanese readers more at the background; on pages drawn from a character’s point of view, Japanese readers look at the main figure more than American readers do.',
+    links: [{ kind: 'glossary', slug: 'panel' }],
+  },
   EJ1500155: {
     expect: 'Tracing "My Hero Academia" Fandom Composing Practices',
     summary: 'Three seventh-graders who wrote My Hero Academia fan fiction carried its habits — building character decks, re-pairing couples, writing together — into a class superhero story.',
