@@ -27,6 +27,7 @@ import {
   COPYRIGHT_RETRIEVED,
   SEATTLE_RETRIEVED,
   getAllSeattleCheckouts,
+  CREC_RETRIEVED,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
   getAllWikidataCreatorAwards,
@@ -698,6 +699,20 @@ export default async function OpenDataPage() {
           registered by Kodansha in 2009, each with a Japanese publication date from 1990 to 1995. Titles and
           names are copied as recorded. Snapshot taken {COPYRIGHT_RETRIEVED} by{' '}
           <code>scripts/import-copyright-records.ts</code>.
+        </p>
+
+        <h2 id="congressional-record">In the Congressional Record</h2>
+        <p>
+          The Congressional Record, published on GovInfo, prints the debates of both houses. We
+          searched it for &ldquo;manga&rdquo; and &ldquo;anime&rdquo; and read every hit. The manga
+          hits are other words — La Manga, a place in New Mexico land bills; a surname; a Chamorro
+          word — and most anime hits are tributes that mention a constituent&rsquo;s hobby or a
+          school&rsquo;s anime club. One names a series: the
+          House&rsquo;s debate of 17 November 2021 on censuring Representative Paul Gosar, in which a
+          letter entered into the Record describes a video edited from the opening credits of{' '}
+          <Link href="/wiki/series/attack-on-titan">Attack on Titan</Link>. It appears on that page
+          with the Record&rsquo;s words, which the script checks against the text. Snapshot taken{' '}
+          {CREC_RETRIEVED} by <code>scripts/import-congressional-record.ts</code>.
         </p>
 
         <h2 id="court-records">In the federal courts</h2>

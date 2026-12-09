@@ -13,6 +13,7 @@ import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
 import copyrightData from '@/data/copyright-records.json';
 import smithsonianObjectsData from '@/data/smithsonian-objects.json';
+import congressionalRecordData from '@/data/congressional-record.json';
 import seattleData from '@/data/seattle-checkouts.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
@@ -771,6 +772,26 @@ export function getSeattleCheckouts(slug: string): SeattleCheckouts | null {
 
 export function getAllSeattleCheckouts(): { slug: string; data: SeattleCheckouts }[] {
   return Object.entries(SEATTLE).map(([slug, data]) => ({ slug, data }));
+}
+
+// ── The Congressional Record (GovInfo) ──────────────────────────────────────
+
+export interface CongressionalRecordPassage {
+  granule: string;
+  slug: string;
+  date: string;
+  title: string;
+  citation: string;
+  summary: string;
+  quotes: string[];
+  url: string;
+}
+
+const CREC = congressionalRecordData.passages as CongressionalRecordPassage[];
+export const CREC_RETRIEVED: string = congressionalRecordData.retrieved;
+
+export function getCongressionalRecordFor(slug: string): CongressionalRecordPassage[] {
+  return CREC.filter((p) => p.slug === slug);
 }
 
 // ── Federal court records (GovInfo) ─────────────────────────────────────────

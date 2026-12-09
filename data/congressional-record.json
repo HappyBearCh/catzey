@@ -1,0 +1,21 @@
+{
+  "source": "GovInfo, Congressional Record (CREC)",
+  "retrieved": "2026-12-09",
+  "passages": [
+    {
+      "granule": "CREC-2021-11-17-pt1-PgH6336",
+      "slug": "attack-on-titan",
+      "date": "2021-11-17",
+      "title": "CENSURING REPRESENTATIVE PAUL GOSAR",
+      "citation": "Volume 167, Issue 200, page H6336",
+      "summary": "The House debated and adopted H. Res. 789, censuring Representative Paul Gosar, 223 votes to 207. A letter from members of the House, entered into the Record during the debate, says he had shared a video on Twitter in which his face and those of other Republican members were edited into the opening credits of Attack on Titan.",
+      "quotes": [
+        "edited into the opening credits of the Netflix anime series Attack on Titan",
+        "those of several other Republican Members",
+        "yeas 223, nays 207",
+        "So the resolution was agreed to."
+      ],
+      "url": "https://www.govinfo.gov/app/details/CREC-2021-11-17/CREC-2021-11-17-pt1-PgH6336"
+    }
+  ]
+}
