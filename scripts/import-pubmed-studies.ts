@@ -298,7 +298,9 @@ async function main() {
     if (!r) throw new Error(`${id}: not returned`);
     // PubMed brackets a title translated into English and keeps any quotes
     // an author wrapped the whole title in; the panel quotes titles itself.
+    // Japanese script in a title can reach the summary as empty brackets: "()".
     const title = unescape(r.title)
+      .replace(/\s*\(\s*\)/g, '')
       .replace(/\.$/, '')
       .replace(/^\[(.*)\]$/, '$1')
       .replace(/^"(.*)"$/, '$1')
