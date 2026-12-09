@@ -238,6 +238,22 @@ const PICKS: Record<string, { expect: string; summary: string; links: Link[] }> 
     summary: 'Follows Japanese sound and mimetic words from modern poetry to manga, the trouble of translating them, and the hybrid onomatopoeia they have bred in comics around the world.',
     links: [{ kind: 'glossary', slug: 'onomatopoeia' }],
   },
+  // A seventh search: fan fiction, anime tourism, yokai, VTubers, shōnen and shōjo.
+  '43153930': {
+    expect: 'Fandom involvement, pilgrimage experience, and anime tourism motivation',
+    summary: 'Among 655 anime tourists surveyed in Japan, different kinds of fandom — enthusiastic viewing, active fan behaviour, emotional empathy, self-described otaku level — went with different reasons for travelling.',
+    links: [{ kind: 'glossary', slug: 'seichi-junrei' }],
+  },
+  '40127239': {
+    expect: 'Analysis of the Morphology of Female Characters',
+    summary: 'Reads the ten female yokai of The Illustrated Night Parade of a Hundred Demons — Yamauba, Jorōgumo, Yuki-onna, Rokurokubi and others — half beautiful, half fearsome, as reflections of anxieties about women.',
+    links: [{ kind: 'glossary', slug: 'yokai' }],
+  },
+  '33041422': {
+    expect: "Amabie's revival during Covid-19",
+    summary: 'How Amabie, a little Edo-period yokai from Kyushu, was revived during the Covid-19 pandemic as a mascot and an icon of protection.',
+    links: [{ kind: 'glossary', slug: 'yokai' }],
+  },
   '27540773': {
     expect: 'Fight for Your Right to Fruit',
     summary: 'A randomized study of 263 North Carolina middle-schoolers tested a manga comic promoting fruit against a newsletter carrying the same message.',

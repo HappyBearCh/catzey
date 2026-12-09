@@ -1,6 +1,6 @@
 {
   "source": "PubMed, National Library of Medicine (NIH)",
-  "retrieved": "2026-12-08",
+  "retrieved": "2026-12-09",
   "studies": [
     {
       "id": "41527716",
@@ -221,6 +221,24 @@
       ]
     },
     {
+      "id": "43153930",
+      "title": "Fandom involvement, pilgrimage experience, and anime tourism motivation: A secondary analysis of differentiated associations using the ATMS-J in Japan",
+      "authors": [
+        "Mitsuhashi Y",
+        "Yamaguchi Y"
+      ],
+      "year": 2026,
+      "source": "Acta psychologica",
+      "summary": "Among 655 anime tourists surveyed in Japan, different kinds of fandom — enthusiastic viewing, active fan behaviour, emotional empathy, self-described otaku level — went with different reasons for travelling.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153930/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "seichi-junrei"
+        }
+      ]
+    },
+    {
       "id": "39803172",
       "title": "Are We Moving Too Fast?: Representation of Speed in Static Images",
       "authors": [
@@ -259,6 +277,23 @@
         {
           "kind": "glossary",
           "slug": "boys-love"
+        }
+      ]
+    },
+    {
+      "id": "40127239",
+      "title": "Analysis of the Morphology of Female Characters of \"The Illustrated Night Parade of a Hundred Demons\" ()",
+      "authors": [
+        "Hwang K"
+      ],
+      "year": 2025,
+      "source": "The Journal of craniofacial surgery",
+      "summary": "Reads the ten female yokai of The Illustrated Night Parade of a Hundred Demons — Yamauba, Jorōgumo, Yuki-onna, Rokurokubi and others — half beautiful, half fearsome, as reflections of anxieties about women.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40127239/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "yokai"
         }
       ]
     },
@@ -499,6 +534,23 @@
         {
           "kind": "glossary",
           "slug": "onomatopoeia"
+        }
+      ]
+    },
+    {
+      "id": "33041422",
+      "title": "A chimeric being from Kyushu, Japan: Amabie's revival during Covid-19",
+      "authors": [
+        "Merli C"
+      ],
+      "year": 2020,
+      "source": "Anthropology today",
+      "summary": "How Amabie, a little Edo-period yokai from Kyushu, was revived during the Covid-19 pandemic as a mascot and an icon of protection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33041422/",
+      "links": [
+        {
+          "kind": "glossary",
+          "slug": "yokai"
         }
       ]
     },
