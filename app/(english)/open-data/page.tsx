@@ -25,6 +25,8 @@ import {
   ERIC_RETRIEVED,
   PUBMED_RETRIEVED,
   COPYRIGHT_RETRIEVED,
+  SMITHSONIAN_OBJECTS_RETRIEVED,
+  getAllSmithsonianObjects,
   COURT_RETRIEVED,
   getAllCourtRecords,
   getAllCopyrightRecords,
@@ -113,6 +115,7 @@ export default async function OpenDataPage() {
   const eric = getAllEricStudies();
   const pubmed = getAllPubmedStudies();
   const copyright = getAllCopyrightRecords();
+  const museumObjects = getAllSmithsonianObjects();
   const courts = getAllCourtRecords();
   const copyrightSeries = new Set(copyright.map((r) => r.slug)).size;
   const ericPlaced = eric.filter((s) => s.links.length > 0).length;
@@ -516,6 +519,15 @@ export default async function OpenDataPage() {
           creator&rsquo;s name is linked from the creator&rsquo;s page — {booksWithCreators} of
           them do. Titles are ours to tidy; everything else is as catalogued. Snapshot taken{' '}
           {LIBRARY_RETRIEVED} by <code>scripts/import-smithsonian-library.ts</code>.
+        </p>
+        <p>
+          We also read every record of the National Museum of American History for manga, anime
+          and their best-known titles. Most hits are electrical transformers; the rest are mostly
+          Pokémon cards and toys, with a Hello Kitty camera, a Tamagotchi and two comics, none of
+          them tied to a page here. Kept: {museumObjects.length} toys from 2010, filed under Asian
+          Pacific American business, on the page for{' '}
+          <Link href="/wiki/series/doraemon">Doraemon</Link>. Snapshot taken{' '}
+          {SMITHSONIAN_OBJECTS_RETRIEVED} by <code>scripts/import-smithsonian-objects.ts</code>.
         </p>
 
         <h2 id="neh-grants">Grants from the National Endowment for the Humanities</h2>

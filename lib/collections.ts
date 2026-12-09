@@ -11,6 +11,7 @@ import federalData from '@/data/federal-awards.json';
 import nasaMangaData from '@/data/nasa-manga.json';
 import uraaData from '@/data/uraa-notices.json';
 import copyrightData from '@/data/copyright-records.json';
+import smithsonianObjectsData from '@/data/smithsonian-objects.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -675,6 +676,33 @@ export function getAllCopyrightRecords(): CopyrightRecord[] {
 
 export function getCopyrightRecordsFor(slug: string): CopyrightRecord[] {
   return COPYRIGHT_RECORDS.filter((r) => r.slug === slug).sort((a, b) => a.date.localeCompare(b.date));
+}
+
+// ── Objects in the National Museum of American History ─────────────────────
+
+export interface SmithsonianObject {
+  id: string;
+  slug: string;
+  title: string;
+  date: string | null;
+  maker: string | null;
+  place: string | null;
+  objectType: string | null;
+  set: string | null;
+  catalogNumber: string | null;
+  onView: boolean;
+  url: string;
+}
+
+const SMITHSONIAN_OBJECTS = smithsonianObjectsData.objects as SmithsonianObject[];
+export const SMITHSONIAN_OBJECTS_RETRIEVED: string = smithsonianObjectsData.retrieved;
+
+export function getAllSmithsonianObjects(): SmithsonianObject[] {
+  return SMITHSONIAN_OBJECTS;
+}
+
+export function getSmithsonianObjectsFor(slug: string): SmithsonianObject[] {
+  return SMITHSONIAN_OBJECTS.filter((o) => o.slug === slug);
 }
 
 // ── Federal court records (GovInfo) ─────────────────────────────────────────

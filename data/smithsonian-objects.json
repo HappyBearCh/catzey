@@ -1,0 +1,45 @@
+{
+  "source": "Smithsonian Open Access, National Museum of American History (CC0)",
+  "retrieved": "2026-12-09",
+  "objects": [
+    {
+      "id": "ld1-1643398912743-1643398938484-0",
+      "slug": "doraemon",
+      "title": "Doraemon Air Cannon",
+      "date": "2010-11",
+      "maker": "Marketing Store Worldwide",
+      "place": "China: Hong Kong, Hong Kong",
+      "objectType": "toy",
+      "set": "Work and Industry: Asian Pacific American Business",
+      "catalogNumber": "2014.0297.10",
+      "onView": false,
+      "url": "https://n2t.net/ark:/65665/ng49ca746b1-e072-704b-e053-15f76fa0b4fa"
+    },
+    {
+      "id": "ld1-1643398912743-1643398938485-0",
+      "slug": "doraemon",
+      "title": "Tell Me Doraemon & Pippo",
+      "date": "2010-11",
+      "maker": "Marketing Store Worldwide",
+      "place": "China: Hong Kong, Hong Kong",
+      "objectType": "toy",
+      "set": "Work and Industry: Asian Pacific American Business",
+      "catalogNumber": "2014.0297.11",
+      "onView": false,
+      "url": "https://n2t.net/ark:/65665/ng49ca746b1-e073-704b-e053-15f76fa0b4fa"
+    },
+    {
+      "id": "ld1-1643398912743-1643398938486-0",
+      "slug": "doraemon",
+      "title": "Doraemon & Pippo Stamper",
+      "date": "2010-11",
+      "maker": "Marketing Store Worldwide",
+      "place": "China: Hong Kong, Hong Kong",
+      "objectType": "toy",
+      "set": "Work and Industry: Asian Pacific American Business",
+      "catalogNumber": "2014.0297.12",
+      "onView": false,
+      "url": "https://n2t.net/ark:/65665/ng49ca746b1-d61d-704b-e053-15f76fa0b4fa"
+    }
+  ]
+}
