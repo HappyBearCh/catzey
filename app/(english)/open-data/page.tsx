@@ -29,6 +29,7 @@ import {
   getAllSeattleCheckouts,
   CREC_RETRIEVED,
   RESTORED_RETRIEVED,
+  CPSC_RETRIEVED,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
   getAllWikidataCreatorAwards,
@@ -285,6 +286,12 @@ export default async function OpenDataPage() {
         name: 'Checkouts by Title (Seattle Public Library)',
         url: 'https://data.seattle.gov/Community-and-Culture/Checkouts-by-Title/tmmm-ytt6',
         creator: { '@type': 'Organization', name: 'City of Seattle' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Recalls (Consumer Product Safety Commission)',
+        url: 'https://www.cpsc.gov/Recalls',
+        creator: { '@type': 'Organization', name: 'U.S. Consumer Product Safety Commission' },
       },
     ],
   };
@@ -752,6 +759,23 @@ export default async function OpenDataPage() {
           <em>Phoenix</em>. The script checks that each entry quoted is listed under its filer and
           records the page. Snapshot taken {RESTORED_RETRIEVED} by{' '}
           <code>scripts/import-restored-copyrights.ts</code>.
+        </p>
+
+        <h2 id="cpsc-recalls">In product-safety recalls</h2>
+        <p>
+          The Consumer Product Safety Commission publishes every recall it has announced since
+          1990 through a keyless API. We searched all of them for every series&rsquo; English and
+          romanized titles. Nearly every hit is something else of the same name — bleach the
+          cleaner, monster trucks, a &ldquo;Kingdom&rdquo; bicycle chain. Two name our series: Team
+          Work Trading of Los Angeles recalled children&rsquo;s metal pendants for high levels of
+          lead in September 2009, naming symbols from{' '}
+          <Link href="/wiki/series/bleach">Bleach</Link> and{' '}
+          <Link href="/wiki/series/naruto">Naruto</Link>, and expanded the recall that November to
+          pendants from those two, <Link href="/wiki/series/death-note">Death Note</Link> and{' '}
+          <Link href="/wiki/series/one-piece">One Piece</Link>. Recalls of Pok&eacute;mon and Hello
+          Kitty goods turned up too; we have no page for either. The recall notices do not say
+          whether the goods were licensed. Snapshot taken {CPSC_RETRIEVED} by{' '}
+          <code>scripts/import-cpsc-recalls.ts</code>.
         </p>
 
         <h2 id="court-records">In the federal courts</h2>

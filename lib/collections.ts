@@ -16,6 +16,7 @@ import smithsonianObjectsData from '@/data/smithsonian-objects.json';
 import congressionalRecordData from '@/data/congressional-record.json';
 import seattleData from '@/data/seattle-checkouts.json';
 import restoredData from '@/data/restored-copyrights.json';
+import cpscData from '@/data/cpsc-recalls.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -773,6 +774,26 @@ export function getSeattleCheckouts(slug: string): SeattleCheckouts | null {
 
 export function getAllSeattleCheckouts(): { slug: string; data: SeattleCheckouts }[] {
   return Object.entries(SEATTLE).map(([slug, data]) => ({ slug, data }));
+}
+
+// ── Consumer Product Safety Commission recalls ──────────────────────────────
+
+export interface CpscRecall {
+  recall: string;
+  slugs: string[];
+  date: string;
+  title: string;
+  quote: string;
+  summary: string;
+  units: string;
+  url: string;
+}
+
+const CPSC = cpscData.recalls as CpscRecall[];
+export const CPSC_RETRIEVED: string = cpscData.retrieved;
+
+export function getCpscRecallsFor(slug: string): CpscRecall[] {
+  return CPSC.filter((r) => r.slugs.includes(slug));
 }
 
 // ── Restored copyrights (Federal Register, GovInfo) ─────────────────────────

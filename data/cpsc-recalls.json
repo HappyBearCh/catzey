@@ -1,0 +1,34 @@
+{
+  "source": "U.S. Consumer Product Safety Commission, Recalls API",
+  "retrieved": "2026-12-10",
+  "recalls": [
+    {
+      "recall": "09338",
+      "slugs": [
+        "bleach",
+        "naruto"
+      ],
+      "date": "2009-09-08",
+      "title": "Children's Animal Masks and Pendants Recalled by Team Work Trading Due to Risk of Lead Exposure",
+      "quote": "The pendants have various animated symbols including a dog tag with fire symbol (Bleach), knife and lion symbol (Final Fantasy), Mickey Mouse symbol (Kingdom of Hearts), and a burning sun symbol (Naruto).",
+      "summary": "Team Work Trading of Los Angeles recalled about 1,400 children’s masks and pendants for high levels of lead; among the pendants were ones with symbols from Bleach and Naruto.",
+      "units": "About 1,400 pieces",
+      "url": "https://www.cpsc.gov/Recalls/2009/Childrens-Animal-Masks-and-Pendants-Recalled-by-Team-Work-Trading-Due-to-Risk-of-Lead-Exposure-"
+    },
+    {
+      "recall": "10049",
+      "slugs": [
+        "bleach",
+        "death-note",
+        "naruto",
+        "one-piece"
+      ],
+      "date": "2009-11-25",
+      "title": "Team Work Trading Expands Recall of Children's Metal Pendants Due to Risk of Lead Exposure",
+      "quote": "The pendants feature symbols from the following animations/cartoons: \"Bleach,\" \"Death Note,\" \"Naruto\" and \"One Piece.\"",
+      "summary": "In November 2009 Team Work Trading expanded the recall, for high levels of lead, to about 1,500 children’s metal pendants with symbols from Bleach, Death Note, Naruto and One Piece, sold for $3 to $4 between November 2008 and March 2009.",
+      "units": "About 1,500 (This recall was first announced in Sept. 2009)",
+      "url": "https://www.cpsc.gov/Recalls/2010/Team-Work-Trading-Expands-Recall-of-Childrens-Metal-Pendants-Due-to-Risk-of-Lead-Exposure"
+    }
+  ]
+}
