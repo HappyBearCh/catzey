@@ -864,7 +864,8 @@ export default async function OpenDataPage() {
             </span>
           ))}
           . One library is not the country, and a series the library catalogues under another
-          title is undercounted. Snapshot taken {SEATTLE_RETRIEVED} by{' '}
+          title is undercounted. A creator with two or more counted series has them ranked side by
+          side on the creator&rsquo;s page. Snapshot taken {SEATTLE_RETRIEVED} by{' '}
           <code>scripts/import-seattle-checkouts.ts</code>.
         </p>
 

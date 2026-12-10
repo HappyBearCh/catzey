@@ -9,6 +9,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { LocAuthorityPanel } from '@/components/LocAuthorityPanel';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { LibraryBooksPanel } from '@/components/LibraryBooksPanel';
+import { SeattleCreatorPanel } from '@/components/SeattleCreatorPanel';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { UraaNoticesPanel } from '@/components/UraaNoticesPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
@@ -243,6 +244,7 @@ export default async function CreatorPage({ params }: Props) {
       <CollectionStrip kind="creators" slug={creator.slug} className="mt-10" />
 
       <LibraryBooksPanel slug={creator.slug} className="mt-8" />
+      <SeattleCreatorPanel slug={creator.slug} works={works} className="mt-6" />
 
       <NehGrantsPanel kind="creator" slug={creator.slug} className="mt-6" />
       <WikidataAwardsPanel kind="creator" slug={creator.slug} className="mt-6" />
