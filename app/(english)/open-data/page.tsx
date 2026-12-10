@@ -30,6 +30,7 @@ import {
   CREC_RETRIEVED,
   RESTORED_RETRIEVED,
   CPSC_RETRIEVED,
+  ROYALTY_RETRIEVED,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
   getAllWikidataCreatorAwards,
@@ -292,6 +293,12 @@ export default async function OpenDataPage() {
         name: 'Recalls (Consumer Product Safety Commission)',
         url: 'https://www.cpsc.gov/Recalls',
         creator: { '@type': 'Organization', name: 'U.S. Consumer Product Safety Commission' },
+      },
+      {
+        '@type': 'Dataset',
+        name: 'Cable royalty distribution orders (Copyright Royalty Board)',
+        url: 'https://www.crb.gov/',
+        creator: { '@type': 'Organization', name: 'Library of Congress' },
       },
     ],
   };
@@ -779,6 +786,23 @@ export default async function OpenDataPage() {
           Kitty goods turned up too; we have no page for either. The recall notices do not say
           whether the goods were licensed. Snapshot taken {CPSC_RETRIEVED} by{' '}
           <code>scripts/import-cpsc-recalls.ts</code>.
+        </p>
+
+        <h2 id="royalty-proceedings">In cable-royalty proceedings</h2>
+        <p>
+          Cable systems that retransmit distant broadcast stations pay a statutory license fee, and
+          the Library of Congress divides the money among the copyright owners; its orders are
+          published in the Federal Register. We ran the Federal Register&rsquo;s full-text search for
+          every series title and for anime and manga publishers and licensors. Most hits are other
+          things of the same name — a shrimping vessel called Vagabond, flood-elevation tables, the
+          macaque of the &ldquo;monkey selfie&rdquo; case. Two orders discuss{' '}
+          <Link href="/wiki/series/dragon-ball">Dragon Ball</Link>: a 2001 order of the Librarian of
+          Congress on the 1997 royalties, which recounts who held the syndication rights to Dragon
+          Ball Z, and the Copyright Royalty Judges&rsquo; 2013 order on the 2000&ndash;2003
+          royalties, which compares its Nielsen viewing figures with those of Pok&eacute;mon. The
+          script reads both through GovInfo and checks each quotation, docket number and figure
+          against the published text. Snapshot taken {ROYALTY_RETRIEVED} by{' '}
+          <code>scripts/import-royalty-proceedings.ts</code>.
         </p>
 
         <h2 id="court-records">In the federal courts</h2>

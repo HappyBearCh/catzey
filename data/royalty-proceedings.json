@@ -1,0 +1,32 @@
+{
+  "source": "Federal Register, via GovInfo (U.S. Government Publishing Office)",
+  "retrieved": "2026-12-10",
+  "orders": [
+    {
+      "doc": "01-31607",
+      "slugs": [
+        "dragon-ball"
+      ],
+      "date": "2001-12-26",
+      "title": "Distribution of 1993, 1994, 1995, 1996 and 1997 Cable Royalty Funds",
+      "docket": "Docket No. 2000-2 CARP CD 93-97",
+      "citation": "66 FR 66433",
+      "quote": "The CARP determined that Fox Family Worldwide, not Funimation Productions, was the proper syndicator for Dragon Ball Z, and therefore IPG was not entitled to a distribution for this program.",
+      "summary": "In the dispute over the 1997 cable royalties, Independent Producers Group (IPG) claimed Dragon Ball Z for Funimation Productions. The arbitration panel (the CARP) found that Fox Family Worldwide, not Funimation, held the syndication rights, so the program’s share went to the other side, the Motion Picture Association of America’s claimants. The Librarian of Congress’s order recounts this before rejecting the panel’s reports and ordering a new proceeding.",
+      "url": "https://www.federalregister.gov/d/01-31607"
+    },
+    {
+      "doc": "2013-25453",
+      "slugs": [
+        "dragon-ball"
+      ],
+      "date": "2013-10-30",
+      "title": "Distribution of the 2000, 2001, 2002 and 2003 Cable Royalty Funds",
+      "docket": "Docket No. 2008-2 CRB CD 2000-2003 (Phase II)",
+      "citation": "78 FR 64984",
+      "quote": "the MPAA-claimant programs (“Judge Joe Brown” and “Pokémon”) had substantially higher viewership levels than the IPG-claimant programs (“Animal Adventures” and “Dragon Ball Z”) which aired in the same time period",
+      "summary": "Dividing the 2000–2003 cable royalties, the Copyright Royalty Judges rejected IPG’s method of valuing programs by station and time of day, because it ignored how many people watched. One of their examples: a 4:30 p.m. airing of Dragon Ball Z on WPIX (2,898 viewing households by Nielsen’s count, July 30, 2001) and one of Pokémon in the same slot (10,888, February 5, 2001), which IPG’s method valued the same.",
+      "url": "https://www.federalregister.gov/d/2013-25453"
+    }
+  ]
+}

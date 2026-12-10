@@ -17,6 +17,7 @@ import congressionalRecordData from '@/data/congressional-record.json';
 import seattleData from '@/data/seattle-checkouts.json';
 import restoredData from '@/data/restored-copyrights.json';
 import cpscData from '@/data/cpsc-recalls.json';
+import royaltyData from '@/data/royalty-proceedings.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -794,6 +795,27 @@ export const CPSC_RETRIEVED: string = cpscData.retrieved;
 
 export function getCpscRecallsFor(slug: string): CpscRecall[] {
   return CPSC.filter((r) => r.slugs.includes(slug));
+}
+
+// ── Cable-royalty distribution orders (Federal Register, GovInfo) ──────────
+
+export interface RoyaltyProceeding {
+  doc: string;
+  slugs: string[];
+  date: string;
+  title: string;
+  docket: string;
+  citation: string;
+  quote: string;
+  summary: string;
+  url: string;
+}
+
+const ROYALTY = royaltyData.orders as RoyaltyProceeding[];
+export const ROYALTY_RETRIEVED: string = royaltyData.retrieved;
+
+export function getRoyaltyProceedingsFor(slug: string): RoyaltyProceeding[] {
+  return ROYALTY.filter((r) => r.slugs.includes(slug)).sort((a, b) => a.date.localeCompare(b.date));
 }
 
 // ── Restored copyrights (Federal Register, GovInfo) ─────────────────────────
