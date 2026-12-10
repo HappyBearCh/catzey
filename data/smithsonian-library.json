@@ -11,7 +11,8 @@
       "date": null,
       "catalogueTitle": "Hokusai manga. 2-hen, 4-hen, 5-hen, 7-hen, 9-hen, 12-hen",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1073933~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1073923",
@@ -21,7 +22,8 @@
       "date": null,
       "catalogueTitle": "Hokusai manga. Yonhen, gohen",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1073923~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1073959",
@@ -31,7 +33,8 @@
       "date": "dated 1828 and 1878",
       "catalogueTitle": "Denshin kaishu Hokusai manga",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1073959~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_893300",
@@ -41,7 +44,8 @@
       "date": "dated 1828 and 1878",
       "catalogueTitle": "Denshin kaishu Hokusai manga",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!893300~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_892936",
@@ -51,7 +55,8 @@
       "date": "between 1800 and 1850",
       "catalogueTitle": "Hokkei manga : shohen",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!892936~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_892897",
@@ -61,7 +66,8 @@
       "date": "after 1817",
       "catalogueTitle": "Kōrin manga : zen / [Hōkyō Kōrin zō]",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!892897~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_892898",
@@ -71,7 +77,8 @@
       "date": "after 1817",
       "catalogueTitle": "Kōrin manga",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!892898~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_893964",
@@ -81,7 +88,8 @@
       "date": "1881",
       "catalogueTitle": "Kyōsai Manga : shohen / [gakō Kawanabe Dōiku]",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!893964~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1172614",
@@ -91,7 +99,8 @@
       "date": "2022",
       "catalogueTitle": "Comics and the origins of manga : a revisionist history / Eike Exner",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1172614~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1177166",
@@ -101,7 +110,8 @@
       "date": "2025",
       "catalogueTitle": "Japan's manga revolution : from painted scrolls to comic books, 1680-1920 / Andreas Marks",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1177166~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1178100",
@@ -111,7 +121,8 @@
       "date": "2025",
       "catalogueTitle": "Manga : a new history of Japanese comics",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1178100~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1163827",
@@ -123,7 +134,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1163827~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_865526",
@@ -133,7 +145,8 @@
       "date": "2004",
       "catalogueTitle": "Manga : sixty years of Japanese comics / Paul Gravett",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!865526~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_869678",
@@ -143,7 +156,8 @@
       "date": "2006",
       "catalogueTitle": "Manga from the floating world : comicbook culture and the kibyōshi of Edo Japan / Adam L. Kern",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!869678~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_859971",
@@ -153,7 +167,8 @@
       "date": "2003",
       "catalogueTitle": "Crazy pictures : the beginnings of Manga in Japanese art = Kyōga",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!859971~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_838509",
@@ -163,7 +178,8 @@
       "date": "2006",
       "catalogueTitle": "Reading manga : local and global perceptions of Japanese comics / Jaqueline Berndt, Steffi Richter (eds.)",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!838509~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1021833",
@@ -173,7 +189,8 @@
       "date": "2013",
       "catalogueTitle": "Manga and the representation of Japanese history / edited by Roman Rosenbaum",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1021833~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1178094",
@@ -183,7 +200,8 @@
       "date": "2015",
       "catalogueTitle": "International perspectives on Shojo and Shojo Manga : the influence of girl culture / edited by Masami Toku",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1178094~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_964750",
@@ -193,7 +211,8 @@
       "date": "2010",
       "catalogueTitle": "Traditional monster imagery in manga, anime and Japanese cinema / Zilia Papp",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!964750~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1042080",
@@ -203,7 +222,8 @@
       "date": "2006",
       "catalogueTitle": "Mechademia",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1042080~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_830172",
@@ -213,7 +233,8 @@
       "date": "2007",
       "catalogueTitle": "Hokusai, first manga master / text by Jocelyn Bouquillard and Christophe Marquet ; translated from the French by Liz Nash",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!830172~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1077567",
@@ -223,7 +244,8 @@
       "date": "2016",
       "catalogueTitle": "Hokusai's lost manga / Sarah E. Thompson",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1077567~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1029182",
@@ -233,7 +255,8 @@
       "date": "2014",
       "catalogueTitle": "Hokusai manga : Nihon manga no genten / Shimizu Isao",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1029182~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1145749",
@@ -243,7 +266,8 @@
       "date": "2019",
       "catalogueTitle": "Manga the Citi exhibition edited by Nicole Coolidge Rousmaniere and Matsuba Ryoko",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1145749~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1178248",
@@ -261,7 +285,8 @@
         "mari-yamazaki",
         "rumiko-takahashi",
         "tetsuya-chiba"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_847222",
@@ -273,7 +298,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!847222~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_843646",
@@ -283,7 +309,8 @@
       "date": "1997",
       "catalogueTitle": "Shōjo manga no sekai ten / [kikaku seisaku Dai Nihon Insatsu Kabushiki Kaisha, Kabushiki Kaisha Dī Sukuea, Kabushiki Kaisha Āto Puranningu Rei]",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!843646~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_990857",
@@ -295,7 +322,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!990857~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_968616",
@@ -307,6 +335,9 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!968616~!0#focus",
       "creators": [
         "osamu-tezuka"
+      ],
+      "series": [
+        "buddha"
       ]
     },
     {
@@ -319,7 +350,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!846343~!0#focus",
       "creators": [
         "akira-toriyama"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_958735",
@@ -331,7 +363,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!958735~!0#focus",
       "creators": [
         "shigeru-mizuki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_843824",
@@ -341,7 +374,8 @@
       "date": "1998",
       "catalogueTitle": "Manga bakananoda Akatsuka Fujio ten : shutten sakuhin zuroku / [kōsei shippitsu Watabiki Masami",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!843824~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_1161051",
@@ -353,6 +387,20 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1161051~!0#focus",
       "creators": [
         "hayao-miyazaki"
+      ],
+      "series": []
+    },
+    {
+      "id": "siris_sil_854458",
+      "kind": "study",
+      "title": "Anime from Akira to Princess Mononoke: Experiencing Contemporary Japanese Animation",
+      "by": "Susan J. Napier",
+      "date": "2001",
+      "catalogueTitle": "Anime from Akira to Princess Mononoke : experiencing contemporary Japanese animation / Susan J. Napier",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!854458~!0#focus",
+      "creators": [],
+      "series": [
+        "akira"
       ]
     },
     {
@@ -365,7 +413,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!851710~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_451696",
@@ -377,7 +426,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!451696~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_846292",
@@ -389,7 +439,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!846292~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_848959",
@@ -401,7 +452,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!848959~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_854304",
@@ -413,7 +465,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!854304~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_913075",
@@ -425,7 +478,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!913075~!0#focus",
       "creators": [
         "osamu-tezuka"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_1170796",
@@ -437,7 +491,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1170796~!0#focus",
       "creators": [
         "hayao-miyazaki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_1170797",
@@ -449,7 +504,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1170797~!0#focus",
       "creators": [
         "hayao-miyazaki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_1171225",
@@ -461,7 +517,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1171225~!0#focus",
       "creators": [
         "hayao-miyazaki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_1048090",
@@ -473,7 +530,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1048090~!0#focus",
       "creators": [
         "hayao-miyazaki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_844282",
@@ -485,7 +543,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!844282~!0#focus",
       "creators": [
         "shigeru-mizuki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_868730",
@@ -497,7 +556,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!868730~!0#focus",
       "creators": [
         "shigeru-mizuki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_848161",
@@ -509,7 +569,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!848161~!0#focus",
       "creators": [
         "shigeru-mizuki"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_1017528",
@@ -521,7 +582,8 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1017528~!0#focus",
       "creators": [
         "fujiko-f-fujio"
-      ]
+      ],
+      "series": []
     },
     {
       "id": "siris_sil_1168532",
@@ -531,7 +593,8 @@
       "date": "2024",
       "catalogueTitle": "Giga Town : the guide to manga iconography! / Fumiyo Kouno ; translator: Ko Ransom",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1168532~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_560888",
@@ -541,7 +604,8 @@
       "date": "1999",
       "catalogueTitle": "The four immigrants manga a Japanese experience in San Francisco, 1904-1924 Henry (Yoshitaka) Kiyama ; translated with an introduction and notes by Frederik L. Schodt",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!560888~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_877742",
@@ -551,7 +615,8 @@
       "date": "1991",
       "catalogueTitle": "Kitazawa Rakuten / [kikaku henshū Ōmiya-shi Kikakubu Kokusai Bunkaka] = Kitazawa Rakuten, founder of the modern Japanese cartoon / [planned and edited by International and Cultural Section, Planning Department, City of Omiya]",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!877742~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_846904",
@@ -561,7 +626,8 @@
       "date": "1997",
       "catalogueTitle": "Okamoto Ippei ten : botsugo 50-nen : gendai manga no paioʼnia / [henshū Asahi Shinbunsha Bunka Kikakukyoku, Kawasaki-shi Shimin Myūjiamu]",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!846904~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_850877",
@@ -571,7 +637,8 @@
       "date": "1999",
       "catalogueTitle": "Zusetsu manga no rekishi / Shimizu Isao",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!850877~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     },
     {
       "id": "siris_sil_892284",
@@ -581,7 +648,8 @@
       "date": "1997",
       "catalogueTitle": "Edo mangabon no sekai / Yumoto Kōichi hen",
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!892284~!0#focus",
-      "creators": []
+      "creators": [],
+      "series": []
     }
   ]
 }

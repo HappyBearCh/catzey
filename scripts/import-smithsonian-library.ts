@@ -17,6 +17,10 @@
  * humor. A keyword alone also finds manganese, the Manga region of Niger and
  * the Douala Manga Bell family, so nothing is taken without being listed here.
  *
+ * Series: a pick may name a series of ours, but only when the record's own
+ * title names it; `series` maps each slug to the words of the catalogue title
+ * that do, and the import fails if they are not there.
+ *
  * Creators: a record that names one of this site's creators — as author or as
  * subject — in the Library of Congress form this site already matched for them
  * (data/loc-authorities.json) is linked to that creator.
@@ -38,7 +42,7 @@ type Kind = 'printed' | 'study';
  * written out; a record whose date field is a cataloguing placeholder is left
  * undated.
  */
-const PICKS: Record<string, { kind: Kind; title?: string; by?: string; date?: string | null; creators?: string[] }> = {
+const PICKS: Record<string, { kind: Kind; title?: string; by?: string; date?: string | null; creators?: string[]; series?: Record<string, string> }> = {
   // The word before comics: picture books printed under the title "manga".
   siris_sil_1073933: { kind: 'printed', title: 'Hokusai manga, volumes 2, 4, 5, 7, 9 and 12', by: 'Katsushika Hokusai', date: null },
   siris_sil_1073923: { kind: 'printed', title: 'Hokusai manga, volumes 4 and 5', by: 'Katsushika Hokusai', date: null },
@@ -72,11 +76,12 @@ const PICKS: Record<string, { kind: Kind; title?: string; by?: string; date?: st
   siris_sil_843646: { kind: 'study', title: 'Shōjo manga no sekai ten', by: 'exhibition catalogue' },
   // Single creators.
   siris_sil_990857: { kind: 'study', title: 'God of Comics: Osamu Tezuka and the Creation of Post-World War II Manga', by: 'Natsu Onoda Power' },
-  siris_sil_968616: { kind: 'study', title: 'Tezuka Osamu no Budda ten — Buddha: The Story in Manga and Art', by: 'exhibition catalogue' },
+  siris_sil_968616: { kind: 'study', title: 'Tezuka Osamu no Budda ten — Buddha: The Story in Manga and Art', by: 'exhibition catalogue', series: { buddha: 'Buddha : the story in manga' } },
   siris_sil_846343: { kind: 'study', title: 'Toriyama Akira no sekai — Akira Toriyama Exhibition', by: 'exhibition catalogue' },
   siris_sil_958735: { kind: 'study', title: 'Ō (oh!) Mizuki Shigeru ten', by: 'exhibition catalogue' },
   siris_sil_843824: { kind: 'study', title: 'Manga bakananoda: Akatsuka Fujio ten', by: 'exhibition catalogue' },
   siris_sil_1161051: { kind: 'study', title: 'Miyazakiworld: A Life in Art', by: 'Susan Napier' },
+  siris_sil_854458: { kind: 'study', title: 'Anime from Akira to Princess Mononoke: Experiencing Contemporary Japanese Animation', by: 'Susan J. Napier', series: { akira: 'Anime from Akira' } },
   // More on single creators, found through the Smithsonian's search API by
   // each creator's name and kept where the record gives the creator as
   // author or subject. Left out: namesakes (a painter Chiba Tetsuya, an
@@ -126,6 +131,8 @@ export interface LibraryBook {
   link: string;
   /** This site's creators the record names, as author or as subject. */
   creators: string[];
+  /** This site's series the record's title names. */
+  series: string[];
 }
 
 const decode = (s: string) =>
@@ -188,7 +195,10 @@ async function main() {
           catalogueTitle: decode(d.title?.content ?? ''),
           link: d.record_link ?? `https://siris-libraries.si.edu/ipac20/ipac.jsp?uri=full=3100001~!${d.record_ID.replace('siris_sil_', '')}~!0`,
           creators: [...new Set([...creators, ...(pick.creators ?? [])])],
+          series: Object.keys(pick.series ?? {}),
         });
+        for (const [slug, words] of Object.entries(pick.series ?? {}))
+          if (!decode(d.title?.content ?? '').includes(words)) throw new Error(`${d.record_ID}: title does not name ${slug}`);
       }
     }
   }

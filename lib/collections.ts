@@ -414,6 +414,8 @@ export interface LibraryBook {
   link: string;
   /** This site's creators the record names, as author or as subject. */
   creators: string[];
+  /** This site's series the record's own title names. */
+  series: string[];
 }
 
 const BOOKS = libraryData.books as LibraryBook[];
@@ -427,6 +429,11 @@ export function getLibraryBooks(kind?: LibraryBook['kind']): LibraryBook[] {
 /** Books whose catalogue record names this creator, author or subject. */
 export function getLibraryBooksForCreator(slug: string): LibraryBook[] {
   return BOOKS.filter((b) => b.creators.includes(slug));
+}
+
+/** Books whose catalogue title names this series. */
+export function getLibraryBooksForSeries(slug: string): LibraryBook[] {
+  return BOOKS.filter((b) => b.series.includes(slug));
 }
 
 // ── Characters with their own heading ────────────────────────────────────────

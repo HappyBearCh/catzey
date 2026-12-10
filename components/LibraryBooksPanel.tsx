@@ -1,12 +1,21 @@
 import Link from 'next/link';
-import { getLibraryBooksForCreator } from '@/lib/collections';
+import { getLibraryBooksForCreator, getLibraryBooksForSeries } from '@/lib/collections';
 
 /**
  * Books in the Smithsonian Libraries whose catalogue record names this
- * creator — as author or as subject. Renders nothing when there are none.
+ * creator — as author or as subject — or whose title names this series.
+ * Renders nothing when there are none.
  */
-export function LibraryBooksPanel({ slug, className = '' }: { slug: string; className?: string }) {
-  const books = getLibraryBooksForCreator(slug);
+export function LibraryBooksPanel({
+  slug,
+  of = 'creator',
+  className = '',
+}: {
+  slug: string;
+  of?: 'creator' | 'series';
+  className?: string;
+}) {
+  const books = of === 'series' ? getLibraryBooksForSeries(slug) : getLibraryBooksForCreator(slug);
   if (books.length === 0) return null;
   return (
     <section className={`manga-panel p-4 sm:p-5 ${className}`} aria-labelledby="smithsonian-books">
@@ -26,7 +35,9 @@ export function LibraryBooksPanel({ slug, className = '' }: { slug: string; clas
         ))}
       </ul>
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        Catalogue records that name this creator as author or subject.{' '}
+        {of === 'series'
+          ? 'Catalogue records whose title names this series.'
+          : 'Catalogue records that name this creator as author or subject.'}{' '}
         <Link href="/collections/books" className="underline decoration-dotted hover:text-gold">
           More books on manga in the Smithsonian Libraries
         </Link>

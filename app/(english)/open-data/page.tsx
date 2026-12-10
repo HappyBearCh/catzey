@@ -581,7 +581,11 @@ export default async function OpenDataPage() {
           <Link href="/collections/books">Manga on the shelves</Link>. A record that names one of
           our creators, as author or subject, in the form the Library of Congress gives that
           creator&rsquo;s name is linked from the creator&rsquo;s page — {booksWithCreators} of
-          them do. Titles are ours to tidy; everything else is as catalogued. Snapshot taken{' '}
+          them do. Two whose own title names a series are shown on that series&rsquo; page too:
+          the catalogue of a Tezuka exhibition on <Link href="/wiki/series/buddha">Buddha</Link>, and
+          Susan J. Napier&rsquo;s <em>Anime from Akira to Princess Mononoke</em> on{' '}
+          <Link href="/wiki/series/akira">Akira</Link>. Titles are ours to tidy; everything else is
+          as catalogued. Snapshot taken{' '}
           {LIBRARY_RETRIEVED} by <code>scripts/import-smithsonian-library.ts</code>.
         </p>
         <p>

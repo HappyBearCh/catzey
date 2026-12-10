@@ -23,6 +23,7 @@ import { CongressionalRecordPanel } from '@/components/CongressionalRecordPanel'
 import { RestoredCopyrightsPanel } from '@/components/RestoredCopyrightsPanel';
 import { CpscRecallsPanel } from '@/components/CpscRecallsPanel';
 import { RoyaltyProceedingsPanel } from '@/components/RoyaltyProceedingsPanel';
+import { LibraryBooksPanel } from '@/components/LibraryBooksPanel';
 import { SeattleCheckoutsPanel } from '@/components/SeattleCheckoutsPanel';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
@@ -375,6 +376,7 @@ export default async function WorkPage({ params }: Props) {
       <SeattleCheckoutsPanel slug={work.slug} className="mt-6" />
       <CopyrightRecordsPanel slug={work.slug} className="mt-6" />
       <SmithsonianObjectsPanel slug={work.slug} className="mt-6" />
+      <LibraryBooksPanel slug={work.slug} of="series" className="mt-6" />
       <CongressionalRecordPanel slug={work.slug} className="mt-6" />
       <RestoredCopyrightsPanel slug={work.slug} className="mt-6" />
       <CpscRecallsPanel slug={work.slug} className="mt-6" />
