@@ -1,6 +1,6 @@
 {
   "source": "GovInfo, Congressional Record (CREC)",
-  "retrieved": "2026-12-09",
+  "retrieved": "2026-12-10",
   "passages": [
     {
       "granule": "CREC-2021-11-17-pt1-PgH6336",
@@ -16,6 +16,20 @@
         "So the resolution was agreed to."
       ],
       "url": "https://www.govinfo.gov/app/details/CREC-2021-11-17/CREC-2021-11-17-pt1-PgH6336"
+    },
+    {
+      "granule": "CREC-2006-12-05-pt1-PgS11184",
+      "slug": "yu-gi-oh",
+      "date": "2006-12-05",
+      "title": "TRAILVIEW SCHOOL, MORA, MINNESOTA",
+      "citation": "Volume 152, Issue 132, page S11184",
+      "summary": "Senator Mark Dayton of Minnesota honored Trailview School in Mora, Minnesota, ahead of its Award for Excellence in Education. Among the after-school programs the tribute lists, all suggested by the students, is a club for the Yu-Gi-Oh card game.",
+      "quotes": [
+        "Mr. DAYTON. Mr. President, today I honor Trailview School, in Mora, MN",
+        "Trailview School's afterschool programs were all suggested by the students",
+        "chess club, Yu-Gi-Oh card club, quilt making"
+      ],
+      "url": "https://www.govinfo.gov/app/details/CREC-2006-12-05/CREC-2006-12-05-pt1-PgS11184"
     }
   ]
 }

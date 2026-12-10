@@ -754,8 +754,13 @@ export default async function OpenDataPage() {
           school&rsquo;s anime club. One names a series: the
           House&rsquo;s debate of 17 November 2021 on censuring Representative Paul Gosar, in which a
           letter entered into the Record describes a video edited from the opening credits of{' '}
-          <Link href="/wiki/series/attack-on-titan">Attack on Titan</Link>. It appears on that page
-          with the Record&rsquo;s words, which the script checks against the text. Snapshot taken{' '}
+          <Link href="/wiki/series/attack-on-titan">Attack on Titan</Link>. We then searched for
+          every distinctive series title. Nearly all hits are other things — Motorola&rsquo;s
+          DragonBall microprocessor, a San Jose gala called the Dragon Ball, the everyday a slam dunk — but a 2006ldquo;slam dunka slam dunk — but a 2006rdquo; — but a 2006
+          Senate tribute to a school in Mora, Minnesota, lists a{' '}
+          <Link href="/wiki/series/yu-gi-oh">Yu-Gi-Oh</Link> card club among its after-school
+          programs. Each appears on its series page with the Record&rsquo;s words, which the script
+          checks against the text. Snapshot taken{' '}
           {CREC_RETRIEVED} by <code>scripts/import-congressional-record.ts</code>.
         </p>
 

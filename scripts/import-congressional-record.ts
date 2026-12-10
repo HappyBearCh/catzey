@@ -52,6 +52,18 @@ const PICKS: {
       'So the resolution was agreed to.',
     ],
   },
+  {
+    granule: 'CREC-2006-12-05-pt1-PgS11184',
+    also: [],
+    slug: 'yu-gi-oh',
+    summary:
+      'Senator Mark Dayton of Minnesota honored Trailview School in Mora, Minnesota, ahead of its Award for Excellence in Education. Among the after-school programs the tribute lists, all suggested by the students, is a club for the Yu-Gi-Oh card game.',
+    quotes: [
+      'Mr. DAYTON. Mr. President, today I honor Trailview School, in Mora, MN',
+      "Trailview School's afterschool programs were all suggested by the students",
+      'chess club, Yu-Gi-Oh card club, quilt making',
+    ],
+  },
 ];
 
 export interface CongressionalRecordPassage {
