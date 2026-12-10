@@ -38,7 +38,7 @@ type Kind = 'printed' | 'study';
  * written out; a record whose date field is a cataloguing placeholder is left
  * undated.
  */
-const PICKS: Record<string, { kind: Kind; title?: string; by?: string; date?: string | null }> = {
+const PICKS: Record<string, { kind: Kind; title?: string; by?: string; date?: string | null; creators?: string[] }> = {
   // The word before comics: picture books printed under the title "manga".
   siris_sil_1073933: { kind: 'printed', title: 'Hokusai manga, volumes 2, 4, 5, 7, 9 and 12', by: 'Katsushika Hokusai', date: null },
   siris_sil_1073923: { kind: 'printed', title: 'Hokusai manga, volumes 4 and 5', by: 'Katsushika Hokusai', date: null },
@@ -77,6 +77,26 @@ const PICKS: Record<string, { kind: Kind; title?: string; by?: string; date?: st
   siris_sil_958735: { kind: 'study', title: 'Ō (oh!) Mizuki Shigeru ten', by: 'exhibition catalogue' },
   siris_sil_843824: { kind: 'study', title: 'Manga bakananoda: Akatsuka Fujio ten', by: 'exhibition catalogue' },
   siris_sil_1161051: { kind: 'study', title: 'Miyazakiworld: A Life in Art', by: 'Susan Napier' },
+  // More on single creators, found through the Smithsonian's search API by
+  // each creator's name and kept where the record gives the creator as
+  // author or subject. Left out: namesakes (a painter Chiba Tetsuya, an
+  // architecture critic Ito Junji, a paleontologist Nakazawa Keiji) and
+  // general books that only mention a creator.
+  siris_sil_851710: { kind: 'study', title: 'Tezuka Osamu zenshi: sono sugao to gyōseki', by: 'Osamu Tezuka, with Tezuka Productions and Akita Shoten' },
+  siris_sil_451696: { kind: 'study', title: 'Tezuka Osamu ten — Osamu Tezuka', by: 'exhibition catalogue, National Museum of Modern Art, Tokyo' },
+  siris_sil_846292: { kind: 'study', title: 'Tezuka Osamu kako to mirai no imēji ten', by: 'exhibition catalogue' },
+  siris_sil_848959: { kind: 'study', title: 'Tezuka Osamu: Boku wa mangaka', by: 'Osamu Tezuka' },
+  siris_sil_854304: { kind: 'study', title: 'Tezuka Osamu no kimyō na shiryō', by: 'Noguchi Fumio' },
+  siris_sil_913075: { kind: 'study', title: 'Bokura ga aishita Tezuka Osamu', by: 'Nikaidō Reito' },
+  siris_sil_1170796: { kind: 'study', title: 'Starting Point: 1979–1996', by: 'Hayao Miyazaki; translated by Beth Cary and Frederik L. Schodt' },
+  siris_sil_1170797: { kind: 'study', title: 'Turning Point: 1997–2008', by: 'Hayao Miyazaki; translated by Beth Cary and Frederik L. Schodt' },
+  siris_sil_1171225: { kind: 'study', title: 'Studio Ghibli: The Films of Hayao Miyazaki & Isao Takahata', by: 'Colin Odell and Michelle Le Blanc' },
+  siris_sil_1048090: { kind: 'study', title: 'Miyazaki Hayao ron: kamigami to kodomotachi no monogatari', by: 'Sugita Shunsuke' },
+  siris_sil_844282: { kind: 'study', title: 'Mizuki Shigeru to sekai no yōkai ten', by: 'exhibition catalogue' },
+  siris_sil_868730: { kind: 'study', title: 'Mizuki Shigeru no Nihon yōkai meguri', by: 'Shigeru Mizuki' },
+  siris_sil_848161: { kind: 'study', title: 'Mizuki Shigeru to Nihon no yōkai', by: 'exhibition catalogue' },
+  // Catalogued under his own name, Fujimoto Hiroshi (1933–1996).
+  siris_sil_1017528: { kind: 'study', title: 'Fujiko F. Fujio no sekai', by: 'exhibition catalogue', creators: ['fujiko-f-fujio'] },
   siris_sil_1168532: { kind: 'study', title: 'Giga Town: The Guide to Manga Iconography!', by: 'Fumiyo Kouno; translated by Ko Ransom' },
   // Before the postwar boom.
   siris_sil_560888: { kind: 'study', title: 'The Four Immigrants Manga: A Japanese Experience in San Francisco, 1904–1924', by: 'Henry (Yoshitaka) Kiyama; translated by Frederik L. Schodt' },
@@ -167,7 +187,7 @@ async function main() {
           date: pick.date !== undefined ? pick.date : year,
           catalogueTitle: decode(d.title?.content ?? ''),
           link: d.record_link ?? `https://siris-libraries.si.edu/ipac20/ipac.jsp?uri=full=3100001~!${d.record_ID.replace('siris_sil_', '')}~!0`,
-          creators: [...new Set(creators)],
+          creators: [...new Set([...creators, ...(pick.creators ?? [])])],
         });
       }
     }

@@ -1,7 +1,7 @@
 {
   "source": "Smithsonian Open Access — Smithsonian Libraries and Archives catalogue records",
   "licence": "CC0",
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-10",
   "books": [
     {
       "id": "siris_sil_1073933",
@@ -353,6 +353,174 @@
       "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1161051~!0#focus",
       "creators": [
         "hayao-miyazaki"
+      ]
+    },
+    {
+      "id": "siris_sil_851710",
+      "kind": "study",
+      "title": "Tezuka Osamu zenshi: sono sugao to gyōseki",
+      "by": "Osamu Tezuka, with Tezuka Productions and Akita Shoten",
+      "date": "1998",
+      "catalogueTitle": "Tezuka Osamu zenshi : sono sugao to gyōseki / Osamu Tezuka ; [Tezuka Purodakushon, Akita Shoten kyōdō henshū]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!851710~!0#focus",
+      "creators": [
+        "osamu-tezuka"
+      ]
+    },
+    {
+      "id": "siris_sil_451696",
+      "kind": "study",
+      "title": "Tezuka Osamu ten — Osamu Tezuka",
+      "by": "exhibition catalogue, National Museum of Modern Art, Tokyo",
+      "date": "1990",
+      "catalogueTitle": "Tezuka Osamu ten = Osamu Tezuka / [henshū Tōkyō Kokuritsu Kindai Bijutsukan]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!451696~!0#focus",
+      "creators": [
+        "osamu-tezuka"
+      ]
+    },
+    {
+      "id": "siris_sil_846292",
+      "kind": "study",
+      "title": "Tezuka Osamu kako to mirai no imēji ten",
+      "by": "exhibition catalogue",
+      "date": "1995",
+      "catalogueTitle": "Tezuka Osamu kako to mirai no imēji ten",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!846292~!0#focus",
+      "creators": [
+        "osamu-tezuka"
+      ]
+    },
+    {
+      "id": "siris_sil_848959",
+      "kind": "study",
+      "title": "Tezuka Osamu: Boku wa mangaka",
+      "by": "Osamu Tezuka",
+      "date": "1999",
+      "catalogueTitle": "Tezuka Osamu : Boku wa mangaka / [chosha Tezuka Osamu]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!848959~!0#focus",
+      "creators": [
+        "osamu-tezuka"
+      ]
+    },
+    {
+      "id": "siris_sil_854304",
+      "kind": "study",
+      "title": "Tezuka Osamu no kimyō na shiryō",
+      "by": "Noguchi Fumio",
+      "date": "2002",
+      "catalogueTitle": "Tezuka Osamu no kimyō na shiryō / Noguchi Fumio",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!854304~!0#focus",
+      "creators": [
+        "osamu-tezuka"
+      ]
+    },
+    {
+      "id": "siris_sil_913075",
+      "kind": "study",
+      "title": "Bokura ga aishita Tezuka Osamu",
+      "by": "Nikaidō Reito",
+      "date": "2006",
+      "catalogueTitle": "Bokura ga aishita Tezuka Osamu / Nikaido Reito",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!913075~!0#focus",
+      "creators": [
+        "osamu-tezuka"
+      ]
+    },
+    {
+      "id": "siris_sil_1170796",
+      "kind": "study",
+      "title": "Starting Point: 1979–1996",
+      "by": "Hayao Miyazaki; translated by Beth Cary and Frederik L. Schodt",
+      "date": "2009",
+      "catalogueTitle": "Starting point : 1979-1996 / Hayao Miyazaki ; translated by Beth Cary and Frederik L. Schodt",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1170796~!0#focus",
+      "creators": [
+        "hayao-miyazaki"
+      ]
+    },
+    {
+      "id": "siris_sil_1170797",
+      "kind": "study",
+      "title": "Turning Point: 1997–2008",
+      "by": "Hayao Miyazaki; translated by Beth Cary and Frederik L. Schodt",
+      "date": "2014",
+      "catalogueTitle": "Turning point : 1997-2008 / Hayao Miyazaki ; translated by Beth Cary and Frederik L. Schodt",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1170797~!0#focus",
+      "creators": [
+        "hayao-miyazaki"
+      ]
+    },
+    {
+      "id": "siris_sil_1171225",
+      "kind": "study",
+      "title": "Studio Ghibli: The Films of Hayao Miyazaki & Isao Takahata",
+      "by": "Colin Odell and Michelle Le Blanc",
+      "date": "2024",
+      "catalogueTitle": "Studio Ghibli : the films of Hayao Miyazaki & Isao Takahata / Colin Odell & Michelle Le Blanc",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1171225~!0#focus",
+      "creators": [
+        "hayao-miyazaki"
+      ]
+    },
+    {
+      "id": "siris_sil_1048090",
+      "kind": "study",
+      "title": "Miyazaki Hayao ron: kamigami to kodomotachi no monogatari",
+      "by": "Sugita Shunsuke",
+      "date": "2014",
+      "catalogueTitle": "Miyazaki Hayao ron kamigami to kodomotachi no monogatari Sugita Shunsuke",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1048090~!0#focus",
+      "creators": [
+        "hayao-miyazaki"
+      ]
+    },
+    {
+      "id": "siris_sil_844282",
+      "kind": "study",
+      "title": "Mizuki Shigeru to sekai no yōkai ten",
+      "by": "exhibition catalogue",
+      "date": "1998",
+      "catalogueTitle": "Mizuki Shigeru to sekai no yōkai ten / [henshū seisaku Pierota]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!844282~!0#focus",
+      "creators": [
+        "shigeru-mizuki"
+      ]
+    },
+    {
+      "id": "siris_sil_868730",
+      "kind": "study",
+      "title": "Mizuki Shigeru no Nihon yōkai meguri",
+      "by": "Shigeru Mizuki",
+      "date": "2001",
+      "catalogueTitle": "Mizuki Shigeru no Nihon yōkai meguri / [chosha Mizuki Shigeru]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!868730~!0#focus",
+      "creators": [
+        "shigeru-mizuki"
+      ]
+    },
+    {
+      "id": "siris_sil_848161",
+      "kind": "study",
+      "title": "Mizuki Shigeru to Nihon no yōkai",
+      "by": "exhibition catalogue",
+      "date": "1993",
+      "catalogueTitle": "Mizuki Shigeru to Nihon no yōkai / [henshū Katarogu Henshū Iinkai]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!848161~!0#focus",
+      "creators": [
+        "shigeru-mizuki"
+      ]
+    },
+    {
+      "id": "siris_sil_1017528",
+      "kind": "study",
+      "title": "Fujiko F. Fujio no sekai",
+      "by": "exhibition catalogue",
+      "date": "1998",
+      "catalogueTitle": "Fujiko F. Fujio no sekai = / [kikaku, henshū Shimoda Mamiko]",
+      "link": "https://siris-libraries.si.edu/ipac20/ipac.jsp?&profile=liball&source=~!silibraries&uri=full=3100001~!1017528~!0#focus",
+      "creators": [
+        "fujiko-f-fujio"
       ]
     },
     {

@@ -567,7 +567,10 @@ export default async function OpenDataPage() {
           {books.length} records by hand — every record that mentions manga was read, because the
           word alone also finds manganese and the Manga region of Niger: {printedBooks} picture
           books printed under the title <em>manga</em> in the Edo and Meiji periods, and the
-          histories and exhibition catalogues of the medium. They are listed on{' '}
+          histories and exhibition catalogues of the medium; and, from a search of the
+          Smithsonian&rsquo;s API for each of our creators by name, books by or about a single
+          creator — those whose record gives the creator as author or subject, with namesakes (a
+          painter, an architecture critic, a paleontologist) left out. They are listed on{' '}
           <Link href="/collections/books">Manga on the shelves</Link>. A record that names one of
           our creators, as author or subject, in the form the Library of Congress gives that
           creator&rsquo;s name is linked from the creator&rsquo;s page — {booksWithCreators} of
