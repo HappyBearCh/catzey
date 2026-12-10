@@ -20,7 +20,7 @@ import { TableOfContents } from '@/components/TableOfContents';
 import { InlineRelated } from '@/components/InlineRelated';
 import { SpoilerActivator } from '@/components/SpoilerActivator';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
-import { extractHeadings, injectHeadingIds, splitHtmlAfterNthParagraph } from '@/lib/headings';
+import { extractHeadings, injectHeadingIds, splitHtmlAfterNthParagraph, decodeEntities } from '@/lib/headings';
 import { linkEntitiesInHtml } from '@/lib/entity-links';
 import { linkReferenceMentions, referencePageFor } from '@/lib/reference-links';
 import { resolveAuthor } from '@/lib/authors';
@@ -499,7 +499,7 @@ export default async function ArticlePage({ params }: Props) {
                 {article.pullQuote && (
                   <blockquote className="my-6 bubble not-prose">
                     <p className="text-lg md:text-xl font-bold text-gray-900 leading-snug italic">
-                      &ldquo;{article.pullQuote}&rdquo;
+                      &ldquo;{decodeEntities(article.pullQuote)}&rdquo;
                     </p>
                   </blockquote>
                 )}
@@ -513,7 +513,7 @@ export default async function ArticlePage({ params }: Props) {
                 {article.pullQuote && (
                   <blockquote className="my-6 bubble not-prose">
                     <p className="text-lg md:text-xl font-bold text-gray-900 leading-snug italic">
-                      &ldquo;{article.pullQuote}&rdquo;
+                      &ldquo;{decodeEntities(article.pullQuote)}&rdquo;
                     </p>
                   </blockquote>
                 )}

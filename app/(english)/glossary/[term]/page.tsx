@@ -214,7 +214,7 @@ export default async function GlossaryTermPage({ params }: Props) {
 
       {related.length > 0 && (
         <section className="mt-10 pt-6 border-t border-site-border">
-          <h2 className="chapter-title text-lg mb-4"><span>Related terms</span></h2>
+          <h2 className="chapter-title text-lg mb-4"><span>Related glossary entries</span></h2>
           <div className="flex flex-wrap gap-2">
             {related.map((r) => (
               <Link

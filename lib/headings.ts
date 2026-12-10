@@ -4,6 +4,27 @@ export interface Heading {
   level: number;
 }
 
+const NAMED: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: '\u00a0',
+  rsquo: '\u2019', lsquo: '\u2018', rdquo: '\u201d', ldquo: '\u201c',
+  mdash: '\u2014', ndash: '\u2013', hellip: '\u2026', eacute: '\u00e9',
+};
+
+/**
+ * Turns HTML character references back into characters, for text that is
+ * taken out of stored HTML and rendered as plain text (which React escapes
+ * again). Unknown named references are left as they are.
+ */
+export function decodeEntities(s: string): string {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) => {
+    if (e[0] === '#') {
+      const code = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return Number.isFinite(code) ? String.fromCodePoint(code) : m;
+    }
+    return NAMED[e.toLowerCase()] ?? m;
+  });
+}
+
 function toId(text: string): string {
   return text
     .replace(/<[^>]+>/g, '')
@@ -18,11 +39,12 @@ export function extractHeadings(html: string): Heading[] {
   const seen = new Map<string, number>();
   return [...html.matchAll(/<h([23])[^>]*>([\s\S]*?)<\/h[23]>/gi)]
     .map(([, level, inner]) => {
-      const text = inner.replace(/<[^>]+>/g, '').trim();
-      const base = toId(text);
+      const raw = inner.replace(/<[^>]+>/g, '').trim();
+      const base = toId(raw);
       const n = (seen.get(base) ?? 0) + 1;
       seen.set(base, n);
-      return { level: parseInt(level), text, id: n === 1 ? base : `${base}-${n}` };
+      // The id keeps being made from the raw text, so it still matches injectHeadingIds.
+      return { level: parseInt(level), text: decodeEntities(raw), id: n === 1 ? base : `${base}-${n}` };
     })
     .filter((h) => h.text.length > 0);
 }
