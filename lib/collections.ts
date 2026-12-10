@@ -417,6 +417,8 @@ export interface LibraryBook {
   creators: string[];
   /** This site's series the record's own title names. */
   series: string[];
+  /** This site's glossary terms the title names as a word. */
+  glossary: string[];
 }
 
 const BOOKS = libraryData.books as LibraryBook[];
@@ -430,6 +432,11 @@ export function getLibraryBooks(kind?: LibraryBook['kind']): LibraryBook[] {
 /** Books whose catalogue record names this creator, author or subject. */
 export function getLibraryBooksForCreator(slug: string): LibraryBook[] {
   return BOOKS.filter((b) => b.creators.includes(slug));
+}
+
+/** Books whose title names this glossary term. */
+export function getLibraryBooksForTerm(slug: string): LibraryBook[] {
+  return BOOKS.filter((b) => b.glossary.includes(slug));
 }
 
 /** Books whose catalogue title names this series. */

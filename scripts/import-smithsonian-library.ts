@@ -21,6 +21,10 @@
  * title names it; `series` maps each slug to the words of the catalogue title
  * that do, and the import fails if they are not there.
  *
+ * Glossary: a book whose title, as given here, names one of our glossary
+ * terms as a word (shōjo, yōkai, mangaka) is linked from that term's page —
+ * every term but "manga" itself, which half the shelf would match.
+ *
  * Creators: a record that names one of this site's creators — as author or as
  * subject — in the Library of Congress form this site already matched for them
  * (data/loc-authorities.json) is linked to that creator.
@@ -133,6 +137,8 @@ export interface LibraryBook {
   creators: string[];
   /** This site's series the record's title names. */
   series: string[];
+  /** This site's glossary terms the title names as a word. */
+  glossary: string[];
 }
 
 const decode = (s: string) =>
@@ -167,6 +173,13 @@ async function main() {
     JSON.parse(fs.readFileSync(path.join(DATA, 'loc-authorities.json'), 'utf8')).authorities as { slug: string; heading: string }[]
   ).map((a) => ({ slug: a.slug, key: fold(a.heading.replace(/,?\s*[\d?]{4}-.*$/, '').replace(/\s*\([^)]*\)/g, '')) }));
 
+  const wordFold = (s: string) => ` ${s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ')} `;
+  const terms = (
+    JSON.parse(fs.readFileSync(path.join(DATA, 'glossary.json'), 'utf8')) as { slug: string; term: string }[]
+  )
+    .filter((t) => t.slug !== 'manga' && t.term.length >= 4)
+    .map((t) => ({ slug: t.slug, key: wordFold(t.term) }));
+
   const found = new Map<string, LibraryBook>();
   const shards = Array.from({ length: 256 }, (_, i) => i.toString(16).padStart(2, '0'));
   for (let i = 0; i < shards.length; i += 16) {
@@ -196,12 +209,15 @@ async function main() {
           link: d.record_link ?? `https://siris-libraries.si.edu/ipac20/ipac.jsp?uri=full=3100001~!${d.record_ID.replace('siris_sil_', '')}~!0`,
           creators: [...new Set([...creators, ...(pick.creators ?? [])])],
           series: Object.keys(pick.series ?? {}),
+          glossary: [],
         });
         for (const [slug, words] of Object.entries(pick.series ?? {}))
           if (!decode(d.title?.content ?? '').includes(words)) throw new Error(`${d.record_ID}: title does not name ${slug}`);
       }
     }
   }
+
+  for (const b of found.values()) b.glossary = terms.filter((t) => wordFold(b.title).includes(t.key)).map((t) => t.slug);
 
   const missing = Object.keys(PICKS).filter((id) => !found.has(id));
   const order = Object.keys(PICKS);
