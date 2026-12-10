@@ -31,6 +31,7 @@ import {
   RESTORED_RETRIEVED,
   CPSC_RETRIEVED,
   ROYALTY_RETRIEVED,
+  EXHIBITIONS_RETRIEVED,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
   getAllWikidataCreatorAwards,
@@ -807,6 +808,24 @@ export default async function OpenDataPage() {
           script reads both through GovInfo and checks each quotation, docket number and figure
           against the published text. Snapshot taken {ROYALTY_RETRIEVED} by{' '}
           <code>scripts/import-royalty-proceedings.ts</code>.
+        </p>
+
+        <h2 id="exhibition-notices">Exhibitions lent from abroad</h2>
+        <p>
+          Works lent from abroad for an exhibition in the United States are protected from seizure
+          once the State Department has determined that they are culturally significant and that
+          showing them is in the national interest, and has published the determination in the
+          Federal Register. We searched the State Department&rsquo;s notices for manga, anime,
+          ukiyo-e and the painters our collection groups name. Four name such an exhibition: three
+          of Hokusai — at the Smithsonian&rsquo;s Sackler Gallery in 2006, and, in notices of 2023
+          and 2025, from the British Museum at the Bowers Museum and at the Cleve Carney Museum of
+          Art — shown with{' '}
+          <Link href="/collections/hokusai">his pictures</Link>, and <em>Inventing Utamaro</em> at
+          the Sackler in 2017, shown with{' '}
+          <Link href="/collections/actors-and-beauties">the actors and beauties</Link>. The script
+          reads each notice through GovInfo and checks the exhibition&rsquo;s title, venue and dates
+          against it. Snapshot taken {EXHIBITIONS_RETRIEVED} by{' '}
+          <code>scripts/import-exhibition-notices.ts</code>.
         </p>
 
         <h2 id="court-records">In the federal courts</h2>

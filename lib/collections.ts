@@ -18,6 +18,7 @@ import seattleData from '@/data/seattle-checkouts.json';
 import restoredData from '@/data/restored-copyrights.json';
 import cpscData from '@/data/cpsc-recalls.json';
 import royaltyData from '@/data/royalty-proceedings.json';
+import exhibitionData from '@/data/exhibition-notices.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -802,6 +803,26 @@ export const CPSC_RETRIEVED: string = cpscData.retrieved;
 
 export function getCpscRecallsFor(slug: string): CpscRecall[] {
   return CPSC.filter((r) => r.slugs.includes(slug));
+}
+
+// ── Exhibitions lent from abroad (State Department notices) ─────────────────
+
+export interface ExhibitionNotice {
+  doc: string;
+  group: string;
+  date: string;
+  exhibition: string;
+  venue: string;
+  dates: string | null;
+  citation: string;
+  url: string;
+}
+
+const EXHIBITIONS = exhibitionData.notices as ExhibitionNotice[];
+export const EXHIBITIONS_RETRIEVED: string = exhibitionData.retrieved;
+
+export function getExhibitionNoticesFor(group: string): ExhibitionNotice[] {
+  return EXHIBITIONS.filter((e) => e.group === group);
 }
 
 // ── Cable-royalty distribution orders (Federal Register, GovInfo) ──────────

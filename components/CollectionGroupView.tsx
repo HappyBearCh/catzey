@@ -3,6 +3,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CollectionObjectCard } from '@/components/CollectionObjectCard';
 import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
+import { ExhibitionNoticesPanel } from '@/components/ExhibitionNoticesPanel';
 import {
   COLLECTION_GROUPS,
   COLLECTION_PAGE_SIZE,
@@ -145,6 +146,7 @@ export function CollectionGroupView({ g, page }: { g: CollectionGroup; page: num
 
       {pager}
 
+      {page === 1 && <ExhibitionNoticesPanel group={g.slug} className="max-w-reading mx-auto mt-10" />}
       {page === 1 && <EricStudiesPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-10" />}
       {page === 1 && <NehGrantsPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-6" />}
 
