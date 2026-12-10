@@ -1,0 +1,34 @@
+{
+  "source": "GovInfo, Congressional Hearings (CHRG)",
+  "retrieved": "2026-12-10",
+  "hearings": [
+    {
+      "pkg": "CHRG-108hhrg87450",
+      "slug": "yu-gi-oh",
+      "date": "2003-03-27",
+      "title": "ONDCP Reauthorization: The National Youth Anti-Drug Media Campaign",
+      "committee": "Subcommittee on Criminal Justice, Drug Policy and Human Resources",
+      "serial": "Serial No. 108-17",
+      "summary": "At a House hearing on the National Youth Anti-Drug Media Campaign, Representative Bell asked how long the campaign’s research on what children think stays current, by way of a seven-year-old at home who had moved from Pokémon to Yu-Gi-Oh. The president of the Partnership for a Drug Free America answered that the Partnership has to keep gathering data and making new advertising.",
+      "quotes": [
+        "We started with Pokemon and now we are on to YuGiOh.",
+        "Pokemon is so over.",
+        "the characters with YuGiOh are much more difficult"
+      ],
+      "url": "https://www.govinfo.gov/app/details/CHRG-108hhrg87450"
+    },
+    {
+      "pkg": "CHRG-114hhrg20751",
+      "slug": "doraemon",
+      "date": "2016-07-14",
+      "title": "Hope Deferred: Securing Enforcement of the Goldman Act to Return Abducted American Children",
+      "committee": "Subcommittee on Africa, Global Health, Global Human Rights, and International Organizations",
+      "serial": "Serial No. 114-223",
+      "summary": "At a House hearing on enforcing the law meant to return American children abducted abroad, a father whose children had been taken to Japan read a letter to them describing their rooms as they had left them — among the things kept, the Doraemon comics on the bookshelf.",
+      "quotes": [
+        "the bookshelf that holds all the Doraemon comic books you've read several times"
+      ],
+      "url": "https://www.govinfo.gov/app/details/CHRG-114hhrg20751"
+    }
+  ]
+}

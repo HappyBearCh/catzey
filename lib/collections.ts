@@ -15,10 +15,10 @@ import copyrightData from '@/data/copyright-records.json';
 import smithsonianObjectsData from '@/data/smithsonian-objects.json';
 import congressionalRecordData from '@/data/congressional-record.json';
 import seattleData from '@/data/seattle-checkouts.json';
-import restoredData from '@/data/restored-copyrights.json';
 import cpscData from '@/data/cpsc-recalls.json';
 import royaltyData from '@/data/royalty-proceedings.json';
 import exhibitionData from '@/data/exhibition-notices.json';
+import hearingsData from '@/data/congressional-hearings.json';
 import courtData from '@/data/court-records.json';
 import ericData from '@/data/eric-studies.json';
 import pubmedData from '@/data/pubmed-studies.json';
@@ -812,6 +812,27 @@ export function getCpscRecallsFor(slug: string): CpscRecall[] {
   return CPSC.filter((r) => r.slugs.includes(slug));
 }
 
+// ── Congressional hearings (GovInfo CHRG) ───────────────────────────────────
+
+export interface HearingPassage {
+  pkg: string;
+  slug: string;
+  date: string;
+  title: string;
+  committee: string;
+  serial: string;
+  summary: string;
+  quotes: string[];
+  url: string;
+}
+
+const HEARINGS = hearingsData.hearings as HearingPassage[];
+export const HEARINGS_RETRIEVED: string = hearingsData.retrieved;
+
+export function getHearingsFor(slug: string): HearingPassage[] {
+  return HEARINGS.filter((h) => h.slug === slug);
+}
+
 // ── Exhibitions lent from abroad (State Department notices) ─────────────────
 
 export interface ExhibitionNotice {
@@ -851,31 +872,6 @@ export const ROYALTY_RETRIEVED: string = royaltyData.retrieved;
 
 export function getRoyaltyProceedingsFor(slug: string): RoyaltyProceeding[] {
   return ROYALTY.filter((r) => r.slugs.includes(slug)).sort((a, b) => a.date.localeCompare(b.date));
-}
-
-// ── Restored copyrights (Federal Register, GovInfo) ─────────────────────────
-
-export interface RestoredCopyrightNotice {
-  slug: string;
-  filer: string;
-  entries: string[];
-  count: number;
-  summary: string;
-  list: string;
-  date: string;
-  citation: string;
-  url: string;
-}
-
-const RESTORED = restoredData.notices as RestoredCopyrightNotice[];
-export const RESTORED_RETRIEVED: string = restoredData.retrieved;
-
-export function getRestoredCopyrightsFor(slug: string): RestoredCopyrightNotice[] {
-  return RESTORED.filter((n) => n.slug === slug);
-}
-
-export function getAllRestoredCopyrights(): RestoredCopyrightNotice[] {
-  return RESTORED;
 }
 
 // ── The Congressional Record (GovInfo) ──────────────────────────────────────

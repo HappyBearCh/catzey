@@ -13,7 +13,7 @@
  * and licensors. Almost all hits are other things of the same name (a
  * "Vagabond" shrimping vessel, flood-elevation tables for a Beelzebub Road,
  * the "Naruto" of the monkey-selfie lawsuit, the copyright-restoration lists
- * already shown from scripts/import-restored-copyrights.ts). What is left is
+ * already shown from scripts/import-uraa-notices.ts). What is left is
  * two orders on how cable-retransmission royalties were divided among
  * copyright owners, both of which discuss Dragon Ball Z. Neither names
  * another series we have a page for.

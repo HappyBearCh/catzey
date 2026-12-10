@@ -28,9 +28,9 @@ import {
   SEATTLE_RETRIEVED,
   getAllSeattleCheckouts,
   CREC_RETRIEVED,
-  RESTORED_RETRIEVED,
   CPSC_RETRIEVED,
   ROYALTY_RETRIEVED,
+  HEARINGS_RETRIEVED,
   EXHIBITIONS_RETRIEVED,
   WIKIDATA_AWARDS_RETRIEVED,
   getAllWikidataAwards,
@@ -764,24 +764,20 @@ export default async function OpenDataPage() {
           {CREC_RETRIEVED} by <code>scripts/import-congressional-record.ts</code>.
         </p>
 
-        <h2 id="restored-copyrights">Restored copyrights, in the Federal Register</h2>
+        <h2 id="congressional-hearings">In congressional hearings</h2>
         <p>
-          The Uruguay Round Agreements Act restored, on 1 January 1996, U.S. copyright in certain
-          foreign works that had been in the public domain here. Owners who meant to enforce it
-          against people already using a work filed Notices of Intent to Enforce, and the Copyright
-          Office published the notices it processed in lists in the Federal Register; GovInfo holds
-          twelve, from 1996 to 2002. We read all twelve and searched them for every series&rsquo; English and
-          romanized titles and for Japanese studios, publishers and broadcasters. Five series have
-          entries: <Link href="/wiki/series/astro-boy">Astro Boy</Link>, where Tezuka Productions
-          filed for <em>Tetsuwan atom (1952-1968)</em>, the years of the manga, and Mushi Productions
-          for the 1963–1966 anime; the animated films of{' '}
-          <Link href="/wiki/series/phoenix">Phoenix</Link>, <Link href="/wiki/series/touch">Touch</Link>{' '}
-          and <Link href="/wiki/series/lupin-iii">Lupin III</Link>, filed by Toho with others; and{' '}
-          <Link href="/wiki/series/dragon-ball">Dragon Ball</Link>, 31 titles from the anime filed by
-          Toei Animation. The other hits were other works of the same name, such as an H. G. Wells{' '}
-          <em>Phoenix</em>. The script checks that each entry quoted is listed under its filer and
-          records the page. Snapshot taken {RESTORED_RETRIEVED} by{' '}
-          <code>scripts/import-restored-copyrights.ts</code>.
+          GovInfo also publishes the printed transcripts of congressional hearings. We searched them
+          for every series title distinctive enough to search and read every hit; nearly all are
+          other things — the phrase &ldquo;slam dunk&rdquo;, the word &ldquo;berserk&rdquo;. Two name
+          a series. In a 2003 House hearing on the youth anti-drug media campaign, a member asked how
+          long research on what children think stays current, by way of a seven-year-old at home who
+          had moved from Pok&eacute;mon to <Link href="/wiki/series/yu-gi-oh">Yu-Gi-Oh</Link>. In a
+          2016 hearing on children abducted abroad, a father whose children had been taken to Japan
+          read them a letter that mentions their{' '}
+          <Link href="/wiki/series/doraemon">Doraemon</Link> comics; we do not name him. The script
+          checks each quotation, title, committee and serial number against the transcript.
+          Snapshot taken {HEARINGS_RETRIEVED} by{' '}
+          <code>scripts/import-congressional-hearings.ts</code>.
         </p>
 
         <h2 id="cpsc-recalls">In product-safety recalls</h2>
