@@ -149,9 +149,13 @@ export default async function StandaloneGuidePage({ params }: Props) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         <p className="absolute bottom-3 right-3 text-2xs text-white/60">
           Photo by{' '}
-          <a href={guide.heroImage.creditUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-white/90">
-            {guide.heroImage.credit}
-          </a>
+          {guide.heroImage.creditUrl ? (
+            <a href={guide.heroImage.creditUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-white/90">
+              {guide.heroImage.credit}
+            </a>
+          ) : (
+            guide.heroImage.credit
+          )}
           {' '}· {guide.heroImage.license}
         </p>
       </div>
