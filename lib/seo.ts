@@ -53,6 +53,9 @@ export function twitter(input: OgInput = {}): NonNullable<Metadata['twitter']> {
   };
 }
 
+/** The shortest whole-sentence description preferred to a cut one. */
+const SENTENCE_MIN = 100;
+
 // Google renders roughly 155–160 characters of a description and rewrites the
 // snippet itself when the tag runs long, which loses the wording we chose. Trim
 // on a word boundary and keep the sentence readable rather than shipping a
@@ -61,6 +64,11 @@ export function metaDescription(text: string | null | undefined, limit = 158): s
   const clean = (text ?? '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
   if (clean.length <= limit) return clean;
   const cut = clean.slice(0, limit);
+  // A whole sentence reads better than a cut one, if it leaves a full-length
+  // snippet; "No." and "Vol." are not sentence ends.
+  const ends = [...cut.matchAll(/(?<!\b(?:No|Vol|vs|Mr|Dr|St|Jr|ed|eds))[.!?][”"’)]?(?=\s)/g)];
+  const lastEnd = ends.length ? ends[ends.length - 1].index! + ends[ends.length - 1][0].length : -1;
+  if (lastEnd >= SENTENCE_MIN) return cut.slice(0, lastEnd);
   const lastSpace = cut.lastIndexOf(' ');
   return `${cut.slice(0, lastSpace > limit * 0.6 ? lastSpace : limit).replace(/[,;:.\-–—]$/, '')}…`;
 }

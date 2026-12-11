@@ -75,7 +75,7 @@ export default async function GlossaryIndexPage() {
             {letters.map((l) => (
               <a
                 key={l}
-                href={`#letter-${l}`}
+                href={`#letter-${l === "#" ? "other" : l}`}
                 className="w-8 h-8 flex items-center justify-center font-sans text-sm font-medium border-2 border-[rgb(var(--ink-line))] hover:bg-primary hover:text-white hover:border-primary transition-colors rounded-full"
               >
                 {l}
@@ -96,7 +96,7 @@ export default async function GlossaryIndexPage() {
           </div>
 
           {[...groups.entries()].map(([letter, items]) => (
-            <section key={letter} id={`letter-${letter}`} className="mb-10 scroll-mt-24">
+            <section key={letter} id={`letter-${letter === "#" ? "other" : letter}`} className="mb-10 scroll-mt-24">
               <h2 className="chapter-title text-2xl mb-4"><span>{letter}</span></h2>
               <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
                 {items.map((t) => (
