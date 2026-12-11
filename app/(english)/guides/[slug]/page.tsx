@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { markLanguages } from '@/lib/lang';
 import type { Metadata } from 'next';
 import { documentTitle, guideDescription } from '@/lib/seo';
 import { linkReferenceMentions } from '@/lib/reference-links';
@@ -195,7 +196,7 @@ export default async function StandaloneGuidePage({ params }: Props) {
           prose-a:text-primary prose-a:no-underline hover:prose-a:underline
           prose-strong:text-gray-900
           prose-ul:text-gray-700 prose-li:mb-1"
-        dangerouslySetInnerHTML={{ __html: linkReferenceMentions(guide.body, `/guides/${guide.slug}`) }}
+        dangerouslySetInnerHTML={{ __html: markLanguages(linkReferenceMentions(guide.body, `/guides/${guide.slug}`)) }}
       />
 
       <ShelfNeighbours

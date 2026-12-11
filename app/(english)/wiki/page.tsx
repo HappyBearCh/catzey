@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LangText } from '@/lib/lang';
 import Link from 'next/link';
 import { getAllWorks, getAllCreators } from '@/lib/education';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -153,7 +154,7 @@ function Section({ id, title, items }: { id: string; title: string; items: Item[
                     <span className="min-w-0 flex-1 font-display text-lg leading-snug text-ink dark:text-parchment group-hover:text-gold transition-colors">
                       {item.title}
                     </span>
-                    {item.meta && <span className="shrink-0 font-sans text-sm text-ink-muted dark:text-parchment/55">{item.meta}</span>}
+                    {item.meta && <span className="shrink-0 font-sans text-sm text-ink-muted dark:text-parchment/55"><LangText text={item.meta} /></span>}
                   </span>
                   <span className="block mt-0.5 text-sm text-ink-muted dark:text-parchment/65 line-clamp-1">{item.note}</span>
                 </Link>

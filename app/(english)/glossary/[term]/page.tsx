@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LangText } from '@/lib/lang';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import { fullerDescription, bodyProse, splitReading, documentTitle } from '@/lib/seo';
 import Link from 'next/link';
@@ -154,7 +155,7 @@ export default async function GlossaryTermPage({ params }: Props) {
 
       {term.aliases.length > 0 && (
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
-          Also written: {term.aliases.join(', ')}
+          Also written: <LangText text={term.aliases.join(', ')} />
         </p>
       )}
 

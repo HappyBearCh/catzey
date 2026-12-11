@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { LangText } from '@/lib/lang';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SafeImage } from '@/components/SafeImage';
@@ -509,7 +510,7 @@ export default async function ArticlePage({ params }: Props) {
               </>
             ) : (
               <>
-                {paragraphs.slice(0, 3).map((para, i) => <p key={i}>{para}</p>)}
+                {paragraphs.slice(0, 3).map((para, i) => <p key={i}><LangText text={para} /></p>)}
                 {article.pullQuote && (
                   <blockquote className="my-6 bubble not-prose">
                     <p className="text-lg md:text-xl font-bold text-gray-900 leading-snug italic">
@@ -520,7 +521,7 @@ export default async function ArticlePage({ params }: Props) {
                 {related.length >= 2 && paragraphs.length > 3 && (
                   <InlineRelated articles={related.slice(0, 2)} />
                 )}
-                {paragraphs.slice(3).map((para, i) => <p key={`b${i}`}>{para}</p>)}
+                {paragraphs.slice(3).map((para, i) => <p key={`b${i}`}><LangText text={para} /></p>)}
               </>
             )}
           </div>

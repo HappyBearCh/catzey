@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { LangText } from '@/lib/lang';
 import { formatLocDate, getLocMagazineRecords, type LocMagazineRecord } from '@/lib/collections';
 import { getWork } from '@/lib/education';
 
@@ -32,7 +33,7 @@ export function LocMagazinePanel({ slug, className = '' }: { slug: string; class
             <li key={r.lccn}>
               <span className="block text-xs text-ink-muted dark:text-parchment/55">{ROLE[r.role]}</span>
               <span className="text-ink dark:text-parchment/90 font-semibold">{r.heading}</span>
-              {r.native && <span className="text-ink-2 dark:text-parchment/70"> {r.native}</span>}{' '}
+              {r.native && <span className="text-ink-2 dark:text-parchment/70"> <LangText text={r.native} /></span>}{' '}
               <a href={r.uri} rel="noopener" className="whitespace-nowrap text-xs underline decoration-dotted hover:text-gold">
                 {r.lccn} ↗
               </a>

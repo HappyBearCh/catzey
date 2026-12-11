@@ -115,7 +115,7 @@ export default async function NumberedSetPage({ params }: { params: Promise<{ sl
             </h1>
             {(set.nativeName || set.romaji) && (
               <p className="mt-1 text-lg text-ink-muted dark:text-parchment/55">
-                {set.nativeName}
+                {set.nativeName && <span lang="ja">{set.nativeName}</span>}
                 {set.nativeName && set.romaji && ' · '}
                 {set.romaji && <em>{set.romaji}</em>}
               </p>
@@ -163,7 +163,7 @@ export default async function NumberedSetPage({ params }: { params: Promise<{ sl
           </span>
           {strokeTotal !== null && (
             <span className="num-word">
-              <span className="num-word-text">総画 {set.nativeName}</span>
+              <span className="num-word-text" lang="ja">総画 {set.nativeName}</span>
               <span className="num-word-value">{strokeTotal}</span>
             </span>
           )}

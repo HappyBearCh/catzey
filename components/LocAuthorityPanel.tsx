@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { LangText } from '@/lib/lang';
 import { formatLocDate, locYear, locRecordDate, libraryName, BORROWED_RECORDS, type LocAuthority } from '@/lib/collections';
 
 /**
@@ -48,7 +49,7 @@ export function LocAuthorityPanel({
         {rows.map(([k, v]) => (
           <div key={k} className="contents">
             <dt className="text-ink-muted dark:text-parchment/55">{k}</dt>
-            <dd className="text-ink dark:text-parchment/90 break-words">{v}</dd>
+            <dd className="text-ink dark:text-parchment/90 break-words">{typeof v === 'string' ? <LangText text={v} /> : v}</dd>
           </div>
         ))}
       </dl>

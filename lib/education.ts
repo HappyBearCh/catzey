@@ -2,6 +2,7 @@ import glossaryData from '@/data/glossary.json';
 import learnData from '@/data/learn.json';
 import worksData from '@/data/works.json';
 import creatorsData from '@/data/creators.json';
+import { markLanguages } from '@/lib/lang';
 
 // Educational content is checked into the repo as JSON rather than stored in
 // Postgres. It is written once and read on every request, so a database would be
@@ -94,10 +95,12 @@ export interface FaqEntry {
   answer: string;
 }
 
-const GLOSSARY = glossaryData as unknown as GlossaryTerm[];
-const TOPICS = learnData as unknown as LearnTopic[];
-const WORKS = worksData as unknown as Work[];
-const CREATORS = creatorsData as unknown as Creator[];
+// Bodies carry their Japanese and Korean runs marked with lang (lib/lang.ts).
+const withLang = <T extends { body: string }>(rows: T[]): T[] => rows.map((r) => ({ ...r, body: markLanguages(r.body) }));
+const GLOSSARY = withLang(glossaryData as unknown as GlossaryTerm[]);
+const TOPICS = withLang(learnData as unknown as LearnTopic[]);
+const WORKS = withLang(worksData as unknown as Work[]);
+const CREATORS = withLang(creatorsData as unknown as Creator[]);
 
 // ─── Tracks & taxonomies ─────────────────────────────────────────────────────
 

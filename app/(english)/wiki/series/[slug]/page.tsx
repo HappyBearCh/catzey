@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LangText } from '@/lib/lang';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import { metaDescription, splitReading, documentTitle } from '@/lib/seo';
 import Link from 'next/link';
@@ -277,7 +278,7 @@ export default async function WorkPage({ params }: Props) {
         {work.title}
       </h1>
       {work.altTitles.length > 0 && (
-        <p className="mt-1 text-sm text-ink-muted dark:text-parchment/60">{work.altTitles.join(' · ')}</p>
+        <p className="mt-1 text-sm text-ink-muted dark:text-parchment/60"><LangText text={work.altTitles.join(' · ')} /></p>
       )}
 
       <p className="mt-5 mb-6 bubble text-lg md:text-xl leading-relaxed text-ink dark:text-parchment/90">
@@ -391,7 +392,7 @@ export default async function WorkPage({ params }: Props) {
             {answers.map(({ question, answer }) => (
               <div key={question} className="py-3">
                 <dt className="font-display font-semibold text-ink dark:text-parchment">{question}</dt>
-                <dd className="mt-1 text-ink-2 dark:text-parchment/80 leading-relaxed">{answer}</dd>
+                <dd className="mt-1 text-ink-2 dark:text-parchment/80 leading-relaxed"><LangText text={answer} /></dd>
               </div>
             ))}
           </dl>

@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { LangText } from '@/lib/lang';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { NumberReading } from '@/components/NumberReading';
@@ -118,7 +119,7 @@ export default async function GenrePage({ params }: Props) {
               {info.description}
             </p>
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl ml-4">
-              {info.longDescription}
+              <LangText text={info.longDescription} />
             </p>
             {guideFor(info.slug) && (
               <p className="mt-4 ml-4">

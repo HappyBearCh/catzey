@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { LangText } from '@/lib/lang';
 import { titleValue } from '@/lib/number-groups';
 import { locUniformTitle, locRecordDate, type LocWork, type LocWorkRecord } from '@/lib/collections';
 
@@ -20,7 +21,7 @@ export function LocWorkPanel({ loc, title, className = '' }: { loc: LocWork; tit
       <div className="contents">
         <dt className="text-ink-muted dark:text-parchment/55">{label}</dt>
         <dd className="text-ink dark:text-parchment/90 break-words">
-          {r.label}{' '}
+          <LangText text={r.label} />{' '}
           <a href={r.uri} rel="noopener" className="whitespace-nowrap underline decoration-dotted hover:text-gold">
             {r.lccn} ↗
           </a>
@@ -47,7 +48,7 @@ export function LocWorkPanel({ loc, title, className = '' }: { loc: LocWork; tit
         {variants.length > 0 && (
           <div className="contents">
             <dt className="text-ink-muted dark:text-parchment/55">Also filed as</dt>
-            <dd className="text-ink dark:text-parchment/90 break-words">{variants.join(' · ')}</dd>
+            <dd className="text-ink dark:text-parchment/90 break-words"><LangText text={variants.join(' · ')} /></dd>
           </div>
         )}
       </dl>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LangText } from '@/lib/lang';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -200,7 +201,7 @@ export default async function CreatorPage({ params }: Props) {
       <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-2">{creator.name}</h1>
 
       {creator.nativeName && (
-        <p className="text-lg text-gray-500 dark:text-gray-400 mb-3">{creator.nativeName}</p>
+        <p lang="ja" className="text-lg text-gray-500 dark:text-gray-400 mb-3">{creator.nativeName}</p>
       )}
       {creator.bornYear && (
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">Born {creator.bornYear}</p>
@@ -278,7 +279,7 @@ export default async function CreatorPage({ params }: Props) {
             {answers.map(({ question, answer }) => (
               <div key={question} className="py-3">
                 <dt className="font-display font-semibold text-ink dark:text-parchment">{question}</dt>
-                <dd className="mt-1 text-ink-2 dark:text-parchment/80 leading-relaxed">{answer}</dd>
+                <dd className="mt-1 text-ink-2 dark:text-parchment/80 leading-relaxed"><LangText text={answer} /></dd>
               </div>
             ))}
           </dl>

@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { markLanguages } from '@/lib/lang';
 import {
   queryMany,
   queryOne,
@@ -51,11 +52,17 @@ function toTime(v: unknown): number {
   return Number.isNaN(t) ? 0 : t;
 }
 
+// HTML content carries its Japanese and Korean runs marked with lang (lib/lang.ts).
+function markContentLanguages(row: Row): Row {
+  if (typeof row.content === 'string' && row.content.trimStart().startsWith('<')) row.content = markLanguages(row.content);
+  return row;
+}
+
 function loadEdition(file: string): Row[] {
   try {
     if (!fs.existsSync(file)) return [];
     const parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
-    return Array.isArray(parsed) ? parsed.map(reviveDates) : [];
+    return Array.isArray(parsed) ? parsed.map(reviveDates).map(markContentLanguages) : [];
   } catch (err) {
     console.error(`[db] could not read ${path.basename(file)}:`, err instanceof Error ? err.message : err);
     return [];

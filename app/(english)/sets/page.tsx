@@ -123,7 +123,7 @@ export default function SetsIndexPage() {
                         {set.name}
                       </span>
                       {set.nativeName && (
-                        <span className="text-sm text-ink-muted dark:text-parchment/55">
+                        <span lang="ja" className="text-sm text-ink-muted dark:text-parchment/55">
                           {set.nativeName}
                         </span>
                       )}
