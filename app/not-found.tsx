@@ -41,7 +41,7 @@ export default function NotFound() {
 
       {/* Search box for recovery */}
       <div className="max-w-md mx-auto mb-8 ">
-        <SearchInput placeholder="Search manga & anime news…" action="/search" articleBasePath="/article" />
+        <SearchInput placeholder="Search the reference…" action="/search" articleBasePath="/article" />
       </div>
 
       {/* Popular destinations */}

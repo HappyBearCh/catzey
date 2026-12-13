@@ -10,17 +10,11 @@ import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 export const CATEGORY_PAGE_SIZE = 12;
 
+// Only the archive categories (manga, anime, industry) have pages to describe.
 export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   manga: 'Essays on how manga work: the grammar of the page, what stories believe, and what changes when manga cross languages — long-form, in series.',
   anime: 'Essays on anime as an art of adaptation: what the screen adds to a manga, what it loses, and how audiences answer back.',
   industry: 'Essays on the business of manga: serialization, editors, reader surveys, licensing and the economics of the collected volume.',
-  reviews: 'Manga and anime reviews — new titles, ongoing series, and classic recommendations.',
-  'light-novels': 'Light novel news — new releases, anime adaptations, licensing, and isekai coverage.',
-  manhwa: 'Manhwa and webtoon news — Korean comics, Solo Leveling, Tower of God, and platform updates.',
-  events: 'Manga and anime events — Comiket, Anime Expo, Jump Festa, conventions, and fan gatherings.',
-  creators: 'Manga and anime creator news — artist announcements, interviews, and industry profiles.',
-  shonen: 'Shōnen manga news — One Piece, Jujutsu Kaisen, Demon Slayer, My Hero Academia updates.',
-  seinen: 'Seinen manga news — Berserk, Vagabond, Dungeon Meshi, and mature title coverage.',
 };
 
 // Pagination lives in the path, not a query string. A page that reads
