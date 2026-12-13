@@ -10,6 +10,15 @@ export const metadata: Metadata = {
   description:
     'Get in touch with Catzye — corrections, entries we are missing, arguments with a shelf, and image or rights inquiries.',
   alternates: { canonical: `${BASE}/contact` },
+  openGraph: {
+    siteName: 'Catzye',
+    locale: 'en_US',
+    type: 'website',
+    title: 'Contact | Catzye',
+    description: 'Get in touch with Catzye — corrections, entries we are missing, arguments with a shelf, and image or rights inquiries.',
+    url: `${BASE}/contact`,
+    images: [{ url: `/og?title=${encodeURIComponent('Contact')}`, width: 1200, height: 630 }],
+  },
 };
 
 const pageLd = {

@@ -8,6 +8,15 @@ export const metadata: Metadata = {
   description:
     'How Catzye handles your data: what is collected, what is stored, how long it is kept, and the choices you have. The site counts letters, not readers.',
   alternates: { canonical: `${BASE}/privacy` },
+  openGraph: {
+    siteName: 'Catzye',
+    locale: 'en_US',
+    type: 'website',
+    title: 'Privacy Policy | Catzye',
+    description: 'How Catzye handles your data: what is collected, what is stored, how long it is kept, and the choices you have. The site counts letters, not readers.',
+    url: `${BASE}/privacy`,
+    images: [{ url: `/og?title=${encodeURIComponent('Privacy Policy')}`, width: 1200, height: 630 }],
+  },
 };
 
 const pageLd = {

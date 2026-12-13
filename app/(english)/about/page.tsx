@@ -10,6 +10,15 @@ export const metadata: Metadata = {
   description:
     'Catzye is a reference to how manga works, arranged by numerology: every text filed by the number its title reduces to. What that means, and what it does not claim.',
   alternates: { canonical: `${BASE}/about` },
+  openGraph: {
+    siteName: 'Catzye',
+    locale: 'en_US',
+    type: 'website',
+    title: 'About Catzye',
+    description: 'Catzye is a reference to how manga works, arranged by numerology: every text filed by the number its title reduces to. What that means, and what it does not claim.',
+    url: `${BASE}/about`,
+    images: [{ url: `/og?title=${encodeURIComponent('About Catzye')}`, width: 1200, height: 630 }],
+  },
 };
 
 // The worked example is computed, not typed, so this page can never describe

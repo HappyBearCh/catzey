@@ -9,6 +9,15 @@ export const metadata: Metadata = {
   description:
     'How Catzye sources and corrects its manga reference, how the numerological reading on every page is produced, and what the numbers are not claimed to mean.',
   alternates: { canonical: `${BASE}/editorial-policy` },
+  openGraph: {
+    siteName: 'Catzye',
+    locale: 'en_US',
+    type: 'website',
+    title: 'Editorial Policy | Catzye',
+    description: 'How Catzye sources and corrects its manga reference, how the numerological reading on every page is produced, and what the numbers are not claimed to mean.',
+    url: `${BASE}/editorial-policy`,
+    images: [{ url: `/og?title=${encodeURIComponent('Editorial Policy')}`, width: 1200, height: 630 }],
+  },
 };
 
 const pageLd = {

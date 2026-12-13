@@ -19,6 +19,15 @@ export const metadata: Metadata = {
   title: 'Essay Series',
   description: 'In-depth essay series on manga history, culture, and society — from the origins of the medium to its most provocative modern works.',
   alternates: { canonical: `${BASE}/series` },
+  openGraph: {
+    siteName: 'Catzye',
+    locale: 'en_US',
+    type: 'website',
+    title: 'Essay Series | Catzye',
+    description: 'In-depth essay series on manga history, culture, and society — from the origins of the medium to its most provocative modern works.',
+    url: `${BASE}/series`,
+    images: [{ url: `/og?title=${encodeURIComponent('Essay Series')}`, width: 1200, height: 630 }],
+  },
 };
 
 async function getAllSeries() {
