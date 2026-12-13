@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SearchInput } from '@/components/SearchInput';
+import { Header } from '@/components/Header';
+import { Footer } from '@/components/Footer';
+import { BottomNav } from '@/components/BottomNav';
 import { ARCHIVE_CATEGORIES } from '@/lib/types';
 import { GROUP_NUMBERS, getGroup } from '@/lib/number-groups';
 import { reduce } from '@/lib/numerology';
@@ -22,9 +25,14 @@ const POPULAR = [
 const STATUS = 404;
 const STATUS_VALUE = reduce(STATUS);
 
+// The root boundary renders outside the (english) layout, so it brings the
+// site's own header, footer and tab bar: a lost reader still has the way back.
 export default function NotFound() {
   return (
-    <div className="max-w-2xl mx-auto px-4 py-24 text-center">
+    <>
+      <Header />
+      <main id="main-content" className="flex-1 pb-16 md:pb-0">
+    <div className="max-w-2xl mx-auto px-4 py-16 md:py-24 text-center">
       <div className="sigil sigil-lg mb-6">
         404
       </div>
@@ -90,5 +98,9 @@ export default function NotFound() {
         </div>
       </div>
     </div>
+      </main>
+      <Footer />
+      <BottomNav />
+    </>
   );
 }

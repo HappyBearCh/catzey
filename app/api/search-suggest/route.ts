@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { prisma } from '@/lib/db';
+import { matchReference } from '@/lib/reference-search';
 import { GROUP_NUMBERS, getGroup, parseGroupParam, titleValue } from '@/lib/number-groups';
 
 /**
@@ -34,8 +35,12 @@ export async function GET(request: NextRequest) {
       take: 6,
     });
     const shelf = shelfSuggestion(q);
+    // Reference entries first: a reader typing "naruto" most likely wants the
+    // series entry, not an essay that mentions it.
+    const refs = matchReference(q, 3).map((h) => ({ slug: h.href.slice(1), title: h.title, category: 'reference', kind: h.kind }));
     const results = articles.map((a) => ({ ...a, shelf: titleValue(a.title) }));
-    return NextResponse.json({ results: shelf ? [shelf, ...results.slice(0, 5)] : results });
+    const all = [...(shelf ? [shelf] : []), ...refs, ...results];
+    return NextResponse.json({ results: all.slice(0, 7) });
   } catch {
     return NextResponse.json({ results: [] });
   }

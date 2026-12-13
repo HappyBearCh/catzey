@@ -11,6 +11,8 @@ interface Suggestion {
   category: string;
   /** The number this suggestion is filed under. */
   shelf?: number;
+  /** For a reference entry (category 'reference'): Series, Creator or Glossary. */
+  kind?: string;
 }
 
 interface Props {
@@ -238,19 +240,20 @@ export function SearchInput({
             // A shelf suggestion carries its own absolute path; an article
             // suggestion is a slug under the article base path.
             const isShelf = s.category === 'shelf';
+            const isRef = s.category === 'reference';
             return (
               <Link
                 key={s.slug}
                 data-item
-                href={isShelf ? `/${s.slug}` : `${articleBasePath}/${s.slug}`}
+                href={isShelf || isRef ? `/${s.slug}` : `${articleBasePath}/${s.slug}`}
                 onClick={() => { saveRecent(query.trim()); setRecentSearches(loadRecent()); clear(); }}
                 className={`flex flex-col px-3 py-2.5 hover:bg-site-light dark:hover:bg-gray-800 transition-colors border-b border-site-border dark:border-gray-700 last:border-0 ${
                   isShelf ? 'bg-seal/10' : ''
                 }`}
               >
                 <span className="text-2xs font-semibold uppercase tracking-widest text-primary mb-0.5">
-                  {isShelf ? 'Shelf' : getCategoryLabel(s.category)}
-                  {!isShelf && s.shelf !== undefined && (
+                  {isShelf ? 'Shelf' : isRef ? s.kind : getCategoryLabel(s.category)}
+                  {!isShelf && !isRef && s.shelf !== undefined && (
                     <span className="text-gold font-normal"> · {s.shelf}</span>
                   )}
                 </span>

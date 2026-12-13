@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
+import { MangaCover } from '@/components/MangaCover';
+import { titleValue } from '@/lib/number-groups';
 import { getAllGuides } from '@/lib/guides';
 import { getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { CATEGORIES } from '@/lib/types';
@@ -65,12 +66,11 @@ export default function GuidesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
       <Breadcrumbs items={crumbsFromLd(crumbs)} className="mb-5" />
 
-      <div className="flex items-center gap-3 mb-2">
-        <span className="block w-1 h-8 bg-primary" />
-        <h1 className="text-3xl font-semibold uppercase tracking-tight">Guides</h1>
-      </div>
-      <p className="text-site-gray text-sm mb-10 ml-4">
-        In-depth guides to manga, anime, and Japanese pop culture
+      <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-3">
+        Guides
+      </h1>
+      <p className="text-lg leading-relaxed text-ink-2 dark:text-parchment/80 mb-10 max-w-2xl">
+        In-depth guides to manga, anime, and Japanese pop culture.
       </p>
 
 
@@ -84,21 +84,13 @@ export default function GuidesPage() {
             <Link
               key={guide.slug}
               href={`/guides/${guide.slug}`}
-              className="group border-2 border-[rgb(var(--ink-line))] hover:border-primary transition-colors rounded-sm overflow-hidden"
+              className="group panel overflow-hidden flex flex-col"
             >
-              <div className="relative w-full h-40 overflow-hidden">
-                <Image
-                  src={guide.heroImage.src}
-                  alt={guide.heroImage.alt}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  unoptimized
-                />
-              </div>
+              <MangaCover number={titleValue(guide.title)} label="Guide" className="h-40" />
               <div className="p-4">
                 <p className="text-2xs font-semibold uppercase tracking-widest text-primary mb-1">{guide.readingTime} min read</p>
-                <h3 className="font-semibold text-sm leading-snug group-hover:text-primary transition-colors">{guide.title}</h3>
-                <p className="text-xs text-site-gray mt-1 line-clamp-2">{guide.subtitle}</p>
+                <h3 className="font-display font-semibold text-base leading-snug text-ink dark:text-parchment group-hover:text-gold transition-colors">{guide.title}</h3>
+                <p className="text-sm text-ink-muted dark:text-parchment/65 mt-1 line-clamp-2">{guide.subtitle}</p>
               </div>
             </Link>
           ))}
@@ -117,21 +109,13 @@ export default function GuidesPage() {
               <Link
                 key={guide.slug}
                 href={`/${guide.slug}/guide`}
-                className="group border-2 border-[rgb(var(--ink-line))] hover:border-primary transition-colors rounded-sm overflow-hidden"
+                className="group panel overflow-hidden flex flex-col"
               >
-                <div className="relative w-full h-40 overflow-hidden">
-                  <Image
-                    src={guide.heroImage.src}
-                    alt={guide.heroImage.alt}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                    unoptimized
-                  />
-                </div>
+                <MangaCover number={titleValue(guide.title)} label={category?.label} className="h-40" />
                 <div className="p-4">
                   <p className="text-2xs font-semibold uppercase tracking-widest text-primary mb-1">{category?.label}</p>
-                  <h3 className="font-semibold text-sm leading-snug group-hover:text-primary transition-colors">{guide.title}</h3>
-                  <p className="text-xs text-site-gray mt-1 line-clamp-2">{guide.subtitle}</p>
+                  <h3 className="font-display font-semibold text-base leading-snug text-ink dark:text-parchment group-hover:text-gold transition-colors">{guide.title}</h3>
+                  <p className="text-sm text-ink-muted dark:text-parchment/65 mt-1 line-clamp-2">{guide.subtitle}</p>
                 </div>
               </Link>
             );

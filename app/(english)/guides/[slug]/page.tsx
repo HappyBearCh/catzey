@@ -1,12 +1,13 @@
 import { notFound } from 'next/navigation';
 import { markLanguages } from '@/lib/lang';
 import type { Metadata } from 'next';
-import { documentTitle, guideDescription } from '@/lib/seo';
+import { documentTitle, guideDescription, ogImageFor } from '@/lib/seo';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import Link from 'next/link';
 import { ShelfBadge } from '@/components/ShelfBadge';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
-import Image from 'next/image';
+import { MangaCover } from '@/components/MangaCover';
+import { titleValue } from '@/lib/number-groups';
 import { getStandaloneGuide, getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { resolveAuthor } from '@/lib/authors';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
@@ -105,7 +106,7 @@ export default async function StandaloneGuidePage({ params }: Props) {
     '@type': 'Article',
     headline: guide.title,
     description: guide.subtitle,
-    image: [guide.heroImage.src],
+    image: [ogImageFor(guide.title)],
     datePublished: guide.publishedAt,
     url: `${BASE}/guides/${slug}`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE}/guides/${slug}` },
@@ -138,28 +139,9 @@ export default async function StandaloneGuidePage({ params }: Props) {
 
       <Breadcrumbs items={crumbsFromLd(breadcrumbLd)} className="mb-5" />
 
-      <div className="relative w-full h-72 md:h-96 mb-8 rounded-sm overflow-hidden">
-        <Image
-          src={guide.heroImage.src}
-          alt={guide.heroImage.alt}
-          fill
-          sizes="(max-width: 896px) 100vw, 896px"
-          className="object-cover"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-        <p className="absolute bottom-3 right-3 text-2xs text-white/60">
-          Photo by{' '}
-          {guide.heroImage.creditUrl ? (
-            <a href={guide.heroImage.creditUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-white/90">
-              {guide.heroImage.credit}
-            </a>
-          ) : (
-            guide.heroImage.credit
-          )}
-          {' '}· {guide.heroImage.license}
-        </p>
-      </div>
+      {/* The site's drawn cover, not a stock photograph: the photographs these
+          guides once carried were generic scenery that said nothing about manga. */}
+      <MangaCover number={titleValue(guide.title)} label="Guide" className="h-48 md:h-56 mb-8 panel" />
 
       <div className="mb-8">
         <span className="text-xs font-semibold uppercase tracking-widest text-primary border border-primary px-2 py-0.5 mr-3">
