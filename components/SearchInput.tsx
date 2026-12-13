@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef, useEffect, useCallback } from 'react';
+import { useState, useRef, useEffect, useCallback, useId } from 'react';
 import Link from 'next/link';
 import { getCategoryLabel } from '@/lib/types';
 
@@ -50,6 +50,10 @@ export function SearchInput({
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
+  const listId = useId();
+  // The newest query sent; a slower, older response must not replace its results.
+  const latest = useRef('');
 
   // Load recent searches on mount
   useEffect(() => {
@@ -81,8 +85,9 @@ export function SearchInput({
   }, []);
 
   const fetchSuggestions = useCallback(async (val: string) => {
+    latest.current = val;
     const res = await fetch(`/api/search-suggest?q=${encodeURIComponent(val)}`);
-    if (res.ok) {
+    if (res.ok && latest.current === val) {
       const data = await res.json();
       setSuggestions(data.results ?? []);
       setOpen((data.results ?? []).length > 0);
@@ -94,6 +99,7 @@ export function SearchInput({
     setQuery(val);
     if (timer.current) clearTimeout(timer.current);
     if (val.trim().length < 2) {
+      latest.current = '';
       setSuggestions([]);
       setOpen(recentSearches.length > 0);
       return;
@@ -106,8 +112,35 @@ export function SearchInput({
     else if (suggestions.length > 0) setOpen(true);
   }
 
+  // The list holds ordinary links and buttons, so Tab already reaches them;
+  // the arrow keys are a shortcut through it, and Escape comes back to the box.
+  function listItems(): HTMLElement[] {
+    return Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-item]') ?? []);
+  }
+
   function onKeyDown(e: React.KeyboardEvent) {
     if (e.key === 'Escape') setOpen(false);
+    if (e.key === 'ArrowDown' && open) {
+      const first = listItems()[0];
+      if (first) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  }
+
+  function onListKeyDown(e: React.KeyboardEvent) {
+    const items = listItems();
+    const i = items.indexOf(document.activeElement as HTMLElement);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      const next = i + (e.key === 'ArrowDown' ? 1 : -1);
+      if (next < 0) inputRef.current?.focus();
+      else items[Math.min(next, items.length - 1)]?.focus();
+    } else if (e.key === 'Escape') {
+      setOpen(false);
+      inputRef.current?.focus();
+    }
   }
 
   function onSubmit() {
@@ -138,10 +171,11 @@ export function SearchInput({
 
   const showRecent = !query && recentSearches.length > 0;
   const showSuggestions = !!query && suggestions.length > 0;
+  const expanded = open && (showRecent || showSuggestions);
 
   return (
     <div ref={containerRef} className="relative">
-      <form action={action} method="get" onSubmit={onSubmit}>
+      <form action={action} method="get" onSubmit={onSubmit} role="search">
         <div className="relative flex items-center">
           <input
             ref={inputRef}
@@ -151,6 +185,11 @@ export function SearchInput({
             onKeyDown={onKeyDown}
             onFocus={onFocus}
             placeholder={placeholder}
+            aria-label="Search the reference"
+            aria-expanded={expanded}
+            aria-controls={expanded ? listId : undefined}
+            aria-autocomplete="list"
+            enterKeyHint="search"
             autoComplete="off"
             className="text-sm font-sans bg-ink/[0.04] dark:bg-parchment/[0.06] text-ink dark:text-parchment placeholder-ink-muted dark:placeholder-parchment/40 border border-transparent rounded-full pl-4 pr-10 py-1.5 w-full focus:outline-none focus:border-line focus:bg-paper dark:focus:bg-ground transition-colors"
           />
@@ -158,8 +197,15 @@ export function SearchInput({
         </div>
       </form>
 
-      {open && (showRecent || showSuggestions) && (
-        <div className="absolute left-0 right-0 top-full mt-2 bg-paper dark:bg-ground-2 border border-line rounded-xl shadow-xl z-50 max-h-72 overflow-y-auto">
+      {expanded && (
+        <div
+          id={listId}
+          ref={listRef}
+          onKeyDown={onListKeyDown}
+          aria-label={showRecent ? 'Recent searches' : 'Suggestions'}
+          role="region"
+          className="absolute left-0 right-0 top-full mt-2 bg-paper dark:bg-ground-2 border border-line rounded-xl shadow-xl z-50 max-h-72 overflow-y-auto"
+        >
           {showRecent && (
             <>
               <div className="flex items-center justify-between px-3 py-1.5 border-b border-site-border dark:border-gray-700">
@@ -176,6 +222,7 @@ export function SearchInput({
                 <button
                   key={term}
                   type="button"
+                  data-item
                   onClick={() => selectRecent(term)}
                   className="flex items-center gap-2 px-3 py-2 w-full text-left hover:bg-site-light dark:hover:bg-gray-800 transition-colors border-b border-site-border dark:border-gray-700 last:border-0"
                 >
@@ -194,6 +241,7 @@ export function SearchInput({
             return (
               <Link
                 key={s.slug}
+                data-item
                 href={isShelf ? `/${s.slug}` : `${articleBasePath}/${s.slug}`}
                 onClick={() => { saveRecent(query.trim()); setRecentSearches(loadRecent()); clear(); }}
                 className={`flex flex-col px-3 py-2.5 hover:bg-site-light dark:hover:bg-gray-800 transition-colors border-b border-site-border dark:border-gray-700 last:border-0 ${

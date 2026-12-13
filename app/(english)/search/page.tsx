@@ -42,13 +42,15 @@ export default async function SearchPage({ searchParams }: Props) {
     <div className="max-w-4xl mx-auto px-4 py-8">
       <h1 className="text-2xl font-semibold mb-6">Search</h1>
 
-      <form method="get" action="/search" className="mb-8">
+      <form method="get" action="/search" className="mb-8" role="search">
         <div className="flex gap-2">
           <input
             name="q"
             defaultValue={q}
             autoFocus
             placeholder="Search the reference, or a number…"
+            aria-label="Search the reference"
+            type="search"
             className="flex-1 border border-gray-200 rounded-sm px-4 py-2.5 text-sm focus:outline-none focus:border-primary"
           />
           <button
