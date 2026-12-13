@@ -104,8 +104,9 @@ export default function SavedPage() {
               </div>
               <button
                 onClick={() => remove(article.slug)}
-                className="flex-shrink-0 text-gray-300 hover:text-red-500 transition-colors p-1"
-                aria-label="Remove"
+                type="button"
+                className="flex-shrink-0 text-ink-muted dark:text-parchment/60 hover:text-red-500 transition-colors p-1"
+                aria-label={`Remove “${article.title}” from saved`}
               >
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />

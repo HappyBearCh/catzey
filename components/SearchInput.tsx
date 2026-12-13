@@ -191,7 +191,7 @@ export function SearchInput({
             aria-autocomplete="list"
             enterKeyHint="search"
             autoComplete="off"
-            className="text-sm font-sans bg-ink/[0.04] dark:bg-parchment/[0.06] text-ink dark:text-parchment placeholder-ink-muted dark:placeholder-parchment/40 border border-transparent rounded-full pl-4 pr-10 py-1.5 w-full focus:outline-none focus:border-line focus:bg-paper dark:focus:bg-ground transition-colors"
+            className="text-sm font-sans bg-ink/[0.04] dark:bg-parchment/[0.06] text-ink dark:text-parchment placeholder-ink-muted dark:placeholder-parchment/60 border border-transparent rounded-full pl-4 pr-10 py-1.5 w-full focus:border-line focus:bg-paper dark:focus:bg-ground transition-colors"
           />
           <kbd className="pointer-events-none absolute right-3 text-2xs text-ink-muted dark:text-parchment/55 font-mono hidden md:block border border-line rounded px-1.5 leading-4">/</kbd>
         </div>

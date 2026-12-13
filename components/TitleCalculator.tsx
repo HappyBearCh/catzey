@@ -74,7 +74,7 @@ export function TitleCalculator({ examples, placeholder }: Props) {
         placeholder={placeholder}
         autoComplete="off"
         spellCheck={false}
-        className="w-full bg-transparent border-b border-line px-1 py-2 font-display text-2xl text-ink dark:text-parchment placeholder:text-gray-400 focus:outline-none focus:border-gold"
+        className="w-full bg-transparent border-b border-line px-1 py-2 font-display text-2xl text-ink dark:text-parchment placeholder:text-gray-400 focus:border-gold"
       />
 
       <div aria-live="polite" className="mt-6">

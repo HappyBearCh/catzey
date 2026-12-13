@@ -51,7 +51,7 @@ export default async function SearchPage({ searchParams }: Props) {
             placeholder="Search the reference, or a number…"
             aria-label="Search the reference"
             type="search"
-            className="flex-1 border border-gray-200 rounded-sm px-4 py-2.5 text-sm focus:outline-none focus:border-primary"
+            className="flex-1 border border-gray-200 rounded-sm px-4 py-2.5 text-sm focus:border-primary"
           />
           <button
             type="submit"
