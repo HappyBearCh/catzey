@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { PRIMARY_LINKS, isActive } from './CategoryNav';
@@ -17,9 +17,27 @@ const MORE_LINKS = [
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const toggleRef = useRef<HTMLButtonElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const wasOpen = useRef(false);
+  // Set when a route change closes the drawer: the new page keeps focus then.
+  const navigated = useRef(false);
 
   // Close on route change
-  useEffect(() => { setOpen(false); }, [pathname]);
+  useEffect(() => { navigated.current = true; setOpen(false); }, [pathname]);
+
+  // Opening moves focus into the drawer; closing hands it back to the button
+  // that opened it, and Escape closes from anywhere.
+  useEffect(() => {
+    if (open) closeRef.current?.focus();
+    else if (wasOpen.current && !navigated.current) toggleRef.current?.focus();
+    navigated.current = false;
+    wasOpen.current = open;
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [open]);
 
   // Lock body scroll when open
   useEffect(() => {
@@ -48,6 +66,7 @@ export function MobileMenu() {
   return (
     <>
       <button
+        ref={toggleRef}
         onClick={() => setOpen((o) => !o)}
         aria-label={open ? 'Close menu' : 'Open menu'}
         aria-expanded={open}
@@ -74,6 +93,7 @@ export function MobileMenu() {
         <div className="flex items-center justify-between px-5 h-14 border-b border-line flex-shrink-0">
           <span className="eyebrow">Menu</span>
           <button
+            ref={closeRef}
             onClick={() => setOpen(false)}
             aria-label="Close menu"
             className="flex items-center justify-center w-10 h-10 -mr-2 text-ink-muted hover:text-gold dark:text-parchment/70 transition-colors"
