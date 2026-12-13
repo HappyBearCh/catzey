@@ -156,7 +156,7 @@ function Section({ id, title, items }: { id: string; title: string; items: Item[
                     </span>
                     {item.meta && <span className="shrink-0 font-sans text-sm text-ink-muted dark:text-parchment/55"><LangText text={item.meta} /></span>}
                   </span>
-                  <span className="block mt-0.5 text-sm text-ink-muted dark:text-parchment/65 line-clamp-1">{item.note}</span>
+                  <span className="block mt-0.5 text-sm text-ink-muted dark:text-parchment/65 line-clamp-1"><LangText text={item.note} /></span>
                 </Link>
               </li>
             ))}

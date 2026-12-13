@@ -572,7 +572,7 @@ export default async function ArticlePage({ params }: Props) {
                     href={entityLinks.get(entity)!}
                     className="text-xs px-2.5 py-1 bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition-colors rounded-sm"
                   >
-                    {entity}
+                    <LangText text={entity} />
                   </Link>
                 ))}
               </div>

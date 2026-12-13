@@ -337,7 +337,7 @@ export default async function OpenDataPage() {
         <p>
           {rows.length} of our {creators.length} creators are matched to a record, and each
           creator page shows it. The match is strict, because a wrong record is worse than none —
-          the file holds five people named Amano Akira, and two people written 森薰 who were
+          the file holds five people named Amano Akira, and two people written <span lang="ja">森薰</span> who were
           born five years apart. A record is
           accepted only when
         </p>
@@ -355,7 +355,7 @@ export default async function OpenDataPage() {
             citation in the record itself, which the creator page quotes.</li>
         </ul>
         <p>
-          Kanji variants (薰 and 薫, 澤 and 沢) and katakana against hiragana are treated as the
+          Kanji variants (<span lang="ja">薰</span> and <span lang="ja">薫</span>, <span lang="ja">澤</span> and <span lang="ja">沢</span>) and katakana against hiragana are treated as the
           same name. Everything else is left unmatched rather than guessed. Names too short or
           too common for these rules — ONE, CLAMP, HERO, suu Morishita — were matched by hand,
           each from the books its record cites, and {unmatched.length} creators still have no

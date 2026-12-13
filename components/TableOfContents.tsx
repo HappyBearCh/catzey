@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { LangText } from '@/lib/lang';
 import type { Heading } from '@/lib/headings';
 import { titleValue } from '@/lib/number-groups';
 
@@ -57,7 +58,7 @@ export function TableOfContents({ headings }: Props) {
               <span className="text-gold font-display mr-1.5" aria-hidden="true">
                 {titleValue(text)}
               </span>
-              {text}
+              <LangText text={text} />
             </button>
           </li>
         ))}

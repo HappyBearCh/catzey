@@ -55,7 +55,7 @@ export function LocAuthorityPanel({
       </dl>
       {authority.evidence && (
         <p className="mt-3 text-sm text-ink-2 dark:text-parchment/75">
-          Matched by hand on the record&rsquo;s own citation: <em>{authority.evidence}</em>.
+          Matched by hand on the record&rsquo;s own citation: <em><LangText text={authority.evidence} /></em>.
         </p>
       )}
       {borrowed && <p className="mt-3 text-sm text-ink-2 dark:text-parchment/75">{borrowed}</p>}

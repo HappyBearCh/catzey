@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { markLanguages } from '@/lib/lang';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
@@ -200,14 +201,14 @@ export default async function NumberedSetPage({ params }: { params: Promise<{ sl
         </p>
         {strokeTotal !== null && strokeTotal === set.count && (
           <p className="text-sm leading-relaxed text-ink-2 dark:text-parchment/70 mt-3">
-            Worth noting on its own: {set.nativeName} is written in {strokeTotal} strokes, which is
+            Worth noting on its own: <span lang="ja">{set.nativeName}</span> is written in {strokeTotal} strokes, which is
             also how many members the set has. The reference has no theory about that and offers
             none — it simply counted twice and got the same answer.
           </p>
         )}
       </section>
 
-      <div className="ref-prose" dangerouslySetInnerHTML={{ __html: set.body }} />
+      <div className="ref-prose" dangerouslySetInnerHTML={{ __html: markLanguages(set.body) }} />
 
       {neighbours.length > 0 && (
         <aside className="border-t border-line pt-5 mt-10" aria-label={`Other sets on ${group.shelf}`}>

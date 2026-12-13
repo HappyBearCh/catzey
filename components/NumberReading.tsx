@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { LangText } from '@/lib/lang';
 import { composeReading, type TextKind } from '@/lib/numerologize';
 import { getGroup } from '@/lib/number-groups';
 
@@ -67,7 +68,7 @@ export function NumberReading({
               reading belongs on a text; an index page needs the gist and a way
               through to the shelf. */}
           <p className="text-sm leading-relaxed text-ink-2 dark:text-parchment/70">
-            {stripTags(reading.paragraphs[1])}
+            <LangText text={stripTags(reading.paragraphs[1])} />
           </p>
 
           <Link
