@@ -46,14 +46,13 @@ export function CategoryInfo({ slug }: Props) {
                 <span className="flex-shrink-0 mt-0.5 text-2xs font-semibold text-white bg-primary px-1.5 py-0.5 rounded-sm min-w-[3rem] text-center">
                   {item.year}
                 </span>
-                {yearValue(item.year) !== null && (
-                  <span
-                    className="flex-shrink-0 mt-0.5 text-2xs font-display text-gold"
-                    title={`${item.year} reduces to ${yearValue(item.year)}`}
-                  >
-                    {yearValue(item.year)}
-                  </span>
-                )}
+                {/* A fixed-width column, empty for a decade, so every event lines up. */}
+                <span
+                  className="flex-shrink-0 w-4 mt-0.5 text-right text-2xs font-display text-gold"
+                  title={yearValue(item.year) !== null ? `${item.year} reduces to ${yearValue(item.year)}` : undefined}
+                >
+                  {yearValue(item.year)}
+                </span>
                 <p className="text-xs text-gray-600 leading-relaxed">{item.event}</p>
               </li>
             ))}

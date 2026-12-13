@@ -95,9 +95,6 @@ export default async function NumbersIndexPage() {
           serialisation and last week&apos;s announcement on the same shelf when they are doing
           the same thing.
         </p>
-        <div className="rule-ornament max-w-sm mx-auto mt-10">
-          <span className="text-gold text-sm" aria-hidden="true">✦</span>
-        </div>
       </header>
 
       {/* The rule, worked on a real title so the reader can check it. */}

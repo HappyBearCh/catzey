@@ -97,7 +97,7 @@ export function CollectionGroupView({ g, page }: { g: CollectionGroup; page: num
   return (
     <div className="max-w-5xl mx-auto px-4 py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <Breadcrumbs items={crumbs} className="mb-5" />
+      <Breadcrumbs items={crumbs} className="max-w-reading mx-auto mb-5" />
 
       <header className="max-w-reading mx-auto mb-8">
         <p className="eyebrow mb-3">

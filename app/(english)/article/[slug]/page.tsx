@@ -4,7 +4,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SafeImage } from '@/components/SafeImage';
 import { format } from 'date-fns';
-import { RelativeTime } from '@/components/RelativeTime';
 import { prisma } from '@/lib/db';
 import { ArticleCard } from '@/components/ArticleCard';
 import { ShareButtons } from '@/components/ShareButtons';
@@ -410,7 +409,7 @@ export default async function ArticlePage({ params }: Props) {
           </h1>
 
           <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-gray-500 dark:text-gray-300 border-b border-site-border pb-4 mb-6">
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 [&>*]:whitespace-nowrap">
               <span>
                 By{' '}
                 <Link href={`/author/${author.slug}`} rel="author" className="font-semibold text-gray-700 dark:text-gray-200 hover:text-primary transition-colors">
@@ -421,8 +420,6 @@ export default async function ArticlePage({ params }: Props) {
               <time dateTime={new Date(article.publishedAt).toISOString()}>
                 {format(new Date(article.publishedAt), 'MMMM d, yyyy')}
               </time>
-              <span aria-hidden="true">·</span>
-              <RelativeTime date={article.publishedAt} />
               <span aria-hidden="true">·</span>
               <span>{mins} min read</span>
             </div>

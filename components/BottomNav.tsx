@@ -41,7 +41,7 @@ export function BottomNav() {
                 }`}
               >
                 {icon}
-                <span className="text-2xs font-semibold">{label}</span>
+                <span className="text-2xs font-sans font-semibold">{label}</span>
               </Link>
             </li>
           );

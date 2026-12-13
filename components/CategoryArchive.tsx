@@ -107,9 +107,9 @@ export async function CategoryArchive({
           {page > 1 && <span className="text-gray-500 dark:text-gray-400"> — Page {page}</span>}
         </h1>
       </div>
-      <div className="flex items-center justify-between mb-6 ml-4 mr-0">
+      <div className="flex items-center justify-between mt-1 mb-6">
         <p className="text-site-gray text-sm">
-          {label} — {total.toLocaleString('en-US')} text{total !== 1 ? 's' : ''}, newest first
+          {total.toLocaleString('en-US')} text{total !== 1 ? 's' : ''}, newest first
         </p>
       </div>
 
