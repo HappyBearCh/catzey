@@ -33,10 +33,9 @@ export function TodaysNumberPanel({ matches }: Props) {
         {/* Number */}
         <div className="flex items-center gap-4 px-5 py-4 sm:border-r border-b sm:border-b-0 border-white/10">
           <div
-            className="flex-shrink-0 w-16 h-16 rounded-full flex flex-col items-center justify-center text-white shadow-lg"
-            style={{ backgroundColor: profile?.color ?? 'rgba(255,255,255,0.08)' }}
+            className="flex-shrink-0 w-16 h-16 rounded-full flex flex-col items-center justify-center text-primary-accent border-2 border-primary-accent"
           >
-            <span className="text-3xl font-semibold leading-none">{today?.number}</span>
+            <span className="text-3xl font-display font-bold leading-none">{today?.number}</span>
           </div>
           <div>
             <p className="text-2xs font-semibold uppercase tracking-widest text-primary-accent">
@@ -45,7 +44,7 @@ export function TodaysNumberPanel({ matches }: Props) {
             {today && profile ? (
               <>
                 <p className="text-white font-semibold text-lg leading-tight">{profile.title}</p>
-                <p className="text-2xs text-gray-400">{today.dateLabel}</p>
+                <p className="text-2xs text-parchment/60">{today.dateLabel}</p>
               </>
             ) : (
               <>
@@ -99,7 +98,7 @@ export function TodaysNumberPanel({ matches }: Props) {
             )}
             <Link
               href="/numerology"
-              className="inline-block py-1.5 text-2xs font-bold uppercase tracking-widest text-gray-400 hover:text-primary-accent"
+              className="inline-block py-1.5 text-2xs font-bold uppercase tracking-widest text-parchment/60 hover:text-primary-accent"
             >
               What the numbers mean →
             </Link>

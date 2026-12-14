@@ -16,8 +16,7 @@ export function TodayCallout() {
       aria-busy={!today}
     >
       <div
-        className="flex-shrink-0 w-14 h-14 rounded-full flex items-center justify-center text-2xl font-semibold text-white"
-        style={{ backgroundColor: profile?.color ?? 'rgba(255,255,255,0.08)' }}
+        className="flex-shrink-0 w-14 h-14 rounded-full flex items-center justify-center text-2xl font-display font-bold text-primary-accent border-2 border-primary-accent"
       >
         {today?.number}
       </div>

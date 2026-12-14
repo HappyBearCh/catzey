@@ -53,7 +53,7 @@ export function CategoryInfo({ slug }: Props) {
                 >
                   {yearValue(item.year)}
                 </span>
-                <p className="text-xs text-gray-600 leading-relaxed">{item.event}</p>
+                <p className="text-xs text-ink-muted dark:text-parchment/70 leading-relaxed">{item.event}</p>
               </li>
             ))}
           </ol>
@@ -67,7 +67,7 @@ export function CategoryInfo({ slug }: Props) {
               {info.facts.map((fact, i) => (
                 <li key={i} className="flex gap-2.5 items-start">
                   <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-primary-accent mt-1.5" />
-                  <p className="text-xs text-gray-600 leading-relaxed">{fact}</p>
+                  <p className="text-xs text-ink-muted dark:text-parchment/70 leading-relaxed">{fact}</p>
                 </li>
               ))}
             </ul>
@@ -85,10 +85,10 @@ export function CategoryInfo({ slug }: Props) {
                     key={work}
                     href={`/number/${n}`}
                     title={`${work} reduces to ${n} — ${getGroup(n).shelf}`}
-                    className="text-xs font-semibold px-2.5 py-1 bg-site-light text-primary border-2 border-[rgb(var(--ink-line))] rounded-sm hover:border-seal transition-colors"
+                    className="text-xs font-semibold px-2.5 py-1 bg-site-light text-primary-dark dark:bg-ground-2 dark:text-gold border-2 border-[rgb(var(--ink-line))] rounded-sm hover:border-seal transition-colors"
                   >
                     {work}
-                    <span className="text-gold font-normal"> · {n}</span>
+                    <span className="text-ink-muted dark:text-parchment/70 font-normal"> · {n}</span>
                   </Link>
                 );
               })}

@@ -67,7 +67,7 @@ const config: Config = {
         // Legacy tokens remapped so components still referencing them work.
         'site-dark': '#14110f',
         'site-dark-2': '#1e1a17',
-        'site-gray': '#6f675e',
+        'site-gray': 'rgb(var(--gray-400) / <alpha-value>)', // #6f675e on paper, lifted on ink
         'site-light': '#ece7dd',
         'site-border': 'rgb(var(--line) / <alpha-value>)',
         'ink-bg': '#14110f',

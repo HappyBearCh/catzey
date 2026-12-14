@@ -158,7 +158,7 @@ export default async function StandaloneGuidePage({ params }: Props) {
           </time>
           {' · '}{guide.readingTime} min read
         </span>
-        <h1 className="text-3xl md:text-4xl font-semibold leading-tight mt-3 mb-3">{guide.title}</h1>
+        <h1 className="text-3xl md:text-[2.75rem] font-bold tracking-tight leading-[1.15] mt-3 mb-3">{guide.title}</h1>
 
         <ShelfBadge title={guide.title} showSum className="mb-4" />
         <p className="text-site-gray text-lg leading-relaxed">{guide.subtitle}</p>
@@ -171,13 +171,7 @@ export default async function StandaloneGuidePage({ params }: Props) {
       </div>
 
       <article
-        className="prose prose-sm md:prose-base max-w-none
-          prose-headings:font-semibold prose-headings:uppercase prose-headings:tracking-tight prose-headings:text-gray-900
-          prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:border-l-4 prose-h2:border-primary prose-h2:pl-3
-          prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-5
-          prose-a:text-primary prose-a:no-underline hover:prose-a:underline
-          prose-strong:text-gray-900
-          prose-ul:text-gray-700 prose-li:mb-1"
+        className="article-prose text-ink dark:text-parchment"
         dangerouslySetInnerHTML={{ __html: markLanguages(linkReferenceMentions(guide.body, `/guides/${guide.slug}`)) }}
       />
 

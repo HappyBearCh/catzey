@@ -25,6 +25,17 @@
     --panel: 30 26 23;
   }
 
+  /* Vermilion text is fixed at #d0342c, which clears 4.5:1 on paper but only
+     3.8:1 on the ink ground. In dark mode the text-only uses take the lifted
+     accent; filled red (bg-primary, with white text) keeps the darker red. These
+     sit in the base layer so an explicit dark: utility still wins. */
+  .dark .text-primary,
+  .dark .text-seal,
+  .dark .hover\:text-primary:hover,
+  .dark .group:hover .group-hover\:text-primary {
+    color: rgb(var(--accent));
+  }
+
   html {
     font-family: var(--font-serif), 'Iowan Old Style', Georgia, serif;
     -webkit-font-smoothing: antialiased;
@@ -149,6 +160,11 @@
     height: 5rem;
     font-size: 2.5rem;
     border-width: 2px;
+  }
+  /* On the ink ground the seal takes the lifted accent, as the text does. */
+  .dark .sigil {
+    color: rgb(var(--accent));
+    border-color: rgb(var(--accent));
   }
   @media (min-width: 768px) {
     .sigil-xl {
@@ -907,7 +923,7 @@
   text-align: center;
 }
 .dark .num-word-text {
-  color: rgba(236, 229, 212, 0.5);
+  color: rgba(236, 229, 212, 0.66);
 }
 .num-word-value {
   font-family: var(--font-display), 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
@@ -930,7 +946,7 @@
   color: #d0342c;
 }
 .dark .num-word-match .num-word-value {
-  color: #e8564a;
+  color: rgb(var(--accent));
 }
 
 /* The second row — numbers the subject carries rather than ones derived from
@@ -943,11 +959,14 @@
   color: #d0342c;
 }
 .dark .num-word-total .num-word-text {
-  color: #e8564a;
+  color: rgb(var(--accent));
 }
 .num-word-total .num-word-value {
   color: #d0342c;
   white-space: nowrap;
+}
+.dark .num-word-total .num-word-value {
+  color: rgb(var(--accent));
 }
 
 /* The closing reading. Set apart from the text it reads without being boxed off

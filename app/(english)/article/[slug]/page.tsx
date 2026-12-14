@@ -561,7 +561,7 @@ export default async function ArticlePage({ params }: Props) {
           {/* Entities */}
           {linkedEntities.length > 0 && (
             <div className="mt-3">
-              <p className="text-2xs font-bold uppercase tracking-wider text-gray-600 mb-2">People & Places</p>
+              <p className="text-2xs font-bold uppercase tracking-wider text-gray-600 dark:text-parchment/70 mb-2">People & Places</p>
               <div className="flex flex-wrap gap-2">
                 {linkedEntities.map((entity) => (
                   <Link
@@ -589,7 +589,7 @@ export default async function ArticlePage({ params }: Props) {
             </div>
           )}
 
-          <div className="mt-6 pt-4 border-t border-site-border text-sm text-gray-600">
+          <div className="mt-6 pt-4 border-t border-site-border text-sm text-gray-600 dark:text-parchment/70">
             Source:{' '}
             <a href={article.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">
               {article.source}

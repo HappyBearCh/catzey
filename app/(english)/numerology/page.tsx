@@ -54,7 +54,7 @@ export default function NumerologyPage() {
         day through the same system — an old one, mapping letters to numbers and numbers to
         meaning. It is a lens for paying attention, not a forecast. Here is how the arithmetic
         works, what each number means, and which{' '}
-        <Link href="/numbers" className="text-primary font-semibold hover:underline">
+        <Link href="/numbers" className="text-primary-dark dark:text-gold font-semibold hover:underline">
           shelf
         </Link>{' '}
         each one governs.
@@ -68,7 +68,7 @@ export default function NumerologyPage() {
         href="/series/numbers-behind-the-manga"
         className="group mb-10 block rounded-sm border border-primary/30 p-5 bg-site-light dark:bg-site-dark-2 hover:border-primary/60 transition-colors"
       >
-        <span className="text-2xs font-semibold uppercase tracking-widest text-primary-accent">
+        <span className="text-2xs font-semibold uppercase tracking-widest text-primary-dark dark:text-primary-accent">
           Essay Series
         </span>
         <h2 className="text-xl font-semibold mt-1 mb-1.5 group-hover:text-primary transition-colors">
@@ -77,7 +77,7 @@ export default function NumerologyPage() {
         <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
           A numerological reading of the medium — the Big Three, the heroes, the mangaka, and the
           studios, seen through the numbers their names reduce to.{' '}
-          <span className="font-bold text-primary group-hover:underline">Read the series →</span>
+          <span className="font-bold text-primary-dark dark:text-gold group-hover:underline">Read the series →</span>
         </p>
       </Link>
 
@@ -123,8 +123,7 @@ export default function NumerologyPage() {
               className="rounded-sm border-2 border-[rgb(var(--ink-line))] dark:border-primary/20 p-4 flex gap-4 bg-white dark:bg-site-dark-2"
             >
               <div
-                className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl font-semibold text-white"
-                style={{ backgroundColor: p.color }}
+                className="sigil flex-shrink-0 w-12 h-12 text-xl"
               >
                 {n}
               </div>
@@ -138,7 +137,7 @@ export default function NumerologyPage() {
                 <h3 className="font-semibold text-sm">
                   {p.title}
                   {p.master && (
-                    <span className="ml-2 text-2xs font-bold uppercase tracking-wider text-primary-accent">
+                    <span className="ml-2 text-2xs font-bold uppercase tracking-wider text-primary-dark dark:text-primary-accent">
                       Master
                     </span>
                   )}
@@ -150,7 +149,7 @@ export default function NumerologyPage() {
                   {p.keywords.slice(0, 4).map((k) => (
                     <span
                       key={k}
-                      className="text-2xs font-semibold px-1.5 py-0.5 bg-site-light text-primary border-2 border-[rgb(var(--ink-line))] rounded-sm dark:bg-primary/10 dark:border-primary/30 dark:text-primary-accent"
+                      className="text-2xs font-semibold px-1.5 py-0.5 bg-site-light text-primary-dark border-2 border-[rgb(var(--ink-line))] rounded-sm dark:bg-primary/10 dark:border-primary/30 dark:text-primary-accent"
                     >
                       {k}
                     </span>
@@ -167,7 +166,7 @@ export default function NumerologyPage() {
           Every text on Catzye carries a reading of its title — the working printed underneath it,
           computed rather than written — and every one of them lives on the shelf its number
           governs. Start with{' '}
-          <Link href="/numbers" className="text-primary font-semibold hover:underline">
+          <Link href="/numbers" className="text-primary-dark dark:text-gold font-semibold hover:underline">
             the twelve shelves
           </Link>{' '}
           to see how a title is filed, or open a shelf and read what landed there.

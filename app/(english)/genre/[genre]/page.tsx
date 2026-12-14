@@ -211,7 +211,7 @@ export default async function GenrePage({ params }: Props) {
                 <Link
                   key={tag}
                   href={tagHref(tag)}
-                  className="text-2xs px-2 py-1 bg-site-light dark:bg-gray-800 text-primary border border-primary/30 hover:bg-primary hover:text-white transition-colors rounded-sm"
+                  className="text-2xs px-2 py-1 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/30 hover:bg-primary hover:text-white transition-colors rounded-sm"
                 >
                   {tag}
                 </Link>

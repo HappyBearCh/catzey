@@ -145,7 +145,7 @@ export default async function SeriesPage({ params }: Props) {
             </span>
           )}
           {(series.genres as string[]).map((g: string) => (
-            <span key={g} className="text-2xs px-2 py-0.5 bg-site-light dark:bg-gray-800 text-primary border border-primary/30 rounded-sm">
+            <span key={g} className="text-2xs px-2 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/30 rounded-sm">
               {g}
             </span>
           ))}
@@ -214,7 +214,7 @@ export default async function SeriesPage({ params }: Props) {
             <Link
               key={i}
               href={`/article/${article.slug}`}
-              className="flex items-start gap-4 p-4 bg-white border-2 border-[rgb(var(--ink-line))] rounded-sm hover:shadow-sm hover:border-primary/30 transition-all group"
+              className="flex items-start gap-4 p-4 bg-white dark:bg-ground-2 border-2 border-[rgb(var(--ink-line))] rounded-sm hover:shadow-sm hover:border-primary/30 transition-all group"
             >
               <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white text-sm font-semibold flex items-center justify-center">
                 {partNum}
@@ -243,7 +243,7 @@ export default async function SeriesPage({ params }: Props) {
           <Link
             key={article.id}
             href={`/article/${article.slug}`}
-            className="flex items-start gap-4 p-4 bg-white border-2 border-[rgb(var(--ink-line))] rounded-sm hover:shadow-sm hover:border-primary/30 transition-all group"
+            className="flex items-start gap-4 p-4 bg-white dark:bg-ground-2 border-2 border-[rgb(var(--ink-line))] rounded-sm hover:shadow-sm hover:border-primary/30 transition-all group"
           >
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white text-sm font-semibold flex items-center justify-center">
               {article.seriesOrder}

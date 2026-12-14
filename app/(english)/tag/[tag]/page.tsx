@@ -170,7 +170,7 @@ export default async function TagPage({ params }: Props) {
               <Link
                 key={t}
                 href={tagHref(t)}
-                className="text-xs px-2.5 py-1 bg-site-light dark:bg-gray-800 text-primary border border-primary/30 hover:bg-primary hover:text-white transition-colors rounded-sm"
+                className="text-xs px-2.5 py-1 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/30 hover:bg-primary hover:text-white transition-colors rounded-sm"
               >
                 #{t}
               </Link>

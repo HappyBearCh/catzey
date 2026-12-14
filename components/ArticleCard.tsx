@@ -148,7 +148,7 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
         {article.tags.length > 0 && (
           <div className="flex flex-wrap gap-1 mb-2">
             {article.tags.slice(0, 2).map((tag) => (
-              <span key={tag} className="text-2xs px-1.5 py-0.5 bg-site-light dark:bg-gray-800 text-primary border border-primary/40 dark:border-primary/50">
+              <span key={tag} className="text-2xs px-1.5 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/40 dark:border-primary/50">
                 {tag}
               </span>
             ))}
@@ -245,7 +245,7 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
       {article.tags.length > 0 && (
         <div className="flex flex-wrap gap-1 mb-1">
           {article.tags.slice(0, 2).map((tag) => (
-            <span key={tag} className="text-2xs px-1.5 py-0.5 bg-site-light dark:bg-gray-800 text-primary border border-primary/40 dark:border-primary/50">
+            <span key={tag} className="text-2xs px-1.5 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/40 dark:border-primary/50">
               {tag}
             </span>
           ))}
