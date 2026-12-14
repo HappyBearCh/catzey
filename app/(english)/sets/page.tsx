@@ -102,11 +102,11 @@ export default function SetsIndexPage() {
               <span className="sigil sigil-md shrink-0" aria-hidden="true">
                 {count}
               </span>
-              <h2 className="chapter-title text-2xl">
+              <h2 className="chapter-title text-2xl shrink-0 whitespace-nowrap">
                 <span>Sets of {count}</span>
               </h2>
               <span className="flex-1" />
-              <Link href={`/number/${value}`} className="eyebrow hover:text-gold transition-colors">
+              <Link href={`/number/${value}`} className="eyebrow text-right hover:text-gold transition-colors">
                 {count === value ? 'shelved at' : `reduces to ${value} ·`} {group.shelf}
               </Link>
             </div>

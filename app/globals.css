@@ -293,8 +293,12 @@
   }
 
   /* A small tag drawn as a panel in miniature. */
-  .chip {
+  /* Zero specificity, so a display utility (flex, inline-flex) on a chip wins:
+     this rule sits outside the Tailwind layers and would otherwise beat it. */
+  :where(.chip) {
     display: inline-block;
+  }
+  .chip {
     border: 1.5px solid rgb(var(--ink-line));
     border-radius: 9999px;
     background: rgb(var(--panel));
