@@ -1,19 +1,9 @@
 import { injectReading } from '@/lib/numerologize';
 
-export interface GuideImage {
-  src: string;
-  alt: string;
-  credit: string;
-  /** The photographer's page; left out when it no longer exists. */
-  creditUrl?: string;
-  license: string;
-}
-
 export interface Guide {
   slug: string;
   title: string;
   subtitle: string;
-  heroImage: GuideImage;
   readingTime: number;
   /** A shorter title for search results, when the title runs past about 60 characters. */
   resultTitle?: string;
@@ -29,13 +19,6 @@ const GUIDES: Record<string, Guide> = {
     slug: 'manga',
     title: 'The Complete History of Manga: From Hokusai to Global Phenomenon',
     subtitle: 'Two centuries of Japanese visual storytelling that changed the world',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1569272955731-e2bd853aed90?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Comic book store in Tokyo, Japan',
-      credit: 'Martijn Baudoin',
-      creditUrl: 'https://unsplash.com/@martijnbaudoin',
-      license: 'Unsplash License',
-    },
     readingTime: 8,
     body: `
 <p>Walk into any bookstore in Tokyo and you will be confronted by an almost overwhelming wall of black-and-white volumes stacked spine-out from floor to ceiling. Manga — Japanese comics — does not share shelf space with other genres; it dominates them. In Japan, roughly <strong>one in three pages printed</strong> is a page of manga. Yet the medium's reach now extends to every inhabited continent, and its influence has reshaped the visual language of global entertainment. This is how it happened.</p>
@@ -73,13 +56,6 @@ const GUIDES: Record<string, Guide> = {
     slug: 'anime',
     title: 'Anime: A Century of Japanese Animation That Remade Global Culture',
     subtitle: 'From fourteen-second silhouettes to billion-dollar streaming empires',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1614583225154-5fcdda07019e?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Anime figurine character',
-      credit: 'Anton Maksimov 5642.su',
-      creditUrl: 'https://unsplash.com/@juvnsky',
-      license: 'Unsplash License',
-    },
     readingTime: 9,
     body: `
 <p>In 1917, a Japanese artist named Seitarō Kitayama submitted a short animated film to a Tokyo cinema. It was roughly two minutes long, drawn frame by frame on celluloid, and depicted a simple story about a monkey and a crab. Nobody in the audience knew they were watching the beginning of one of the most culturally transformative art forms the 20th century would produce. A hundred years later, the medium that Kitayama helped birth — anime — generates over $25 billion annually, commands the passionate loyalty of hundreds of millions of fans worldwide, and has permanently altered how the world thinks about animation, storytelling, and the relationship between commerce and art.</p>
@@ -119,13 +95,6 @@ const GUIDES: Record<string, Guide> = {
     resultTitle: 'Inside the Manga and Anime Industry: How It Really Works',
     title: 'Inside the Manga and Anime Industry: How the Business Really Works',
     subtitle: 'Publishers, production committees, studios, and the economics of global pop culture',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1613376023733-0a73315d9b06?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Anime character figures on a shelf',
-      credit: 'Dex Ezekiel',
-      creditUrl: 'https://unsplash.com/@dexezekiel',
-      license: 'Unsplash License',
-    },
     readingTime: 8,
     body: `
 <p>The manga and anime industry is one of the most complex creative economies on earth — a web of publishers, animation studios, toy companies, streaming platforms, and licensing agents, all orbiting a small number of mega-franchises that generate the capital that funds the rest. Understanding how it actually works explains why certain stories get told, why beloved series end abruptly, why your favourite studio can be simultaneously world-famous and financially precarious, and why a single bestselling manga can generate more money from plastic figurines than from the books themselves.</p>
@@ -166,13 +135,6 @@ const GUIDES: Record<string, Guide> = {
     resultTitle: 'How Manga and Anime Criticism Works',
     title: 'How Manga and Anime Criticism Works: From Fanzines to Video Essays',
     subtitle: 'The evolving art of taking Japanese popular culture seriously',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1531501410720-c8d437636169?w=1200&q=80&fit=crop&auto=format',
-      alt: 'A person browsing manga at a comic convention',
-      credit: 'Miika Laaksonen',
-      creditUrl: 'https://unsplash.com/@miikalaaksonen',
-      license: 'Unsplash License',
-    },
     readingTime: 7,
     body: `
 <p>For most of the medium's history, manga and anime were not reviewed — they were consumed. Critics who might devote column inches to an American superhero film or a European literary novel had no framework, no vocabulary, and often no access to Japanese popular culture. Fan communities filled the gap, developing their own critical lexicons in basements, at conventions, and eventually across the earliest message boards of the internet. What emerged was something unusual in the history of criticism: a field built entirely from the bottom up, by enthusiasts who loved the medium more than they distrusted their own subjectivity.</p>
@@ -209,12 +171,6 @@ const GUIDES: Record<string, Guide> = {
     resultTitle: 'Light Novels: Japan\'s Illustrated Prose, Explained',
     title: 'Light Novels: Japan\'s Illustrated Prose That Became an Anime Pipeline',
     subtitle: 'The fast-paced literary format powering the isekai age',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1683949804616-be277087483f?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Bookshelf filled with novels',
-      credit: 'CeeCee Weaver',
-      license: 'Unsplash License',
-    },
     readingTime: 8,
     body: `
 <p>In most literary cultures, the line between a novel and a comic is clear: one uses words, the other uses pictures. Japan has spent the past fifty years quietly dissolving that line. The light novel — a Japanese prose fiction format aimed at teenagers and young adults, typically illustrated throughout with manga-style artwork — sits directly in the middle: too much text to be manga, too many pictures to be a conventional novel, and too fast-paced and plot-driven to be taken seriously by Japan's literary establishment. It has been dismissed, ignored, adapted, and imitated. And it has quietly become one of the most economically important publishing categories on earth.</p>
@@ -258,13 +214,6 @@ const GUIDES: Record<string, Guide> = {
     slug: 'manhwa',
     title: 'Manhwa and the Webtoon Revolution: How Korea Reinvented Comics',
     subtitle: 'From political censorship to 85 million global readers',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1621478374422-35206faeddfb?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Anime figurine in yellow dress',
-      credit: 'Melvin Chavez',
-      creditUrl: 'https://unsplash.com/@chavezmel',
-      license: 'Unsplash License',
-    },
     readingTime: 8,
     body: `
 <p>When the internet first arrived in South Korea in the late 1990s, it found a country reeling from the Asian financial crisis, a collapsed traditional publishing industry, and a generation of young artists who had spent their formative years reading Japanese manga — officially banned or restricted by the government until 1998 — in underground markets and photocopied bootlegs. What happened next was one of the most consequential accidents in comics history: broke creators posted their work for free online, readers responded with enough enthusiasm that portals paid to host more, and within a decade Korea had invented a new comics format that would eventually challenge manga's global dominance. The format was called webtoon, and it was designed, without knowing it, for the smartphone age.</p>
@@ -301,13 +250,6 @@ const GUIDES: Record<string, Guide> = {
     resultTitle: 'Manga and Anime Conventions and Events: A Global Guide',
     title: 'Manga and Anime Events: The Conventions That Build a Global Community',
     subtitle: 'From a 700-person Tokyo basement to the world\'s largest fan gatherings',
-    heroImage: {
-      src: 'https://upload.wikimedia.org/wikipedia/commons/5/59/Comiket_83_-_Tokyo_Big_Sight.JPG',
-      alt: 'Crowd at Comiket 83, Tokyo Big Sight',
-      credit: 'Taichi (Wikimedia Commons)',
-      creditUrl: 'https://commons.wikimedia.org/wiki/File:Comiket_83_-_Tokyo_Big_Sight.JPG',
-      license: 'CC BY-SA 3.0',
-    },
     readingTime: 7,
     body: `
 <p>On a hot Saturday morning in December 1975, roughly 700 people gathered in the gymnasium of the Tomonokai hall in Toshima, Tokyo. They had come to buy and sell <em>dōjinshi</em> — self-published manga and illustrated stories, made by fans for fans — at an event called the <a href="https://en.wikipedia.org/wiki/Comiket" target="_blank" rel="noopener">Comic Market</a>, organized by a small collective of university students. The event lasted a single day and fit in a single room. The founders hoped it would become an annual tradition. It became, instead, the largest regularly scheduled fan convention on earth, with twice-yearly attendances that peaked at 750,000 people before COVID-19 imposed physical limits. The history of manga and anime events is a history of fandom scaling beyond anyone's expectations.</p>
@@ -346,13 +288,6 @@ const GUIDES: Record<string, Guide> = {
     resultTitle: 'Manga and Anime Creators Who Changed Storytelling',
     title: 'The Creators of Manga and Anime: Visionaries Who Changed Storytelling Forever',
     subtitle: 'From the God of Manga to the artists rewriting records today',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1660292785457-ef25cffef35c?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Person in elaborate costume at an anime convention',
-      credit: 'Ryan Yao',
-      creditUrl: 'https://unsplash.com/@ryanqyao',
-      license: 'Unsplash License',
-    },
     readingTime: 9,
     body: `
 <p>The history of manga and anime is, at its core, a history of individual human beings — working at desks, in studios, through illness and exhaustion and personal crisis — producing work that outlasted them. The medium's greatest creators share a discipline that borders on pathology: the willingness to sustain creative production week after week, year after year, decade after decade, at a pace that would break most people. They also share the capacity to create characters and worlds so vividly imagined that millions of strangers feel genuine grief when those characters die and genuine joy when they triumph. This is the central mystery of popular fiction, and manga and anime have produced some of its most extraordinary practitioners.</p>
@@ -389,13 +324,6 @@ const GUIDES: Record<string, Guide> = {
     resultTitle: 'Shōnen: The Genre Built on Friendship and Power',
     title: 'Shōnen: The Genre That Conquered the World with Friendship and Power',
     subtitle: 'A 70-year history of the manga demographic that became a global template',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1560972550-aba3456b5564?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Manga-style street art on a wall',
-      credit: 'Moujib Aghrout',
-      creditUrl: 'https://unsplash.com/@mojaghrout',
-      license: 'Unsplash License',
-    },
     readingTime: 8,
     body: `
 <p>Shōnen (少年, "young boy") is simultaneously a demographic category, a set of narrative conventions, a publishing business model, and — perhaps most importantly — a philosophy of storytelling. The shōnen philosophy can be summarised in the editorial mission statement that <a href="https://en.wikipedia.org/wiki/Weekly_Sh%C5%8Dnen_Jump" target="_blank" rel="noopener">Weekly Shōnen Jump</a> has printed in every issue since 1970: <em>yūjō, doryoku, shōri</em> — friendship, effort, victory. Three words that have driven hundreds of millions of readers across seven decades and every inhabited continent, in languages the original Japanese creators never imagined their work reaching.</p>
@@ -428,13 +356,6 @@ const GUIDES: Record<string, Guide> = {
     slug: 'seinen',
     title: 'Seinen Manga: The Adult Voice of the Medium\'s Greatest Ambitions',
     subtitle: 'How comics for grown men became the home of manga\'s literary masterpieces',
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1640903581708-8d491706515b?w=1200&q=80&fit=crop&auto=format',
-      alt: 'A figure with a sword in a dark atmospheric forest',
-      credit: 'Bradley Pelish',
-      creditUrl: 'https://unsplash.com/@bjpelish',
-      license: 'Unsplash License',
-    },
     readingTime: 8,
     body: `
 <p>The marketing category "seinen" — 青年, meaning "young man," targeting readers aged roughly 18 to 40 — is in one sense simply a demographic designation, a publishing decision about which magazine a story runs in. In another sense, it describes a mode of storytelling: more patient than shōnen, more morally complex, more willing to inhabit darkness without guaranteeing light at the end of it, and more concerned with the texture of human experience than with the spectacle of combat. Some of manga's most acclaimed works — <em>Berserk</em>, <em>Vagabond</em>, <em>Monster</em>, <em>Vinland Saga</em>, <em>Dungeon Meshi</em> — are seinen, and the demographic label is both a marketing reality and an aesthetic signal: this story is for adult readers, and it treats them accordingly.</p>

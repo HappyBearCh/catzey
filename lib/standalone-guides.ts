@@ -7,7 +7,6 @@ export interface StandaloneGuide {
   title: string;
   subtitle: string;
   readingTime: number;
-  heroImage: { src: string; alt: string; credit: string; creditUrl: string; license: string };
   body: string;
 }
 
@@ -18,13 +17,6 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     title: 'How to Start Reading Manga: A Complete Beginner\'s Guide',
     subtitle: 'Everything you need to know before picking up your first volume',
     readingTime: 6,
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Open book on a desk with soft light',
-      credit: 'Thought Catalog',
-      creditUrl: 'https://unsplash.com/@thoughtcatalog',
-      license: 'Unsplash License',
-    },
     body: `
 <p>Picking up manga for the first time can feel overwhelming. Walk into any manga section and you face hundreds of volumes, dozens of genres, and series that have been running for thirty years. This guide cuts through the noise and tells you exactly what to read first, where to read it, and how the medium works — so you spend less time researching and more time reading.</p>
 
@@ -68,13 +60,6 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     title: 'What Is Isekai? The Complete Guide to the Genre',
     subtitle: 'From humble web novel origins to the genre that conquered anime',
     readingTime: 6,
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1519638399535-1b036603ac77?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Fantasy landscape with dramatic light',
-      credit: 'Jeremy Perkins',
-      creditUrl: 'https://unsplash.com/@jeremyperkins',
-      license: 'Unsplash License',
-    },
     body: `
 <p>Search any anime streaming platform and isekai is everywhere — a hero wakes up in a fantasy world, discovers they have a special ability, and begins an adventure that blends game mechanics with medieval world-building. The genre dominates seasonal anime charts, light novel bestseller lists, and manga rankings simultaneously. To understand modern manga and anime, you need to understand isekai: what it is, where it came from, and why it resonates with millions of readers worldwide.</p>
 
@@ -119,13 +104,6 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     title: "New to One Piece? Your Complete Starting Guide",
     subtitle: 'How to start one of the longest — and most rewarding — stories in manga history',
     readingTime: 5,
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1519638399535-1b036603ac77?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Open ocean at golden hour',
-      credit: 'Jeremy Perkins',
-      creditUrl: 'https://unsplash.com/@jeremyperkins',
-      license: 'Unsplash License',
-    },
     body: `
 <p>One Piece has been running since 1997 and now runs to well over 1,100 chapters — which makes it one of the most intimidating starting points in manga. But it is also, by total copies sold (more than 500 million), the best-selling manga series in history, and its fans are among the most passionate in any medium. This guide tells you how to approach it, what to expect, and what not to worry about.</p>
 
@@ -159,13 +137,6 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     title: 'New to Jujutsu Kaisen? Everything You Need to Know',
     subtitle: 'The dark shōnen that changed what action manga could look like',
     readingTime: 4,
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Night city lights through rain',
-      credit: 'Killian Pham',
-      creditUrl: 'https://unsplash.com/@killianpham',
-      license: 'Unsplash License',
-    },
     body: `
 <p>Jujutsu Kaisen ran in Weekly Shōnen Jump from 2018 to 2024 and almost immediately became one of the fastest-growing manga series in history. It is complete in 30 volumes. By 2021, it had outsold One Piece in Japan for that year — a feat almost no series has achieved. This guide explains what the series is, why it matters, and how to start.</p>
 
@@ -194,13 +165,6 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     title: 'Your First Anime: Where to Start',
     subtitle: 'A practical guide to entering one of the world\'s most popular storytelling mediums',
     readingTime: 6,
-    heroImage: {
-      src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80&fit=crop&auto=format',
-      alt: 'Neon lights at night',
-      credit: 'Alexandre Debiève',
-      creditUrl: 'https://unsplash.com/@alexkixa',
-      license: 'Unsplash License',
-    },
     body: `
 <p>Anime has never been more accessible. Major streaming platforms carry thousands of series, many with official English dubs. Studios like MAPPA, Ufotable, and WIT are producing animation that competes visually with any medium in the world. But "where do I start?" remains the question that stops most newcomers — this guide answers it.</p>
 

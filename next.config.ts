@@ -18,12 +18,8 @@ const config: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     imageSizes: [64, 96, 128, 256, 384],
     qualities: [75],
-    // The guides' hero images are the only remote images left, and they come
-    // from two hosts.
-    remotePatterns: [
-      { protocol: 'https', hostname: 'images.unsplash.com' },
-      { protocol: 'https', hostname: 'upload.wikimedia.org' },
-    ],
+    // No remote images remain: the guides' stock photographs were replaced
+    // by drawn covers, so no outside host is allowed through the optimiser.
   },
   async redirects() {
     // Seven sections never carried a text; their archives rendered empty and
