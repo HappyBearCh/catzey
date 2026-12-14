@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { formatDistanceToNow } from 'date-fns';
+import { format } from 'date-fns';
 import { getCategoryLabel } from '@/lib/types';
 import { titleValue, getGroup } from '@/lib/number-groups';
 import type { SavedArticle } from '@/components/BookmarkButton';
@@ -99,7 +99,7 @@ export default function SavedPage() {
                 </Link>
                 <p className="text-sm text-gray-500 line-clamp-1 mt-0.5">{article.excerpt}</p>
                 <time className="text-xs text-gray-400 mt-1 block">
-                  {formatDistanceToNow(new Date(article.publishedAt), { addSuffix: true })}
+                  {format(new Date(article.publishedAt), 'MMM d, yyyy')}
                 </time>
               </div>
               <button

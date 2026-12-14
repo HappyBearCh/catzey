@@ -110,10 +110,9 @@ export default function NumerologyPage() {
       </div>
 
       {/* The number grid */}
-      <div className="flex items-center gap-3 mb-5">
-        <span className="block w-1 h-6 bg-primary" />
-        <h2 className="text-lg font-semibold uppercase tracking-wide">Meaning of Each Number</h2>
-      </div>
+      <h2 className="chapter-title text-lg mb-5">
+        <span>Meaning of Each Number</span>
+      </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
         {ORDER.map((n) => {
           const p = NUMBER_PROFILES[n];

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { formatDistanceToNow } from 'date-fns';
+import { format } from 'date-fns';
 import type { Article } from '@/lib/types';
 import { getCategoryLabel } from '@/lib/types';
 import { titleValue } from '@/lib/number-groups';
@@ -50,7 +50,7 @@ export function InlineRelated({ articles }: Props) {
                   {article.title}
                 </span>
                 <time className="text-xs text-gray-500 dark:text-gray-400 mt-1 block">
-                  {formatDistanceToNow(new Date(article.publishedAt), { addSuffix: true })}
+                  {format(new Date(article.publishedAt), 'MMM d, yyyy')}
                 </time>
               </div>
             </Link>

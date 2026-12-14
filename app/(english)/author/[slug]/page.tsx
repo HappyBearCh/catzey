@@ -146,10 +146,9 @@ export default async function AuthorPage({ params }: Props) {
         </div>
       </header>
 
-      <div className="flex items-center gap-2 mb-6">
-        <span className="block w-1 h-6 bg-primary" />
-        <h2 className="text-sm font-semibold uppercase tracking-wider">
-          Latest by {author.name}
+      <div className="mb-6">
+        <h2 className="chapter-title text-lg">
+          <span>Latest by {author.name}</span>
         </h2>
       </div>
 

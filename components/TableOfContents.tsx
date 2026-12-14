@@ -37,8 +37,7 @@ export function TableOfContents({ headings }: Props) {
   return (
     <div className="mb-6 pb-6 border-b border-site-border dark:border-gray-700">
       <div className="flex items-center gap-2 mb-3">
-        <span className="block w-1 h-5 bg-primary" />
-        <h2 className="text-sm font-semibold uppercase tracking-wider">Contents</h2>
+        <h2 className="eyebrow">Contents</h2>
         <span className="ml-auto text-2xs text-gray-400 dark:text-gray-500" title="Each heading reduced">
           by number
         </span>

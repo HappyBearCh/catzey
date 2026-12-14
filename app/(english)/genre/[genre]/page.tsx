@@ -111,18 +111,15 @@ export default async function GenrePage({ params }: Props) {
         <div className="lg:col-span-3">
           {/* Genre header */}
           <div className="mb-8 pb-6 border-b border-site-border dark:border-gray-700">
-            <div className="flex items-center gap-3 mb-3">
-              <span className="block w-1 h-8 bg-primary" />
-              <h1 className="text-4xl font-semibold tracking-tight">{info.label}</h1>
-            </div>
-            <p className="text-site-gray dark:text-gray-300 text-lg leading-relaxed max-w-2xl ml-4 mb-4">
+            <h1 className="text-3xl md:text-4xl font-bold tracking-tight mb-3">{info.label}</h1>
+            <p className="text-site-gray dark:text-gray-300 text-lg leading-relaxed max-w-2xl mb-4">
               {info.description}
             </p>
-            <p className="text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl ml-4">
+            <p className="text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl">
               <LangText text={info.longDescription} />
             </p>
             {guideFor(info.slug) && (
-              <p className="mt-4 ml-4">
+              <p className="mt-4">
                 <Link
                   href={`/${guideFor(info.slug)!.slug}/guide`}
                   className="inline-block py-1.5 font-sans text-sm font-semibold text-gold hover:underline underline-offset-4"
@@ -136,7 +133,7 @@ export default async function GenrePage({ params }: Props) {
               title={info.label}
               label="genre"
               seed={info.slug}
-              className="mt-6 ml-4 max-w-2xl"
+              className="mt-6 max-w-2xl"
             />
           </div>
 
@@ -149,9 +146,8 @@ export default async function GenrePage({ params }: Props) {
           ) : (
             <>
               <div className="flex items-center gap-3 mb-5">
-                <span className="block w-1 h-6 bg-primary" />
-                <h2 className="text-lg font-semibold uppercase tracking-wide">
-                  Latest in {info.label}
+                <h2 className="chapter-title text-lg">
+                  <span>Latest in {info.label}</span>
                 </h2>
                 <span className="ml-auto text-xs text-gray-400">{articles.length} articles</span>
               </div>
@@ -169,10 +165,7 @@ export default async function GenrePage({ params }: Props) {
           {/* Notable works */}
           {info.notableWorks.length > 0 && (
             <div className="mb-6">
-              <div className="flex items-center gap-2 mb-3">
-                <span className="block w-1 h-5 bg-primary" />
-                <h2 className="text-sm font-semibold uppercase tracking-wider">Essential {info.label}</h2>
-              </div>
+              <h2 className="eyebrow mb-3">Essential {info.label}</h2>
               <ul className="space-y-1">
                 {info.notableWorks.map((work) => {
                   const href = workHref(work);
@@ -202,10 +195,7 @@ export default async function GenrePage({ params }: Props) {
           {/* Related tags */}
           {relatedTags.length > 0 && (
           <div className="mb-6">
-            <div className="flex items-center gap-2 mb-3">
-              <span className="block w-1 h-5 bg-primary" />
-              <h2 className="text-sm font-semibold uppercase tracking-wider">Related Tags</h2>
-            </div>
+            <h2 className="eyebrow mb-3">Related Tags</h2>
             <div className="flex flex-wrap gap-1.5">
               {relatedTags.map((tag) => (
                 <Link
@@ -222,10 +212,7 @@ export default async function GenrePage({ params }: Props) {
 
           {/* Other genres */}
           <div>
-            <div className="flex items-center gap-2 mb-3">
-              <span className="block w-1 h-5 bg-primary" />
-              <h2 className="text-sm font-semibold uppercase tracking-wider">Other Genres</h2>
-            </div>
+            <h2 className="eyebrow mb-3">Other Genres</h2>
             <ul className="space-y-1">
               {allGenres.filter((g) => g.slug !== genre).map((g) => (
                 <li key={g.slug}>

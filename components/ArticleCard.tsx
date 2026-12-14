@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { SafeImage } from '@/components/SafeImage';
-import { formatDistanceToNow } from 'date-fns';
+import { format } from 'date-fns';
 import type { Article } from '@/lib/types';
 import { getCategoryLabel } from '@/lib/types';
 import { titleValue } from '@/lib/number-groups';
@@ -12,8 +12,10 @@ interface ArticleCardProps {
   articleBasePath?: string;
 }
 
-function timeAgo(date: Date | string) {
-  return formatDistanceToNow(new Date(date), { addSuffix: true });
+// An absolute date: these cards are prerendered, and a relative one ("5 months
+// ago") would be frozen at build time and drift out of true.
+function cardDate(date: Date | string) {
+  return format(new Date(date), 'MMM d, yyyy');
 }
 
 const AI_LABEL = 'Illustration';
@@ -106,7 +108,7 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
             {article.excerpt}
           </p>
           <div className="flex items-center gap-3 text-gray-300 text-xs">
-            <time>{timeAgo(article.publishedAt)}</time>
+            <time dateTime={new Date(article.publishedAt).toISOString()}>{cardDate(article.publishedAt)}</time>
           </div>
         </div>
       </Link>
@@ -148,14 +150,14 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
         {article.tags.length > 0 && (
           <div className="flex flex-wrap gap-1 mb-2">
             {article.tags.slice(0, 2).map((tag) => (
-              <span key={tag} className="text-2xs px-1.5 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/40 dark:border-primary/50">
+              <span key={tag} className="font-sans text-2xs px-1.5 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/40 dark:border-primary/50">
                 {tag}
               </span>
             ))}
           </div>
         )}
         <div className="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300 mt-auto">
-          <time>{timeAgo(article.publishedAt)}</time>
+          <time dateTime={new Date(article.publishedAt).toISOString()}>{cardDate(article.publishedAt)}</time>
           {article.views > 50 && (
             <>
               <span>·</span>
@@ -200,7 +202,7 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
             {article.title}
           </h3>
           <time className="text-xs text-gray-600 dark:text-gray-300 mt-1 block">
-            {timeAgo(article.publishedAt)}
+            {cardDate(article.publishedAt)}
           </time>
         </div>
       </Link>
@@ -245,7 +247,7 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
       {article.tags.length > 0 && (
         <div className="flex flex-wrap gap-1 mb-1">
           {article.tags.slice(0, 2).map((tag) => (
-            <span key={tag} className="text-2xs px-1.5 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/40 dark:border-primary/50">
+            <span key={tag} className="font-sans text-2xs px-1.5 py-0.5 bg-site-light dark:bg-ground-2 text-primary-dark dark:text-gold border border-primary/40 dark:border-primary/50">
               {tag}
             </span>
           ))}
@@ -255,7 +257,7 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
         <span className="text-xs text-gray-500 dark:text-gray-300 mt-auto pt-1">{formatViews(article.views)} views</span>
       )}
       <time className="text-xs text-gray-600 dark:text-gray-300 mt-auto pt-1">
-        {timeAgo(article.publishedAt)}
+        {cardDate(article.publishedAt)}
       </time>
     </Link>
   );
