@@ -181,25 +181,6 @@ const STANDFIRST: ((c: Ctx) => string)[] = [
   (c) => `Filed under ${c.group.shelf}`,
 ];
 
-/** Paragraph one: the working. Always quotes real figures from this title. */
-const ARITHMETIC_PARA: ((c: Ctx) => string)[] = [
-  (c) =>
-    c.whole
-      ? `Set against the Pythagorean table, the ${c.unit} totals ${c.n} exactly — nothing to reduce, which is rare enough to note.`
-      : `Set against the Pythagorean table, the ${c.unit} totals ${c.numbers.raw}. Reduced, that is ${c.n}${c.master ? ', a master number the system declines to reduce further' : ''}.`,
-  (c) =>
-    c.whole
-      ? `The arithmetic is unremarkable and worth doing anyway: ${c.numbers.raw} across ${c.wordCount} ${c.wordCount === 1 ? 'word' : 'words'}, and it lands on ${c.n} without reducing at all.`
-      : `The arithmetic is unremarkable and worth doing anyway: ${c.numbers.raw} across ${c.wordCount} ${c.wordCount === 1 ? 'word' : 'words'}, reducing to ${c.n}.`,
-  (c) =>
-    c.whole
-      ? `Counted letter by letter this ${c.unit} comes to ${c.n} and stops there — the sum is already the number.`
-      : `Counted letter by letter this ${c.unit} comes to ${c.numbers.raw} — ${c.n} once reduced${c.master ? ', and a master number, so it stops there' : ''}.`,
-  (c) =>
-    c.whole
-      ? `Every letter here carries a digit; together they make ${c.n} on the nose, with no reduction to do.`
-      : `Every letter here carries a digit; together they make ${c.numbers.raw}, which folds down to ${c.n}.`,
-];
 
 /**
  * Paragraph two: what the number says about this particular subject. One
@@ -225,21 +206,6 @@ const SPLIT_PARA: ((c: Ctx) => string)[] = [
     `Heart's Desire ${c.heart}, Personality ${c.personality}: ${c.splitGloss}`,
 ];
 
-/**
- * The figures paragraph, inserted before the instruction when the subject has
- * numbers of its own. Three cases, because pretending they always agree would
- * be the dishonest version: they agree, they part company, or the subject
- * carries figures that simply say something else.
- */
-// Data first, and no comment on it: the fixed sentences that used to frame the
-// figures ("That disagreement is worth more than an agreement would be…") were
-// the same on every page that carried figures.
-const FIGURE_PARA: ((c: Ctx) => string)[] = [
-  (c) =>
-    c.agreeing.length > 0
-      ? `Counted another way: ${c.figureList}. ${cap(c.agreeingList)} gives the same ${c.n}.`
-      : `Counted another way: ${c.figureList}. None of these is the ${c.n} the title gives.`,
-];
 
 // The closing paragraph that used to sit here — the shelf's instruction and
 // its "shadow" — was the same two sentences on every page filed under a
@@ -373,11 +339,13 @@ export function composeReading(input: ReadingInput): ComposedReading {
     numbers: c.numbers,
     anchor: findAnchor(c.numbers.words),
     standfirst: pick(STANDFIRST, seed, 'sf')(c),
+    // The word table and the figures table above the paragraphs already give
+    // every sum and every figure; the paragraphs that restated them in words
+    // (ARITHMETIC_PARA, FIGURE_PARA) were the same frame on every page and are
+    // no longer printed. What is left says what the tables do not.
     paragraphs: [
-      pick(ARITHMETIC_PARA, seed, 'p1')(c),
       pick(MEANING_PARA, seed, 'p2')(c),
       pick(SPLIT_PARA, seed, 'p3')(c),
-      ...(c.figures.length > 0 ? [pick(FIGURE_PARA, seed, 'pf')(c)] : []),
       c.shelfLink,
     ],
     arithmetic: arithmeticHtml(c.numbers) + figuresHtml(c.figures, c.n),

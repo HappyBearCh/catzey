@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import portraitData from '@/data/wikidata-portraits.json';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { getAllCreators, getWork } from '@/lib/education';
@@ -75,6 +76,9 @@ const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 const TITLE = 'Open Data: U.S. Public Datasets Behind Catzye';
 const DESCRIPTION =
   'How Catzye uses U.S. public data — Library of Congress records, Smithsonian Open Access, NEH grants: what was taken, how it was matched, what was left out.';
+
+const PORTRAITS_RETRIEVED = portraitData.retrieved;
+const portraitCount = Object.keys(portraitData.creators).length;
 
 export const metadata: Metadata = {
   title: documentTitle(TITLE),
@@ -908,6 +912,16 @@ export default async function OpenDataPage() {
           list the winners — series and creators — we have pages for. Wikidata&rsquo;s coverage is partial, and the pages
           say so. Snapshot taken {WIKIDATA_AWARDS_RETRIEVED} by{' '}
           <code>scripts/import-wikidata-awards.ts</code>.
+        </p>
+
+        <h2 id="portraits">Portraits, from Wikimedia Commons</h2>
+        <p>
+          Where Wikidata gives a creator&rsquo;s photograph, matched by the same name rule as the
+          awards, the creator page shows it, but only if Wikimedia Commons records a free
+          licence for it: public domain, CC0, CC BY or CC BY-SA. That gives portraits on{' '}
+          {portraitCount} creator pages. The image is loaded from Commons itself, and the caption
+          names the photographer and the licence and links to the file&rsquo;s page there.
+          Snapshot taken {PORTRAITS_RETRIEVED} by <code>scripts/import-wikidata-portraits.ts</code>.
         </p>
 
         <h2 id="what-is-not-here">What is not here</h2>

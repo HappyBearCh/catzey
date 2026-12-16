@@ -7,6 +7,8 @@ import { extractHeadings, injectHeadingIds, splitStandfirst } from '@/lib/headin
 import { UpdatedLine } from '@/components/UpdatedLine';
 import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { LocAuthorityPanel } from '@/components/LocAuthorityPanel';
+import { CreatorPortrait } from '@/components/CreatorPortrait';
+import { getPortrait } from '@/lib/portraits';
 import { CollectionStrip } from '@/components/CollectionStrip';
 import { LibraryBooksPanel } from '@/components/LibraryBooksPanel';
 import { SeattleCreatorPanel } from '@/components/SeattleCreatorPanel';
@@ -114,6 +116,7 @@ export default async function CreatorPage({ params }: Props) {
   const { standfirst, rest } = splitStandfirst(body);
   const guide = getLearnTopic(`where-to-start-with-${creator.slug}`);
   const loc = getLocAuthority(creator.slug);
+  const portrait = getPortrait(creator.slug);
   const locBorn = loc && !creator.bornYear ? locYear(loc.birthDate) : null;
   const personLd = {
     '@context': 'https://schema.org',
@@ -124,7 +127,7 @@ export default async function CreatorPage({ params }: Props) {
     url: `${BASE}/wiki/creator/${creator.slug}`,
     jobTitle: ROLE_TITLE[creator.role] ?? creator.role,
     description: creator.bioSource ?? creator.bio,
-    ...(creator.imageUrl && { image: creator.imageUrl }),
+    ...((creator.imageUrl ?? portrait?.thumb) && { image: creator.imageUrl ?? portrait?.thumb }),
     ...(creator.bornYear ? { birthDate: String(creator.bornYear) } : locBorn ? { birthDate: String(locBorn) } : {}),
     ...(loc?.deathDate && locYear(loc.deathDate) && { deathDate: loc.deathDate.replace(/\?$/, '') }),
     // The national library's identifier for the same person.
@@ -145,18 +148,23 @@ export default async function CreatorPage({ params }: Props) {
         ]}
       />
 
-      <span className="inline-block eyebrow text-gold mb-2">
-        {creator.role}
-      </span>
+      <div className="flex items-start justify-between gap-5">
+        <div className="min-w-0">
+          <span className="inline-block eyebrow text-gold mb-2">
+            {creator.role}
+          </span>
 
-      <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-2">{creator.name}</h1>
+          <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-2">{creator.name}</h1>
 
-      {creator.nativeName && (
-        <p lang="ja" className="text-lg text-gray-500 dark:text-gray-400 mb-3">{creator.nativeName}</p>
-      )}
-      {creator.bornYear && (
-        <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">Born {creator.bornYear}</p>
-      )}
+          {creator.nativeName && (
+            <p lang="ja" className="text-lg text-gray-500 dark:text-gray-400 mb-3">{creator.nativeName}</p>
+          )}
+          {creator.bornYear && (
+            <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">Born {creator.bornYear}</p>
+          )}
+        </div>
+        {portrait && <CreatorPortrait portrait={portrait} name={creator.name} />}
+      </div>
 
       <p className="mt-4 bubble text-lg md:text-xl leading-relaxed text-ink dark:text-parchment/90 mb-8">
         {creator.bioSource ?? creator.bio}
