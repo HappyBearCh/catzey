@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { LangText } from '@/lib/lang';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -15,7 +14,7 @@ import { NehGrantsPanel } from '@/components/NehGrantsPanel';
 import { UraaNoticesPanel } from '@/components/UraaNoticesPanel';
 import { EricStudiesPanel } from '@/components/EricStudiesPanel';
 import { WikidataAwardsPanel } from '@/components/WikidataAwardsPanel';
-import { getLocAuthority, formatLocDate, locYear, type LocAuthority } from '@/lib/collections';
+import { getLocAuthority, locYear } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import { getCreator, getAllCreators, getWorksByCreator, getWorksBySlugs, getLearnTopic, type Creator, type Work } from '@/lib/education';
 import { metaDescription, splitReading, documentTitle } from '@/lib/seo';
@@ -62,42 +61,6 @@ function creatorLead(creator: Creator, works: Work[]): string {
   return `${creator.name}${aside ? ` (${aside})` : ''} is ${article} ${role}${known}.`;
 }
 
-/**
- * The questions people search about a creator, answered from the profile's
- * own fields and the works that credit it — nothing is written per creator.
- */
-function quickAnswers(creator: Creator, works: Work[], loc?: LocAuthority): { question: string; answer: string }[] {
-  const qa: { question: string; answer: string }[] = [];
-  const n = creator.name;
-  if (works.length > 0) {
-    const titled = works.map((w) => (w.startYear ? `${w.title} (${w.startYear})` : w.title));
-    qa.push({
-      question: `What manga did ${n} create?`,
-      answer: `The works by ${n} in this reference are ${list(titled)}.`,
-    });
-    const first = [...works].filter((w) => w.startYear).sort((a, b) => a.startYear! - b.startYear!)[0];
-    if (first && works.length > 1) {
-      qa.push({
-        question: `What is the earliest ${n} work covered here?`,
-        answer: `${first.title}, which began in ${first.startYear}.`,
-      });
-    }
-  }
-  if (creator.bornYear) {
-    qa.push({ question: `When was ${n} born?`, answer: `${n} was born in ${creator.bornYear}.` });
-  } else if (loc && formatLocDate(loc.birthDate)) {
-    // Our profile gives no year; the Library of Congress record does, and the
-    // answer says whose figure it is.
-    qa.push({
-      question: `When was ${n} born?`,
-      answer: `The Library of Congress name authority file gives ${formatLocDate(loc.birthDate)}.`,
-    });
-  }
-  if (creator.nativeName) {
-    qa.push({ question: `How is ${n} written in Japanese?`, answer: `${n} is written ${creator.nativeName}.` });
-  }
-  return qa;
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -151,18 +114,7 @@ export default async function CreatorPage({ params }: Props) {
   const { standfirst, rest } = splitStandfirst(body);
   const guide = getLearnTopic(`where-to-start-with-${creator.slug}`);
   const loc = getLocAuthority(creator.slug);
-  const answers = quickAnswers(creator, works, loc);
   const locBorn = loc && !creator.bornYear ? locYear(loc.birthDate) : null;
-  const faqLd = answers.length > 0 && {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: answers.map(({ question, answer }) => ({
-      '@type': 'Question',
-      name: question,
-      acceptedAnswer: { '@type': 'Answer', text: answer },
-    })),
-  };
-
   const personLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -184,7 +136,6 @@ export default async function CreatorPage({ params }: Props) {
   return (
     <div className="max-w-3xl mx-auto px-4 py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
-      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
 
       <Breadcrumbs
         items={[
@@ -270,21 +221,6 @@ export default async function CreatorPage({ params }: Props) {
         </section>
       )}
 
-      {answers.length > 0 && (
-        <section className="mt-12" aria-labelledby="quick-answers">
-          <h2 id="quick-answers" className="chapter-title text-xl mb-5">
-            <span>Quick answers</span>
-          </h2>
-          <dl className="manga-panel px-5 divide-y divide-line">
-            {answers.map(({ question, answer }) => (
-              <div key={question} className="py-3">
-                <dt className="font-display font-semibold text-ink dark:text-parchment">{question}</dt>
-                <dd className="mt-1 text-ink-2 dark:text-parchment/80 leading-relaxed"><LangText text={answer} /></dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )}
 
       {reading && <div className="ref-prose mt-12" dangerouslySetInnerHTML={{ __html: reading }} />}
 

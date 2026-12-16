@@ -29,22 +29,8 @@ export const metadata: Metadata = {
 const ORDER = [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33];
 
 export default function NumerologyPage() {
-  const faqLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: ORDER.map((n) => {
-      const p = NUMBER_PROFILES[n];
-      return {
-        '@type': 'Question',
-        name: `What does the number ${n} mean in numerology?`,
-        acceptedAnswer: { '@type': 'Answer', text: `${p.title}. ${p.meaning}` },
-      };
-    }),
-  };
-
   return (
     <div className="max-w-4xl mx-auto px-4 py-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
       <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Numerology', href: '/numerology' }]} className="mb-5" />
 

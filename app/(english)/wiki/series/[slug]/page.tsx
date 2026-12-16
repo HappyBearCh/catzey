@@ -81,13 +81,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-const AUDIENCE: Record<string, string> = {
-  shonen: 'teenage boys',
-  seinen: 'adult men',
-  shojo: 'teenage girls',
-  josei: 'adult women',
-};
-
 /**
  * One sentence that says what the entry is about before the synopsis says what
  * happens in it: the run, the readership, the leading genre and the creator are
@@ -108,92 +101,6 @@ function workLead(work: Work, creators: string): string {
   return `${work.title}${run ? ` (${run})` : ''} is ${kind ? `${article} ${kind} ` : 'a '}manga${by}${complete}.`;
 }
 
-function list(items: string[]): string {
-  if (items.length <= 1) return items.join('');
-  return `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`;
-}
-
-/**
- * The questions people search about a series, answered from the entry's own
- * fields. Nothing here is written per series, so an answer can only be as
- * wrong as the record it is built from — and it changes when the record does.
- */
-function quickAnswers(work: Work, creators: Creator[]): { question: string; answer: string }[] {
-  const qa: { question: string; answer: string }[] = [];
-  const t = work.title;
-  const volumes = work.volumes ? (work.volumes === 1 ? 'a single volume' : `${work.volumes} volumes`) : null;
-
-  if (work.startYear && work.status) {
-    // A completed series with no recorded end year ran for longer than the
-    // record can say, so it is described by when it began, not as one year.
-    const span = !work.endYear
-      ? `began in ${work.startYear}`
-      : work.endYear !== work.startYear
-        ? `ran from ${work.startYear} to ${work.endYear}`
-        : `ran in ${work.startYear}`;
-    const answer =
-      work.status === 'completed'
-        ? `Yes. ${t} ${span}${volumes ? ` and is complete in ${volumes}` : ' and is complete'}.`
-        : work.status === 'hiatus'
-          ? `Not yet. ${t} began in ${work.startYear} and its serialisation is on hiatus.`
-          : `No. ${t} began in ${work.startYear} and is still being serialised.`;
-    qa.push({ question: `Is ${t} finished?`, answer });
-  }
-
-  if (volumes && work.status === 'completed') {
-    qa.push({ question: `How many volumes does ${t} have?`, answer: `${t} is complete in ${volumes}.` });
-  }
-
-  if (creators.length > 0) {
-    const writer = creators.find((c) => c.role === 'writer');
-    const artist = creators.find((c) => c.role === 'illustrator');
-    const answer =
-      creators.length === 2 && writer && artist
-        ? `${t} is written by ${writer.name} and drawn by ${artist.name}.`
-        : `${t} was created by ${list(creators.map((c) => c.name))}.`;
-    qa.push({ question: `Who created ${t}?`, answer });
-  }
-
-  const cast = getWikidataCharacters(work.slug);
-  if (cast.length > 1) {
-    // Ranked by how many Wikipedias cover each, so the answer says so rather
-    // than claiming to know who matters most to the story.
-    qa.push({
-      question: `Who are the main characters in ${t}?`,
-      answer: `The characters of ${t} with the widest coverage, by Wikidata's count of encyclopedia articles, are ${list(cast.map((c) => c.name))}.`,
-    });
-  } else if (cast.length === 1) {
-    qa.push({
-      question: `Who is the main character of ${t}?`,
-      answer: `Of the characters of ${t}, the one with encyclopedia articles of their own, by Wikidata's count, is ${cast[0].name}.`,
-    });
-  }
-
-  if (work.magazine) {
-    // Several magazines means the series moved, in the order recorded — not
-    // that it ran in all of them at once.
-    const [first, ...later] = work.magazine.split(';').map((m) => m.trim()).filter(Boolean);
-    const answer =
-      later.length === 0
-        ? `${t} ${work.status === 'ongoing' ? 'is' : 'was'} serialised in ${first}.`
-        : work.status === 'ongoing'
-          ? `${t} began in ${first} and is now serialised in ${later[later.length - 1]}.`
-          : `${t} was serialised in ${first}, and later in ${list(later)}.`;
-    qa.push({ question: `Where was ${t} serialised?`, answer });
-  }
-
-  if (work.demographic || work.genres.length > 0) {
-    const demographic =
-      work.demographic && AUDIENCE[work.demographic]
-        ? `${t} is a ${work.demographic} manga, published for a readership of ${AUDIENCE[work.demographic]}.`
-        : '';
-    const genres = work.genres.length > 0 ? ` Its genres are ${list(work.genres.map((g) => g.toLowerCase()))}.` : '';
-    qa.push({ question: `What kind of manga is ${t}?`, answer: `${demographic}${genres}`.trim() });
-  }
-
-  return qa;
-}
-
 export default async function WorkPage({ params }: Props) {
   const { slug } = await params;
   const work = await getWork(slug);
@@ -201,7 +108,6 @@ export default async function WorkPage({ params }: Props) {
 
   const creators = await getCreatorsBySlugs(work.creatorSlugs);
   const run = workRun(work);
-  const answers = quickAnswers(work, creators);
   const cast = getWikidataCharacters(work.slug);
   const similar = getSimilarWorks(work);
   const loc = getLocWork(work.slug);
@@ -211,16 +117,6 @@ export default async function WorkPage({ params }: Props) {
   const headings = extractHeadings(body);
   const { standfirst, rest } = splitStandfirst(body);
   const guides = creators.flatMap((c) => getLearnTopic(`where-to-start-with-${c.slug}`) ?? []);
-
-  const faqLd = answers.length > 0 && {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: answers.map(({ question, answer }) => ({
-      '@type': 'Question',
-      name: question,
-      acceptedAnswer: { '@type': 'Answer', text: answer },
-    })),
-  };
 
   const workLd = {
     '@context': 'https://schema.org',
@@ -259,12 +155,15 @@ export default async function WorkPage({ params }: Props) {
     ...(work.volumes ? [['Volumes', String(work.volumes)] as [string, string]] : []),
     ...(work.demographic ? [['Demographic', work.demographic] as [string, string]] : []),
     ...(work.magazine ? [['Magazine', work.magazine.split(';').map((m) => m.trim()).join(', ')] as [string, string]] : []),
+    // The characters with articles of their own in the most encyclopedias, by
+    // Wikidata's count (lib/collections.ts). They used to be listed only in a
+    // block of generated questions that restated this box.
+    ...(cast.length > 0 ? [[cast.length > 1 ? 'Characters' : 'Character', cast.map((c) => c.name).join(', ')] as [string, string]] : []),
   ];
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(workLd) }} />
-      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
 
       <Breadcrumbs
         items={[
@@ -326,9 +225,9 @@ export default async function WorkPage({ params }: Props) {
             </div>
           )}
           {facts.map(([k, v]) => (
-            <div key={k} className={`grow px-4 py-3 ${k === 'Magazine' ? 'basis-[14rem]' : 'basis-[9rem]'}`}>
+            <div key={k} className={`grow px-4 py-3 ${k === 'Magazine' || k.startsWith('Character') ? 'basis-[14rem]' : 'basis-[9rem]'}`}>
               <dt className="eyebrow mb-1">{k}</dt>
-              <dd className="font-display text-base capitalize text-ink dark:text-parchment">{v}</dd>
+              <dd className={`font-display text-base text-ink dark:text-parchment ${k.startsWith('Character') ? '' : 'capitalize'}`}>{v}</dd>
             </div>
           ))}
         </dl>
@@ -383,21 +282,6 @@ export default async function WorkPage({ params }: Props) {
       <CpscRecallsPanel slug={work.slug} className="mt-6" />
       <RoyaltyProceedingsPanel slug={work.slug} className="mt-6" />
 
-      {answers.length > 0 && (
-        <section className="mt-12" aria-labelledby="quick-answers">
-          <h2 id="quick-answers" className="chapter-title text-xl mb-5">
-            <span>Quick answers</span>
-          </h2>
-          <dl className="manga-panel px-5 divide-y divide-line">
-            {answers.map(({ question, answer }) => (
-              <div key={question} className="py-3">
-                <dt className="font-display font-semibold text-ink dark:text-parchment">{question}</dt>
-                <dd className="mt-1 text-ink-2 dark:text-parchment/80 leading-relaxed"><LangText text={answer} /></dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )}
 
       {similar.length > 0 && (
         <section className="mt-12" aria-labelledby="similar-series">
