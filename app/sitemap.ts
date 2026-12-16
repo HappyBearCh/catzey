@@ -10,8 +10,7 @@ import { getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { getAllGenres } from '@/lib/genre-info';
 import { tagSlug } from '@/lib/tags';
 import { shelfForTagSlug } from '@/lib/tag-slug';
-import { canonicalEntity, canonicalEntityCounts, hubName } from '@/lib/entity-canon';
-import { getAllTopicInfo } from '@/lib/topic-info';
+import { canonicalEntity, canonicalEntityCounts } from '@/lib/entity-canon';
 import { entityHref } from '@/lib/entity-slug';
 import { duplicateTagSlugs } from '@/lib/hub-duplicates';
 import { getAllLearnTopics, getAllGlossaryTerms, getAllWorks, getAllCreators } from '@/lib/education';
@@ -81,14 +80,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter(([, count]) => count >= HUB_MIN_TEXTS)
       .slice(0, 500)
       .map(([entity]) => ({ entity, last: lastByCanon.get(entity) ?? new Date() }));
-    // Curated hubs are indexable from their first essay (see the topic route),
-    // so they are listed below the threshold, but not with none.
-    for (const t of getAllTopicInfo()) {
-      const entity = await hubName(t.name);
-      if ((canonCounts.get(entity) ?? 0) > 0 && !entityRows.some((r) => r.entity === entity)) {
-        entityRows.push({ entity, last: lastByCanon.get(entity) ?? new Date() });
-      }
-    }
 
     const grouped = await prisma.article.groupBy({
       by: ['category'],
@@ -265,11 +256,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
   // Skip thin tags: their pages self-noindex, so keep them out of the
   // sitemap to concentrate crawl budget on indexable URLs. Skip the ones that
-  // canonicalise onto a same-named topic hub too — asking Google to crawl a URL
+  // canonicalise onto a topic, genre or series page too — asking Google to crawl a URL
   // we have already pointed somewhere else just spends budget twice.
-  const deferredToTopic = await duplicateTagSlugs();
+  const deferredToHub = await duplicateTagSlugs();
   const tagPages: MetadataRoute.Sitemap = Array.from(tagStats.entries())
-    .filter(([slug, s]) => s.count >= HUB_MIN_TEXTS && !deferredToTopic.has(slug) && shelfForTagSlug(slug) === null)
+    .filter(([slug, s]) => s.count >= HUB_MIN_TEXTS && !deferredToHub.has(slug) && shelfForTagSlug(slug) === null)
     .map(([slug, s]) => ({
       url: `${BASE}/tag/${encodeURIComponent(slug)}`,
       lastModified: s.last,

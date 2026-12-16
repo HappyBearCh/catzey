@@ -32,7 +32,8 @@ interface Props {
 // prerendered to a static file; the thin, noindexed remainder renders once on
 // demand and caches until the next deploy.
 export async function generateStaticParams() {
-  // Curated hubs are indexable at any essay count, so they are prerendered too.
+  // Curated hubs are prerendered whatever their essay count; under HUB_MIN_TEXTS
+  // they noindex like any other.
   const curated = await Promise.all(getAllTopicInfo().map(async (t) => entitySlug(await canonicalEntity(t.name))));
   const slugs = new Set([...(await canonicalEntitySlugs(HUB_MIN_TEXTS)), ...curated.filter(Boolean)]);
   return [...slugs].map((entity) => ({ entity }));
@@ -84,10 +85,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${name} — Manga & Anime`,
     description: metaDescription(description),
     alternates: { canonical: canonicalUrl },
-    // Thin archives are noindexed. A curated hub carries its own intro and facts,
-    // so it is indexable from its first essay; with none it is a shorter copy of
-    // the series' wiki entry, which is the page that should answer the search.
-    ...((count === 0 || (count < HUB_MIN_TEXTS && !info)) && { robots: { index: false, follow: true } }),
+    // Thin archives are noindexed, curated or not. A curated hub's intro is a
+    // few sentences; with one or two essays under it the page is a shorter copy
+    // of the series' wiki entry, which is the page that should answer the search.
+    // The sitemap applies the same cut.
+    ...(count < HUB_MIN_TEXTS && { robots: { index: false, follow: true } }),
     openGraph: {
       siteName: 'Catzye',
       locale: 'en_US',

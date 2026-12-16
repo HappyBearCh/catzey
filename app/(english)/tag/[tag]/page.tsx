@@ -6,7 +6,7 @@ import { prisma } from '@/lib/db';
 import { ArticleCard } from '@/components/ArticleCard';
 import { tagSlug, tagHref, safeDecode, resolveTag, allTagSlugs, indexableTagSlugs } from '@/lib/tags';
 import type { Article } from '@/lib/types';
-import { topicCanonicalForTag } from '@/lib/hub-duplicates';
+import { hubCanonicalForTag } from '@/lib/hub-duplicates';
 import { HUB_MIN_TEXTS, capitalise, metaDescription, essayLdRef } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { HubIntro } from '@/components/HubIntro';
@@ -44,12 +44,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!resolved || slug !== tag) return {};
 
   const label = resolved.label;
-  // Where the same slug names an entity carrying effectively the same articles,
-  // the topic hub is the canonical page for that subject and this archive is a
-  // second address for it. See lib/hub-duplicates.ts.
-  const duplicateOfTopic = await topicCanonicalForTag(slug);
-  const canonicalUrl = duplicateOfTopic
-    ? `${BASE}/topic/${encodeURIComponent(duplicateOfTopic)}`
+  // Where a topic, genre or series page carries effectively the same articles,
+  // that page is canonical for the subject and this archive is a second address
+  // for it. See lib/hub-duplicates.ts.
+  const duplicateOf = await hubCanonicalForTag(slug);
+  const canonicalUrl = duplicateOf
+    ? `${BASE}${duplicateOf}`
     : `${BASE}/tag/${encodeURIComponent(slug)}`;
   const ogImage = `/og?title=${encodeURIComponent('#' + label)}`;
   // Say what is actually here: how many hand-written essays, about what.

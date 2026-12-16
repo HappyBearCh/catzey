@@ -43,6 +43,11 @@ const config: NextConfig = {
       // Number and shelf tags list exactly what /number/<n> lists (lib/tag-slug.ts).
       { source: '/tag/number-:n(1|2|3|4|5|6|7|8|9|11|22|33)', destination: '/number/:n', permanent: true },
       ...Object.entries(SHELF_TAGS).map(([slug, n]) => ({ source: `/tag/${slug}`, destination: `/number/${n}`, permanent: true })),
+      // Each archive now fits on one page (CATEGORY_PAGE_SIZE); the old page
+      // addresses lead to it. Drop this if an archive ever passes 60 essays.
+      { source: '/:category(manga|anime)/page/:n(\\d+)', destination: '/:category', permanent: true },
+      // Tetsuwan Atom is Astro Boy's Japanese title; the hubs are one (lib/entity-canon.ts).
+      { source: '/topic/tetsuwan-atom', destination: '/topic/astro-boy', permanent: true },
     ];
     return [
       ...guideOnly,

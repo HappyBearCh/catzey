@@ -14,7 +14,19 @@ import { HUB_MIN_TEXTS } from '@/lib/seo';
 // and its hub lists every article filed under any spelling; the others keep
 // working as URLs but point their canonical tag at the elected one.
 
+// Different names for one thing, which no spelling rule can fold: the key of
+// the name on the left is read as the key on the right. Several essays say so
+// in as many words ("Two Names for One Robot").
+const SAME_THING: Record<string, string> = {
+  tetsuwanatom: 'astroboy',
+};
+
 function normalizeKey(name: string): string {
+  const key = spellingKey(name);
+  return SAME_THING[key] ?? key;
+}
+
+function spellingKey(name: string): string {
   const folded = name
     .toLowerCase()
     .normalize('NFD')
@@ -78,6 +90,10 @@ async function computeCanon(): Promise<Canon> {
     // the correct romanisation ("Shōnen" over "Shonen"), then to the longer
     // string, then alphabetically so the choice is stable across builds.
     const winner = [...names].sort((a, b) => {
+      // A name folded in by SAME_THING never wins over the group's own name.
+      const aOwn = spellingKey(a) === key ? 0 : 1;
+      const bOwn = spellingKey(b) === key ? 0 : 1;
+      if (aOwn !== bOwn) return aOwn - bOwn;
       const byCount = (counts.get(b) ?? 0) - (counts.get(a) ?? 0);
       if (byCount) return byCount;
       const aMarked = a.normalize('NFD').length - a.length;
@@ -200,9 +216,8 @@ export const canonicalEntitySlugs = cache(async (minCount = 1): Promise<string[]
 export const isIndexableEntity = cache(async (name: string): Promise<boolean> => {
   const canonical = await canonicalEntity(name);
   const count = (await canonicalEntityCounts()).get(canonical) ?? 0;
-  // A curated hub is indexable from its first essay; an empty one is noindexed
-  // in favour of the wiki entry (see the topic route), so it gets no links.
-  if (getTopicInfo(name) || getTopicInfo(canonical)) return count > 0;
+  // Curated or not, a hub under HUB_MIN_TEXTS essays is noindexed in favour of
+  // the wiki entry (see the topic route), so it gets no links.
   return count >= HUB_MIN_TEXTS;
 });
 

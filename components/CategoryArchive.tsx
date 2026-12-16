@@ -8,7 +8,11 @@ import type { Article } from '@/lib/types';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
-export const CATEGORY_PAGE_SIZE = 12;
+// Large enough that each archive is one page: 50 manga essays, 19 anime. At 12
+// a page, /manga/page/2–5 and /anime/page/2 were card grids with no text of
+// their own, the kind of page search engines count against a site. The old
+// page addresses redirect to the archive (next.config.ts).
+export const CATEGORY_PAGE_SIZE = 60;
 
 // Only the archive categories (manga, anime, industry) have pages to describe.
 export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
