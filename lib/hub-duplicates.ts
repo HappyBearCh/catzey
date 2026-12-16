@@ -101,7 +101,12 @@ async function computeDuplicateMap(): Promise<Map<string, string>> {
     ];
     for (const [path, set] of candidates) {
       if (!set || set.size < HUB_MIN_TEXTS) continue;
-      if (jaccard(tagged, set) >= OVERLAP_THRESHOLD) {
+      // The same-named topic also absorbs a tag it wholly contains: /topic/osamu-tezuka
+      // lists all five of /tag/osamu-tezuka's essays and one more, under the same
+      // intro. Containment alone would be wrong for a series or genre, which are
+      // broader subjects that happen to include a narrow tag.
+      const contained = path === `/topic/${slug}` && [...tagged].every((a) => set.has(a));
+      if (contained || jaccard(tagged, set) >= OVERLAP_THRESHOLD) {
         duplicates.set(slug, path);
         break;
       }

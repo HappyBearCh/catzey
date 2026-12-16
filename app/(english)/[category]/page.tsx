@@ -33,7 +33,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     CATEGORY_DESCRIPTIONS[category] ?? `Everything Catzye files under ${label}.`,
   );
   const canonicalUrl = `${BASE}/${category}`;
-  const title = label;
+  // The archive holds essays; the bare label ("Manga") said nothing a search could use.
+  const title = `${label} Essays`;
   const ogImage = `/og?title=${encodeURIComponent(title)}&category=${category}`;
 
   // Six of the ten declared categories have never carried an article. They

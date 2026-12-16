@@ -6,7 +6,7 @@ import { GROUP_NUMBERS, getGroup, titleNumbers } from '@/lib/number-groups';
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 
 export const metadata: Metadata = {
-  title: 'About Catzye',
+  title: 'About',
   description:
     'Catzye is a reference to how manga works, arranged by numerology: every text filed by the number its title reduces to. What that means, and what it does not claim.',
   alternates: { canonical: `${BASE}/about` },
