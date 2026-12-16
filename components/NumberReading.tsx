@@ -55,9 +55,6 @@ export function NumberReading({
           <p className="eyebrow mb-1.5">
             The {label} by its numbers · {group.shelf}
           </p>
-          <p className="font-display text-lg italic leading-snug text-ink-2 dark:text-parchment/80">
-            {reading.standfirst}
-          </p>
 
           <div
             className="num-working"

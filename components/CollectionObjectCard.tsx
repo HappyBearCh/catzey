@@ -2,6 +2,26 @@ import Link from 'next/link';
 import { imageUrl, objectShelf, MUSEUMS, type CollectionObject } from '@/lib/collections';
 import { getGroup } from '@/lib/number-groups';
 
+// Words that end in a full stop without ending a sentence.
+const ABBREVIATIONS = /\b(?:ca|c|no|nos|vol|vols|st|mt|ft|fig|figs|ed|eds|jr|sr|dr|mr|mrs|ms|e\.g|i\.e|etc|cf|approx|[A-Z])\.$/i;
+
+/**
+ * The museum label's first sentence. The full label is the museum's text and is
+ * published on its own page, which the card links to; repeating all of it here
+ * made the collection pages three-quarters copied text.
+ */
+function firstSentence(label: string): string {
+  const re = /[.!?]["”’)]?(?=\s+["“(]?[A-Z0-9])/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(label))) {
+    const end = m.index + m[0].length;
+    const head = label.slice(0, end);
+    if (head.length < 40 || ABBREVIATIONS.test(label.slice(0, m.index + 1))) continue;
+    return head;
+  }
+  return label;
+}
+
 /**
  * One picture from the Smithsonian's collections, as the museum publishes it. Every
  * word on the card is the museum's except the shelf line, which is ours.
@@ -46,7 +66,17 @@ export function CollectionObjectCard({ obj, eager = false }: { obj: CollectionOb
             <summary className="cursor-pointer eyebrow py-1">
               {obj.museum === 'freer' ? 'The museum’s label' : 'The museum’s description'}
             </summary>
-            <p className="mt-1 leading-relaxed text-ink-2 dark:text-parchment/75">{obj.label}</p>
+            <p className="mt-1 leading-relaxed text-ink-2 dark:text-parchment/75">
+              {firstSentence(obj.label)}
+              {firstSentence(obj.label) !== obj.label && (
+                <>
+                  {' '}
+                  <a href={obj.link} rel="noopener" className="underline hover:text-gold">
+                    Read the full label at the {museum.short} ↗
+                  </a>
+                </>
+              )}
+            </p>
           </details>
         )}
         <span className="flex-1" />

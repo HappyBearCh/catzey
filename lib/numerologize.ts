@@ -173,19 +173,12 @@ function firstEntity(entities?: string[]): string | null {
 // given title always lands on the same shape, and adjacent entries in a list
 // rarely land on the same one.
 
+// The line above a text used to be a sentence restating the reduction ("Nine —
+// reckoning. That is the reduction of this title…"), which the reading below
+// then said again in full. It is now a label: the sigil carries the number, the
+// label the shelf.
 const STANDFIRST: ((c: Ctx) => string)[] = [
-  (c) =>
-    c.whole
-      ? `${cap(c.unit)} sums to ${c.n} with nothing to reduce — ${c.group.shelf}, where the reference files ${c.group.shape}.`
-      : `${cap(c.unit)} sums to ${c.numbers.raw} and reduces to ${c.n} — ${c.group.shelf}, where the reference files ${c.group.shape}.`,
-  (c) => `Filed under ${c.n}. ${cap(c.group.shelf)} takes ${c.group.shape}, and this ${c.text} is ${c.group.verb} one.`,
-  (c) =>
-    c.whole
-      ? `The letters of this ${c.unit} total ${c.n} outright — the number of ${c.profile.vibration}.`
-      : `The letters of this ${c.unit} total ${c.numbers.raw}, ${article(c.n)} ${c.n} — the number of ${c.profile.vibration}.`,
-  (c) => `${cap(article(c.n))} ${c.n} by its ${c.unit}: ${c.profile.title.toLowerCase()}, and therefore ${c.group.shelf.toLowerCase()}.`,
-  (c) => `Reduced, this ${c.unit} gives ${c.n}. It sits on ${c.group.shelf} with the rest of ${c.group.shape}.`,
-  (c) => `${cap(numWord(c.n))} — ${c.profile.keyword}. That is the reduction of this ${c.unit}, and the shelf it is read from.`,
+  (c) => `Filed under ${c.group.shelf}`,
 ];
 
 /** Paragraph one: the working. Always quotes real figures from this title. */
