@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { NumberReading } from '@/components/NumberReading';
 import { prisma } from '@/lib/db';
 import { ArticleCard } from '@/components/ArticleCard';
-import { getGenreInfo, getAllGenres } from '@/lib/genre-info';
+import { getGenreInfo, getAllGenres, getGenreWorks } from '@/lib/genre-info';
+import { HUB_MIN_TEXTS } from '@/lib/seo';
 import { tagHref, tagSlug, indexableTagSlugs } from '@/lib/tags';
 import { getAllWorks } from '@/lib/education';
 import { guideFor } from '@/lib/guides';
@@ -35,8 +36,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `Series include ${works.slice(0, -1).join(', ')} and ${works.at(-1)}.`,
     info.longDescription,
   );
+  // Indexable on the same terms as any other hub: HUB_MIN_TEXTS essays and
+  // reference entries between them. Mecha and isekai have neither yet.
+  const essays = await prisma.article.findMany({
+    where: { published: true, tags: { hasSome: info.relatedTags } },
+    select: { slug: true },
+  });
+  const thin = essays.length + getGenreWorks(genre).length < HUB_MIN_TEXTS;
   return {
     title: documentTitle(`${info.label} Manga & Anime — Guides, Series & Reference`),
+    ...(thin && { robots: { index: false, follow: true } }),
     description,
     alternates: {
       canonical: `${BASE}/genre/${genre}`,
@@ -69,6 +78,7 @@ export default async function GenrePage({ params }: Props) {
   }) as Article[];
 
   const allGenres = getAllGenres();
+  const reference = getGenreWorks(genre);
 
   // The genre lists are written by hand and name works and tags the edition may
   // never have covered; an archive with no articles is a 404, so only link to
@@ -87,7 +97,7 @@ export default async function GenrePage({ params }: Props) {
     name: `${info.label} Manga & Anime`,
     description: info.description,
     url: `${BASE}/genre/${genre}`,
-    numberOfItems: articles.length,
+    numberOfItems: articles.length + reference.length,
   };
 
   const breadcrumbLd = {
@@ -138,18 +148,13 @@ export default async function GenrePage({ params }: Props) {
           </div>
 
           {/* Articles */}
-          {articles.length === 0 ? (
-            <div className="py-16 text-center">
-              <p className="text-xl font-bold text-gray-400 mb-2">No articles yet</p>
-              <p className="text-sm text-gray-400">Check back soon — new {info.label} coverage is added daily.</p>
-            </div>
-          ) : (
+          {articles.length > 0 && (
             <>
               <div className="flex items-center gap-3 mb-5">
                 <h2 className="chapter-title text-lg">
                   <span>Latest in {info.label}</span>
                 </h2>
-                <span className="ml-auto text-xs text-gray-400">{articles.length} articles</span>
+                <span className="ml-auto text-xs text-gray-400">{articles.length} {articles.length === 1 ? 'article' : 'articles'}</span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
                 {articles.map((article) => (
@@ -157,6 +162,31 @@ export default async function GenrePage({ params }: Props) {
                 ))}
               </div>
             </>
+          )}
+
+          {/* The reference entries filed under this genre (lib/genre-info.ts). */}
+          {reference.length > 0 && (
+            <section className={articles.length > 0 ? 'mt-12' : ''} aria-labelledby="genre-reference">
+              <div className="flex items-center gap-3 mb-5">
+                <h2 id="genre-reference" className="chapter-title text-lg">
+                  <span>{info.label} in the reference</span>
+                </h2>
+                <span className="ml-auto text-xs text-gray-400">{reference.length} series</span>
+              </div>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-6">
+                {reference.map((w) => (
+                  <li key={w.slug} className="border-b border-site-border dark:border-gray-800">
+                    <Link
+                      href={`/wiki/series/${w.slug}`}
+                      className="flex items-baseline justify-between gap-3 py-2 text-sm font-semibold hover:text-primary transition-colors"
+                    >
+                      <span>{w.title}</span>
+                      {w.startYear && <span className="shrink-0 text-xs font-normal text-gray-500 dark:text-gray-400">{w.startYear}</span>}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
         </div>
 

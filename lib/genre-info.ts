@@ -1,3 +1,5 @@
+import { getAllWorks, type Work } from '@/lib/education';
+
 export interface GenreInfo {
   slug: string;
   label: string;
@@ -80,4 +82,33 @@ export function getGenreInfo(slug: string): GenreInfo | null {
 
 export function getAllGenres(): GenreInfo[] {
   return Object.values(GENRES);
+}
+
+// Which reference entries a genre page lists, by the fields the entries
+// record: the demographic for shonen and seinen, the genre for the rest.
+// Mecha and isekai are recorded on no entry, so they list none.
+const REFERENCE_MATCH: Record<string, { demographic?: string; genre?: string }> = {
+  shonen: { demographic: 'shonen' },
+  seinen: { demographic: 'seinen' },
+  romance: { genre: 'Romance' },
+  horror: { genre: 'Horror' },
+  'slice-of-life': { genre: 'Slice of Life' },
+  sports: { genre: 'Sports' },
+};
+
+/** The wiki series entries filed under a genre, alphabetical. */
+export function getGenreWorks(slug: string): Work[] {
+  const match = REFERENCE_MATCH[slug];
+  if (!match) return [];
+  return getAllWorks().filter(
+    (w) =>
+      (match.demographic !== undefined && w.demographic === match.demographic) ||
+      (match.genre !== undefined && w.genres.includes(match.genre)),
+  );
+}
+
+/** Essays on a genre: those carrying any of its related tags, as the page queries them. */
+export function countGenreArticles(slug: string, articles: { tags?: string[] | null }[]): number {
+  const tags = new Set(GENRES[slug]?.relatedTags ?? []);
+  return articles.filter((a) => (a.tags ?? []).some((t) => tags.has(t))).length;
 }

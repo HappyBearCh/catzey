@@ -7,7 +7,7 @@ import { COLLECTION_GROUPS } from '@/lib/collection-groups';
 import { groupPageCount, groupPageHref } from '@/lib/collections';
 import { getAllGuides } from '@/lib/guides';
 import { getAllStandaloneGuides } from '@/lib/standalone-guides';
-import { getAllGenres } from '@/lib/genre-info';
+import { getAllGenres, getGenreWorks, countGenreArticles } from '@/lib/genre-info';
 import { tagSlug } from '@/lib/tags';
 import { shelfForTagSlug } from '@/lib/tag-slug';
 import { canonicalEntity, canonicalEntityCounts } from '@/lib/entity-canon';
@@ -306,7 +306,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
-  const genrePages: MetadataRoute.Sitemap = getAllGenres().map((g) => ({
+  // Thin genres noindex themselves (see the genre route), so they are not listed.
+  const genrePages: MetadataRoute.Sitemap = getAllGenres()
+    .filter((g) => countGenreArticles(g.slug, articles) + getGenreWorks(g.slug).length >= HUB_MIN_TEXTS)
+    .map((g) => ({
     url: `${BASE}/genre/${g.slug}`,
     lastModified: newestUpdate,
     changeFrequency: 'daily' as const,
