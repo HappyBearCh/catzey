@@ -41,10 +41,6 @@ function ShelfMark({ n }: { n: number }) {
   );
 }
 
-function isAiImage(url: string | null | undefined) {
-  return !!url?.includes('/articles/ai-');
-}
-
 // A card without a picture used to print its own title a second time in the
 // image slot; it now gets a drawn cover instead, and the title appears once.
 function TextThumbnail({
@@ -81,11 +77,6 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
           />
         ) : (
           <TextThumbnail title={article.title} categoryLabel={categoryLabel} className="absolute inset-0" align="top" />
-        )}
-        {isAiImage(article.imageUrl) && (
-          <span className="absolute top-3 right-3 z-10 bg-black/60 text-white text-2xs italic px-2 py-0.5">
-            {AI_LABEL}
-          </span>
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
@@ -130,11 +121,6 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
               blurDataURL={BLUR_DATA_URL}
               fallback={<TextThumbnail title={article.title} categoryLabel={categoryLabel} className="absolute inset-0" />}
             />
-            {isAiImage(article.imageUrl) && (
-              <span className="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-2xs italic text-center py-0.5">
-                {AI_LABEL}
-              </span>
-            )}
           </div>
         ) : (
           <TextThumbnail title={article.title} categoryLabel={categoryLabel} className="aspect-video mb-3 border-2 border-[rgb(var(--ink-line))]" />
@@ -184,11 +170,6 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
               blurDataURL={BLUR_DATA_URL}
               fallback={<TextThumbnail title={article.title} categoryLabel={categoryLabel} className="absolute inset-0" />}
             />
-            {isAiImage(article.imageUrl) && (
-              <span className="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-2xs text-center leading-tight py-0.5">
-                AI generated
-              </span>
-            )}
           </div>
         ) : (
           <span className="sigil sigil-md flex-shrink-0 mt-0.5" aria-hidden="true">{shelf}</span>
@@ -224,11 +205,6 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
             blurDataURL={BLUR_DATA_URL}
             fallback={<TextThumbnail title={article.title} categoryLabel={categoryLabel} className="absolute inset-0" />}
           />
-          {isAiImage(article.imageUrl) && (
-            <span className="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-2xs italic text-center py-0.5">
-              {AI_LABEL}
-            </span>
-          )}
         </div>
       ) : (
         <TextThumbnail title={article.title} categoryLabel={categoryLabel} className="aspect-video mb-2 border-2 border-[rgb(var(--ink-line))]" />

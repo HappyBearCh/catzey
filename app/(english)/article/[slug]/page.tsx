@@ -474,11 +474,6 @@ export default async function ArticlePage({ params }: Props) {
                     </div>
                   }
                 />
-                {article.imageUrl.includes('/articles/ai-') && (
-                  <span className="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-xs italic text-center py-1.5">
-                    Illustration
-                  </span>
-                )}
               </div>
             ) : null}
           </figure>
@@ -515,15 +510,6 @@ export default async function ArticlePage({ params }: Props) {
               </>
             )}
           </div>
-
-          {article.generated && (
-            <p className="mt-6 p-4 text-sm leading-relaxed border-2 border-[rgb(var(--ink-line))] rounded-xl text-ink-muted dark:text-parchment/60">
-              This text was machine-written, before Catzye adopted the rule that everything on it is
-              written by hand. It stays in the archive for readers who arrived at it, but it is not
-              part of the reference and is not offered to search engines.{' '}
-              <Link href="/editorial-policy" className="underline hover:text-gold">Editorial policy</Link>
-            </p>
-          )}
 
           {article.editorNote && (
             <div className="mt-6 p-4 bg-gray-50 border-2 border-[rgb(var(--ink-line))] rounded-sm">

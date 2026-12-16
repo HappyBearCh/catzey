@@ -95,7 +95,7 @@ const MATCH_LABEL = {
   'native-script': 'Japanese or Korean name',
   'romanized+year': 'Name and birth year',
   'romanized+work': 'Name and a cited work',
-  reviewed: 'Checked by hand',
+  reviewed: 'Checked individually',
 } as const;
 
 export default async function OpenDataPage() {
@@ -319,7 +319,7 @@ export default async function OpenDataPage() {
         Open data
       </h1>
       <p className="bubble text-lg leading-relaxed text-ink dark:text-parchment/90 mb-10">
-        Catzye is written by hand. A few kinds of fact on it are not ours, and come instead from
+        A few kinds of fact on Catzye are not ours, and come instead from
         public datasets published by U.S. federal institutions. This page says what they are,
         how they were joined to the reference, and where they stop.
       </p>
@@ -349,7 +349,7 @@ export default async function OpenDataPage() {
             equals ours; or</li>
           <li>its romanized name equals ours and the cataloguer&rsquo;s own sources cite one of the
             creator&rsquo;s works on this site; or</li>
-          <li>it was checked by hand. {reviewed} records the rules could not reach — usually
+          <li>it was checked individually. {reviewed} records the rules could not reach — usually
             because the Library cites a work by its Japanese romanization, as <em>Shitī
             hantā</em> for City Hunter — were read one by one, and each is accepted only on a
             citation in the record itself, which the creator page quotes.</li>
@@ -357,7 +357,7 @@ export default async function OpenDataPage() {
         <p>
           Kanji variants (<span lang="ja">薰</span> and <span lang="ja">薫</span>, <span lang="ja">澤</span> and <span lang="ja">沢</span>) and katakana against hiragana are treated as the
           same name. Everything else is left unmatched rather than guessed. Names too short or
-          too common for these rules — ONE, CLAMP, HERO, suu Morishita — were matched by hand,
+          too common for these rules — ONE, CLAMP, HERO, suu Morishita — were matched individually,
           each from the books its record cites, and {unmatched.length} creators still have no
           record shown.
         </p>
@@ -373,7 +373,7 @@ export default async function OpenDataPage() {
         <p>
           The panels quote the Library rather than correct it, and the profiles were not
           rewritten to match. Where the two disagree on a birth year, the creator page says so.
-          Comparing them did catch two mistakes of ours, which were fixed by hand: a birth year
+          Comparing them did catch two mistakes of ours, which were fixed: a birth year
           two years out, and a profile still written in the present tense for an artist the
           Library&rsquo;s record shows had died.
         </p>
@@ -389,7 +389,7 @@ export default async function OpenDataPage() {
           definition where it has written one, and the broader and narrower terms around it.
         </p>
         <p>
-          Unlike the name matches, these pairings were made by hand, because a search for
+          Unlike the name matches, these pairings were made one by one, because a search for
           &ldquo;gutter&rdquo; returns roof gutters. Each is marked as either the same concept or
           only the nearest term the vocabulary has — Horror comics for horror manga, Cartoonists
           for mangaka. Only same-concept pairs are declared equivalent in the page&rsquo;s
@@ -501,8 +501,8 @@ export default async function OpenDataPage() {
           <em>Shōnen Sandē komikkusu</em>, <em>Afternoon KC</em> — because the paperbacks are what
           American libraries buy. Each record shows when it was made, by which library, and the
           book the cataloguer had in hand, which is often one of our series:{' '}
-          {magazineSeriesLinks} of the {magazineRecordCount} records were made from one. Picked by
-          hand and read {LOC_MAGAZINES_RETRIEVED} by <code>scripts/import-loc-magazines.ts</code>.
+          {magazineSeriesLinks} of the {magazineRecordCount} records were made from one. Picked one by
+          one and read {LOC_MAGAZINES_RETRIEVED} by <code>scripts/import-loc-magazines.ts</code>.
         </p>
 
       </div>
@@ -572,7 +572,7 @@ export default async function OpenDataPage() {
         </p>
         <p>
           The same release carries the catalogue of the Smithsonian Libraries. From it we took{' '}
-          {books.length} records by hand — every record that mentions manga was read, because the
+          {books.length} records one by one — every record that mentions manga was read, because the
           word alone also finds manganese and the Manga region of Niger: {printedBooks} picture
           books printed under the title <em>manga</em> in the Edo and Meiji periods, and the
           histories and exhibition catalogues of the medium; and, from a search of the

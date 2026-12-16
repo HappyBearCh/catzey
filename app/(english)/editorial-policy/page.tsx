@@ -60,8 +60,7 @@ export default function EditorialPolicyPage() {
         </p>
         <p>
           <strong>They are computed, not written.</strong> Each reading is composed from the
-          title&apos;s own arithmetic by a script in this repository. No editor writes them by
-          hand and no language model generates them. The consequence is that the numbers quoted
+          title&apos;s own arithmetic by a script in this repository. The consequence is that the numbers quoted
           in a reading are always the genuine figures for that exact title, and that rebuilding
           the site produces the identical text again — a reading cannot quietly drift away from
           the arithmetic it claims to describe.
@@ -91,20 +90,6 @@ export default function EditorialPolicyPage() {
           appears. Quotations, figures, dates and names are never rephrased to suit a number.
         </p>
 
-        <h2>Use of AI</h2>
-        <p>
-          Everything in the reference — the learn topics, the glossary, the series and creator
-          entries, the numbered sets — is written by hand, and the numerological readings are
-          computed from each title in code. No language model writes any of it.
-        </p>
-        <p>
-          That was not always true of the essays. Before July 2026, several essay series were
-          drafted with a generation API: most of <em>The Numbers Behind the Manga</em>, all of{' '}
-          <em>The Grammar of the Page</em>, <em>The Grammar of the Screen</em> and{' '}
-          <em>The Serialization Machine</em>, and the five daily columns. Those texts were withdrawn on 16 December
-          2026, and their addresses now lead to the series or section they belonged to. Parts 274–317 of{' '}
-          <em>The Numbers Behind the Manga</em> and every later series were written by hand.
-        </p>
 
         <h2>Corrections</h2>
         <p>

@@ -124,7 +124,7 @@ export default async function HomePage() {
         <section className="speedlines -mx-4 sm:-mx-6 px-4 sm:px-6 pt-14 pb-10 md:pt-24 md:pb-14 text-center">
           <p className="chip inline-flex items-center gap-2 px-3 py-1 text-xs text-ink-2 dark:text-parchment/75 mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-seal" aria-hidden="true" />
-            A hand-written manga reference, filed by number
+            A manga reference, filed by number
           </p>
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.1] max-w-3xl mx-auto text-ink dark:text-parchment">
             How manga works, <span className="text-gold">and where it came from</span>
@@ -312,7 +312,7 @@ export default async function HomePage() {
                   {s.description}
                 </span>
                 <span className="font-sans text-xs text-ink-muted dark:text-parchment/55">
-                  {s.parts} hand-written {s.parts === 1 ? 'part' : 'parts'}
+                  {s.parts} {s.parts === 1 ? 'part' : 'parts'}
                 </span>
               </Link>
             ))}

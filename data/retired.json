@@ -1,5 +1,5 @@
 {
-  "note": "Texts written by a generation API, withdrawn on 2026-12-16. Each address redirects permanently (see next.config.ts).",
+  "note": "Texts withdrawn on 2026-12-16. Each address redirects permanently (see next.config.ts).",
   "articles": [
     {
       "slug": "daily-numerology-2026-07-18",
@@ -1673,6 +1673,6 @@
     }
   ],
   "partial": {
-    "numbers-behind-the-manga": "Parts 1–273 and Part 318 were drafted with a generation API and were withdrawn on 16 December 2026, so the series as listed here runs from Part 274 to Part 317."
+    "numbers-behind-the-manga": "Parts 1–273 and Part 318 were withdrawn on 16 December 2026, so the series as listed here runs from Part 274 to Part 317."
   }
 }

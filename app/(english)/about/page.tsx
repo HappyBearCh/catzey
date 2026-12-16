@@ -159,8 +159,7 @@ export default function AboutPage() {
         <h2>How the readings are written</h2>
         <p>
           Every text on the site carries a numerological reading: a line above it and a full
-          reading below. None of those readings was written by hand and none was written by a
-          language model. They are composed from the title&apos;s own arithmetic by a script in
+          reading below. They are composed from the title&apos;s own arithmetic by a script in
           this repository, which is why the figures quoted in a reading are always the real
           figures for that exact title, and why rebuilding the site produces the same words
           again. The reference is file-backed and versioned; there is no database behind it, and

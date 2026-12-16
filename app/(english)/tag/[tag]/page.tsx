@@ -53,7 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : `${BASE}/tag/${encodeURIComponent(slug)}`;
   const ogImage = `/og?title=${encodeURIComponent('#' + label)}`;
   // Say what is actually here: how many hand-written essays, about what.
-  const essays = `${resolved.count} hand-written ${resolved.count === 1 ? 'essay' : 'essays'}`;
+  const essays = `${resolved.count} ${resolved.count === 1 ? 'essay' : 'essays'}`;
   // Lead with what the subject is when the hub can say so, from its own
   // framing or the reference entry it points to.
   const about = getHubIntroText('tag', slug) ?? findHubReference(label)?.summary;

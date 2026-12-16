@@ -183,7 +183,7 @@ export default function LibraryBooksPage() {
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 max-w-2xl mx-auto text-center leading-relaxed">
         Source: Smithsonian Open Access — Smithsonian Libraries and Archives catalogue records
-        (CC0). The selection is ours, picked by hand from every record that mentions manga; titles
+        (CC0). The selection is ours, picked one by one from every record that mentions manga; titles
         are given in English or romanized as the records print them. Snapshot taken{' '}
         {LIBRARY_RETRIEVED};{' '}
         <Link href="/open-data" className="underline decoration-dotted hover:text-gold">
