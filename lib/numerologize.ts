@@ -185,20 +185,20 @@ const STANDFIRST: ((c: Ctx) => string)[] = [
 const ARITHMETIC_PARA: ((c: Ctx) => string)[] = [
   (c) =>
     c.whole
-      ? `Set against the Pythagorean table, the ${c.unit} totals ${c.n} exactly — nothing to reduce, which is rare enough to note.${c.anchorClause}`
-      : `Set against the Pythagorean table, the ${c.unit} totals ${c.numbers.raw}. Reduced, that is ${c.n}${c.master ? ', a master number the system declines to reduce further' : ''}.${c.anchorClause}`,
+      ? `Set against the Pythagorean table, the ${c.unit} totals ${c.n} exactly — nothing to reduce, which is rare enough to note.`
+      : `Set against the Pythagorean table, the ${c.unit} totals ${c.numbers.raw}. Reduced, that is ${c.n}${c.master ? ', a master number the system declines to reduce further' : ''}.`,
   (c) =>
     c.whole
-      ? `The arithmetic is unremarkable and worth doing anyway: ${c.numbers.raw} across ${c.wordCount} ${c.wordCount === 1 ? 'word' : 'words'}, and it lands on ${c.n} without reducing at all.${c.anchorClause}`
-      : `The arithmetic is unremarkable and worth doing anyway: ${c.numbers.raw} across ${c.wordCount} ${c.wordCount === 1 ? 'word' : 'words'}, reducing to ${c.n}.${c.anchorClause}`,
+      ? `The arithmetic is unremarkable and worth doing anyway: ${c.numbers.raw} across ${c.wordCount} ${c.wordCount === 1 ? 'word' : 'words'}, and it lands on ${c.n} without reducing at all.`
+      : `The arithmetic is unremarkable and worth doing anyway: ${c.numbers.raw} across ${c.wordCount} ${c.wordCount === 1 ? 'word' : 'words'}, reducing to ${c.n}.`,
   (c) =>
     c.whole
-      ? `Counted letter by letter this ${c.unit} comes to ${c.n} and stops there — the sum is already the number.${c.anchorClause}`
-      : `Counted letter by letter this ${c.unit} comes to ${c.numbers.raw} — ${c.n} once reduced${c.master ? ', and a master number, so it stops there' : ''}.${c.anchorClause}`,
+      ? `Counted letter by letter this ${c.unit} comes to ${c.n} and stops there — the sum is already the number.`
+      : `Counted letter by letter this ${c.unit} comes to ${c.numbers.raw} — ${c.n} once reduced${c.master ? ', and a master number, so it stops there' : ''}.`,
   (c) =>
     c.whole
-      ? `Every letter here carries a digit; together they make ${c.n} on the nose, with no reduction to do.${c.anchorClause}`
-      : `Every letter here carries a digit; together they make ${c.numbers.raw}, which folds down to ${c.n}.${c.anchorClause}`,
+      ? `Every letter here carries a digit; together they make ${c.n} on the nose, with no reduction to do.`
+      : `Every letter here carries a digit; together they make ${c.numbers.raw}, which folds down to ${c.n}.`,
 ];
 
 /**
@@ -231,19 +231,14 @@ const SPLIT_PARA: ((c: Ctx) => string)[] = [
  * be the dishonest version: they agree, they part company, or the subject
  * carries figures that simply say something else.
  */
+// Data first, and no comment on it: the fixed sentences that used to frame the
+// figures ("That disagreement is worth more than an agreement would be…") were
+// the same on every page that carried figures.
 const FIGURE_PARA: ((c: Ctx) => string)[] = [
   (c) =>
     c.agreeing.length > 0
-      ? `It does not rest on the letters alone. ${cap(c.figureList)} — and the ${c.n} arrives there too, by a route that owes nothing to the alphabet. A title can be translated; ${c.agreeingList} cannot.`
-      : `The letters give ${c.n}; the subject's own figures do not agree. ${cap(c.figureList)}. Where the two part company the reference trusts the figures, because ${c.figureRationale}.`,
-  (c) =>
-    c.agreeing.length > 0
-      ? `${cap(c.figureList)}. That the ${c.n} turns up in ${c.agreeingList} as well as in the letters is the sort of coincidence this reference collects rather than explains.`
-      : `${cap(c.figureList)} — none of which lands on the ${c.n} the title gives. That disagreement is worth more than an agreement would be: ${c.gapClause}.`,
-  (c) =>
-    c.agreeing.length > 0
-      ? `Counted another way the answer holds. ${cap(c.figureList)}, and ${c.agreeingList} reduces to the same ${c.n}. Two systems, one figure.`
-      : `Counted another way the answer changes. ${cap(c.figureList)}. The title says ${c.n}; the subject says otherwise, and the subject is the harder evidence.`,
+      ? `Counted another way: ${c.figureList}. ${cap(c.agreeingList)} gives the same ${c.n}.`
+      : `Counted another way: ${c.figureList}. None of these is the ${c.n} the title gives.`,
 ];
 
 // The closing paragraph that used to sit here — the shelf's instruction and
@@ -265,7 +260,6 @@ interface Ctx {
   group: ReturnType<typeof getGroup> & { verb: string };
   unit: string;
   text: string;
-  anchorClause: string;
   subjectClause: string;
   splitGloss: string;
   shelfLink: string;
@@ -275,10 +269,6 @@ interface Ctx {
   agreeing: Figure[];
   /** "volumes is 22, a 22 and years serialised is 8, an 8" */
   figureList: string;
-  /** Why a figure outranks the letters — different for a name than for a work. */
-  figureRationale: string;
-  /** What the gap between letters and figures is a gap between. */
-  gapClause: string;
   /** "its volume count" — the agreeing figures, named. */
   agreeingList: string;
   /**
@@ -325,13 +315,8 @@ function buildCtx(input: ReadingInput): Ctx {
   const profile = getProfile(n);
   const words = kindWords(kind);
   const seed = input.seed || title;
-  const anchor = findAnchor(numbers.words);
   const entity = firstEntity(input.entities);
   const angle = detectStoryAngle(title);
-
-  const anchorClause = anchor
-    ? ` The weight sits in “${esc(anchor.word)}”, which carries ${anchor.sum} on its own and reduces to ${anchor.value}.`
-    : '';
 
   // The subject clause is the one place the reading reaches outside the title —
   // into the named subject the reference already recorded, read in its own right.
@@ -360,7 +345,6 @@ function buildCtx(input: ReadingInput): Ctx {
     group: { ...group, verb: pick(group.verbs, seed, 'verb') },
     unit: words.unit,
     text: words.text,
-    anchorClause,
     subjectClause,
     splitGloss: splitGloss(numbers.heart, numbers.personality, kind),
     whole: numbers.raw === n,
@@ -374,14 +358,6 @@ function buildCtx(input: ReadingInput): Ctx {
       ),
     ),
     agreeingList: joinList((input.figures ?? []).filter((f) => f.value === n).map((f) => f.label)),
-    figureRationale:
-      kind === 'creator'
-        ? 'the romanisation is a convenience for readers abroad, while the strokes are what the pen name was actually built from'
-        : 'a title is a decision somebody made about the thing, and these are the thing',
-    gapClause:
-      kind === 'creator'
-        ? 'it marks the distance between how a name travels and how it was written'
-        : 'it marks the gap between what a work is called and what it is',
     shelfLink: `More that reduce to ${n}: <a href="/number/${n}">${group.shelf}</a>.`,
     wordCount: numbers.words.length,
   };

@@ -98,8 +98,7 @@ export function SeattleCheckoutsPanel({ slug, className = '' }: { slug: string; 
         </tbody>
       </table>
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        From the City of Seattle&rsquo;s open data. Counted: books and e-books whose title names the
-        series and whose creator is one of its creators; {last} is the year to date.{' '}
+        Seattle Public Library; {last} to date.{' '}
         <Link href="/open-data#seattle-checkouts" className="underline decoration-dotted hover:text-gold">
           How this was counted
         </Link>

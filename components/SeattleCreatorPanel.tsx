@@ -50,8 +50,7 @@ export function SeattleCreatorPanel({
         ))}
       </ul>
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        Checkouts of each series&rsquo; books and e-books, {first}–{last} ({last} to date), from the City
-        of Seattle&rsquo;s open data — the same counts each series page shows.{' '}
+        Seattle Public Library, {first}–{last}; {last} to date.{' '}
         <Link href="/open-data#seattle-checkouts" className="underline decoration-dotted hover:text-gold">
           How this was counted
         </Link>

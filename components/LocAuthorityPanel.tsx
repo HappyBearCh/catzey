@@ -65,7 +65,7 @@ export function LocAuthorityPanel({
         </p>
       )}
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        The record U.S. libraries use to identify this person in catalogues.{' '}
+        Library of Congress Name Authority File.{' '}
         <Link href="/open-data#library-of-congress" className="underline decoration-dotted hover:text-gold">
           How it was matched
         </Link>

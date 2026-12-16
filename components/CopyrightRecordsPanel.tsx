@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { getCopyrightRecordsFor } from '@/lib/collections';
 
 const day = (iso: string) =>
@@ -50,10 +51,10 @@ export function CopyrightRecordsPanel({ slug, className = '' }: { slug: string; 
         ))}
       </ul>
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        From the Copyright Office&rsquo;s public records, with titles and names as the Office entered
-        them. Registration is voluntary — a work is protected without it — so these are what rights
-        holders chose to file, not a full account. A recorded document is a transfer, licence or
-        other paper filed against a work.
+        U.S. Copyright Office public records, as the Office entered them.{' '}
+        <Link href="/open-data#copyright-records" className="underline decoration-dotted hover:text-gold">
+          What these records cover
+        </Link>
       </p>
     </section>
   );

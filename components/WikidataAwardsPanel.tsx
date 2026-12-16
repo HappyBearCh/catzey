@@ -8,8 +8,8 @@ import {
 } from "@/lib/collections";
 import { getCreator, getWork } from "@/lib/education";
 
-const note = (who: string) =>
-  `Wikidata’s award records are partial, so this is what it holds with a cited source, not everything ${who} has won.`;
+// Why the list is partial is said once, on /open-data#wikidata-awards.
+const NOTE = 'Awards with a cited source in Wikidata.';
 
 /**
  * The awards Wikidata records for a series or a creator, each with a cited
@@ -63,7 +63,7 @@ export function WikidataAwardsPanel({
         ))}
       </ul>
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        {note(kind === "creator" ? "this creator" : "a series")}{" "}
+        {NOTE}{" "}
         <a
           href={`${wikidataUrl(data.qid)}#P166`}
           rel="noopener"
@@ -153,7 +153,7 @@ export function AwardWinnersPanel({
         </>
       )}
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        {note("a series or creator")}{" "}
+        {NOTE}{" "}
         <Link
           href="/open-data#wikidata-awards"
           className="underline decoration-dotted hover:text-gold"

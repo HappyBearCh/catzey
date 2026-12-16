@@ -77,7 +77,7 @@ export function LocWorkPanel({ loc, title, className = '' }: { loc: LocWork; tit
         )}
       </p>
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55">
-        Name-title records from the Library of Congress Name Authority File.{' '}
+        Library of Congress Name Authority File.{' '}
         <Link href="/open-data#series-records" className="underline decoration-dotted hover:text-gold">
           How they were matched
         </Link>
