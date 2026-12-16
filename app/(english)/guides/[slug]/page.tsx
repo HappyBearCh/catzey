@@ -9,7 +9,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { MangaCover } from '@/components/MangaCover';
 import { titleValue } from '@/lib/number-groups';
 import { getStandaloneGuide, getAllStandaloneGuides } from '@/lib/standalone-guides';
-import { resolveAuthor } from '@/lib/authors';
+import { BYLINE } from '@/lib/authors';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 
 export const revalidate = false;
@@ -99,7 +99,6 @@ export default async function StandaloneGuidePage({ params }: Props) {
   if (!guide) notFound();
 
   const faqSchema = buildFaqSchema(guide.body);
-  const author = resolveAuthor({ slug, category: '' });
 
   const articleLd = {
     '@context': 'https://schema.org',
@@ -110,7 +109,7 @@ export default async function StandaloneGuidePage({ params }: Props) {
     datePublished: guide.publishedAt,
     url: `${BASE}/guides/${slug}`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE}/guides/${slug}` },
-    author: { '@type': 'Person', name: author.name, url: `${BASE}/author/${author.slug}`, jobTitle: author.role },
+    author: { '@type': 'Organization', name: BYLINE.name, url: `${BASE}${BYLINE.path}` },
     publisher: {
       '@type': 'Organization',
       name: 'Catzye',
@@ -149,8 +148,8 @@ export default async function StandaloneGuidePage({ params }: Props) {
         </span>
         <span className="text-xs text-site-gray">
           By{' '}
-          <Link href={`/author/${author.slug}`} rel="author" className="font-semibold hover:text-primary transition-colors">
-            {author.name}
+          <Link href={BYLINE.path} rel="author" className="font-semibold hover:text-primary transition-colors">
+            {BYLINE.name}
           </Link>
           {' · '}
           <time dateTime={guide.publishedAt}>

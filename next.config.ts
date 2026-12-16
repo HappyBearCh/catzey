@@ -1,5 +1,6 @@
 import type { NextConfig } from 'next';
 import { GUIDE_ONLY_CATEGORIES } from './lib/types';
+import retired from './data/retired.json';
 
 const config: NextConfig = {
   images: {
@@ -30,8 +31,18 @@ const config: NextConfig = {
       { source: `/${slug}/page/:page`, destination: `/${slug}/guide`, permanent: true },
       { source: `/${slug}/feed.xml`, destination: '/feed.xml', permanent: true },
     ]);
+    // Texts written by a generation API were withdrawn on 2026-12-16 (see
+    // data/retired.json): each address hands the reader to the series or section
+    // it belonged to. The six invented staff bylines went with them; every text
+    // is now signed by the site, which /about describes.
+    const withdrawn = [
+      ...retired.articles.map(({ slug, to }) => ({ source: `/article/${slug}`, destination: to, permanent: true })),
+      ...retired.series.map(({ slug, to }) => ({ source: `/series/${slug}`, destination: to, permanent: true })),
+      { source: '/author/:slug', destination: '/about', permanent: true },
+    ];
     return [
       ...guideOnly,
+      ...withdrawn,
       // The daily column desk ran five days in July 2026. Its columns were
       // machine-written and are out of the index; the archive page listing only
       // them folds into the numerology reference.

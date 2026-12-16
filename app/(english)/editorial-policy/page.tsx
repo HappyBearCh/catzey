@@ -101,9 +101,8 @@ export default function EditorialPolicyPage() {
           That was not always true of the essays. Before July 2026, several essay series were
           drafted with a generation API: most of <em>The Numbers Behind the Manga</em>, all of{' '}
           <em>The Grammar of the Page</em>, <em>The Grammar of the Screen</em> and{' '}
-          <em>The Serialization Machine</em>, and the five daily columns. Those texts stay readable
-          at their addresses, each carries a note saying how it was made, and they are kept out of
-          search engines, the sitemap, the feeds and the front page. Parts 274–317 of{' '}
+          <em>The Serialization Machine</em>, and the five daily columns. Those texts were withdrawn on 16 December
+          2026, and their addresses now lead to the series or section they belonged to. Parts 274–317 of{' '}
           <em>The Numbers Behind the Manga</em> and every later series were written by hand.
         </p>
 

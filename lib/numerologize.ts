@@ -15,7 +15,6 @@
 import {
   readTitle,
   detectStoryAngle,
-  articleGloss,
   getProfile,
   reduce,
   type WordValue,
@@ -209,16 +208,16 @@ const ARITHMETIC_PARA: ((c: Ctx) => string)[] = [
       : `Every letter here carries a digit; together they make ${c.numbers.raw}, which folds down to ${c.n}.${c.anchorClause}`,
 ];
 
-/** Paragraph two: what the number says about this particular subject. */
+/**
+ * Paragraph two: what the number says about this particular subject. One
+ * clause names the number, the rest is about this title — the general account
+ * of each number lives once, on its shelf page, not on every page filed there.
+ */
 const MEANING_PARA: ((c: Ctx) => string)[] = [
-  (c) =>
-    `${cap(numWord(c.n))} is ${c.profile.title.toLowerCase()} — ${c.profile.vibration}. ${c.subjectClause} Read that way, what the ${c.text} is really recording is the ${c.n}'s ${c.gloss}.`,
-  (c) =>
-    `The ${c.n} governs ${c.profile.vibration}. ${c.subjectClause} It is a lens rather than a verdict, but it is a consistent one: the ${c.n}'s ${c.gloss} is the pressure under this ${c.text}.`,
-  (c) =>
-    `What the ${c.n} brings is ${c.profile.keyword}. ${c.subjectClause} Whatever else this ${c.text} is doing, it is doing it with the ${c.n}'s ${c.gloss}.`,
-  (c) =>
-    `${c.subjectClause} The number's contribution is ${c.profile.vibration} — and with it the ${c.n}'s ${c.gloss}, which is the thread the reference follows here.`,
+  (c) => `${cap(numWord(c.n))} is ${c.profile.title.toLowerCase()}. ${c.subjectClause}`,
+  (c) => `${c.subjectClause} The ${c.n} brings ${c.profile.keyword} to it.`,
+  (c) => `The ${c.n} is ${c.profile.keyword}. ${c.subjectClause}`,
+  (c) => `${c.subjectClause} The number's contribution is ${c.profile.keyword}.`,
 ];
 
 /** Paragraph three: the vowel/consonant split — want versus presentation. */
@@ -254,13 +253,10 @@ const FIGURE_PARA: ((c: Ctx) => string)[] = [
       : `Counted another way the answer changes. ${cap(c.figureList)}. The title says ${c.n}; the subject says otherwise, and the subject is the harder evidence.`,
 ];
 
-/** Paragraph four: the instruction, and the way back to the shelf. */
-const ASK_PARA: ((c: Ctx) => string)[] = [
-  (c) => `The ${c.n} asks you to ${c.group.asks}. ${c.group.shadow} ${c.shelfLink}`,
-  (c) => `Read on the ${c.n}'s terms, this ${c.text} asks you to ${c.group.asks}. ${c.group.shadow} ${c.shelfLink}`,
-  (c) => `${c.group.shadow} What the ${c.n} still asks is that you ${c.group.asks}. ${c.shelfLink}`,
-  (c) => `${cap(c.group.shelf)} asks one thing of everything on it: ${c.group.asks}. ${c.group.shadow} ${c.shelfLink}`,
-];
+// The closing paragraph that used to sit here — the shelf's instruction and
+// its "shadow" — was the same two sentences on every page filed under a
+// number, a hundred pages at a time. The shadow is the shelf's own and is
+// printed once, on /number/<n>; a reading ends on the link back to it.
 
 // ── Context assembled once per title ─────────────────────────────────────────
 
@@ -276,7 +272,6 @@ interface Ctx {
   group: ReturnType<typeof getGroup> & { verb: string };
   unit: string;
   text: string;
-  gloss: string;
   anchorClause: string;
   subjectClause: string;
   splitGloss: string;
@@ -326,7 +321,7 @@ function splitGloss(heart: number, personality: number, kind: TextKind): string 
   if (reduce(heart + personality) === heart) {
     return `the presentation folds back into the want: ${pp.keyword} in service of ${hp.keyword}.`;
   }
-  return `${hp.keyword} underneath, ${pp.keyword} on the surface. The gap between them is where the ${noun} is most interesting.`;
+  return `${hp.keyword} underneath, ${pp.keyword} on the surface.`;
 }
 
 function buildCtx(input: ReadingInput): Ctx {
@@ -372,7 +367,6 @@ function buildCtx(input: ReadingInput): Ctx {
     group: { ...group, verb: pick(group.verbs, seed, 'verb') },
     unit: words.unit,
     text: words.text,
-    gloss: articleGloss(n),
     anchorClause,
     subjectClause,
     splitGloss: splitGloss(numbers.heart, numbers.personality, kind),
@@ -395,7 +389,7 @@ function buildCtx(input: ReadingInput): Ctx {
       kind === 'creator'
         ? 'it marks the distance between how a name travels and how it was written'
         : 'it marks the gap between what a work is called and what it is',
-    shelfLink: `The other ${words.texts} that reduce to ${n} are collected on <a href="/number/${n}">${group.shelf}</a>.`,
+    shelfLink: `More that reduce to ${n}: <a href="/number/${n}">${group.shelf}</a>.`,
     wordCount: numbers.words.length,
   };
 }
@@ -415,7 +409,7 @@ export function composeReading(input: ReadingInput): ComposedReading {
       pick(MEANING_PARA, seed, 'p2')(c),
       pick(SPLIT_PARA, seed, 'p3')(c),
       ...(c.figures.length > 0 ? [pick(FIGURE_PARA, seed, 'pf')(c)] : []),
-      pick(ASK_PARA, seed, 'p4')(c),
+      c.shelfLink,
     ],
     arithmetic: arithmeticHtml(c.numbers) + figuresHtml(c.figures, c.n),
   };

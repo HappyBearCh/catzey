@@ -74,17 +74,17 @@ export const CATEGORIES = [
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];
 
 // The sections that actually hold texts, and so have an archive, a feed and a
-// place in the navigation. The other seven slugs survive only as the home of a
+// place in the navigation. The other eight slugs survive only as the home of a
 // hand-written guide at /{slug}/guide; their empty archives redirect there
 // (next.config.ts).
-const ARCHIVE_SLUGS: readonly CategorySlug[] = ['manga', 'anime', 'industry'];
+const ARCHIVE_SLUGS: readonly CategorySlug[] = ['manga', 'anime'];
 export const ARCHIVE_CATEGORIES = CATEGORIES.filter((c) => ARCHIVE_SLUGS.includes(c.slug));
 export const GUIDE_ONLY_CATEGORIES = CATEGORIES.filter((c) => !ARCHIVE_SLUGS.includes(c.slug));
 
 export function getCategoryLabel(slug: string): string {
   const known = CATEGORIES.find((c) => c.slug === slug);
   if (known) return known.label;
-  // "numerology" is a real category on 300-odd essays but is not one of the ten
+  // "numerology" is a real category on dozens of essays but is not one of the ten
   // nav categories, so it fell through as a bare lowercase slug — into the
   // visible breadcrumb and into the BreadcrumbList name with it.
   return slug

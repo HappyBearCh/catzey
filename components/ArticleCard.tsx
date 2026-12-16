@@ -237,8 +237,8 @@ export function ArticleCard({ article, size = 'medium', articleBasePath = '/arti
         {categoryLabel}
           <ShelfMark n={shelf} />
       </span>
-      {/* h2: the medium card is the archive grid on /[category], /genre and
-          /author, so each title is a top-level item under that page's h1. The
+      {/* h2: the medium card is the archive grid on /[category] and /genre,
+          so each title is a top-level item under that page's h1. The
           small variant below stays h3 — it only appears in sidebars and related
           rails, which sit under an h2 section label of their own. */}
       <h2 className="font-bold text-base leading-snug line-clamp-2 mb-1 group-hover:text-primary transition-colors">

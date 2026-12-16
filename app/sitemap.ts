@@ -8,7 +8,6 @@ import { groupPageCount, groupPageHref } from '@/lib/collections';
 import { getAllGuides } from '@/lib/guides';
 import { getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { getAllGenres } from '@/lib/genre-info';
-import { getAllAuthors } from '@/lib/authors';
 import { tagSlug } from '@/lib/tags';
 import { canonicalEntity, canonicalEntityCounts, hubName } from '@/lib/entity-canon';
 import { getAllTopicInfo } from '@/lib/topic-info';
@@ -322,12 +321,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  const authorPages: MetadataRoute.Sitemap = getAllAuthors().map((a) => ({
-    url: `${BASE}/author/${a.slug}`,
-    lastModified: newestUpdate,
-    changeFrequency: 'daily' as const,
-    priority: 0.5,
-  }));
-
-  return [...staticPages, ...eduPages, ...shelfPages, ...setPages, ...categoryPages, ...genrePages, ...guidePages, ...seriesPages, ...authorPages, ...tagPages, ...topicPages, ...articlePages];
+  return [...staticPages, ...eduPages, ...shelfPages, ...setPages, ...categoryPages, ...genrePages, ...guidePages, ...seriesPages, ...tagPages, ...topicPages, ...articlePages];
 }

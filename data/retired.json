@@ -1,0 +1,1675 @@
+{
+  "note": "Texts written by a generation API, withdrawn on 2026-12-16. Each address redirects permanently (see next.config.ts).",
+  "articles": [
+    {
+      "slug": "daily-numerology-2026-07-18",
+      "to": "/numerology"
+    },
+    {
+      "slug": "part-24-the-geometry-of-emotion-how-the-line-not-the-ledger-unlocks-the-page-s-p",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-172-the-unseen-threads-why-a-numerological-lens-even-fictional-refines-our-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-23-the-machine-and-the-miracle-where-commercial-forces-truly-explain-manga-",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-24-what-moves-the-screen-s-grand-theft-of-time",
+      "to": "/anime"
+    },
+    {
+      "slug": "daily-numerology-2026-07-17",
+      "to": "/numerology"
+    },
+    {
+      "slug": "daily-numerology-2026-07-16",
+      "to": "/numerology"
+    },
+    {
+      "slug": "part-39-mizuki-s-uncanny-ground-the-cartoon-the-real-and-the-argument-of-form",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-23-restaging-the-panel-rebuilding-manga-s-grammar-for-the-screen",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-70-the-unplanned-leviathan-how-historical-contingencies-forged-the-manga-in",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "daily-numerology-2026-07-15",
+      "to": "/numerology"
+    },
+    {
+      "slug": "daily-numerology-2026-07-14",
+      "to": "/numerology"
+    },
+    {
+      "slug": "part-22-unmistakable-marks-kon-s-cuts-ikuhara-s-stages-yuasa-s-flux",
+      "to": "/anime"
+    },
+    {
+      "slug": "the-ghibli-anomaly-a-kingdom-of-one-and-its-unending-sunset",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-38-otomo-s-machines-akira-the-gravity-of-debris-and-an-unrivaled-draughtsma",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-37-the-page-overrun-togashi-s-textual-onslaught-in-hunter-x-hunter-and-the-",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-68-the-ghost-of-pixels-past-how-japanese-manga-tried-and-failed-digital-bef",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-21-the-seam-between-worlds-how-anime-fights-to-hide-or-flaunt-its-digital-d",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-36-oda-s-overload-the-symphony-of-chaos-on-the-one-piece-page",
+      "to": "/manga"
+    },
+    {
+      "slug": "the-ghost-of-toei-miyazaki-the-60s-labor-wars-and-the-animators-union-that-wasn-",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-20-the-ghost-in-the-machine-unpacking-cel-animation-s-legacy-and-digital-s-",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-19-the-anime-opening-a-ninety-second-masterclass-in-the-grammar-of-motion",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-35-fujimoto-s-surgical-cuts-pacing-grief-and-guts-on-the-page",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-66-manga-s-american-dream-how-flipping-pages-tokyopop-and-shifting-tastes-f",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-34-clamp-s-elaborate-architecture-when-ornament-becomes-narrative-spine",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-65-the-dvd-bubble-a-golden-age-built-on-sand",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-18-the-unforgiving-geometry-of-steel-mecha-animation-and-the-specialists-wh",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-64-the-lost-decade-s-iron-fist-how-japan-s-economic-collapse-forged-manga-s",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-17-the-unseen-seconds-anime-s-rhythmic-breath-and-the-burden-of-the-held-fr",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-33-hagio-s-interiors-when-the-page-held-two-times-at-once",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-16-the-silent-oratory-how-lip-flap-constraints-forged-anime-s-expressive-bo",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-63-the-evangelion-shock-1995-the-late-night-slot-and-the-business-model-tha",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-32-rejecting-polish-the-raw-power-of-tekkonkinkreet-s-line",
+      "to": "/manga"
+    },
+    {
+      "slug": "the-unbearable-peak-shonen-jump-s-6-5-million-copies-1995-and-the-dawn-of-declin",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-31-asano-s-cruel-canvas-the-bird-the-city-and-the-grammar-of-dissonance",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-15-the-shameless-heartbeat-how-anime-s-insert-songs-elevate-manipulate-and-",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-14-the-resonant-frame-how-sound-forges-anime-s-physicality-and-soul",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-61-the-shadow-of-sayo-how-a-moral-panic-branded-otaku-and-choked-manga-s-am",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-30-urasawa-s-faces-the-thriller-built-on-a-gaze-staged-in-a-raised-eyebrow",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-29-the-gravity-of-grace-inoue-s-bodies-and-the-language-of-weight",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-60-unchained-vision-how-1980s-ovas-briefly-freed-anime-from-the-broadcast-g",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-13-the-unseen-architect-how-painted-backgrounds-forge-anime-s-worlds",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-12-the-unspoken-language-of-light-how-colour-scripts-define-emotion",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-28-the-static-thunder-how-araki-s-poses-redefine-motion-in-jojo-s-bizarre-a",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-59-the-silent-coup-how-em-jump-em-s-exclusivity-forged-a-manga-empire",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-27-junji-ito-s-surgical-scare-how-impeccable-lines-and-page-turns-twist-the",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-58-the-art-of-economy-how-limited-animation-forged-anime-s-visual-grammar",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-11-the-invisible-hand-shaping-the-screen-compositing-s-alchemy-of-light-and",
+      "to": "/anime"
+    },
+    {
+      "slug": "berserk-s-engraved-world-kentaro-miura-s-unyielding-line-and-the-burden-of-detai",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-10-the-phantom-lens-faking-the-camera-in-a-world-without-one",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-57-the-original-sin-how-astro-boy-s-deal-underpriced-anime-forever",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-9-the-unseen-symphony-why-quiet-character-acting-is-anime-s-hardest-feat",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-25-toriyama-s-clarity-the-unseen-engineering-of-legible-fury",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-56-the-art-of-starvation-how-gekiga-and-garo-built-an-alternative-manga-can",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-8-the-untamed-elements-rhythm-and-ruin-in-effects-animation",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-55-the-fading-ink-of-the-rental-libraries-kashihon-gekiga-and-manga-s-lost-",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "tezuka-s-frame-the-cinematic-cut-and-the-birth-of-modern-manga",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-54-the-invisible-handshake-how-our-manga-choices-sculpt-the-serialization-m",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-23-when-the-page-resists-deconstructing-manga-s-failures-in-clarity",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-7-the-unseen-art-smears-multiples-and-the-kinetic-ugliness-of-impact-frames",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-6-the-storyboard-where-every-frame-s-intent-is-drawn",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-22-the-unseen-grammar-why-anime-must-invent-and-discard-to-translate-manga",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-53-the-great-silence-where-are-manga-s-critics",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-5-the-unseen-architect-how-layouts-forge-the-grammar-of-the-animated-screen",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-52-the-archive-problem-when-the-serialization-machine-consumes-its-own-hist",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-21-the-nineteen-page-crucible-how-weekly-manga-forges-its-narrative-hooks",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-20-the-silent-architects-of-sound-how-speech-balloons-shape-manga-s-narrati",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-51-the-kyoto-animation-exception-a-deliberate-choice-against-the-grain",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "drawing-between-the-lines-genga-douga-and-the-craft-of-anime-s-animated-flow",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-50-the-immortal-franchise-akira-toriyama-posthumous-legacies-and-the-serial",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-3-the-unmoving-frame-anime-s-masterful-art-of-the-held-cel",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-19-the-stretched-second-how-manga-warps-time-on-the-page",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-49-the-sophomore-slump-why-following-a-manga-masterpiece-may-be-the-hardest",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-2-the-breath-and-the-beat-how-timing-shapes-every-punch-and-caress",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-18-the-lingering-gaze-how-manga-builds-worlds-with-aspect-to-aspect-transit",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-48-bubble-and-bust-isekai-s-unavoidable-cycle-of-imitation-and-exhaustion",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-1-the-invisible-art-of-not-drawing-ones-twos-threes-and-the-weight-of-still",
+      "to": "/anime"
+    },
+    {
+      "slug": "part-17-the-spread-manga-s-grandest-canvas-and-the-discipline-of-silence",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-47-the-price-of-presence-how-2-5d-stages-and-themed-caf-s-redefine-manga-s-",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "the-leftward-current-how-right-to-left-shapes-manga-s-momentum",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-15-the-echo-chamber-of-the-page-when-manga-backgrounds-become-the-mind",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-46-cool-japan-s-folly-when-the-state-tried-to-manufacture-global-manga-succ",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-14-the-line-s-signature-brush-pen-and-the-artist-s-unseen-voice",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-45-the-chart-game-oricon-s-power-blind-spots-and-the-true-cost-of-success",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-13-the-unseen-weight-how-black-ink-shapes-manga-s-soul",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-44-the-ghost-in-the-machine-anime-dubbing-ai-and-the-fight-for-human-voice",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-12-the-quiet-hum-of-pixels-how-screentone-builds-manga-s-worlds",
+      "to": "/manga"
+    },
+    {
+      "slug": "the-unseen-architects-series-composition-storyboards-and-the-fragile-blueprint-o",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-42-the-animator-s-secret-sakuga-authorship-and-anime-s-production-line",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-11-the-rubber-band-reality-chibi-exaggeration-and-manga-s-tonal-snap",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-10-gazing-back-unpacking-the-grammar-of-manga-s-iconic-eye",
+      "to": "/manga"
+    },
+    {
+      "slug": "the-unloved-engine-why-anime-s-cel-shaded-future-is-already-here",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-9-mirrors-of-abstraction-the-iconic-face-in-manga-and-reader-identification",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-40-the-unseen-labor-anime-s-decades-long-reliance-on-offshore-studios",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-8-the-shonen-page-explosions-escalation-and-the-art-of-the-clear-read",
+      "to": "/manga"
+    },
+    {
+      "slug": "from-g-pen-to-pixels-how-digital-tools-rewrote-the-manga-artist-s-grind",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-7-the-unbound-canvas-how-shojo-breaks-the-grid-to-map-the-inner-world",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-38-recycling-genius-the-business-of-remaking-anime-from-fma-to-hunter-x-hun",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-37-the-unseen-chains-how-the-freelance-mangaka-fuels-the-serialization-mach",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-6-the-unspoken-weight-how-manga-s-silent-pages-master-pacing-and-emotion",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-36-the-unpaid-read-how-manga-s-shrinking-shelf-and-secondhand-hustle-reshap",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-5-the-sound-you-can-see-manga-s-drawn-onomatopoeia-and-the-translator-s-gra",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-4-the-art-of-the-jolt-manga-s-lines-of-speed-and-shock",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-35-the-uncanny-valley-of-adaptation-why-live-action-manga-struggles-from-ho",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-34-the-narou-machine-how-web-novels-remade-anime-s-content-pipeline",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "the-geometry-of-time-how-panel-shape-dictates-pacing-in-manga",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-33-the-quiet-corporate-absorption-how-sony-and-kadokawa-are-reshaping-anime",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-2-behind-the-veil-manga-s-page-turn-as-the-ultimate-cliffhanger",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-1-the-blank-space-between-the-gutter-as-manga-s-participatory-core",
+      "to": "/manga"
+    },
+    {
+      "slug": "part-32-the-invisible-architects-localization-labor-and-fan-fights-in-the-global",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-31-the-seiyuu-machine-from-booth-craft-to-idol-economy",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "the-anisong-industrial-complex-how-anime-openings-became-record-labels-prime-pro",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-29-the-box-office-awakens-how-em-mugen-train-em-shattered-ceilings-and-rema",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-28-the-gacha-subsidy-how-whales-fund-the-anime-you-love",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-27-the-product-isn-t-the-page-how-manga-became-a-prototype-for-the-media-mi",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-273-the-algorithm-s-architects-devilman-crybaby-aggretsuko-and-beastars-thr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-26-the-invisible-walls-how-censorship-silently-shapes-manga-s-art-and-comme",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-272-chibi-maruko-chan-hamtaro-ojarumaru-unearthing-childhood-s-foundational",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-25-the-unofficial-engine-doujinshi-comiket-and-the-deliberate-blind-eye-of-",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-24-shonen-isn-t-a-genre-deconstructing-manga-s-marketing-segments",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-271-the-numbers-behind-the-magical-toy-aisle-pretty-cure-aikatsu-and-jewelp",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-23-who-actually-owns-naruto-copyright-the-mangaka-and-the-commercial-machin",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-270-the-numerology-of-manga-s-physical-haunts-kissa-book-off-and-mandarake",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-269-the-architects-of-vision-and-volition-kawamori-okawara-and-sadamoto-thr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "silicon-shadows-ai-s-dual-challenge-to-manga-s-drawn-future",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-268-the-uncharted-paths-decoding-new-manga-with-destiny-numbers-1-and-11",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-21-the-anime-gold-rush-and-the-hand-drawn-ceiling-why-the-adaptation-machin",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-267-architects-of-wonder-fujiko-f-fujio-perman-and-kiteretsu-beyond-the-sha",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-20-the-stream-dream-the-production-nightmare-how-global-money-broke-anime-p",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-266-the-sacred-spaces-of-fandom-akiba-nakano-and-otome-road-s-numerological",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-19-the-bleeding-edge-how-record-anime-profits-leave-animators-behind",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-18-the-iconography-of-profit-when-manga-characters-become-economic-engines",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-265-the-architects-of-anime-s-soundscape-kenshi-yonezu-radwimps-and-eve",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-unseen-architects-how-shojo-s-women-built-an-empire-without-owning-the-crown",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-264-the-architects-of-sound-lisa-yoasobi-and-aimer-and-the-anisong-era-s-nu",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-16-the-brutal-gate-how-manga-s-rookie-awards-and-one-shots-shape-what-we-re",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-263-the-unyielding-aim-golgo-13-s-masterful-destiny-and-saito-s-structural-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-15-the-anatomy-of-a-break-how-manga-s-relentless-machine-breaks-bodies-and-",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-262-jiro-taniguchi-s-quiet-numerology-stillness-sages-and-solitary-journeys",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-261-shojo-titans-and-their-numeric-echoes-candy-candy-glass-mask-and-rose-o",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-14-the-scanlation-paradox-how-piracy-forged-and-then-undermined-manga-s-glo",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "the-vertical-takeover-how-webtoon-s-scroll-and-studio-model-reshaped-storytellin",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-260-the-architect-the-achiever-the-visionary-shojo-magazines-and-their-nume",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-259-the-founding-figures-how-numbers-illuminate-toei-tatsunoko-and-nippon-a",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "beyond-the-postcard-shonen-jump-click-data-and-the-digital-remapping-of-manga-su",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-258-the-architects-of-action-tomino-dezaki-and-rintaro-numbered-visions-of-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-11-the-axe-and-the-pen-how-manga-s-serialization-machine-chooses-its-ending",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-10-the-golden-goose-s-golden-cage-why-manga-hits-struggle-to-find-an-end",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-257-the-mascots-soul-numbers-pikachu-hello-kitty-and-rilakkuma-as-cultural-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-256-beyond-the-blush-reading-to-love-ru-high-school-dxd-and-monster-musume-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-9-the-overtaking-problem-when-anime-catches-manga-and-the-art-left-behind",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-255-digital-souls-human-hearts-pluto-chobits-and-time-of-eve-through-a-nume",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-8-the-silver-screen-sales-pitch-how-anime-sells-manga-and-now-itself",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-7-who-owns-the-anime-deconstructing-the-production-committee",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-254-the-numerology-of-the-unsung-yowamushi-pedal-ahiru-no-sora-and-hanebado",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-253-the-gambler-s-arithmetic-risk-nerve-and-the-numbers-in-fukumoto-s-high-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-6-the-unseen-engine-why-manga-magazines-burn-cash-to-print-profits",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-252-the-seeker-s-scrutiny-torishima-sasaki-and-the-analytical-edge-of-em-sh",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "manga-s-hidden-workforce-the-apprentices-the-backgrounds-the-byline-fiction",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-251-corporate-cartographers-reading-sony-kadokawa-and-aniplex-through-numer",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-ten-week-guillotine-inside-manga-s-abrupt-cancellations",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-3-the-unseen-hand-manga-editors-creative-partners-and-the-uncredited-master",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-250-persona-s-seeker-s-path-fate-s-grand-design-and-danganronpa-s-fractured",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-2-the-tyranny-of-the-postcard-how-teenagers-decide-shonen-manga-s-fate",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-249-the-doujin-equation-touhou-project-zun-and-the-resonant-numbers-of-an-i",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-248-beyond-the-pixels-the-vibrational-signatures-of-hololive-nijisanji-and-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-1-the-nineteen-page-treadmill-how-the-weekly-deadline-forges-mainstream-man",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "part-247-the-pixelated-prophet-hatsune-miku-vocaloid-and-the-numerology-of-a-dig",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-246-the-unyielding-form-muscle-myth-and-metaphysics-in-kinnikuman-tiger-mas",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-245-the-numbers-at-speed-tracing-the-numerological-racing-lines-of-initial-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-stark-truths-and-tender-echoes-isao-takahata-s-ghibli-vision-in-numbers",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-243-the-quiet-bat-of-mitsuru-adachi-touch-cross-game-and-h2-numerology-of-r",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-242-the-theatrical-numerology-of-ikuhara-utena-penguindrum-sarazanmai",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-241-the-quiet-resonance-numerology-and-the-gentle-domesticity-of-manga",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-240-unveiling-the-self-the-numeric-vibrations-of-autobiographical-manga",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-239-the-art-of-acquisition-numerology-and-the-merchandise-dynasties-of-gunp",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-238-the-archival-resonance-decoding-fandom-s-infrastructures-through-numero",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "crowned-by-numbers-decoding-the-destinies-of-manga-s-grandest-prizes",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-236-the-echoing-sixes-and-the-restless-five-shinkai-s-numbers-of-care-and-c",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-235-the-numeric-echoes-of-kinship-hosoda-s-families-from-em-wolf-children-e",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-234-tezuka-s-cosmic-triad-phoenix-black-jack-and-buddha-through-a-numerolog",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-233-the-calculus-of-creepiness-umezu-drifting-classrooms-and-the-serpent-s-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-232-the-architectural-soul-taiyo-matsumoto-tekkonkinkreet-sunny-and-the-num",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-231-the-unsent-letters-of-inio-asano-a-destiny-of-creative-communication",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-230-the-echoes-of-war-manga-as-testimony-numerology-as-lens",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-229-the-digital-destiny-manga-plus-shonen-jump-piccoma-and-the-numbers-of-a",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-228-the-gatekeepers-of-global-manga-viz-media-funimation-and-dark-horse-thr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-227-destiny-s-echo-anime-made-abroad-and-the-numbers-of-cross-cultural-crea",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-226-the-code-beneath-the-canvas-numerological-reflections-in-persona-fate-a",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-225-the-numbers-behind-the-donghua-wave-freedom-strategy-and-time-spanning-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-224-the-korean-engine-naver-kakao-lezhin-and-the-numerology-of-digital-comi",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-223-the-tokusatsu-triumvirate-when-numbers-transform-into-heroes",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-222-the-grim-arithmetic-of-dread-another-higurashi-and-school-live-in-the-h",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-221-the-numbers-behind-the-blade-immortal-ambition-silent-vengeance-and-ana",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-220-the-silent-architects-of-serenity-iyashikei-and-the-numbers-of-rest",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-219-the-numeric-heartbeat-of-nonsense-nichijou-daily-lives-and-grand-blue",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-218-the-other-mecha-beyond-gundam-s-shadow-a-numerological-reading-of-macro",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-217-the-undead-the-numbers-zom-100-highschool-of-the-dead-and-i-am-a-hero-i",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-216-the-beautiful-game-numerologically-spoken-ambition-and-structure-in-foo",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-215-jump-s-new-pulse-destiny-vision-and-master-building-in-undead-unluck-ma",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-214-the-numerical-architects-of-fantasy-witch-hat-atelier-delicious-in-dung",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-213-from-courtly-poisons-to-paper-presses-the-cerebral-resonance-of-thinkin",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-212-the-rhythms-of-growth-apprenticeship-in-blue-period-bocchi-the-rock-and",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-211-numbers-of-the-heart-decoding-modern-rom-coms-through-kaguya-sama-horim",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-210-the-numerological-vanguard-reading-jump-s-next-generation-through-kagur",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-209-the-incendiary-visions-of-tatsuki-fujimoto-one-shots-destiny-and-the-nu",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-208-the-numerical-resonance-of-rumic-world-takahashi-s-triad-of-destiny",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-207-the-numbers-behind-one-analyzing-overwhelming-power-in-em-one-punch-man",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-206-the-seeker-s-hiatus-togashi-hunter-x-hunter-and-gon-s-numbers-game",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-205-the-numbers-behind-the-manga-crime-s-second-string-from-sibyl-s-burden-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-204-the-digital-divining-rods-crunchyroll-netflix-and-bilibili-and-the-nume",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-203-the-seinen-sages-visionaries-and-seekers-numbers-behind-big-comic-spiri",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-202-the-fandom-confluence-numerology-of-comiket-jump-festa-and-anime-expo",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-201-resonances-of-queer-narratives-given-banana-fish-and-yuri-on-ice-throug",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-200-the-josei-canon-s-unseen-currents-ambition-freedom-and-vision-in-em-hon",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-199-after-the-end-by-the-numbers-dr-stone-girls-last-tour-and-nausica-s-pos",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-198-the-drifter-s-code-numerology-of-solitude-in-em-cowboy-bebop-em-em-trig",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-197-the-undead-s-digital-code-hellsing-vampire-hunter-d-and-shiki-through-n",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-196-the-gritty-numerology-of-grit-joe-ippo-and-ping-pong-s-spirited-bodies",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-195-the-hard-science-fiction-of-the-void-planetes-blame-and-knights-of-sido",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-silent-symphonies-numerology-and-the-unheard-music-of-em-beck-em-em-nana-em-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-193-the-architects-analysts-and-empaths-folklore-s-numerical-echoes",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-192-echoes-of-epochs-destiny-numbers-in-historical-manga-s-grand-narratives",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-191-streaming-titans-and-their-numerical-destinies-trigger-cloverworks-and-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-190-the-auteurs-ascendant-yamada-yuasa-and-yamamoto-s-numeric-blueprints-fo",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-189-the-unseen-resonances-numerology-of-seiyuu-megumi-hayashibara-mamoru-mi",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-188-the-architects-of-resonance-kanno-kajiura-and-sawano-through-a-numerica",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-187-the-eternal-broadcasts-numerology-of-japan-s-unending-family-anime",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-186-the-weight-of-humanity-and-freedom-sui-ishida-s-numerical-echoes-in-tok",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-185-the-calculus-of-carnage-akame-ga-kill-deadman-wonderland-and-trigun-thr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-184-rebels-riders-and-reckoners-delinquency-s-destiny-in-manga",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-183-the-visceral-equation-ajin-terra-formars-and-elfen-lied-through-the-num",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-182-shadowed-destinies-the-gothic-numbers-of-black-butler-d-gray-man-and-pa",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-181-the-intellectual-currents-of-adolescence-hyouka-bunny-girl-senpai-and-h",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-180-the-labyrinth-s-numbers-danmachi-log-horizon-and-goblin-slayer-s-core-v",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-179-the-ohkubo-flames-soul-eater-fire-force-and-the-seeker-s-number",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-178-the-cyber-bodies-echoes-alita-shirow-and-kishiro-through-the-numerologi",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-killers-code-numerological-readings-of-manga-s-iconic-assassins",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-176-the-ciphers-of-the-heist-lupin-city-hunter-and-cat-s-eye-through-numero",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-175-cosmic-archetypes-the-space-pioneers-of-leiji-matsumoto-and-shotaro-ish",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-174-the-architect-the-artisan-and-the-aspiration-ohba-obata-and-the-numerol",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-173-the-architects-pioneers-and-nurturers-how-the-year-24-group-reshaped-sh",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-172-cosmic-cycles-and-cybernetic-sages-reading-nagai-matsumoto-and-ishinomo",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-171-the-abbreviated-arcana-when-shortened-titles-carry-a-series-destiny",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-170-when-the-architect-chooses-their-numbers-gege-akutami-one-and-the-inten",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-169-the-heart-and-the-mask-when-manga-s-inner-longing-meets-its-outer-perso",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-168-studio-destinies-and-animated-masterpieces-ufotable-mappa-and-bones-thr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-167-the-dragon-ball-drift-numbers-in-a-shifting-saga",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-166-the-unseen-bonds-rivalry-destiny-and-shared-vibrations-in-dragon-ball-a",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-165-the-translation-test-when-destiny-numbers-shift-across-tongues",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-164-the-master-teachers-of-manga-berserk-haikyuu-and-code-geass-as-guides-t",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-163-the-22-vibration-how-bleach-akira-and-clannad-masterfully-built-their-l",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-162-the-elevens-master-visionaries-who-reshape-reality-from-death-note-to-m",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-161-the-nines-grand-narratives-global-hearts-and-the-humanitarian-pulse-of-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-160-eights-to-the-throne-unpacking-the-visionary-ambition-of-naruto-pok-mon",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-159-the-seeker-s-soul-why-em-chainsaw-man-em-em-hunter-x-hunter-em-and-akir",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-158-the-unseen-threads-of-duty-why-em-spy-x-family-em-eiichiro-oda-and-tanj",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-157-the-fives-unyielding-quest-for-freedom-in-em-dragon-ball-em-em-attack-o",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-156-the-fours-building-worlds-and-legacies-with-luffy-academia-and-guts",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-155-the-creative-communicators-why-fullmetal-alchemist-frieren-and-son-goku",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-154-the-reluctant-peacemakers-what-mappa-and-ranma-tell-us-about-anime-s-mi",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-153-first-among-equals-the-leader-and-pioneer-vibration-of-jujutsu-kaisen-g",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-152-destiny-s-architects-reading-togashi-kubo-and-kishimoto-through-the-num",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-151-the-chaotic-harmonies-monogatari-durarara-and-baccano-s-numbered-narrat",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-150-the-calculated-chaos-absurdism-s-numeric-pulse-in-pop-team-epic-excel-s",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-149-echoes-of-conflict-reading-war-stories-through-numerology-s-lens",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-148-the-healers-calling-numerology-in-black-jack-cells-at-work-and-team-med",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-147-the-isekai-comedies-fated-humor-tanya-maou-and-seiya-s-numerical-echoes",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-146-the-quiet-numbers-of-slow-life-anime-campfires-countrysides-and-calligr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-145-the-dark-seinen-s-unsettling-symphony-punpun-homunculus-and-ichi-throug",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-144-the-choreography-of-creation-numbers-in-traditional-anime-arts",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-143-unlocking-the-arcane-kaiba-tatami-galaxy-and-mind-game-through-a-numero",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-142-the-spectral-echoes-shaman-king-yo-kai-watch-and-monster-rancher-s-nume",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-141-echoes-of-destiny-11-visionary-worlds-of-card-battlers-and-beyblade",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-140-beyond-the-whirlwind-numerological-destinies-of-ninja-scroll-basilisk-a",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-139-the-ronin-s-resonance-samurai-champloo-sword-of-the-stranger-and-blade-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-138-wandering-destinies-vash-spike-and-mugen-through-the-numerological-lens",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-137-digital-oracles-time-worn-seekers-and-primal-truths-a-numerological-rea",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-136-the-numerical-resonance-of-retro-robots-from-tetsujin-s-dawn-to-getter-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "echoes-of-destiny-reading-anime-s-breakout-films-through-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-134-the-daily-grind-destiny-s-code-wotakoi-shirobako-and-servant-x-service-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-133-echoes-of-the-bubble-ova-legends-and-their-numerological-resonance",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-132-pioneering-paths-unpacking-viz-funimation-and-dark-horse-s-numerologica",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-131-the-numerical-echoes-of-western-anime-avatar-castlevania-and-arcane",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-130-the-architect-the-nomad-the-performer-korean-webtoon-titans-through-num",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-129-the-donghua-deluge-creative-communication-and-restless-freedom-in-the-c",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-128-constructing-the-cosmos-bulma-krillin-and-trunks-as-dragon-ball-s-numer",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-127-the-anthem-makers-freedom-seekers-and-builders-in-anime-s-sonic-landsca",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-gathering-places-comiket-anime-expo-and-jump-festa-numbers-as-cultural-bluep",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-125-the-digital-divinities-crunchyroll-netflix-and-aniplex-in-the-stream-of",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-124-the-scroll-and-the-slice-digital-platforms-and-the-numerical-destinies-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-123-cursed-destinies-and-numerical-paths-yuta-toji-and-nanami-in-jujutsu-ka",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-crimson-threads-of-destiny-doflamingo-kaido-and-blackbeard-s-numerical-imper",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-121-the-akatsuki-s-architects-of-despair-numerology-of-orochimaru-pain-and-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-120-the-unraveling-threads-griffith-casca-and-the-band-of-the-hawk-through-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-119-the-sacred-numbers-of-the-holy-grail-fate-stay-night-fate-zero-and-sabe",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-118-the-sacred-geometry-of-sailor-guardians-usagi-rei-and-ami-through-the-n",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-117-the-fates-forged-in-fire-and-fathoms-eva-pilots-through-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "numbers-in-the-cockpit-amuro-char-and-setsuna-as-archetypal-forces-in-gundam-his",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-115-the-trigger-works-kill-la-kill-little-witch-academia-and-promare-throug",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-114-the-cosmic-coordinates-of-shinkai-s-trilogy-your-name-weathering-with-y",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-113-ghibli-s-numerological-arc-unpacking-the-destinies-of-howl-kiki-and-lap",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-112-the-architecture-of-obsession-reading-l-misa-and-ryuk-through-the-numbe",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-111-the-hunter-s-mark-gon-kurapika-and-hisoka-through-the-numerical-lens-of",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-110-the-alchemic-triad-edward-alphonse-and-winry-through-a-numerological-le",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "class-1-a-s-core-decoding-izuku-katsuki-and-shoto-through-the-numbers",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-108-the-hashira-s-hidden-codes-giyu-kyojuro-and-shinobu-through-a-numerolog",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-107-the-cursed-numbers-decoding-the-jujutsu-students-destinies",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "architects-of-fate-and-fervor-numerology-and-the-survey-corps-numerical-threads",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-105-the-navigators-of-destiny-nami-s-pioneer-spirit-sanji-s-ambitious-pursu",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-104-the-bleach-constellation-numerology-s-lens-on-rukia-byakuya-and-kenpach",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-103-the-dragon-ball-constellation-vegeta-piccolo-and-gohan-through-the-numb",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-naruto-constellation-unmasking-kakashi-itachi-and-hinata-with-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-101-the-architects-sages-and-strategists-numerology-of-one-piece-s-pirate-l",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-100-the-resonant-one-completing-a-century-of-numeric-insight",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-99-numbers-of-no-return-gantz-btooom-and-alice-in-borderland-s-trapped-worl",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-98-the-ring-the-soul-and-the-numbers-ashita-no-joe-megalo-box-and-rainbow",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-97-cosmic-destinies-planetes-gunbuster-and-toward-the-terra-through-the-num",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-96-beyond-the-banner-seinen-s-numerological-compass-in-weekly-young-jump-bi",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-95-the-uncanny-resonances-decoding-the-horror-second-wave-with-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-choreographers-of-emotion-reading-hosoda-yamada-and-yuasa-through-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-93-ghibli-s-afterglow-numbers-guiding-ponoc-saru-and-chizu-s-ascent",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-92-the-undeniable-vibrations-deconstructing-cult-classics-with-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-91-destiny-on-the-field-numerology-s-lens-on-sports-manga-greats",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-90-the-achievers-humanitarians-and-visionaries-of-modern-shojo-horimiya-my-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-89-shojo-s-sacred-sevens-unpacking-candy-candy-versailles-and-glass-mask-th",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "pilots-of-destiny-decoding-the-mecha-second-wave-s-numerical-echoes",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-87-commanding-by-the-numbers-levi-mustang-and-all-might-s-archetypal-leader",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-86-the-sacred-symphony-numerological-readings-of-hayashibara-miyano-and-han",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-85-the-architects-of-resonance-reading-kanno-sawano-and-hisaishi-through-th",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-84-the-numeric-heart-of-the-villainess-turn-nurturing-freedom-and-order",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-83-shonen-sunday-s-numerological-tapestry-ambition-creativity-and-freedom-i",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-82-the-mentor-s-code-unpacking-jiraiya-roshi-and-urahara-s-numerical-bluepr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-81-the-eternal-rivals-code-zoro-killua-and-sasuke-through-the-numerological",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-80-the-netflix-nexus-decoding-edgerunners-crybaby-and-aggretsuko-through-nu",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-79-the-quantum-laughter-numerology-of-gag-manga-legends",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-78-nihei-s-cybernetic-labyrinths-decoding-blame-biomega-and-knights-of-sido",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "rewinding-destiny-the-numerological-threads-of-em-orange-em-em-tokikake-em-and-e",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-unseen-score-numerology-and-the-triumph-of-sports-anime-underdogs",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-75-the-culinary-canvas-sweetness-ambition-and-monsters-in-manga-s-numerolog",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-74-folklore-s-architects-gegege-no-kitaro-mushishi-and-natsume-s-book-of-fr",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-73-the-numerical-threads-of-josei-honey-and-clover-paradise-kiss-and-prince",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-72-the-apex-of-destiny-racing-through-numbers-in-initial-d-redline-and-cape",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-71-the-architects-of-deception-akagi-liar-game-and-one-outs-through-a-numer",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-70-bloodlines-and-numerals-vampire-anime-s-destinies-of-freedom-creativity-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-69-the-unbound-fists-reading-baki-kengan-ashura-and-hajime-no-ippo-through-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-68-the-digital-dystopias-psycho-pass-ergo-proxy-and-lain-through-the-numeri",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-67-when-school-s-out-for-numerology-the-vibrations-of-anime-s-class-clowns-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-66-the-numeric-echoes-of-the-artificial-soul-astro-boy-vivy-and-plastic-mem",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-65-the-shifting-shonen-tides-undead-unluck-mashle-and-blue-box-through-a-nu",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-64-echoes-of-empire-kingdom-golden-kamuy-and-drifters-in-numerical-resonanc",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-63-the-underworld-s-whisper-destiny-in-black-lagoon-91-days-and-the-way-of-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-62-divine-destinies-and-demonic-numerology-blue-exorcist-noragami-and-nura-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-61-the-post-apocalyptic-numerical-resonance-dr-stone-made-in-abyss-and-girl",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-60-the-harmonious-threes-reading-music-manga-through-numerology-s-lens",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-59-the-grim-calculus-danganronpa-future-diary-and-kakegurui-through-a-numer",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-58-love-s-logic-and-lucky-numbers-rom-coms-through-a-numerological-lens",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-villain-second-wave-resonant-destinies-of-meruem-johan-liebert-and-askeladd",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-56-the-digital-scroll-s-destiny-web-manhwa-and-the-numbers-behind-a-global-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-55-the-enduring-battle-numerology-of-pok-mon-digimon-and-yu-gi-oh",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-54-visionaries-analysts-and-teachers-the-legendary-studios-gainax-productio",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-53-destiny-s-dark-ink-hell-s-paradise-kaiju-no-8-and-sakamoto-days-in-numer",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-52-the-cosmic-numbers-of-galactic-heroes-yamato-and-outlaw-star",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-51-the-numbered-tears-anohana-violet-evergarden-and-a-silent-voice-through-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-50-the-master-mirth-makers-numerology-of-gintama-bobobo-bo-bo-bobo-and-saik",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-49-dark-visions-and-deep-cycles-claymore-devilman-and-dorohedoro-through-th",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-48-the-architects-of-anime-numerology-and-the-legacies-of-otomo-oshii-and-w",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-47-the-gourmet-numbers-savoring-destiny-in-food-wars-toriko-and-restaurant-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-46-the-unseen-equations-games-of-skill-in-manga-through-a-numerological-len",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-45-ghibli-s-numerological-echoes-spirited-away-mononoke-and-totoro",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-44-the-idols-and-the-stage-numeric-vibrations-of-love-live-the-idolmaster-a",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-43-from-pitch-to-court-to-diamond-sports-manga-s-distinct-vibrations",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-42-the-alchemists-of-ambition-clamp-takeuchi-and-arakawa-through-a-numerolo",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-41-when-numbers-haunt-unraveling-psychological-thrillers-through-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-40-the-resonance-of-ruin-unpacking-the-numbers-of-anime-s-ultimate-villains",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-39-reborn-raucous-and-reigning-the-isekai-second-wave-through-the-numerolog",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-38-retro-titans-and-archetypal-echoes-reading-fist-of-the-north-star-saint-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "from-guild-bonds-to-grimoire-dreams-fantasy-s-numerical-echoes-in-fairy-tail-bla",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-36-the-numerical-spells-of-magical-girls-destiny-desire-and-the-arcane-arch",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-35-the-resonance-of-recent-phenomena-frieren-oshi-no-ko-and-dandadan-throug",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-34-the-rival-publishers-kodansha-shogakukan-and-em-weekly-shonen-magazine-e",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-33-the-resonant-numbers-of-manga-s-new-vanguard-fujimoto-akutami-gotouge",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-32-the-architects-of-emotion-destiny-numbers-in-k-on-clannad-and-your-lie-i",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-31-jojo-and-the-bizarre-symmetry-reading-destiny-in-jotaro-dio-and-the-adve",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-30-the-architects-of-destiny-urasawa-inoue-and-araki-through-a-numerologica",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-29-the-digital-soul-and-sacred-sums-cyberpunk-s-numerological-echoes",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "destiny-s-architects-reading-eren-yeager-light-yagami-and-ichigo-kurosaki-throug",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-27-the-shivers-and-shudders-of-the-soul-horror-manga-s-numerical-echoes-in-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-26-the-numerical-echoes-of-shonen-s-old-guard-yu-yu-hakusho-rurouni-kenshin",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-25-chart-topping-coincidences-spy-x-family-mha-and-tokyo-revengers-through-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-24-the-unseen-codes-of-creativity-studios-and-their-archetypal-vibrations",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-seeker-the-singers-and-the-stage-shojo-s-numerological-harmonies",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-22-the-unyielding-titans-numerology-s-lens-on-conan-doraemon-and-shin-chan-",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-21-architects-of-illusion-emotion-reading-anno-shinkai-and-kon-through-dest",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-20-piloting-destiny-gundam-code-geass-and-gurren-lagann-through-the-numerol",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-burden-of-six-how-modern-shonen-heroes-embrace-duty-and-community",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-18-the-court-the-pitch-and-the-numbers-haikyuu-slam-dunk-and-blue-lock",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "beneath-the-blade-reading-berserk-vagabond-and-vinland-saga-through-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-16-the-heroines-code-unpacking-nezuko-mikasa-and-sakura-through-numerology",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "isekai-s-inner-workings-destiny-numbers-in-re-zero-sao-and-slime",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "cosmic-vibrations-freedom-duty-and-the-numbers-behind-anime-s-enduring-classics",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-13-the-numbers-behind-the-webtoon-wave-solo-leveling-tower-of-god-and-the-g",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-12-the-architectures-of-ambition-madhouse-bones-wit-and-kyoani-through-a-nu",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-11-the-architect-s-code-unpacking-tezuka-toriyama-and-miyazaki-through-nume",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-10-the-architects-of-annihilation-madara-aizen-and-frieza-through-a-numerol",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "destiny-s-ink-reading-attack-on-titan-death-note-and-fullmetal-alchemist-through",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "anime-s-master-strokes-decoding-the-11-22-and-33-vibrations-in-manga-and-anime-c",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-infinite-cycle-of-nine-shueisha-jump-and-the-sages-of-shonen",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-numerical-resonance-of-anime-s-powerhouses-ghibli-mappa-ufotable-and-pierrot",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-mangaka-numbers-weaving-destiny-with-ink-oda-miura-and-takahashi-through-a-n",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "the-echoes-of-destiny-luffy-goku-and-guts-through-a-numerological-lens",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-3-the-resonant-reapers-reading-demon-slayer-jujutsu-kaisen-and-chainsaw-man",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "beyond-the-waves-the-numerical-destinies-of-shonen-jump-s-big-three",
+      "to": "/series/numbers-behind-the-manga"
+    },
+    {
+      "slug": "part-1-the-cosmic-script-how-numerology-reveals-the-soul-of-manga-and-anime",
+      "to": "/series/numbers-behind-the-manga"
+    }
+  ],
+  "series": [
+    {
+      "slug": "the-serialization-machine",
+      "to": "/industry/guide"
+    },
+    {
+      "slug": "the-grammar-of-the-page",
+      "to": "/manga"
+    },
+    {
+      "slug": "the-grammar-of-the-screen",
+      "to": "/anime"
+    }
+  ]
+}

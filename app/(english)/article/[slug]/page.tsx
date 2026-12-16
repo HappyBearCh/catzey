@@ -23,7 +23,7 @@ import { ShelfNeighbours } from '@/components/ShelfNeighbours';
 import { extractHeadings, injectHeadingIds, splitHtmlAfterNthParagraph, decodeEntities } from '@/lib/headings';
 import { linkEntitiesInHtml } from '@/lib/entity-links';
 import { linkReferenceMentions, referencePageFor } from '@/lib/reference-links';
-import { resolveAuthor } from '@/lib/authors';
+import { BYLINE } from '@/lib/authors';
 import { getArticleBySlug } from '@/lib/articles';
 import { reviewOverall, RATING_SCALE } from '@/lib/reviews';
 import type { ReviewData } from '@/lib/types';
@@ -82,7 +82,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   try {
     const article = await prisma.article.findUnique({ where: { slug } });
     if (!article) return {};
-    const author = resolveAuthor(article);
     // The stored excerpt leads with the number; the snippet a searcher reads
     // should lead with what the text is about.
     const description = metaDescription(article.excerptSource ?? article.excerpt);
@@ -94,7 +93,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       // part title.
       title: documentTitle(essayTitle(article.title, article.slug)),
       description,
-      authors: [{ name: author.name, url: `${BASE}/author/${author.slug}` }],
+      authors: [{ name: BYLINE.name, url: `${BASE}${BYLINE.path}` }],
       openGraph: {
         siteName: 'Catzye',
         locale: 'en_US',
@@ -104,7 +103,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         type: 'article',
         publishedTime: new Date(article.publishedAt).toISOString(),
         modifiedTime: new Date(article.updatedAt).toISOString(),
-        authors: [`${BASE}/author/${author.slug}`],
+        authors: [`${BASE}${BYLINE.path}`],
         section: article.category,
         images: [{ url: ogImageUrl, width: 1200, height: 630 }],
         tags: article.tags,
@@ -257,7 +256,6 @@ export default async function ArticlePage({ params }: Props) {
     .split(/\s+/)
     .filter(Boolean).length;
 
-  const author = resolveAuthor(article);
 
   // Entities are curated people/works/places — expose them as the article's
   // subject matter, each pointing at its topic hub to reinforce the entity graph.
@@ -299,12 +297,7 @@ export default async function ArticlePage({ params }: Props) {
     },
     datePublished: new Date(article.publishedAt).toISOString(),
     dateModified: new Date(article.updatedAt).toISOString(),
-    author: {
-      '@type': 'Person',
-      name: author.name,
-      url: `${BASE}/author/${author.slug}`,
-      jobTitle: author.role,
-    },
+    author: { '@type': 'Organization', name: BYLINE.name, url: `${BASE}${BYLINE.path}` },
     publisher: {
       '@type': 'Organization',
       name: 'Catzye',
@@ -345,7 +338,7 @@ export default async function ArticlePage({ params }: Props) {
         name: article.title,
         reviewBody: article.excerpt,
         datePublished: new Date(article.publishedAt).toISOString(),
-        author: { '@type': 'Person', name: author.name, url: `${BASE}/author/${author.slug}` },
+        author: { '@type': 'Organization', name: BYLINE.name, url: `${BASE}${BYLINE.path}` },
         publisher: { '@type': 'Organization', name: 'Catzye', url: BASE },
         url: `${BASE}/article/${article.slug}`,
       }
@@ -412,8 +405,8 @@ export default async function ArticlePage({ params }: Props) {
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 [&>*]:whitespace-nowrap">
               <span>
                 By{' '}
-                <Link href={`/author/${author.slug}`} rel="author" className="font-semibold text-gray-700 dark:text-gray-200 hover:text-primary transition-colors">
-                  {author.name}
+                <Link href={BYLINE.path} rel="author" className="font-semibold text-gray-700 dark:text-gray-200 hover:text-primary transition-colors">
+                  {BYLINE.name}
                 </Link>
               </span>
               <span aria-hidden="true">·</span>
