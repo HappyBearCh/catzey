@@ -1,6 +1,7 @@
 import type { NextConfig } from 'next';
 import { GUIDE_ONLY_CATEGORIES } from './lib/types';
 import retired from './data/retired.json';
+import { SHELF_TAGS } from './lib/tag-slug';
 
 const config: NextConfig = {
   images: {
@@ -39,6 +40,9 @@ const config: NextConfig = {
       ...retired.articles.map(({ slug, to }) => ({ source: `/article/${slug}`, destination: to, permanent: true })),
       ...retired.series.map(({ slug, to }) => ({ source: `/series/${slug}`, destination: to, permanent: true })),
       { source: '/author/:slug', destination: '/about', permanent: true },
+      // Number and shelf tags list exactly what /number/<n> lists (lib/tag-slug.ts).
+      { source: '/tag/number-:n(1|2|3|4|5|6|7|8|9|11|22|33)', destination: '/number/:n', permanent: true },
+      ...Object.entries(SHELF_TAGS).map(([slug, n]) => ({ source: `/tag/${slug}`, destination: `/number/${n}`, permanent: true })),
     ];
     return [
       ...guideOnly,

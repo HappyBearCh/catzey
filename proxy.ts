@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { CATEGORIES } from '@/lib/types';
-import { tagSlug, safeDecode } from '@/lib/tag-slug';
+import { tagSlug, safeDecode, shelfForTagSlug } from '@/lib/tag-slug';
 import { entitySlug } from '@/lib/entity-slug';
 
 const CATEGORY_SLUGS = new Set<string>(CATEGORIES.map((c) => c.slug));
@@ -43,6 +43,9 @@ function canonicalTagTarget(pathname: string): string | null {
   if (!raw || raw.includes('/')) return null;
   const slug = tagSlug(safeDecode(raw));
   if (!slug) return null;
+  // A number tag is a second address for its shelf page (lib/tag-slug.ts).
+  const shelf = shelfForTagSlug(slug);
+  if (shelf !== null) return `/number/${shelf}`;
   const canonical = `/tag/${encodeURIComponent(slug)}`;
   return canonical === pathname ? null : canonical;
 }

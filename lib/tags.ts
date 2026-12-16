@@ -1,6 +1,6 @@
 import { cache } from 'react';
 import { prisma } from '@/lib/db';
-import { tagSlug as tagSlugOf } from '@/lib/tag-slug';
+import { tagSlug as tagSlugOf, shelfForTagSlug } from '@/lib/tag-slug';
 import { HUB_MIN_TEXTS } from '@/lib/seo';
 
 export { tagSlug, tagHref, safeDecode } from '@/lib/tag-slug';
@@ -81,7 +81,8 @@ export const allTagSlugs = cache(async (minCount = 1): Promise<string[]> => {
       }
     }
     return [...counts.entries()]
-      .filter(([, n]) => n >= minCount)
+      // Number tags redirect to their shelf page; there is nothing to build.
+      .filter(([slug, n]) => n >= minCount && shelfForTagSlug(slug) === null)
       .map(([slug]) => slug)
       .sort();
   } catch {

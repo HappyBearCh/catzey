@@ -258,11 +258,14 @@ export function guideDescription(subtitle: string, bodyHtml: string): string {
 
 // A tag or topic hub is a list of other pages plus a sentence of framing. With
 // two essays behind it, it rendered about 200 words and competed in the index
-// with the essays it lists; three is the point where the hub says something
-// the essays alone do not. Every place that decides a hub's indexability — the
-// pages, the sitemap, prerendering and the tag/topic de-duplication — reads it
-// from here, so they cannot drift apart.
-export const HUB_MIN_TEXTS = 3;
+// with the essays it lists. At three or four it was still a short list of cards
+// under a heading, and once the machine-written essays were withdrawn
+// (2026-12-16) thirty-odd hubs sat exactly there; five is the point where the
+// list is worth a page of its own. A topic with a curated introduction is
+// indexable from its first essay regardless. Every place that decides a hub's
+// indexability — the pages, the sitemap, prerendering and the tag/topic
+// de-duplication — reads it from here, so they cannot drift apart.
+export const HUB_MIN_TEXTS = 5;
 
 // scripts/numerologize.ts appends the title reading to every reference body
 // between <!--catzye:reading--> markers. Pages split it off so the entry's own

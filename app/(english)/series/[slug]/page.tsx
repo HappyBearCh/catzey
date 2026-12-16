@@ -8,6 +8,11 @@ import { format } from 'date-fns';
 import { prisma } from '@/lib/db';
 import { getCategoryLabel } from '@/lib/types';
 import { metaDescription } from '@/lib/seo';
+import retired from '@/data/retired.json';
+
+// Series that lost parts when the machine-written texts were withdrawn say so,
+// so a reader arriving at Part 274 knows where Parts 1–273 went.
+const WITHDRAWN_NOTE: Record<string, string> = retired.partial;
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 
 // Frozen edition (see lib/db.ts) — nothing here changes until the next deploy,
@@ -166,6 +171,9 @@ export default async function SeriesPage({ params }: Props) {
         {series.description && (
           <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed max-w-2xl">{series.description}</p>
         )}
+        {WITHDRAWN_NOTE[series.slug] && (
+          <p className="mt-3 text-sm italic text-gray-500 dark:text-gray-400 leading-relaxed max-w-2xl">{WITHDRAWN_NOTE[series.slug]}</p>
+        )}
 
         <NumberReading
           title={series.title}
@@ -174,16 +182,21 @@ export default async function SeriesPage({ params }: Props) {
           seed={series.slug}
           className="mt-6 max-w-3xl"
         />
-        {/* Progress bar */}
-        <div className="mt-4 h-1.5 bg-gray-100 rounded-full overflow-hidden max-w-xs">
-          <div
-            className="h-full bg-primary rounded-full transition-all"
-            style={{ width: `${Math.round((publishedParts.length / Math.max(totalParts, 1)) * 100)}%` }}
-          />
-        </div>
-        <p className="text-2xs text-gray-400 mt-1">
-          {Math.round((publishedParts.length / Math.max(totalParts, 1)) * 100)}% complete
-        </p>
+        {/* Progress bar — only for a series with a published plan; without one,
+            "100% complete" says nothing. */}
+        {series.topics.length > 0 && (
+          <>
+          <div className="mt-4 h-1.5 bg-gray-100 rounded-full overflow-hidden max-w-xs">
+            <div
+              className="h-full bg-primary rounded-full transition-all"
+              style={{ width: `${Math.round((publishedParts.length / Math.max(totalParts, 1)) * 100)}%` }}
+            />
+          </div>
+          <p className="text-2xs text-gray-400 mt-1">
+            {Math.round((publishedParts.length / Math.max(totalParts, 1)) * 100)}% complete
+          </p>
+          </>
+        )}
       </div>
 
       {/* Parts list */}

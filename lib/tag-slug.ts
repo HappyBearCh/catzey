@@ -28,9 +28,33 @@ export function tagSlug(tag: string): string {
     .replace(/^-+|-+$/g, '');
 }
 
+// Every text carries two tags naming its number — "Number 7" and its shelf,
+// "The Inquiry" — written by scripts/numerologize.ts. Each of those archives
+// lists exactly the texts /number/7 lists, so three URLs carried one page. The
+// shelf page is the real one: the tags link to it and their URLs redirect there
+// (next.config.ts). The shelf names are repeated here rather than imported from
+// lib/number-groups, because this file has to stay dependency-free for the
+// proxy bundle; they change only if a shelf is renamed.
+export const SHELF_TAGS: Record<string, number> = {
+  'the-opening': 1, 'the-pairing': 2, 'the-telling': 3, 'the-structure': 4,
+  'the-turn': 5, 'the-care': 6, 'the-inquiry': 7, 'the-ledger': 8,
+  'the-closing': 9, 'the-signal': 11, 'the-edifice': 22, 'the-teaching': 33,
+};
+const SHELF_NUMBERS = new Set(Object.values(SHELF_TAGS));
+
+/** The shelf a number tag stands for, or null for an ordinary tag. */
+export function shelfForTagSlug(slug: string): number | null {
+  if (slug in SHELF_TAGS) return SHELF_TAGS[slug];
+  const m = /^number-(\d+)$/.exec(slug);
+  const n = m ? Number(m[1]) : NaN;
+  return SHELF_NUMBERS.has(n) ? n : null;
+}
+
 // Slugs may contain non-ASCII characters, so hrefs still need encoding.
 export function tagHref(tag: string): string {
-  return `/tag/${encodeURIComponent(tagSlug(tag))}`;
+  const slug = tagSlug(tag);
+  const shelf = shelfForTagSlug(slug);
+  return shelf !== null ? `/number/${shelf}` : `/tag/${encodeURIComponent(slug)}`;
 }
 
 // Route params arrive percent-decoded, but a label that legitimately contains a

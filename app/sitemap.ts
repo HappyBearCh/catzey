@@ -9,6 +9,7 @@ import { getAllGuides } from '@/lib/guides';
 import { getAllStandaloneGuides } from '@/lib/standalone-guides';
 import { getAllGenres } from '@/lib/genre-info';
 import { tagSlug } from '@/lib/tags';
+import { shelfForTagSlug } from '@/lib/tag-slug';
 import { canonicalEntity, canonicalEntityCounts, hubName } from '@/lib/entity-canon';
 import { getAllTopicInfo } from '@/lib/topic-info';
 import { entityHref } from '@/lib/entity-slug';
@@ -268,7 +269,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // we have already pointed somewhere else just spends budget twice.
   const deferredToTopic = await duplicateTagSlugs();
   const tagPages: MetadataRoute.Sitemap = Array.from(tagStats.entries())
-    .filter(([slug, s]) => s.count >= HUB_MIN_TEXTS && !deferredToTopic.has(slug))
+    .filter(([slug, s]) => s.count >= HUB_MIN_TEXTS && !deferredToTopic.has(slug) && shelfForTagSlug(slug) === null)
     .map(([slug, s]) => ({
       url: `${BASE}/tag/${encodeURIComponent(slug)}`,
       lastModified: s.last,

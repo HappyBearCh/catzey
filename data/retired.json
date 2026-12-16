@@ -1671,5 +1671,8 @@
       "slug": "the-grammar-of-the-screen",
       "to": "/anime"
     }
-  ]
+  ],
+  "partial": {
+    "numbers-behind-the-manga": "Parts 1–273 and Part 318 were drafted with a generation API and were withdrawn on 16 December 2026, so the series as listed here runs from Part 274 to Part 317."
+  }
 }
