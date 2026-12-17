@@ -69,7 +69,7 @@ const fold = (s: string) =>
 /** "Oda, Eiichirō, 1975- One piece. English" minus the heading → "One piece. English". */
 function titlePart(label: string, heading: string): string | null {
   if (!label.startsWith(heading)) return null;
-  return label.slice(heading.length).replace(/^[.\s]+/, '').trim() || null;
+  return label.slice(heading.length).replace(/^[.,\s]+/, '').trim() || null;
 }
 
 async function suggest(q: string): Promise<Hit[]> {
