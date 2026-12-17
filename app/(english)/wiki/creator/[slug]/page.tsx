@@ -45,6 +45,7 @@ const ROLE_TITLE: Record<string, string> = {
   writer: 'Manga Writer',
   illustrator: 'Illustrator',
   studio: 'Manga Studio',
+  duo: 'Manga Duo',
   director: 'Director',
 };
 
@@ -118,18 +119,20 @@ export default async function CreatorPage({ params }: Props) {
   const loc = getLocAuthority(creator.slug);
   const portrait = getPortrait(creator.slug);
   const locBorn = loc && !creator.bornYear ? locYear(loc.birthDate) : null;
+  // A studio or a pair of authors is a group, not one person: no job title or birth date.
+  const isGroup = creator.role === 'studio' || creator.role === 'duo';
   const personLd = {
     '@context': 'https://schema.org',
-    '@type': 'Person',
+    '@type': isGroup ? 'Organization' : 'Person',
     '@id': `${BASE}/wiki/creator/${creator.slug}#person`,
     name: creator.name,
     ...(creator.nativeName && { alternateName: creator.nativeName }),
     url: `${BASE}/wiki/creator/${creator.slug}`,
-    jobTitle: ROLE_TITLE[creator.role] ?? creator.role,
+    ...(!isGroup && { jobTitle: ROLE_TITLE[creator.role] ?? creator.role }),
     description: creator.bioSource ?? creator.bio,
     ...((creator.imageUrl ?? portrait?.thumb) && { image: creator.imageUrl ?? portrait?.thumb }),
-    ...(creator.bornYear ? { birthDate: String(creator.bornYear) } : locBorn ? { birthDate: String(locBorn) } : {}),
-    ...(loc?.deathDate && locYear(loc.deathDate) && { deathDate: loc.deathDate.replace(/\?$/, '') }),
+    ...(isGroup ? {} : creator.bornYear ? { birthDate: String(creator.bornYear) } : locBorn ? { birthDate: String(locBorn) } : {}),
+    ...(!isGroup && loc?.deathDate && locYear(loc.deathDate) && { deathDate: loc.deathDate.replace(/\?$/, '') }),
     // The national library's identifier for the same person.
     ...(loc && { sameAs: [loc.uri] }),
     // The works point back here through their own `author` @id; listing them
