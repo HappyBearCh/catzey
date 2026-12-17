@@ -194,14 +194,17 @@ const MEANING_PARA: ((c: Ctx) => string)[] = [
   (c) => `${c.subjectClause} The number's contribution is ${c.profile.keyword}.`,
 ];
 
+/** "an 8", "an 11", "a 9". */
+const an = (n: number) => (n === 8 || n === 11 || n === 18 ? 'an' : 'a');
+
 /** Paragraph three: the vowel/consonant split — want versus presentation. */
 const SPLIT_PARA: ((c: Ctx) => string)[] = [
   (c) =>
     `Split the ${c.unit} again and the vowels give a Heart's Desire of ${c.heart} (${c.heartProfile.keyword}) against a Personality of ${c.personality} (${c.personalityProfile.keyword}) in the consonants — ${c.splitGloss}`,
   (c) =>
-    `The vowels alone reduce to ${c.heart}, the consonants to ${c.personality}. ${cap(c.splitGloss)}`,
+    `The vowels alone reduce to ${c.heart}, ${c.heartProfile.keyword}; the consonants to ${c.personality}, ${c.personalityProfile.keyword}. ${cap(c.splitGloss)}`,
   (c) =>
-    `Beneath the ${c.n} sit two smaller figures: ${c.heart} in the vowels, ${c.personality} in the consonants. ${cap(c.splitGloss)}`,
+    `Beneath the ${c.n} sit ${an(c.heart)} ${c.heart} in the vowels, for ${c.heartProfile.keyword}, and ${an(c.personality)} ${c.personality} in the consonants, for ${c.personalityProfile.keyword}. ${cap(c.splitGloss)}`,
   (c) =>
     `Heart's Desire ${c.heart}, Personality ${c.personality}: ${c.splitGloss}`,
 ];
@@ -292,7 +295,7 @@ function buildCtx(input: ReadingInput): Ctx {
     subjectClause =
       er.destiny === n
         ? `Read on its own, ${esc(entity)} reduces to the same ${n} — the ${words.text} and its subject agree.`
-        : `Its named subject, ${esc(entity)}, reads as a ${er.destiny} (${er.profile.title.toLowerCase()}), so the ${words.text} and the thing it describes are pulling in different directions.`;
+        : `Its named subject, ${esc(entity)}, reads as ${an(er.destiny)} ${er.destiny}, ${er.profile.keyword}, so the ${words.text} and the thing it describes are pulling in different directions.`;
   } else if (kind === 'article') {
     subjectClause = `The ${words.unit} frames this as ${angle.phrase}.`;
   } else {
