@@ -77,6 +77,13 @@ export default function ContactPage() {
           If you are a rights holder with a question or concern about an image or excerpt used on
           Catzye, email us with the article link and we will review it promptly.
         </p>
+        <p>
+          The portraits on creator pages come from Wikimedia Commons under the free licence named
+          in each caption, and are{' '}
+          <Link href="/open-data#portraits">chosen as the Open Data page describes</Link>. If you
+          are pictured, or took the photograph, and want it changed or removed here, write to us
+          and we will take it down while we look into it.
+        </p>
       </div>
     </div>
   );

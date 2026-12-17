@@ -35,8 +35,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const set = getNumberedSet((await params).slug);
   if (!set) return { title: 'Not found' };
-  const title = `${set.name}${set.nativeName ? ` (${set.nativeName})` : ''}`;
-  const description = fullerDescription(`${set.name}, ${set.work}: ${set.shortDef}`, bodyProse(set.body));
+  const named = `${set.name}${set.nativeName ? ` (${set.nativeName})` : ''}`;
+  // The series name makes the title say what the set is ("The Hashira (柱) in
+  // Demon Slayer"), where it fits; a set with no single source has none.
+  const title = set.work && `${named} in ${set.work}`.length <= 50 ? `${named} in ${set.work}` : named;
+  const description = fullerDescription(
+    set.work ? `${set.name}, ${set.work}: ${set.shortDef}` : `${set.name}: ${set.shortDef}`,
+    bodyProse(set.body),
+  );
   return {
     title,
     description,

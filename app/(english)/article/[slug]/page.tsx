@@ -29,7 +29,7 @@ import { reviewOverall, RATING_SCALE } from '@/lib/reviews';
 import type { ReviewData } from '@/lib/types';
 import { STANDFIRST_OPEN, splitOffReading } from '@/lib/numerologize';
 import { titleValue, getGroup } from '@/lib/number-groups';
-import { metaDescription, documentTitle, essayTitle, essayHeadline } from '@/lib/seo';
+import { fullerDescription, bodyProse, documentTitle, essayTitle, essayHeadline } from '@/lib/seo';
 import { canonicalEntity, isIndexableEntity, hubName } from '@/lib/entity-canon';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 import { entityHref } from '@/lib/entity-slug';
@@ -84,7 +84,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!article) return {};
     // The stored excerpt leads with the number; the snippet a searcher reads
     // should lead with what the text is about.
-    const description = metaDescription(article.excerptSource ?? article.excerpt);
+    const description = fullerDescription(article.excerptSource ?? article.excerpt, bodyProse(article.content ?? ''));
     const ogImageUrl = `${BASE}/og?title=${encodeURIComponent(article.title)}&category=${article.category}${article.imageUrl ? `&img=${encodeURIComponent(article.imageUrl)}` : ''}`;
     return {
       // "Part 317: " spends a tenth of the visible title on a position in the

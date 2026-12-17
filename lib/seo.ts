@@ -54,7 +54,7 @@ export function twitter(input: OgInput = {}): NonNullable<Metadata['twitter']> {
 }
 
 /** The shortest whole-sentence description preferred to a cut one. */
-const SENTENCE_MIN = 100;
+const SENTENCE_MIN = 120;
 
 // Google renders roughly 155–160 characters of a description and rewrites the
 // snippet itself when the tag runs long, which loses the wording we chose. Trim
