@@ -5629,5 +5629,30 @@
       "shelf": "The Ledger"
     },
     "shortDefSource": "Hakusensha's monthly shōjo magazine, founded in 1976, known for Ouran High School Host Club, Natsume's Book of Friends and Maid Sama!"
+  },
+  {
+    "slug": "rakugo",
+    "term": "Rakugo",
+    "shortDef": "Traditional Japanese comic storytelling, in which a single performer kneeling on a cushion plays every character using only a fan and a cloth. Read from the opening, as a 1.",
+    "body": "<!--catzye:standfirst--><p class=\"num-standfirst\"><a class=\"num-sigil\" href=\"/number/1\" aria-label=\"Filed under 1, The Opening\">1</a><span>Filed under The Opening</span></p><!--/catzye:standfirst-->\n<h2>What it means</h2><p>Rakugo (落語) is a form of storytelling that took shape in the cities of Edo-period Japan and is still performed today. A single storyteller in a kimono kneels on a cushion at the centre of a small stage and tells a long story, playing every character, with only two props: a folding fan (<em>sensu</em>) and a hand towel (<em>tenugui</em>), which can become a pipe, a brush, chopsticks, a letter or a purse.</p><h2>How it is performed</h2><p>The performer shows who is speaking by turning the head slightly left or right, and changes voice and posture for each character. Stories usually begin with a short, informal introduction, the <em>makura</em>, before sliding into the tale itself, and many comic stories end on a punchline, the <em>ochi</em>. Alongside the comic stories there is a tradition of sentimental tales, <em>ninjō-banashi</em>, which aim for tears rather than laughter.</p><h2>Ranks</h2><p>In Tokyo, rakugo performers train in a strict, ranked apprenticeship. An apprentice, or <em>zenza</em>, serves a master and opens the programme; a <em>futatsume</em> performs in their own right; a <em>shin'uchi</em> is a full master who may headline and take apprentices. Promotion to shin'uchi is the central event of a career.</p><h2>An example</h2><p>Yuki Suenaga and Takamasa Moue's <a href=\"/wiki/series/akane-banashi\">Akane-banashi</a> (2022–) is a shōnen manga about a girl who sets out to become a shin'uchi, and it explains the ranks, the repertoire and the craft of performance in detail.</p><h2>Why it matters for manga</h2><p>Rakugo is one of the roots of Japanese comic timing, and its single performer who voices a whole cast has much in common with a manga artist who draws one.</p>\n<!--catzye:reading--><section class=\"num-reading\" aria-label=\"Numerological reading\"><h2>The term by its numbers</h2><div class=\"num-working\" role=\"group\" aria-label=\"Letter values of the title\"><span class=\"num-word\"><span class=\"num-word-text\">Rakugo</span><span class=\"num-word-value\">28</span></span><span class=\"num-word num-word-total\"><span class=\"num-word-text\">total</span><span class=\"num-word-value\">28 → 1</span></span></div><p>One is leader & pioneer. The reference files it as a first move.</p><p>The vowels alone reduce to 1, initiative; the consonants to 9, reckoning. The presentation folds back into the want: reckoning in service of initiative.</p><p>More that reduce to 1: <a href=\"/number/1\">The Opening</a>.</p></section><!--/catzye:reading-->",
+    "category": "culture",
+    "aliases": [
+      "落語"
+    ],
+    "related": [
+      "gag-manga"
+    ],
+    "examples": [
+      "akane-banashi"
+    ],
+    "updatedAt": "2026-12-17T00:00:00.000Z",
+    "numerology": {
+      "value": 1,
+      "raw": 28,
+      "heart": 1,
+      "personality": 9,
+      "shelf": "The Opening"
+    },
+    "shortDefSource": "Traditional Japanese comic storytelling, in which a single performer kneeling on a cushion plays every character using only a fan and a cloth."
   }
 ]
