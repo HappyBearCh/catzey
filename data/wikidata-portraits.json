@@ -1,6 +1,6 @@
 {
   "source": "Wikidata (CC0) image statements; files and licences from Wikimedia Commons",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-17",
   "creators": {
     "ai-yazawa": {
       "qid": "Q234425",
@@ -233,6 +233,17 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
+    "keigo-shinzo": {
+      "qid": "Q11583535",
+      "file": "FIBD2018RencontreKeigo.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/FIBD2018RencontreKeigo.jpg/500px-FIBD2018RencontreKeigo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 480,
+      "height": 320,
+      "page": "https://commons.wikimedia.org/wiki/File:FIBD2018RencontreKeigo.jpg",
+      "artist": "Selbymay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "ken-akamatsu": {
       "qid": "Q311589",
       "file": "Ken Akamatsu at Japan Expo 20150705 (cropped).jpg",
@@ -331,6 +342,17 @@
       "artist": "Christopher Fritz",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "naoshi-komi": {
+      "qid": "Q849446",
+      "file": "Naoshi Komi.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Naoshi_Komi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 480,
+      "height": 683,
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshi_Komi.jpg",
+      "artist": "Chenoan",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     "nobuyuki-fukumoto": {
       "qid": "Q1195859",
