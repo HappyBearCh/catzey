@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { LangText } from '@/lib/lang';
 import { linkReferenceMentions } from '@/lib/reference-links';
-import { metaDescription, splitReading, documentTitle } from '@/lib/seo';
+import { fullerDescription, splitReading, documentTitle } from '@/lib/seo';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { OnThisPage } from '@/components/OnThisPage';
@@ -62,7 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     [creators, firstCreator, '']
       .map((by) => `${work.title} Manga${by ? ` by ${by}` : ''}`)
       .find((t) => t.length <= 62) ?? `${work.title} Manga`;
-  const description = metaDescription(`${workLead(work, creators)} ${work.synopsisSource ?? work.synopsis}`);
+  const description = fullerDescription(workLead(work, creators), work.synopsisSource ?? work.synopsis);
   const ogImage = `/og?title=${encodeURIComponent(work.title)}`;
   return {
     title: documentTitle(title),

@@ -19,7 +19,7 @@ import { WikidataAwardsPanel } from '@/components/WikidataAwardsPanel';
 import { getLocAuthority, locYear } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import { getCreator, getAllCreators, getWorksByCreator, getWorksBySlugs, getLearnTopic, type Creator, type Work } from '@/lib/education';
-import { metaDescription, splitReading, documentTitle } from '@/lib/seo';
+import { fullerDescription, splitReading, documentTitle } from '@/lib/seo';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -72,7 +72,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const role = ROLE_TITLE[creator.role] ?? creator.role;
   const title = `${creator.name}: ${role}, Works & Biography`;
   const notable = await getWorksBySlugs(creator.notableWorks);
-  const description = metaDescription(`${creatorLead(creator, notable)} ${creator.bioSource ?? creator.bio}`);
+  const description = fullerDescription(creatorLead(creator, notable), creator.bioSource ?? creator.bio);
   const ogImage = `/og?title=${encodeURIComponent(creator.name)}`;
   return {
     title: documentTitle(title),

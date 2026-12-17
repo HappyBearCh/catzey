@@ -79,7 +79,7 @@ export function metaDescription(text: string | null | undefined, limit = 158): s
 // first one that did not fit ends it, trimmed on a word.
 const SNIPPET_FULL = 120;
 // Below this a snippet reads as unfinished, and a trimmed sentence is better.
-const SNIPPET_SHORT = 105;
+const SNIPPET_SHORT = 120;
 export function fullerDescription(lead: string, ...more: (string | null | undefined)[]): string {
   const clean = (t: string) => t.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
   let out = clean(lead);
@@ -99,7 +99,13 @@ export function fullerDescription(lead: string, ...more: (string | null | undefi
       out += ` ${sentence}`;
     }
   }
-  return out.length < SNIPPET_SHORT && overflow ? metaDescription(`${out} ${overflow}`) : out;
+  if (out.length >= SNIPPET_SHORT || !overflow) return out;
+  // metaDescription would cut back to the last full stop, which is where we
+  // already are: trim the next sentence on a word instead.
+  const joined = `${out} ${overflow}`;
+  if (joined.length <= 158) return joined;
+  const cut = joined.slice(0, 157);
+  return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.\-–—]$/, '')}…`;
 }
 
 /** The prose of a reference body, without the reading apparatus or headings. */

@@ -9,7 +9,7 @@ import {
   groupProfile,
 } from '@/lib/number-groups';
 import { getShelf, type ShelfEntry } from '@/lib/shelves';
-import { metaDescription } from '@/lib/seo';
+import { fullerDescription } from '@/lib/seo';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 
 export const revalidate = false; // the edition is baked in at build time
@@ -38,7 +38,7 @@ export async function generateMetadata({
   const description = `Every text on Catzye whose title reduces to ${n}: ${group.tagline}. ${group.howToRead}`;
   return {
     title,
-    description: metaDescription(description),
+    description: fullerDescription(`Every text on Catzye whose title reduces to ${n}: ${group.tagline}.`, group.howToRead),
     alternates: { canonical: `${BASE}/number/${n}` },
     openGraph: {
       siteName: 'Catzye',
