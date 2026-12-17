@@ -93,7 +93,7 @@ async function commonsInfo(files: string[]) {
         page: info.descriptionurl,
         artist: artist || 'Unknown author',
         license,
-        licenseUrl: meta.LicenseUrl?.value ?? null,
+        licenseUrl: meta.LicenseUrl?.value?.replace(/^http:\/\//, 'https://') ?? null,
       });
     }
   }
