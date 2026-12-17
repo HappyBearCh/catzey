@@ -72,7 +72,8 @@
       "dragon-ball",
       "naruto",
       "hunter-x-hunter",
-      "gachiakuta"
+      "gachiakuta",
+      "kinnikuman"
     ],
     "updatedAt": "2026-11-26T00:00:00.000Z",
     "numerology": {
@@ -307,7 +308,9 @@
       "canon",
       "waifu"
     ],
-    "examples": [],
+    "examples": [
+      "to-love-ru"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 3,
@@ -381,7 +384,11 @@
       "isekai",
       "fanservice"
     ],
-    "examples": [],
+    "examples": [
+      "nisekoi",
+      "to-love-ru",
+      "the-quintessential-quintuplets"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 9,
@@ -493,7 +500,10 @@
       "seinen"
     ],
     "examples": [
-      "mushishi"
+      "mushishi",
+      "yokohama-kaidashi-kiko",
+      "aria",
+      "hirayasumi"
     ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
@@ -1534,7 +1544,11 @@
       "real",
       "yawara",
       "touch",
-      "ping-pong"
+      "ping-pong",
+      "aoashi",
+      "ace-of-diamond",
+      "major",
+      "medalist"
     ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
@@ -1618,7 +1632,8 @@
     "examples": [
       "dragon-ball",
       "hunter-x-hunter",
-      "blue-lock"
+      "blue-lock",
+      "kinnikuman"
     ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
@@ -2967,7 +2982,9 @@
       "nausicaa-of-the-valley-of-the-wind",
       "akira",
       "blame",
-      "heavenly-delusion"
+      "heavenly-delusion",
+      "girls-last-tour",
+      "yokohama-kaidashi-kiko"
     ],
     "updatedAt": "2026-11-26T00:00:00.000Z",
     "shortDefSource": "Stories set after civilisation has been destroyed, by war, disaster or something stranger.",
@@ -3322,7 +3339,8 @@
     "examples": [
       "kaiji",
       "gantz",
-      "alice-in-borderland"
+      "alice-in-borderland",
+      "liar-game"
     ],
     "updatedAt": "2026-11-26T00:00:00.000Z",
     "shortDefSource": "A story in which characters are forced to play games with deadly stakes, often for the entertainment of someone powerful.",
@@ -4631,7 +4649,9 @@
       "teasing-master-takagi-san",
       "kaguya-sama-love-is-war",
       "urusei-yatsura",
-      "lovely-complex"
+      "lovely-complex",
+      "nisekoi",
+      "the-dangers-in-my-heart"
     ],
     "updatedAt": "2026-11-26T00:00:00.000Z",
     "shortDefSource": "Rabukome, from \"love comedy\": manga in which falling in love is played for laughs, one of the most popular genres in shōnen magazines.",
@@ -5377,7 +5397,8 @@
     ],
     "examples": [
       "the-apothecary-diaries",
-      "solo-leveling"
+      "solo-leveling",
+      "shangri-la-frontier"
     ],
     "numerology": {
       "value": 8,
