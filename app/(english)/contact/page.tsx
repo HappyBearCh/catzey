@@ -56,6 +56,14 @@ export default function ContactPage() {
           <Link href="/editorial-policy">editorial policy</Link> for how we handle them.
         </p>
 
+        <h2>What helps</h2>
+        <p>
+          A link to the page, the sentence in question, and a source we can check: a
+          publisher&apos;s listing, the magazine issue, an interview, a library catalogue record.
+          A correction is made once it can be checked against something published, so a source
+          is the quickest way to get one made.
+        </p>
+
         <h2>Missing entries</h2>
         <p>
           A term the glossary does not define, a series the wiki has no page for, an explainer
@@ -83,6 +91,13 @@ export default function ContactPage() {
           <Link href="/open-data#portraits">chosen as the Open Data page describes</Link>. If you
           are pictured, or took the photograph, and want it changed or removed here, write to us
           and we will take it down while we look into it.
+        </p>
+
+        <h2>Reusing our data</h2>
+        <p>
+          The library catalogue records, award lists and portrait credits behind many pages are
+          described, with their sources and licences, on the{' '}
+          <Link href="/open-data">Open Data</Link> page. Questions about reusing them are welcome.
         </p>
       </div>
     </div>
