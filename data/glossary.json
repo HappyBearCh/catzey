@@ -103,7 +103,9 @@
       "doujinshi",
       "year-24-group"
     ],
-    "examples": [],
+    "examples": [
+      "the-heart-of-thomas"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 7,
@@ -230,7 +232,9 @@
       "yandere",
       "romance-manga"
     ],
-    "examples": [],
+    "examples": [
+      "naruto"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 33,
@@ -559,7 +563,9 @@
       "josei",
       "licensing"
     ],
-    "examples": [],
+    "examples": [
+      "doraemon"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 6,
@@ -609,7 +615,9 @@
       "yandere",
       "romance-manga"
     ],
-    "examples": [],
+    "examples": [
+      "neon-genesis-evangelion"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 4,
@@ -742,7 +750,10 @@
       "hiatus",
       "one-shot"
     ],
-    "examples": [],
+    "examples": [
+      "bakuman",
+      "a-drifting-life"
+    ],
     "updatedAt": "2026-10-20T00:00:00.000Z",
     "numerology": {
       "value": 3,
@@ -821,7 +832,11 @@
       "tokusatsu",
       "super-robot"
     ],
-    "examples": [],
+    "examples": [
+      "neon-genesis-evangelion",
+      "mazinger-z",
+      "knights-of-sidonia"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 3,
@@ -1034,7 +1049,10 @@
       "romance-manga",
       "isekai"
     ],
-    "examples": [],
+    "examples": [
+      "fushigi-yugi",
+      "ouran-high-school-host-club"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 11,
@@ -1084,7 +1102,11 @@
       "sports-manga",
       "tournament-arc"
     ],
-    "examples": [],
+    "examples": [
+      "hikaru-no-go",
+      "glass-mask",
+      "dragon-ball"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 4,
@@ -1659,7 +1681,10 @@
       "romance-manga",
       "shonen"
     ],
-    "examples": [],
+    "examples": [
+      "ranma-half",
+      "neon-genesis-evangelion"
+    ],
     "updatedAt": "2026-08-17T00:00:00.000Z",
     "numerology": {
       "value": 7,
@@ -2073,7 +2098,9 @@
       "editor",
       "tournament-arc"
     ],
-    "examples": [],
+    "examples": [
+      "bakuman"
+    ],
     "updatedAt": "2026-09-29T00:00:00.000Z",
     "numerology": {
       "value": 8,
@@ -2124,7 +2151,10 @@
       "dandere",
       "waifu"
     ],
-    "examples": [],
+    "examples": [
+      "azumanga-daioh",
+      "k-on"
+    ],
     "updatedAt": "2026-09-29T00:00:00.000Z",
     "numerology": {
       "value": 6,
@@ -2746,7 +2776,9 @@
       "tokusatsu",
       "anime-adaptation"
     ],
-    "examples": [],
+    "examples": [
+      "mazinger-z"
+    ],
     "updatedAt": "2026-10-03T00:00:00.000Z",
     "numerology": {
       "value": 5,
