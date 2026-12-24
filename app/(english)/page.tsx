@@ -7,9 +7,11 @@ import {
   LEARN_TRACKS,
   getTopicsInTrack,
   getAllWorks,
+  getWorksBySlugs,
   getAllCreators,
   getAllGlossaryTerms,
 } from '@/lib/education';
+import { getAllGenres, getGenreWorks } from '@/lib/genre-info';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { openGraph, twitter } from '@/lib/seo';
@@ -58,6 +60,11 @@ const COMMON_TERMS = [
   'doujinshi', 'yonkoma', 'omake', 'tsundere', 'otaku',
 ];
 
+// Series a newcomer is likely to have heard of, across the demographics.
+const WELL_KNOWN = [
+  'one-piece', 'fullmetal-alchemist', 'nana', 'berserk', 'demon-slayer', 'frieren',
+];
+
 // Frozen edition (see lib/db.ts) — nothing here changes until the next deploy,
 // so a timer only bought re-renders and ISR writes for identical output.
 export const revalidate = false;
@@ -95,9 +102,13 @@ export default async function HomePage() {
     topic: getTopicsInTrack(track.slug)[0],
   })).filter((t) => t.topic);
 
-  // The longest runs and the most prolific creators — the entries a reader is
-  // most likely to have come looking for.
-  const works = [...getAllWorks()].sort((a, b) => (b.volumes ?? 0) - (a.volumes ?? 0)).slice(0, 6);
+  const works = getWorksBySlugs(WELL_KNOWN);
+  // Genres with series entries behind them, the fullest first.
+  const genres = getAllGenres()
+    .map((genre) => ({ genre, count: getGenreWorks(genre.slug).length }))
+    .filter(({ count }) => count > 0)
+    .sort((a, b) => b.count - a.count);
+  // The creators with the most entries of their own.
   const creators = [...getAllCreators()]
     .sort((a, b) => b.notableWorks.length - a.notableWorks.length)
     .slice(0, 6);
@@ -124,15 +135,15 @@ export default async function HomePage() {
         <section className="speedlines -mx-4 sm:-mx-6 px-4 sm:px-6 pt-14 pb-10 md:pt-24 md:pb-14 text-center">
           <p className="chip inline-flex items-center gap-2 px-3 py-1 text-xs text-ink-2 dark:text-parchment/75 mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-seal" aria-hidden="true" />
-            A manga reference, filed by number
+            A manga reference
           </p>
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.1] max-w-3xl mx-auto text-ink dark:text-parchment">
             How manga works, <span className="text-gold">and where it came from</span>
           </h1>
           <p className="mt-6 max-w-xl mx-auto text-lg leading-relaxed text-ink-2 dark:text-parchment/70">
             Explainers written to be read in order, a glossary of every term you will
-            meet, and reference entries for the series and the people who drew them —
-            each one read against its numbers.
+            meet, and reference entries for {getAllWorks().length} series and the people who
+            drew them.
           </p>
 
           <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-4xl mx-auto text-left">
@@ -196,6 +207,25 @@ export default async function HomePage() {
           </div>
         </section>
 
+        {/* By subject: the way most readers look for a series. */}
+        <section className="my-16">
+          <SectionHead title="Browse by genre" note="What defines each, and the series filed under it" href="/learn#genres" link="Genre explainers" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {genres.map(({ genre, count }) => (
+              <Link key={genre.slug} href={`/genre/${genre.slug}`} className={`group ${CARD} p-6`}>
+                <span className="flex items-center justify-between gap-3 font-display text-xl font-bold mb-1.5 text-ink dark:text-parchment">
+                  {genre.label}
+                  <Arrow />
+                </span>
+                <span className="block text-sm leading-relaxed text-ink-muted dark:text-parchment/55 mb-3">
+                  {genre.description}
+                </span>
+                <span className="font-sans text-xs text-ink-muted dark:text-parchment/55">{count} series</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
         {/* The glossary, as a strip of terms */}
         <section className="my-16">
           <SectionHead title="The glossary" note="The terms you will meet first" href="/glossary" link={`All ${glossary.length} terms`} />
@@ -231,6 +261,27 @@ export default async function HomePage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* Essays */}
+        <section className="my-16">
+          <SectionHead title="Essay series" note="Long-form, read in order" href="/series" link="All series" />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {series.map((s) => (
+              <Link key={s.id} href={`/series/${s.slug}`} className={`group ${CARD} p-6`}>
+                <span className="flex items-center justify-between gap-3 font-display text-xl font-bold mb-1.5 text-ink dark:text-parchment">
+                  {s.title}
+                  <Arrow />
+                </span>
+                <span className="block text-sm leading-relaxed text-ink-muted dark:text-parchment/55 line-clamp-2 mb-3">
+                  {s.description}
+                </span>
+                <span className="font-sans text-xs text-ink-muted dark:text-parchment/55">
+                  {s.parts} {s.parts === 1 ? 'part' : 'parts'}
+                </span>
+              </Link>
+            ))}
+          </div>
         </section>
 
         {/* The reference, shelf by shelf */}
@@ -296,27 +347,6 @@ export default async function HomePage() {
               Work out any title&apos;s number →
             </Link>
           </p>
-        </section>
-
-        {/* Essays */}
-        <section className="my-16">
-          <SectionHead title="Essay series" note="Long-form, read in order" href="/series" link="All series" />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {series.map((s) => (
-              <Link key={s.id} href={`/series/${s.slug}`} className={`group ${CARD} p-6`}>
-                <span className="flex items-center justify-between gap-3 font-display text-xl font-bold mb-1.5 text-ink dark:text-parchment">
-                  {s.title}
-                  <Arrow />
-                </span>
-                <span className="block text-sm leading-relaxed text-ink-muted dark:text-parchment/55 line-clamp-2 mb-3">
-                  {s.description}
-                </span>
-                <span className="font-sans text-xs text-ink-muted dark:text-parchment/55">
-                  {s.parts} {s.parts === 1 ? 'part' : 'parts'}
-                </span>
-              </Link>
-            ))}
-          </div>
         </section>
 
         {/* The day's number, read against the essays. */}

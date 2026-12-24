@@ -10,6 +10,8 @@ interface Props {
   /** What the title names, for the eyebrow: "category", "genre", "season". */
   label?: string;
   entities?: string[];
+  /** The note written for this page's numbers, where it has one. */
+  written?: string;
   /** Hash seed; pass a slug where one exists so the wording is stable. */
   seed?: string;
   className?: string;
@@ -21,15 +23,15 @@ interface Props {
  * Articles, glossary entries and the rest carry their reading inside their own
  * text, put there by scripts/numerologize.ts. Index pages — a category, a genre,
  * a season, a tag — have no such text: they are assembled from a label and a
- * query. This renders the identical reading for them at request time, from the
- * same composer and the same arithmetic, so a section heading is read exactly as
- * a headline is.
+ * query. This prints the same working for them, with a written note where one
+ * exists and no stock sentence where one does not.
  */
 export function NumberReading({
   title,
   kind = 'section',
   label = 'section',
   entities,
+  written,
   seed,
   className = '',
 }: Props) {
@@ -61,12 +63,11 @@ export function NumberReading({
             dangerouslySetInnerHTML={{ __html: stripWrapper(reading.arithmetic) }}
           />
 
-          {/* Only the interpretive paragraph is shown here. The full four-part
-              reading belongs on a text; an index page needs the gist and a way
-              through to the shelf. */}
-          <p className="text-sm leading-relaxed text-ink-2 dark:text-parchment/70">
-            <LangText text={stripTags(reading.paragraphs[1])} />
-          </p>
+          {written && (
+            <p className="text-sm leading-relaxed text-ink-2 dark:text-parchment/70">
+              <LangText text={written} />
+            </p>
+          )}
 
           <Link
             href={`/number/${n}`}
@@ -84,10 +85,4 @@ export function NumberReading({
 // the cells inside a wrapper that carries the section's own layout classes.
 function stripWrapper(html: string): string {
   return html.replace(/^<div[^>]*>/, '').replace(/<\/div>$/, '');
-}
-
-// The interpretive paragraph carries no markup today, but it is composed from
-// entity names that could contain one, so it is flattened before display.
-function stripTags(html: string): string {
-  return html.replace(/<[^>]+>/g, '');
 }

@@ -1,20 +1,15 @@
 // The prose composer.
 //
-// Every text in the reference carries a numerological reading, and every one of
-// those readings is written here rather than by hand or by a model. The input is
-// a title and whatever the reference already knows about it; the output is HTML.
+// Every text in the reference carries a numerological reading, assembled here
+// from two halves. The arithmetic (letter sums, strokes, volumes, years) is
+// computed from the title. The prose is a note written for that one entry and
+// kept in data/readings.json; scripts/check-readings.ts verifies every figure a
+// note quotes and rejects phrasing shared between two notes.
 //
-// Two rules govern this file. The reading must be *deterministic* — the same
-// title always produces the same words, so the site can be rebuilt from the data
-// files at any time and nothing drifts. And it must be *specific* — the numbers
-// quoted are the real arithmetic of that exact title, the heaviest word is the
-// title's actual heaviest word, and the phrasing is selected from the title's
-// own hash so a thousand entries do not read as one entry printed a thousand
-// times.
+// This file is *deterministic*: the same title and note always produce the same
+// HTML, so the site can be rebuilt from the data files and nothing drifts.
 
 import {
-  readTitle,
-  detectStoryAngle,
   getProfile,
   reduce,
   type WordValue,
@@ -114,6 +109,8 @@ export interface ReadingInput {
   entities?: string[];
   /** Article category or entry track, mentioned when it sharpens the reading. */
   category?: string;
+  /** The note written for this entry, plain text. See data/readings.json. */
+  written?: string;
   /** Overrides the hash seed; defaults to the title. Use a slug for stability. */
   seed?: string;
 }
@@ -160,14 +157,6 @@ function findAnchor(words: WordValue[]): WordValue | null {
   return words.reduce((best, w) => (w.sum > best.sum ? w : best), words[0]);
 }
 
-/** A usable named subject, if the reference knows one. */
-function firstEntity(entities?: string[]): string | null {
-  const found = (entities ?? [])
-    .map((e) => (e || '').trim())
-    .find((e) => e.length > 2 && /[A-Za-z]{3}/.test(e));
-  return found ?? null;
-}
-
 // ── Sentence pools ───────────────────────────────────────────────────────────
 // Each pool is a set of shapes for the same job. The selection is by hash, so a
 // given title always lands on the same shape, and adjacent entries in a list
@@ -179,34 +168,6 @@ function firstEntity(entities?: string[]): string | null {
 // label the shelf.
 const STANDFIRST: ((c: Ctx) => string)[] = [
   (c) => `Filed under ${c.group.shelf}`,
-];
-
-
-/**
- * Paragraph two: what the number says about this particular subject. One
- * clause names the number, the rest is about this title — the general account
- * of each number lives once, on its shelf page, not on every page filed there.
- */
-const MEANING_PARA: ((c: Ctx) => string)[] = [
-  (c) => `${cap(numWord(c.n))} is ${c.profile.title.toLowerCase()}. ${c.subjectClause}`,
-  (c) => `${c.subjectClause} The ${c.n} brings ${c.profile.keyword} to it.`,
-  (c) => `The ${c.n} is ${c.profile.keyword}. ${c.subjectClause}`,
-  (c) => `${c.subjectClause} The number's contribution is ${c.profile.keyword}.`,
-];
-
-/** "an 8", "an 11", "a 9". */
-const an = (n: number) => (n === 8 || n === 11 || n === 18 ? 'an' : 'a');
-
-/** Paragraph three: the vowel/consonant split — want versus presentation. */
-const SPLIT_PARA: ((c: Ctx) => string)[] = [
-  (c) =>
-    `Split the ${c.unit} again and the vowels give a Heart's Desire of ${c.heart} (${c.heartProfile.keyword}) against a Personality of ${c.personality} (${c.personalityProfile.keyword}) in the consonants — ${c.splitGloss}`,
-  (c) =>
-    `The vowels alone reduce to ${c.heart}, ${c.heartProfile.keyword}; the consonants to ${c.personality}, ${c.personalityProfile.keyword}. ${cap(c.splitGloss)}`,
-  (c) =>
-    `Beneath the ${c.n} sit ${an(c.heart)} ${c.heart} in the vowels, for ${c.heartProfile.keyword}, and ${an(c.personality)} ${c.personality} in the consonants, for ${c.personalityProfile.keyword}. ${cap(c.splitGloss)}`,
-  (c) =>
-    `Heart's Desire ${c.heart}, Personality ${c.personality}: ${c.splitGloss}`,
 ];
 
 
@@ -222,15 +183,9 @@ interface Ctx {
   master: boolean;
   numbers: TitleNumbers;
   profile: ReturnType<typeof getProfile>;
-  heart: number;
-  personality: number;
-  heartProfile: ReturnType<typeof getProfile>;
-  personalityProfile: ReturnType<typeof getProfile>;
   group: ReturnType<typeof getGroup> & { verb: string };
   unit: string;
   text: string;
-  subjectClause: string;
-  splitGloss: string;
   shelfLink: string;
   wordCount: number;
   figures: Figure[];
@@ -259,23 +214,6 @@ function joinList(parts: string[]): string {
   return `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`;
 }
 
-/**
- * What the vowel/consonant split means, phrased against the two numbers. When
- * they agree the reference says so rather than inventing a tension.
- */
-function splitGloss(heart: number, personality: number, kind: TextKind): string {
-  const hp = getProfile(heart);
-  const pp = getProfile(personality);
-  const noun = kind === 'article' ? 'story' : 'subject';
-  if (heart === personality) {
-    return `the ${noun} wants exactly what it appears to want, which is ${hp.keyword} — an unusually undivided reading.`;
-  }
-  if (reduce(heart + personality) === heart) {
-    return `the presentation folds back into the want: ${pp.keyword} in service of ${hp.keyword}.`;
-  }
-  return `${hp.keyword} underneath, ${pp.keyword} on the surface.`;
-}
-
 function buildCtx(input: ReadingInput): Ctx {
   const { title, kind } = input;
   const numbers = titleNumbers(title);
@@ -284,38 +222,15 @@ function buildCtx(input: ReadingInput): Ctx {
   const profile = getProfile(n);
   const words = kindWords(kind);
   const seed = input.seed || title;
-  const entity = firstEntity(input.entities);
-  const angle = detectStoryAngle(title);
-
-  // The subject clause is the one place the reading reaches outside the title —
-  // into the named subject the reference already recorded, read in its own right.
-  let subjectClause: string;
-  if (entity) {
-    const er = readTitle(entity);
-    subjectClause =
-      er.destiny === n
-        ? `Read on its own, ${esc(entity)} reduces to the same ${n} — the ${words.text} and its subject agree.`
-        : `Its named subject, ${esc(entity)}, reads as ${an(er.destiny)} ${er.destiny}, ${er.profile.keyword}, so the ${words.text} and the thing it describes are pulling in different directions.`;
-  } else if (kind === 'article') {
-    subjectClause = `The ${words.unit} frames this as ${angle.phrase}.`;
-  } else {
-    subjectClause = `The reference files it as ${group.shape}.`;
-  }
 
   return {
     n,
     master: n === 11 || n === 22 || n === 33,
     numbers,
     profile,
-    heart: numbers.heart,
-    personality: numbers.personality,
-    heartProfile: getProfile(numbers.heart),
-    personalityProfile: getProfile(numbers.personality),
     group: { ...group, verb: pick(group.verbs, seed, 'verb') },
     unit: words.unit,
     text: words.text,
-    subjectClause,
-    splitGloss: splitGloss(numbers.heart, numbers.personality, kind),
     whole: numbers.raw === n,
     figures: input.figures ?? [],
     agreeing: (input.figures ?? []).filter((f) => f.value === n),
@@ -345,12 +260,9 @@ export function composeReading(input: ReadingInput): ComposedReading {
     // The word table and the figures table above the paragraphs already give
     // every sum and every figure; the paragraphs that restated them in words
     // (ARITHMETIC_PARA, FIGURE_PARA) were the same frame on every page and are
-    // no longer printed. What is left says what the tables do not.
-    paragraphs: [
-      pick(MEANING_PARA, seed, 'p2')(c),
-      pick(SPLIT_PARA, seed, 'p3')(c),
-      c.shelfLink,
-    ],
+    // no longer printed. The entry's own note says what the tables do not; a
+    // title without one gets the tables and the shelf link, never stock prose.
+    paragraphs: input.written ? [esc(input.written), c.shelfLink] : [c.shelfLink],
     arithmetic: arithmeticHtml(c.numbers) + figuresHtml(c.figures, c.n),
   };
 }

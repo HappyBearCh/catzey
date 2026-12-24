@@ -1,4 +1,5 @@
 import { injectReading } from '@/lib/numerologize';
+import { writtenReading } from '@/lib/readings';
 
 export interface StandaloneGuide {
   slug: string;
@@ -211,6 +212,7 @@ function withReading(guide: StandaloneGuide): StandaloneGuide {
       title: guide.title,
       kind: 'guide',
       seed: guide.slug,
+      written: writtenReading('startGuides', guide.slug),
       heading: 'The guide by its numbers',
     }),
   };

@@ -131,14 +131,6 @@ const RESULT_TITLE_MAX = 60;
 // Headlines whose halves are each too long or too vague to stand alone,
 // shortened by hand. Keyed by slug.
 const RESULT_TITLES: Record<string, string> = {
-  'part-274-the-rarest-number-march-comes-in-like-a-lion-and-the-boy-who-could-not-':
-    'March Comes in Like a Lion and the Rarest Number in Manga',
-  'part-275-hardness-3-5-land-of-the-lustrous-and-the-numbers-of-a-body-that-will-n':
-    'Land of the Lustrous and a Body That Will Not Hold',
-  'part-277-the-triple-nine-takehiko-inoue-real-and-the-sports-manga-that-refuses-t':
-    'Real and the Sports Manga That Refuses to Be Inspiring',
-  'part-296-the-master-teacher-parasyte-the-number-33-and-the-alien-that-taught-a-b':
-    'Parasyte and the Alien That Taught a Boy What a Human Is',
   'part-6-the-shelf-is-a-self-portrait-you-assemble-from-other-people-s-products':
     'The Shelf Is a Self-Portrait: Collecting Manga (Part 6)',
 };

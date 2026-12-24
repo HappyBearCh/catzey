@@ -25,7 +25,7 @@ const TOPICS: TopicInfo[] = [
     name: 'One Piece',
     aliases: ['onepiece'],
     intro:
-      'One Piece is Eiichiro Oda’s record-breaking pirate epic, serialized in Weekly Shōnen Jump since 1997 and the best-selling manga of all time. Follow the latest chapter breakdowns, anime adaptation news, and franchise announcements as the story enters its Final Saga.',
+      'One Piece is Eiichiro Oda’s record-breaking pirate epic, serialized in Weekly Shōnen Jump since 1997 and the best-selling manga of all time. Its Final Saga, the last stretch of the story, began in July 2022.',
     facts: [
       { label: 'Creator', value: 'Eiichiro Oda' },
       { label: 'Magazine', value: 'Weekly Shōnen Jump' },
@@ -48,7 +48,7 @@ const TOPICS: TopicInfo[] = [
   {
     name: 'Chainsaw Man',
     intro:
-      'Chainsaw Man is Tatsuki Fujimoto’s chaotic, genre-bending series about Denji, a young man who merges with his devil dog to become the Chainsaw Man. Known for its brutal action and emotional whiplash, it continues in Part 2 on Shōnen Jump+ alongside MAPPA’s acclaimed anime.',
+      'Chainsaw Man is Tatsuki Fujimoto’s chaotic, genre-bending series about Denji, a young man who merges with his devil dog to become the Chainsaw Man. Known for its brutal action and emotional whiplash, it ran in Weekly Shōnen Jump and then, for its second part, on Shōnen Jump+, ending in March 2026. MAPPA produced the anime.',
     facts: [
       { label: 'Creator', value: 'Tatsuki Fujimoto' },
       { label: 'Magazine', value: 'Shōnen Jump+' },

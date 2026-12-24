@@ -61,8 +61,8 @@ export default function NumerologyPage() {
           The Numbers Behind the Manga
         </h2>
         <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-          A numerological reading of the medium — the Big Three, the heroes, the mangaka, and the
-          studios, seen through the numbers their names reduce to.{' '}
+          Forty-four short essays, each starting from a number inside the story: a debt, a bounty,
+          the height of a wall.{' '}
           <span className="font-bold text-primary-dark dark:text-gold group-hover:underline">Read the series →</span>
         </p>
       </Link>

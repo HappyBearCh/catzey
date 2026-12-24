@@ -3,16 +3,29 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { BottomNav } from '@/components/BottomNav';
 import { organizationLd, websiteLd } from '@/lib/seo';
+import { ADSENSE_CLIENT } from '@/lib/adsense';
 
 export const metadata: Metadata = {
   alternates: {
     types: { 'application/rss+xml': '/feed.xml' },
   },
+  // Lets AdSense confirm the site belongs to the account.
+  ...(ADSENSE_CLIENT ? { other: { 'google-adsense-account': ADSENSE_CLIENT } } : {}),
 };
 
 export default function EnglishLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
+      {/* A plain async script, which React hoists into <head>, where AdSense
+          looks for it. It sits in this layout and not the root one so the 404
+          page, which has nothing on it to advertise beside, never loads it. */}
+      {ADSENSE_CLIENT && (
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
+        />
+      )}
       {/* The publisher and site nodes belong on every page, not just the front
           one. They used to sit inside the homepage's has-articles branch, so
           they vanished entirely on the empty-archive path and were absent from

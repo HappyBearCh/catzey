@@ -1,4 +1,5 @@
 import { injectReading } from '@/lib/numerologize';
+import { writtenReading } from '@/lib/readings';
 
 export interface Guide {
   slug: string;
@@ -400,6 +401,7 @@ const READ_GUIDES: Record<string, Guide> = Object.fromEntries(
         title: guide.title,
         kind: 'guide',
         seed: guide.slug,
+        written: writtenReading('guides', guide.slug),
         heading: 'The guide by its numbers',
       }),
     },

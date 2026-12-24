@@ -55,15 +55,15 @@ export default function EditorialPolicyPage() {
 
         <h2>The numerological readings</h2>
         <p>
-          Every text on this site carries a reading of its title: a line above the text, and a
-          fuller reading below it. Three things are worth stating plainly about them.
+          Every entry on this site carries a reading of its title: its number above the text, and
+          a short reading below it. Three things are worth stating plainly about them.
         </p>
         <p>
-          <strong>They are computed, not written.</strong> Each reading is composed from the
-          title&apos;s own arithmetic by a script in this repository. The consequence is that the numbers quoted
-          in a reading are always the genuine figures for that exact title, and that rebuilding
-          the site produces the identical text again — a reading cannot quietly drift away from
-          the arithmetic it claims to describe.
+          <strong>The arithmetic is computed; the note is written for that entry alone.</strong>{' '}
+          The table under each title is calculated by a script. The few sentences beneath it
+          belong to that one entry and are not reused on any other. The figures a note quotes are
+          checked against the calculation, so a reading cannot quietly drift away from the
+          arithmetic it describes.
         </p>
         <p>
           <strong>The method is fixed and published.</strong> Titles are reduced with standard
@@ -110,8 +110,9 @@ export default function EditorialPolicyPage() {
 
         <h2>Images</h2>
         <p>
-          The few photographs on the site, on the guides, come from openly licensed sources
-          and are credited where they appear. If you are a rights holder and believe an image is
+          Creator portraits come from Wikimedia Commons under the free licence named in each
+          caption, and museum objects from the Smithsonian&apos;s open collections. How both were
+          chosen is set out on the <Link href="/open-data">Open Data</Link> page. If you are a rights holder and believe an image is
           used in error, <Link href="/contact">contact us</Link> and we will review it promptly.
         </p>
       </div>

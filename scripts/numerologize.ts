@@ -6,8 +6,9 @@
  *
  * The reference is file-backed, so this is the whole publishing pipeline: it
  * reads data/*.json, fits a reading around each text, and writes the files back.
- * No database and no model is involved — every sentence it adds is composed from
- * the title's own arithmetic by lib/numerologize.
+ * The arithmetic is computed from each title; the prose is the note written for
+ * that entry in data/readings.json. A new entry needs a note there first: run
+ * scripts/check-readings.ts to verify it.
  *
  * Running it twice is the same as running it once. HTML bodies carry markers the
  * composer strips before re-injecting; short plain-text fields keep their
@@ -27,6 +28,7 @@ import {
 } from '@/lib/numerologize';
 import { titleNumbers, getGroup } from '@/lib/number-groups';
 import { workFigures } from '@/lib/work-numbers';
+import { writtenReading, type ReadingFile } from '@/lib/readings';
 import { readName, readTitleStrokes, findJapaneseTitle } from '@/lib/strokes';
 
 const DATA = path.join(process.cwd(), 'data');
@@ -43,7 +45,10 @@ function read(file: string): Row[] {
 
 function write(file: string, rows: Row[]): void {
   if (CHECK) return;
-  fs.writeFileSync(path.join(DATA, file), JSON.stringify(rows, null, 2), 'utf8');
+  const p = path.join(DATA, file);
+  // Keep the file's own line ending at the end, so a rewrite only shows real changes.
+  const tail = fs.readFileSync(p, 'utf8').match(/\r?\n$/)?.[0] ?? '';
+  fs.writeFileSync(p, JSON.stringify(rows, null, 2) + tail, 'utf8');
 }
 
 function str(row: Row, key: string): string {
@@ -214,7 +219,9 @@ function processFile(spec: Spec): { file: string; rows: number; byNumber: Map<nu
       category: spec.categoryKey ? str(row, spec.categoryKey) : undefined,
       seed: (spec.seedKey && str(row, spec.seedKey)) || title,
       figures: spec.figures?.(row),
+      written: writtenReading(spec.file.replace('.json', '') as ReadingFile, str(row, 'slug')),
     };
+    if (!input.written) console.warn(`No written reading: ${spec.file} ${str(row, 'slug')}`);
 
     const n = stamp(row, title);
     byNumber.set(n, (byNumber.get(n) ?? 0) + 1);

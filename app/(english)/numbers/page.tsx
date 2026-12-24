@@ -92,7 +92,7 @@ export default async function NumbersIndexPage() {
           how this reference is arranged. Every one of the {total.toLocaleString('en-US')} texts here is
           filed instead by the number its title reduces to — which turns out to say something
           about what shape the text has, and puts a glossary entry, a thirty-year-old
-          serialisation and last week&apos;s announcement on the same shelf when they are doing
+          serialisation and a publisher&apos;s award on the same shelf when they are doing
           the same thing.
         </p>
       </header>

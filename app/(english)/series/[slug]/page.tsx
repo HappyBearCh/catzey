@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ShelfBadge } from '@/components/ShelfBadge';
 import { NumberReading } from '@/components/NumberReading';
+import { writtenReading } from '@/lib/readings';
 import Image from 'next/image';
 import { format } from 'date-fns';
 import { prisma } from '@/lib/db';
@@ -180,6 +181,7 @@ export default async function SeriesPage({ params }: Props) {
           kind="series"
           label="sequence"
           seed={series.slug}
+          written={writtenReading('series', series.slug)}
           className="mt-6 max-w-3xl"
         />
         {/* Progress bar — only for a series with a published plan; without one,

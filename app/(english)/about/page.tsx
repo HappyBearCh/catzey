@@ -57,8 +57,10 @@ export default function AboutPage() {
         <p>
           Catzye explains how manga works — its genres, its craft, its history, and the industry
           that produces it — in explainers meant to be read in order, a glossary of every term
-          you will meet, and reference entries for the series and the people who drew them. A
-          news archive sits underneath it, kept for as long as it is useful.
+          you will meet, and reference entries for the series and the people who drew them.
+          Longer essays read individual works closely, and{' '}
+          <Link href="/collections">Before manga</Link> shows the Japanese prints and books the
+          medium is often traced to.
         </p>
         <p>
           What makes it unusual is the arrangement. Nothing here is filed by topic. Almost every
@@ -118,8 +120,8 @@ export default function AboutPage() {
         </p>
         <p>
           What a constraint <em>does</em> do — even an arbitrary one — is force fresh attention.
-          Filing by number puts a glossary entry, a thirty-year-old serialisation and last
-          week&apos;s announcement on the same shelf, and asks what they have in common. Often
+          Filing by number puts a glossary entry, a thirty-year-old serialisation and a
+          publisher&apos;s award on the same shelf, and asks what they have in common. Often
           the answer is nothing. Often enough it is something, and it is something a topic-based
           index would never have surfaced, because topic indexes only ever group things that
           were already known to belong together.
@@ -158,11 +160,10 @@ export default function AboutPage() {
 
         <h2>How the readings are written</h2>
         <p>
-          Every text on the site carries a numerological reading: a line above it and a full
-          reading below. They are composed from the title&apos;s own arithmetic by a script in
-          this repository, which is why the figures quoted in a reading are always the real
-          figures for that exact title, and why rebuilding the site produces the same words
-          again. The reference is file-backed and versioned; there is no database behind it, and
+          Every entry on the site carries a numerological reading: its number above the text and
+          a short reading below. The arithmetic is worked out by a script. The note under it is
+          written for that one entry and appears nowhere else, and the figures it quotes are
+          checked against the arithmetic before it is published. The reference is file-backed and versioned; there is no database behind it, and
           every published text is reviewable as a diff before it ships.
         </p>
 
