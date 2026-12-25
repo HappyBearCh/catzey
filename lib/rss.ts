@@ -34,8 +34,7 @@ export function buildRss(channel: RssChannel): string {
     .map((a) => {
       const url = `${BASE}/article/${a.slug}`;
       // A feed reader shows a title and a category list and nothing else, so the
-      // shelf has to travel inside those or it does not travel at all. The
-      // excerpt already leads with the number; these make it filterable.
+      // shelf travels in the categories, where it can be filtered on.
       const shelf = titleValue(a.title);
       const categories = [a.category, ...a.tags, `Number ${shelf}`, getGroup(shelf).shelf]
         .filter((t, i, all) => all.indexOf(t) === i)

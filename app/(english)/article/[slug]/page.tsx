@@ -82,8 +82,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   try {
     const article = await prisma.article.findUnique({ where: { slug } });
     if (!article) return {};
-    // The stored excerpt leads with the number; the snippet a searcher reads
-    // should lead with what the text is about.
     const description = fullerDescription(article.excerptSource ?? article.excerpt, bodyProse(article.content ?? ''));
     const ogImageUrl = `${BASE}/og?title=${encodeURIComponent(article.title)}&category=${article.category}${article.imageUrl ? `&img=${encodeURIComponent(article.imageUrl)}` : ''}`;
     return {

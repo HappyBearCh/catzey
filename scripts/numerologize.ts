@@ -94,8 +94,10 @@ interface Spec {
   /**
    * Where the number goes in those summaries. Reporting leads with it; a
    * reference definition trails it, so the definition still answers first.
+   * 'plain' leaves the summary as it was written: cards already show the number
+   * beside the title.
    */
-  summaryPosition?: 'lead' | 'coda';
+  summaryPosition?: 'lead' | 'coda' | 'plain';
   /** Named subjects, if the record records any. */
   entitiesKey?: string;
   categoryKey?: string;
@@ -120,6 +122,7 @@ const SPECS: Spec[] = [
     entitiesKey: 'entities',
     categoryKey: 'category',
     seedKey: 'slug',
+    summaryPosition: 'plain',
   },
   {
     file: 'glossary.json',
@@ -200,7 +203,7 @@ const SPECS: Spec[] = [
     summaryKeys: ['description', 'synopsis'],
     categoryKey: 'category',
     seedKey: 'slug',
-    summaryPosition: 'coda',
+    summaryPosition: 'plain',
   },
 ];
 
@@ -235,7 +238,8 @@ function processFile(spec: Spec): { file: string; rows: number; byNumber: Map<nu
 
     for (const key of spec.summaryKeys ?? []) {
       const original = source(row, key);
-      if (original) row[key] = numerologizeSummary(original, input, spec.summaryPosition ?? 'lead');
+      const position = spec.summaryPosition ?? 'lead';
+      if (original) row[key] = position === 'plain' ? original : numerologizeSummary(original, input, position);
     }
 
     // The editor's note is a judgement, so the original is kept whole and the

@@ -3,7 +3,7 @@
     "id": "cmrgn2nl70000t2qgkn2glpdu",
     "title": "The Numbers Behind the Manga",
     "slug": "numbers-behind-the-manga",
-    "description": "Forty-four short essays on manga, each starting from a number inside the story: a debt, a bounty, a hardness, the size of a wall, the seconds it takes to die. 110 in the letters, reducing to 2.",
+    "description": "Forty-four short essays on manga, each starting from a number inside the story: a debt, a bounty, a hardness, the size of a wall, the seconds it takes to die.",
     "imageUrl": null,
     "category": "numerology",
     "topics": [],
@@ -26,7 +26,7 @@
     "id": "cmrnofc1x000012ho8bqu2cvq",
     "title": "What Survives the Crossing",
     "slug": "what-survives-the-crossing",
-    "description": "What changes when manga and anime cross languages. A close-reading series on translation, localization, dubbing, and lettering — on titles renamed by lawyers, sound effects drawn into the art, and the difference between carrying a work across and rebuilding it on the far bank. Read from the closing, as a 9.",
+    "description": "Essays on what happens to manga and anime on the way into another language: jokes that die, titles changed by lawyers, sound effects drawn into the picture, rice balls that turn into doughnuts, and the people who sit up late trying to get it right.",
     "imageUrl": null,
     "category": "manga",
     "topics": [],
@@ -35,7 +35,7 @@
     "genres": [],
     "externalUrl": null,
     "createdAt": "2026-07-16T15:41:21.475Z",
-    "updatedAt": "2026-07-16T15:41:21.475Z",
+    "updatedAt": "2026-12-25T15:03:46.191Z",
     "numerology": {
       "value": 9,
       "raw": 108,
@@ -43,13 +43,13 @@
       "personality": 7,
       "shelf": "The Closing"
     },
-    "descriptionSource": "What changes when manga and anime cross languages. A close-reading series on translation, localization, dubbing, and lettering — on titles renamed by lawyers, sound effects drawn into the art, and the difference between carrying a work across and rebuilding it on the far bank."
+    "descriptionSource": "Essays on what happens to manga and anime on the way into another language: jokes that die, titles changed by lawyers, sound effects drawn into the picture, rice balls that turn into doughnuts, and the people who sit up late trying to get it right."
   },
   {
     "id": "cmrp7ept30000sywecw2rvg3v",
     "title": "The Audience Draws Back",
     "slug": "the-audience-draws-back",
-    "description": "The audience as coauthor. A series on the social life of manga and anime — doujinshi and Comiket, shipping and reading against the text, the parasocial bond, cosplay, and the collector’s shelf. On the only audience in art that answers a drawing with a drawing, and on why the fan and the numerologist are the same person. 78 in the letters, reducing to 6.",
+    "description": "Essays on fans and what they do: amateur comics by the hundred thousand, costumes held together with hot glue, pilgrimages to a flight of steps, arguments about who should marry whom, and a bedroom cupboard that turned out to be a recording studio.",
     "imageUrl": null,
     "category": "anime",
     "topics": [],
@@ -58,7 +58,7 @@
     "genres": [],
     "externalUrl": null,
     "createdAt": "2026-07-17T17:20:31.527Z",
-    "updatedAt": "2026-07-17T17:20:31.527Z",
+    "updatedAt": "2026-12-25T15:03:46.192Z",
     "numerology": {
       "value": 6,
       "raw": 78,
@@ -66,13 +66,13 @@
       "personality": 3,
       "shelf": "The Care"
     },
-    "descriptionSource": "The audience as coauthor. A series on the social life of manga and anime — doujinshi and Comiket, shipping and reading against the text, the parasocial bond, cosplay, and the collector’s shelf. On the only audience in art that answers a drawing with a drawing, and on why the fan and the numerologist are the same person."
+    "descriptionSource": "Essays on fans and what they do: amateur comics by the hundred thousand, costumes held together with hot glue, pilgrimages to a flight of steps, arguments about who should marry whom, and a bedroom cupboard that turned out to be a recording studio."
   },
   {
     "id": "cmrq834wk000010vvjcmzbdhl",
     "title": "What the Stories Believe",
     "slug": "what-the-stories-believe",
-    "description": "What manga and anime actually argue. A close-reading series on the moral architecture of the medium — the creed of effort, friendship, and victory; the villain handed a real case; the death that never sticks; work as salvation; and the war memory buried under all of it. On the beliefs a story carries whether or not it means to, written by a critic who has spent six series believing in numbers. The title reduces to 7 — the inquiry.",
+    "description": "Essays on the ideas that keep turning up in manga and anime: effort and friendship, villains who have a point, enemies who stay for dinner, deaths that do not last, the thing in the forest, and what was left of the cities in 1945.",
     "imageUrl": null,
     "category": "manga",
     "topics": [],
@@ -81,7 +81,7 @@
     "genres": [],
     "externalUrl": null,
     "createdAt": "2026-07-18T10:27:17.005Z",
-    "updatedAt": "2026-07-18T10:27:17.005Z",
+    "updatedAt": "2026-12-25T15:03:46.192Z",
     "numerology": {
       "value": 7,
       "raw": 97,
@@ -89,6 +89,6 @@
       "personality": 11,
       "shelf": "The Inquiry"
     },
-    "descriptionSource": "What manga and anime actually argue. A close-reading series on the moral architecture of the medium — the creed of effort, friendship, and victory; the villain handed a real case; the death that never sticks; work as salvation; and the war memory buried under all of it. On the beliefs a story carries whether or not it means to, written by a critic who has spent six series believing in numbers."
+    "descriptionSource": "Essays on the ideas that keep turning up in manga and anime: effort and friendship, villains who have a point, enemies who stay for dinner, deaths that do not last, the thing in the forest, and what was left of the cities in 1945."
   }
 ]

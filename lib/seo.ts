@@ -130,10 +130,7 @@ const RESULT_TITLE_MAX = 60;
  */
 // Headlines whose halves are each too long or too vague to stand alone,
 // shortened by hand. Keyed by slug.
-const RESULT_TITLES: Record<string, string> = {
-  'part-6-the-shelf-is-a-self-portrait-you-assemble-from-other-people-s-products':
-    'The Shelf Is a Self-Portrait: Collecting Manga (Part 6)',
-};
+const RESULT_TITLES: Record<string, string> = {};
 
 export function essayTitle(title: string, slug?: string): string {
   if (slug && RESULT_TITLES[slug]) return RESULT_TITLES[slug];
