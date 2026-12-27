@@ -106,7 +106,7 @@ const CREATORS = withLang(creatorsData as unknown as Creator[]);
 
 export const LEARN_TRACKS = [
   { slug: 'basics', label: 'Manga Basics', blurb: 'What manga is, how to read it, and where to start.' },
-  { slug: 'genres', label: 'Genres & Demographics', blurb: 'Shonen, seinen, isekai — what the labels actually mean.' },
+  { slug: 'genres', label: 'Genres & Demographics', blurb: 'Shonen, seinen, isekai: what the labels actually mean.' },
   { slug: 'craft', label: 'Art & Craft', blurb: 'Paneling, pacing, lettering, and how a page is built.' },
   { slug: 'history', label: 'History', blurb: 'From Tezuka to today, how the medium got here.' },
   { slug: 'industry', label: 'Industry', blurb: 'Magazines, editors, licensing, and how manga gets made.' },

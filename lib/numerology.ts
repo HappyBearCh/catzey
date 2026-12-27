@@ -60,7 +60,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'initiative',
     vibration: 'beginnings, leadership, and the will to act alone',
     meaning:
-      'The 1 is the spark of a new cycle — independence, ambition, and the courage to go first. It rewards originality and self-reliance but tips into ego when it forgets everyone else.',
+      'The 1 is the spark of a new cycle: independence, ambition, and the courage to go first. It rewards originality and self-reliance but tips into ego when it forgets everyone else.',
     keywords: ['independence', 'ambition', 'origination', 'drive', 'self-reliance'],
     color: '#ef4444',
   },
@@ -70,7 +70,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'cooperation',
     vibration: 'partnership, diplomacy, and the search for balance',
     meaning:
-      'The 2 is the peacemaker — sensitive, intuitive, and attuned to others. It builds through partnership and patience, and struggles when it loses itself trying to keep everyone happy.',
+      'The 2 is the peacemaker: sensitive, intuitive, and attuned to others. It builds through partnership and patience, and struggles when it loses itself trying to keep everyone happy.',
     keywords: ['partnership', 'balance', 'sensitivity', 'diplomacy', 'patience'],
     color: '#f97316',
   },
@@ -80,7 +80,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'expression',
     vibration: 'communication, creativity, and the public stage',
     meaning:
-      'The 3 is the storyteller — expressive, social, and endlessly creative. It shines on the public stage and scatters its gifts when it refuses to focus.',
+      'The 3 is the storyteller: expressive, social, and endlessly creative. It shines on the public stage and scatters its gifts when it refuses to focus.',
     keywords: ['creativity', 'expression', 'joy', 'communication', 'imagination'],
     color: '#eab308',
   },
@@ -90,7 +90,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'foundation',
     vibration: 'structure, labour, and the building of lasting systems',
     meaning:
-      'The 4 is the builder — disciplined, practical, and loyal to the long game. It creates order and endurance, and hardens into rigidity when it fears change.',
+      'The 4 is the builder: disciplined, practical, and loyal to the long game. It creates order and endurance, and hardens into rigidity when it fears change.',
     keywords: ['structure', 'discipline', 'stability', 'work', 'order'],
     color: '#22c55e',
   },
@@ -100,7 +100,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'change',
     vibration: 'freedom, disruption, and restless movement',
     meaning:
-      'The 5 is the adventurer — curious, magnetic, and allergic to routine. It thrives on change and connection, and burns out when freedom becomes mere escape.',
+      'The 5 is the adventurer: curious, magnetic, and allergic to routine. It thrives on change and connection, and burns out when freedom becomes mere escape.',
     keywords: ['freedom', 'change', 'adventure', 'curiosity', 'movement'],
     color: '#14b8a6',
   },
@@ -110,7 +110,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'responsibility',
     vibration: 'care, community, and the weight of duty',
     meaning:
-      'The 6 is the caretaker — warm, responsible, and devoted to home and community. It heals and harmonizes, and grows heavy when duty turns into control.',
+      'The 6 is the caretaker: warm, responsible, and devoted to home and community. It heals and harmonizes, and grows heavy when duty turns into control.',
     keywords: ['responsibility', 'care', 'harmony', 'family', 'service'],
     color: '#6366f1',
   },
@@ -120,7 +120,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'inquiry',
     vibration: 'analysis, secrecy, and the search for truth',
     meaning:
-      'The 7 is the seeker — analytical, introspective, and drawn to the hidden. It uncovers truth through solitude, and withdraws too far when it mistrusts the world.',
+      'The 7 is the seeker: analytical, introspective, and drawn to the hidden. It uncovers truth through solitude, and withdraws too far when it mistrusts the world.',
     keywords: ['analysis', 'wisdom', 'introspection', 'mystery', 'truth'],
     color: '#8b5cf6',
   },
@@ -130,7 +130,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'power',
     vibration: 'money, authority, and the machinery of ambition',
     meaning:
-      'The 8 is the executive — ambitious, capable, and built for scale. It masters money and authority, and loses its footing when power becomes the only measure.',
+      'The 8 is the executive: ambitious, capable, and built for scale. It masters money and authority, and loses its footing when power becomes the only measure.',
     keywords: ['power', 'ambition', 'authority', 'abundance', 'achievement'],
     color: '#d946ef',
   },
@@ -140,7 +140,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'reckoning',
     vibration: 'endings, compassion, and the closing of cycles',
     meaning:
-      'The 9 is the humanitarian — compassionate, wise, and ready to let go. It completes cycles and gives generously, and grows melancholy when it clings to what is over.',
+      'The 9 is the humanitarian: compassionate, wise, and ready to let go. It completes cycles and gives generously, and grows melancholy when it clings to what is over.',
     keywords: ['compassion', 'completion', 'wisdom', 'idealism', 'release'],
     color: '#ec4899',
   },
@@ -150,7 +150,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'vision',
     vibration: 'inspiration, tension, and heightened awareness',
     meaning:
-      'The Master 11 is the illuminator — intuitive, inspired, and electric. It channels vision and insight, and frays under the nervous tension of its own high voltage.',
+      'The Master 11 is the illuminator: intuitive, inspired, and electric. It channels vision and insight, and frays under the nervous tension of its own high voltage.',
     keywords: ['intuition', 'inspiration', 'vision', 'awareness', 'idealism'],
     color: '#a855f7',
     master: true,
@@ -161,7 +161,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'construction',
     vibration: 'grand vision made concrete and built to last',
     meaning:
-      'The Master 22 is the master builder — a dreamer with blueprints, turning grand vision into lasting reality. It achieves the monumental, and stalls when the scale overwhelms it.',
+      'The Master 22 is the master builder: a dreamer with blueprints, turning grand vision into lasting reality. It achieves the monumental, and stalls when the scale overwhelms it.',
     keywords: ['manifestation', 'vision', 'scale', 'legacy', 'discipline'],
     color: '#7c3aed',
     master: true,
@@ -172,7 +172,7 @@ export const NUMBER_PROFILES: Record<number, NumberProfile> = {
     keyword: 'service',
     vibration: 'healing, teaching, and devotion to others',
     meaning:
-      'The Master 33 is the teacher — compassionate, selfless, and devoted to lifting others. It heals through love and wisdom, and risks losing itself in the needs of everyone else.',
+      'The Master 33 is the teacher: compassionate, selfless, and devoted to lifting others. It heals through love and wisdom, and risks losing itself in the needs of everyone else.',
     keywords: ['devotion', 'healing', 'teaching', 'compassion', 'selflessness'],
     color: '#c026d3',
   },
@@ -494,14 +494,14 @@ export function composeArticleReading(input: {
   const gloss = articleGloss(n);
 
   const lead = isEntity
-    ? `Read through its central name, ${subject}, this story reduces to a Destiny ${n} — ${profile.title}.`
-    : `This headline reduces to a Destiny ${n} — ${profile.title}.`;
+    ? `Read through its central name, ${subject}, this story reduces to a Destiny ${n}, ${profile.title}.`
+    : `This headline reduces to a Destiny ${n}, ${profile.title}.`;
 
   // A few tail shapes, chosen by angle, so the line varies across the site.
   let tail: string;
   switch (angle.key) {
     case 'default':
-      tail = `Its vibration — ${profile.vibration} — is a lens for the ${n}'s ${gloss}.`;
+      tail = `Its vibration (${profile.vibration}) is a lens for the ${n}'s ${gloss}.`;
       break;
     case 'ending':
     case 'return':

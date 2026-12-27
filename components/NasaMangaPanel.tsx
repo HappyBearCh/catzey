@@ -26,7 +26,7 @@ export function NasaMangaPanel({
             <a href={m.url} rel="noopener" className="font-semibold text-ink dark:text-parchment underline decoration-dotted hover:text-gold">
               <em>{m.title}</em> ↗
             </a>{' '}
-            — an educational manga from NASA&rsquo;s {m.mission} mission, a satellite run with the{' '}
+            is an educational manga from NASA&rsquo;s {m.mission} mission, a satellite run with the{' '}
             {m.partner}, released {date(m.published)}. {m.why}
           </p>
           <p>

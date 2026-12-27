@@ -90,10 +90,9 @@ export default async function NumbersIndexPage() {
         <p className="mt-6 text-lg leading-relaxed text-ink-2 dark:text-parchment/75">
           Categories tell you what a text is <em>about</em>. They are useful and they are not
           how this reference is arranged. Every one of the {total.toLocaleString('en-US')} texts here is
-          filed instead by the number its title reduces to — which turns out to say something
-          about what shape the text has, and puts a glossary entry, a thirty-year-old
-          serialisation and a publisher&apos;s award on the same shelf when they are doing
-          the same thing.
+          filed instead by the number its title reduces to, which can put
+          a glossary entry, a thirty-year-old series and a publisher&apos;s award side by side
+          for no better reason than their letters. Now and then the company is interesting.
         </p>
       </header>
 
@@ -101,10 +100,10 @@ export default async function NumbersIndexPage() {
       <section className="max-w-2xl mx-auto mb-16 border-y border-line py-8">
         <h2 className="eyebrow mb-5 text-center">How a text is filed</h2>
         <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-6">
-          Each letter carries a digit — A is 1, B is 2, on to I at 9, then the alphabet starts
+          Each letter carries a digit: A is 1, B is 2, on to I at 9, then the alphabet starts
           over. Sum the letters of the title, then reduce the sum by adding its digits together
           until one figure remains. The master numbers 11, 22 and 33 are never reduced, which is
-          why they get shelves of their own and why so few texts reach them.
+          why they get shelves of their own.
         </p>
         <div className="num-working" role="group" aria-label={`Letter values of ${EXAMPLE_TITLE}`}>
           {example.words.map((w) => (
@@ -184,14 +183,14 @@ export default async function NumbersIndexPage() {
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 mt-10 max-w-2xl mx-auto text-center leading-relaxed">
         One section is filed differently.{' '}
-        <Link href="/sets" className="text-gold hover:underline">Numbered sets</Link> — the Four
-        Emperors, the Twelve Kizuki, the Gotei 13 — go on the shelf of their own count, because
+        <Link href="/sets" className="text-gold hover:underline">Numbered sets</Link> (the Four
+        Emperors, the Twelve Kizuki, the Gotei 13) go on the shelf of their own count, because
         their authors chose a number and a chosen number outranks a calculated one.
       </p>
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 mt-4 max-w-2xl mx-auto text-center leading-relaxed">
-        The shelves are uneven on purpose. Nothing was moved to balance them, and 2, 22 and 33 are
-        nearly empty because the arithmetic rarely lands there — a sum that reduces to 11 stops at
+        The shelves are uneven. Nothing was moved to balance them, and 2, 22 and 33 are
+        nearly empty because the arithmetic rarely lands there: a sum that reduces to 11 stops at
         11 rather than continuing down to 2. What each number means is set out in the{' '}
         <Link href="/numerology" className="text-gold hover:underline">numerology guide</Link>.
       </p>

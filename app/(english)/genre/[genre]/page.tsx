@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { NumberReading } from '@/components/NumberReading';
 import { prisma } from '@/lib/db';
 import { ArticleCard } from '@/components/ArticleCard';
+import { HubSections } from '@/components/HubSections';
 import { getGenreInfo, getAllGenres, getGenreWorks } from '@/lib/genre-info';
 import { HUB_MIN_TEXTS } from '@/lib/seo';
 import { tagHref, tagSlug, indexableTagSlugs } from '@/lib/tags';
@@ -146,6 +147,8 @@ export default async function GenrePage({ params }: Props) {
               className="mt-6 max-w-2xl"
             />
           </div>
+
+          <HubSections kind="genre" slug={info.slug} className="mb-12" />
 
           {/* Articles */}
           {articles.length > 0 && (

@@ -8,14 +8,14 @@ const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? 'hello@catzye.com
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Get in touch with Catzye — corrections, entries we are missing, arguments with a shelf, and image or rights inquiries.',
+    'Get in touch with Catzye: corrections, entries we are missing, arguments with a shelf, and image or rights inquiries.',
   alternates: { canonical: `${BASE}/contact` },
   openGraph: {
     siteName: 'Catzye',
     locale: 'en_US',
     type: 'website',
     title: 'Contact | Catzye',
-    description: 'Get in touch with Catzye — corrections, entries we are missing, arguments with a shelf, and image or rights inquiries.',
+    description: 'Get in touch with Catzye: corrections, entries we are missing, arguments with a shelf, and image or rights inquiries.',
     url: `${BASE}/contact`,
     images: [{ url: `/og?title=${encodeURIComponent('Contact')}`, width: 1200, height: 630 }],
   },
@@ -52,7 +52,7 @@ export default function ContactPage() {
         <h2>Corrections</h2>
         <p>
           Spotted a factual error? Email us with the article link and what&apos;s wrong.
-          Corrections are prioritized over all other mail — see our{' '}
+          Corrections are prioritized over all other mail. See our{' '}
           <Link href="/editorial-policy">editorial policy</Link> for how we handle them.
         </p>
 
@@ -67,7 +67,7 @@ export default function ContactPage() {
         <h2>Missing entries</h2>
         <p>
           A term the glossary does not define, a series the wiki has no page for, an explainer
-          that should exist? Send it. Nothing gets added because a shelf looks thin — a text is
+          that should exist? Send it. Nothing gets added because a shelf looks thin. A text is
           written because it is worth writing, and then its title decides where it lands.
         </p>
 

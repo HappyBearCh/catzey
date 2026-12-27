@@ -24,7 +24,7 @@ export async function GET() {
   const xml = buildRss({
     title: 'Catzye — Manga, Filed by Number',
     link: BASE,
-    description: 'A reference to how manga works — explainers, a glossary, and entries on series and creators, filed by number.',
+    description: 'A reference to how manga works: explainers, a glossary, and entries on series and creators, filed by number.',
     selfUrl: `${BASE}/feed.xml`,
     articles,
   });

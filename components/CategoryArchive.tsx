@@ -16,7 +16,7 @@ export const CATEGORY_PAGE_SIZE = 60;
 
 // Only the archive categories (manga, anime, industry) have pages to describe.
 export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  manga: 'Essays on how manga work: the grammar of the page, what stories believe, and what changes when manga cross languages — long-form, in series.',
+  manga: 'Essays on how manga work: the grammar of the page, what stories believe, and what changes when manga cross languages. Long essays, in series.',
   anime: 'Essays on anime as an art of adaptation: what the screen adds to a manga, what it loses, and how audiences answer back.',
   industry: 'Essays on the business of manga: serialization, editors, reader surveys, licensing and the economics of the collected volume.',
 };

@@ -10,6 +10,8 @@ import {
 } from '@/lib/number-groups';
 import { getShelf, type ShelfEntry } from '@/lib/shelves';
 import { fullerDescription } from '@/lib/seo';
+import { withLinks } from '@/components/HubIntro';
+import { expandLinks } from '@/lib/hub-sections';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 
 export const revalidate = false; // the edition is baked in at build time
@@ -35,10 +37,11 @@ export async function generateMetadata({
   const group = getGroup(n);
   // "7 — The Inquiry" told a searcher nothing; say what the page holds.
   const title = `Manga Filed Under ${n}: ${group.shelf}`;
-  const description = `Every text on Catzye whose title reduces to ${n}: ${group.tagline}. ${group.howToRead}`;
+  const lead = `Manga series, creators, guides and glossary terms whose titles add up to ${n}, with where to start.`;
+  const description = `${lead} ${group.intro}`;
   return {
     title,
-    description: fullerDescription(`Every text on Catzye whose title reduces to ${n}: ${group.tagline}.`, group.howToRead),
+    description: fullerDescription(lead, group.intro),
     alternates: { canonical: `${BASE}/number/${n}` },
     openGraph: {
       siteName: 'Catzye',
@@ -155,8 +158,12 @@ export default async function ShelfPage({ params }: { params: Promise<{ n: strin
           <strong>How to read this shelf.</strong> {group.howToRead}
         </p>
         <p>
-          <strong>Where it overreaches.</strong> {group.shadow}
+          <strong>Where it does not fit.</strong> {group.shadow}
         </p>
+        <h2>Where to start</h2>
+        {group.start.map((p) => (
+          <p key={p}>{withLinks(expandLinks(p))}</p>
+        ))}
       </section>
 
       <div className="rule-ornament max-w-md mx-auto mb-12">
@@ -225,7 +232,7 @@ export default async function ShelfPage({ params }: { params: Promise<{ n: strin
           </div>
           <p className="text-sm text-ink-muted dark:text-parchment/60 mb-5">
             Edo-period paintings and prints from the Smithsonian&rsquo;s open-access collections that
-            reduce to {n} — by the year they were made where the museum gives one, otherwise by
+            reduce to {n}, by the year they were made where the museum gives one, otherwise by
             their title.{' '}
             <Link href="/collections" className="underline decoration-dotted hover:text-gold">
               About the collection

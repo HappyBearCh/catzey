@@ -42,8 +42,7 @@ export function LocMagazinePanel({ slug, className = '' }: { slug: string; class
                 {r.madeBy && <>, by {r.isLoc ? 'the Library of Congress' : r.madeBy}</>}
                 {r.citedFrom && (
                   <>
-                    {' '}
-                    — from{' '}
+                    , from{' '}
                     {work ? (
                       <Link href={`/wiki/series/${work.slug}`} className="underline decoration-dotted hover:text-gold">
                         {r.citedFrom}

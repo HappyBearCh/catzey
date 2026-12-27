@@ -292,9 +292,9 @@ export default async function HomePage() {
               <span>Twelve shelves</span>
             </h2>
             <p className="mt-4 text-ink-2 dark:text-parchment/70 leading-relaxed">
-              Every text here — explainer, glossary entry, reference page, essay —
+              Every text here, whether guide, glossary entry, reference page or essay,
               is filed by the number its title reduces to. Titles that reduce alike
-              turn out to be doing alike, which is the only claim this arrangement makes.
+              need have nothing else in common, and finding out whether they do is half the fun.
             </p>
           </div>
 

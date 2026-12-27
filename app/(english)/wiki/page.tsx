@@ -64,8 +64,10 @@ export default async function WikiIndexPage() {
         Manga Wiki
       </h1>
       <p className="text-lg leading-relaxed text-ink-2 dark:text-parchment/80 mb-8 max-w-2xl">
-        Reference entries for the works themselves and the people who make them — what a
-        series is, when it ran, where it was serialised, and who drew it.
+        Reference entries for the works themselves and the people who make them. A series page tells
+        you what the story is about, when and where it ran, how many volumes there are, what is
+        special about it and who might not enjoy it. A creator page covers a career and suggests which
+        book to read first. Endings are not given away without warning.
       </p>
 
       <Section
@@ -90,10 +92,23 @@ export default async function WikiIndexPage() {
         }))}
       />
 
-      <p className="text-ink-muted dark:text-parchment/65">
+      <section className="max-w-2xl mt-12 pt-8 border-t border-line" aria-labelledby="finding-something">
+        <h2 id="finding-something" className="chapter-title text-2xl mb-4"><span>Finding something to read</span></h2>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          The lists above are alphabetical, which is useful when you know the name. If you do not, start from a <Link href="/guides" className="text-gold hover:underline">guide</Link> to a kind of story, or from the creator of something you liked: the creator pages list the other works that have an entry here.
+        </p>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          Check two things on a series page before you begin. One is whether the series has ended, since some of the best-known manga have been unfinished for years. The other is the number of volumes. <Link href="/wiki/series/pluto" className="text-gold hover:underline">Pluto</Link> takes a weekend, and <Link href="/wiki/series/one-piece" className="text-gold hover:underline">One Piece</Link> takes a good part of a year.
+        </p>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          Titles are listed under the name used by the English edition where there is one. Most pages give the Japanese title as well.
+        </p>
+      </section>
+
+      <p className="mt-8 text-ink-muted dark:text-parchment/65">
         Also in the reference:{' '}
         <Link href="/sets" className="text-gold hover:underline">numbered sets</Link>, the groups manga count
-        by — the Four Emperors, the Hashira, the Gotei 13.
+        by: the Four Emperors, the Hashira, the Gotei 13.
       </p>
     </div>
   );

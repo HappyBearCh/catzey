@@ -75,7 +75,7 @@ export const revalidate = false;
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 const TITLE = 'Open Data: U.S. Public Datasets Behind Catzye';
 const DESCRIPTION =
-  'How Catzye uses U.S. public data — Library of Congress records, Smithsonian Open Access, NEH grants: what was taken, how it was matched, what was left out.';
+  'How Catzye uses U.S. public data: Library of Congress records, Smithsonian Open Access, NEH grants. What was taken, how it was matched, what was left out.';
 
 const PORTRAITS_RETRIEVED = portraitData.retrieved;
 const portraitCount = Object.keys(portraitData.creators).length;
@@ -340,7 +340,7 @@ export default async function OpenDataPage() {
         </p>
         <p>
           {rows.length} of our {creators.length} creators are matched to a record, and each
-          creator page shows it. The match is strict, because a wrong record is worse than none —
+          creator page shows it. The match is strict, because a wrong record is worse than none:
           the file holds five people named Amano Akira, and two people written <span lang="ja">森薰</span> who were
           born five years apart. A record is
           accepted only when
@@ -353,15 +353,15 @@ export default async function OpenDataPage() {
             equals ours; or</li>
           <li>its romanized name equals ours and the cataloguer&rsquo;s own sources cite one of the
             creator&rsquo;s works on this site; or</li>
-          <li>it was checked individually. {reviewed} records the rules could not reach — usually
+          <li>it was checked individually. {reviewed} records the rules could not reach (usually
             because the Library cites a work by its Japanese romanization, as <em>Shitī
-            hantā</em> for City Hunter — were read one by one, and each is accepted only on a
+            hantā</em> for City Hunter) were read one by one, and each is accepted only on a
             citation in the record itself, which the creator page quotes.</li>
         </ul>
         <p>
           Kanji variants (<span lang="ja">薰</span> and <span lang="ja">薫</span>, <span lang="ja">澤</span> and <span lang="ja">沢</span>) and katakana against hiragana are treated as the
           same name. Everything else is left unmatched rather than guessed. Names too short or
-          too common for these rules — ONE, CLAMP, HERO, suu Morishita — were matched individually,
+          too common for these rules (ONE, CLAMP, HERO, suu Morishita) were matched individually,
           each from the books its record cites, and {unmatched.length} creators still have no
           record shown.
         </p>
@@ -395,8 +395,8 @@ export default async function OpenDataPage() {
         <p>
           Unlike the name matches, these pairings were made one by one, because a search for
           &ldquo;gutter&rdquo; returns roof gutters. Each is marked as either the same concept or
-          only the nearest term the vocabulary has — Horror comics for horror manga, Cartoonists
-          for mangaka. Only same-concept pairs are declared equivalent in the page&rsquo;s
+          only the nearest term the vocabulary has: Horror comics for horror
+          manga, Cartoonists for mangaka. Only same-concept pairs are declared equivalent in the page&rsquo;s
           structured data. Snapshot taken {LOC_TERMS_RETRIEVED} by{' '}
           <code>scripts/import-loc-terms.ts</code>.
         </p>
@@ -417,7 +417,7 @@ export default async function OpenDataPage() {
           Genre terms name a kind of book; class numbers decide where it stands. The Library of
           Congress Classification has had a range for collections of comics since at least 1993,
           but the numbers that give each country&rsquo;s comics a place of their own were made in
-          January 2024 — Japan&rsquo;s a week after the range that holds them. Class numbers are
+          January 2024, Japan&rsquo;s a week after the range that holds them. Class numbers are
           marked below; the rest are genre terms. Class records read {LOC_CLASSES_RETRIEVED} by{' '}
           <code>scripts/import-loc-classes.ts</code>.
         </p>
@@ -431,7 +431,7 @@ export default async function OpenDataPage() {
                   <a href={row.c.uri} rel="noopener" className="font-semibold hover:text-gold">
                     {row.c.code.replace('-', '–')}
                   </a>
-                  <span className="text-ink-muted dark:text-parchment/60"> — {row.c.role}</span>
+                  <span className="text-ink-muted dark:text-parchment/60"> · {row.c.role}</span>
                 </span>
               </li>
             ) : (
@@ -443,7 +443,7 @@ export default async function OpenDataPage() {
                   </a>
                   <span className="text-ink-muted dark:text-parchment/60">
                     {' '}
-                    — glossary:{' '}
+                    · glossary:{' '}
                     {row.glossary.map((g, i) => (
                       <span key={g}>
                         {i > 0 && ', '}
@@ -464,9 +464,9 @@ export default async function OpenDataPage() {
         <h2 id="series-records">How the Library catalogues each series</h2>
         <p>
           The same file holds records for works as well as people. A name-title record fixes the
-          title a work is catalogued under — almost always its Japanese title in the Library&rsquo;s
-          romanization, after the creator&rsquo;s name: <em>Miura, Kentarō. Beruseruku</em> — and
-          usually a second record for the English translation. {locWorks.length} of our{' '}
+          title a work is catalogued under, almost always its Japanese title in the Library&rsquo;s
+          romanization, after the creator&rsquo;s name: <em>Miura, Kentarō. Beruseruku</em>.
+          There is usually a second record for the English translation. {locWorks.length} of our{' '}
           {series.length} series are matched, and each series page shows its records. For most,
           the Library has catalogued only the English edition; {withOriginal} also have a record
           for the Japanese original.
@@ -478,7 +478,7 @@ export default async function OpenDataPage() {
           books and art books share most of a title with the series and are left out, and so are
           the collections and publishers&rsquo; reissue lines that list a series among their
           variants. An English edition is sometimes filed under its American publisher rather
-          than as a translation — <em>Kubo, Tite. Bleach (VIZ Media)</em> — and is taken as one;
+          than as a translation, as in <em>Kubo, Tite. Bleach (VIZ Media)</em>, and is taken as one;
           a Japanese publisher in brackets marks a reissue and is not. Snapshot taken {LOC_WORKS_RETRIEVED} by <code>scripts/import-loc-works.ts</code>.
         </p>
         <p>
@@ -488,8 +488,8 @@ export default async function OpenDataPage() {
           series page says where.
         </p>
         <p>
-          The file also keeps headings for fictional characters — <em>Tsukino, Usagi
-          (Fictitious character)</em> — so that books about them file together. We looked for one
+          The file also keeps headings for fictional characters, such as <em>Tsukino,
+          Usagi (Fictitious character)</em>, so that books about them file together. We looked for one
           for every name our own series pages mention and every character Wikidata lists for them,
           and accepted a heading only when the
           sources its cataloguer cited name the series. Where a character shares the series&rsquo;
@@ -501,8 +501,8 @@ export default async function OpenDataPage() {
         <p>
           The magazines our series ran in are filed too, though rarely as magazines. Of the{' '}
           {magazineEntries} magazines in our glossary with any record, only {withMagazineRecord}{' '}
-          have one for the magazine itself; for the rest the Library files the paperback line —{' '}
-          <em>Shōnen Sandē komikkusu</em>, <em>Afternoon KC</em> — because the paperbacks are what
+          have one for the magazine itself; for the rest the Library files the paperback line,{' '} <em>Shōnen Sandē komikkusu</em> or{' '}
+          <em>Afternoon KC</em>, because the paperbacks are what
           American libraries buy. Each record shows when it was made, by which library, and the
           book the cataloguer had in hand, which is often one of our series:{' '}
           {magazineSeriesLinks} of the {magazineRecordCount} records were made from one. Picked one by
@@ -517,7 +517,7 @@ export default async function OpenDataPage() {
           <p>
             Every record in the Library&rsquo;s file keeps its own history, beginning with the day a
             cataloguer made it and the library that did. Read across this reference&rsquo;s creators,
-            those dates show when each first needed a record — which is to say, when a library in
+            those dates show when each first needed a record: in other words, when a library in
             the United States first catalogued one of their books.
           </p>
           <p>
@@ -526,8 +526,8 @@ export default async function OpenDataPage() {
             Before 2004 the Library made {share(early)}% of these records itself, mostly for books in
             Japanese bought for its own collections. From 2004 it made {share(late)}%: the rest came
             from public and university libraries and, above all, from the vendors that catalogue
-            books for school and public libraries as they sell them — the trace, in the catalogue, of
-            translated manga reaching American shelves.
+            books for school and public libraries as they sell them. That is translated manga reaching
+            American shelves, seen from the catalogue.
           </p>
         </div>
         <div className="mt-5">
@@ -545,9 +545,8 @@ export default async function OpenDataPage() {
             gather a series&rsquo; volumes.
           </p>
           <p>
-            One record was left out of the count. Naoko Takeuchi&rsquo;s was made in 1988 for a
-            namesake — the author of a 1983 handbook on blood-transfusion testing, which the record
-            still cites — and the creator of <em>Sailor Moon</em> was added to it later, so its date
+            One record was left out of the count. Naoko Takeuchi&rsquo;s was made in 1988 for a namesake, the author of a 1983 handbook on blood-transfusion
+            testing, which the record still cites, and the creator of <em>Sailor Moon</em> was added to it later, so its date
             is not hers. The dates are read from the records&rsquo; own histories; snapshot taken{' '}
             {LOC_DATES_RETRIEVED} by <code>scripts/import-loc-dates.ts</code>.
           </p>
@@ -559,7 +558,7 @@ export default async function OpenDataPage() {
         <p>
           The Smithsonian, a U.S. federal trust, publishes millions of collection records and
           images under CC0. Catzye uses one corner of it: {objects.length} Edo-period Japanese
-          pictures from two of its museums — {objects.length - prints} paintings in the Freer
+          pictures from two of its museums: {objects.length - prints} paintings in the Freer
           Gallery of Art, part of the National Museum of Asian Art, and {prints} woodblock prints
           at Cooper Hewitt, Smithsonian Design Museum. The selection is everything either museum
           tags as ukiyo-e, plus the work of the artists our notes discuss. They are shown in <Link href="/collections">Collections</Link>, in{' '}
@@ -568,31 +567,31 @@ export default async function OpenDataPage() {
         </p>
         <p>
           The records were read from the Smithsonian&rsquo;s bulk release rather than its search
-          API, which needs a key. Titles, dates, media and the museums&rsquo; own texts — the
-          Freer&rsquo;s wall labels, Cooper Hewitt&rsquo;s catalogue descriptions — are copied as
+          API, which needs a key. Titles, dates, media and the museums&rsquo; own texts (the Freer&rsquo;s wall labels, Cooper
+          Hewitt&rsquo;s catalogue descriptions) are copied as
           published; images load from the Smithsonian&rsquo;s own image service and are not
           stored here. Snapshot taken {COLLECTION_RETRIEVED} by{' '}
           <code>scripts/import-smithsonian-collection.ts</code>.
         </p>
         <p>
           The same release carries the catalogue of the Smithsonian Libraries. From it we took{' '}
-          {books.length} records one by one — every record that mentions manga was read, because the
-          word alone also finds manganese and the Manga region of Niger: {printedBooks} picture
+          {books.length} records one by one. Every record that mentions manga was read, because the
+          word alone also finds manganese and the Manga region of Niger. We kept {printedBooks} picture
           books printed under the title <em>manga</em> in the Edo and Meiji periods, and the
           histories and exhibition catalogues of the medium; and, from a search of the
-          Smithsonian&rsquo;s API for each of our creators by name, books by or about a single
-          creator — those whose record gives the creator as author or subject, with namesakes (a
+          Smithsonian&rsquo;s API for each of our creators by name, books by or about a single creator, meaning
+          those whose record gives the creator as author or subject, with namesakes (a
           painter, an architecture critic, a paleontologist) left out. They are listed on{' '}
           <Link href="/collections/books">Manga on the shelves</Link>. A record that names one of
           our creators, as author or subject, in the form the Library of Congress gives that
-          creator&rsquo;s name is linked from the creator&rsquo;s page — {booksWithCreators} of
+          creator&rsquo;s name is linked from the creator&rsquo;s page; {booksWithCreators} of
           them do. Two whose own title names a series are shown on that series&rsquo; page too:
           the catalogue of a Tezuka exhibition on <Link href="/wiki/series/buddha">Buddha</Link>, and
           Susan J. Napier&rsquo;s <em>Anime from Akira to Princess Mononoke</em> on{' '}
           <Link href="/wiki/series/akira">Akira</Link>; and a book whose title uses one of our
-          glossary words — <Link href="/glossary/shojo">sh&#333;jo</Link>,{' '}
+          glossary words (<Link href="/glossary/shojo">sh&#333;jo</Link>,{' '}
           <Link href="/glossary/yokai">y&#333;kai</Link>,{' '}
-          <Link href="/glossary/mangaka">mangaka</Link> — is listed under that word. Titles are ours to tidy; everything else is
+          <Link href="/glossary/mangaka">mangaka</Link>) is listed under that word. Titles are ours to tidy; everything else is
           as catalogued. Snapshot taken{' '}
           {LIBRARY_RETRIEVED} by <code>scripts/import-smithsonian-library.ts</code>.
         </p>
@@ -610,8 +609,8 @@ export default async function OpenDataPage() {
         <p>
           The Endowment publishes a record of every grant it has made since 1965. We read every
           one whose title or description mentions manga, anime, Tezuka, Japanese comics or
-          animation, Hokusai, ukiyo-e or woodblock prints — and, later, Japanese ghosts, film,
-          theater and popular culture — and kept the {grants.length} that bear on
+          animation, Hokusai, ukiyo-e or woodblock prints, and later Japanese ghosts,
+          film, theater and popular culture. We kept the {grants.length} that bear on
           a page here; museum storage and conservation surveys were left out. Federal money for
           manga itself is recent and small: {tezukaTotal} for a documentary on Osamu Tezuka, in
           two grants, and before that one fellowship, in {napierYear}, for a book on anime fans.
@@ -621,7 +620,7 @@ export default async function OpenDataPage() {
         <ul>
           {grants.map((g) => (
             <li key={g.number}>
-              {g.year} — <em>{g.title}</em>, {g.institution} ({dollarsFmt(g.amount)}; {g.number})
+              {g.year}: <em>{g.title}</em>, {g.institution} ({dollarsFmt(g.amount)}; {g.number})
             </li>
           ))}
         </ul>
@@ -645,7 +644,7 @@ export default async function OpenDataPage() {
           sends readers to their library, and on the glossary entry{' '}
           <Link href="/glossary/manga">manga</Link>. Searches for comics, graphic novels, Japanese
           art and woodblock prints found awards about comics in general, Iroquois art and modern
-          printmaking — none tied to a page here, so none is shown. Snapshot taken{' '}
+          printmaking. None is tied to a page here, so none is shown. Snapshot taken{' '}
           {IMLS_RETRIEVED} by <code>scripts/import-imls-grants.ts</code> from the{' '}
           <a href={IMLS_DATASET_URL} rel="noopener">
             Institute&rsquo;s award records
@@ -660,8 +659,8 @@ export default async function OpenDataPage() {
           Hokusai, ukiyo-e, Tezuka and a few titles, and read every award whose description uses
           one of those as a word. Its records start in 2008, so we searched the National Science
           Foundation&rsquo;s own award database too, which added Ian Condry&rsquo;s 2006 fieldwork
-          grant, &ldquo;Global Anime.&rdquo; Most results do not mean comics — the &ldquo;MaNGA&rdquo; galaxy survey,
-          manganese, a Colorado mountain pass — and {federal.length} do: {dollarsFmt(federalTotal)}{' '}
+          grant, &ldquo;Global Anime.&rdquo; Most results do not mean comics (the &ldquo;MaNGA&rdquo; galaxy
+          survey, manganese, a Colorado mountain pass), and {federal.length} do: {dollarsFmt(federalTotal)}{' '}
           from {federalAgencies} agencies, {Math.min(...federalYears)} to {Math.max(...federalYears)}. The search is not exhaustive: it
           missed the Endowment&rsquo;s $600,000 grant for the Tezuka documentary, whose record
           we found by its number, so there may be others.
@@ -669,7 +668,7 @@ export default async function OpenDataPage() {
         <ul>
           {federal.map((a) => (
             <li key={a.id}>
-              {a.date.slice(0, 4)} — {a.summary} · {a.recipient}, from the {a.agency.replace(/ \(.*\)$/, '')} (
+              {a.date.slice(0, 4)}: {a.summary} · {a.recipient}, from the {a.agency.replace(/ \(.*\)$/, '')} (
               {dollarsFmt(a.amount)}; <a href={a.url} rel="noopener">{a.piid}</a>)
             </li>
           ))}
@@ -682,9 +681,9 @@ export default async function OpenDataPage() {
           own pages by <code>scripts/import-nasa-manga.ts</code>, which checks every fact we state
           against the words on those pages. Nothing ties that comic to the purchase, and we do not
           suggest it. Of the other awards, the Tezuka documentary and the Queens
-          College study appear on their pages through their own agencies&rsquo; data. The rest —
-          a Navy contract recorded only as &ldquo;Manga project,&rdquo; State Department money for
-          a manga contest in Okinawa, and three arts grants — touch no page here. Snapshot taken{' '}
+          College study appear on their pages through their own agencies&rsquo; data. The rest
+          (a Navy contract recorded only as &ldquo;Manga project,&rdquo; State Department money for
+          a manga contest in Okinawa, and three arts grants) touch no page here. Snapshot taken{' '}
           {FEDERAL_RETRIEVED} by <code>scripts/import-federal-awards.ts</code> from{' '}
           <a href={USASPENDING_URL} rel="noopener">
             USAspending.gov
@@ -699,7 +698,7 @@ export default async function OpenDataPage() {
           people already using a work filed a Notice of Intent to Enforce, and the Copyright
           Office printed the lists in the Federal Register, owner by owner. We searched those
           lists for the title of every series here and for Japanese studios and publishers. Tezuka
-          Productions filed for <em>Tetsuwan atom</em> (1952–1968) — the years of the manga — and
+          Productions filed for <em>Tetsuwan atom</em> (1952–1968), the years of the manga, and
           <em> Janguru taitei</em>; Mushi Productions, separately, for their 1960s television
           series; Toei Animation for {uraa.find((n) => n.owner.startsWith('Toei'))?.titles.length}{' '}
           <em>Dragon Ball</em> titles; Toho and its partners for films of <em>Phoenix</em>,{' '}
@@ -717,7 +716,7 @@ export default async function OpenDataPage() {
           ERIC, the Department of Education&rsquo;s index of education research, holds 29 records
           with &ldquo;manga&rdquo; in the title and 26 more for anime, otaku, cosplay, scanlation
           and &ldquo;Japanese comics.&rdquo; We read every abstract and placed {ericPlaced}{' '}
-          studies beside the guides they bear on — an eye-tracking study of manga reading on{' '}
+          studies beside the guides they bear on: an eye-tracking study of manga reading on{' '}
           <Link href="/learn/how-to-read-manga-right-to-left">reading right to left</Link>, studies
           of teaching chemistry, biochemistry and history with manga on{' '}
           <Link href="/glossary/educational-manga">educational manga</Link>, and surveys of how
@@ -734,11 +733,11 @@ export default async function OpenDataPage() {
 
         <h2 id="copyright-records">Copyright registrations</h2>
         <p>
-          The Copyright Office&rsquo;s public records hold registrations and recorded documents —
-          transfers, licences — for works American and foreign. Manga published abroad need not be registered to be protected, so most
+          The Copyright Office&rsquo;s public records hold registrations and recorded documents (transfers,
+          licences) for works American and foreign. Manga published abroad need not be registered to be protected, so most
           volumes never are, and what is there is what a rights holder chose to file. We searched
-          creators&rsquo; names and series titles, read the results — a name search for one
-          creator returns a paper on bacteriorhodopsin — and placed {copyright.length} records on{' '}
+          creators&rsquo; names and series titles, read the results (a name search for one creator
+          returns a paper on bacteriorhodopsin), and placed {copyright.length} records on{' '}
           {copyrightSeries} series pages. Among them: the 1980 <em>Gen of Hiroshima</em>, claimed
           by <Link href="/wiki/series/barefoot-gen">Barefoot Gen</Link>&rsquo;s creator and Project
           Gen; <Link href="/wiki/series/akira">Akira</Link> under a single serial number from 1988;
@@ -753,15 +752,15 @@ export default async function OpenDataPage() {
         <p>
           The Congressional Record, published on GovInfo, prints the debates of both houses. We
           searched it for &ldquo;manga&rdquo; and &ldquo;anime&rdquo; and read every hit. The manga
-          hits are other words — La Manga, a place in New Mexico land bills; a surname; a Chamorro
-          word — and most anime hits are tributes that mention a constituent&rsquo;s hobby or a
+          hits are other words: La Manga, a place in New Mexico land bills; a surname; a Chamorro word.
+          Most anime hits are tributes that mention a constituent&rsquo;s hobby or a
           school&rsquo;s anime club. One names a series: the
           House&rsquo;s debate of 17 November 2021 on censuring Representative Paul Gosar, in which a
           letter entered into the Record describes a video edited from the opening credits of{' '}
           <Link href="/wiki/series/attack-on-titan">Attack on Titan</Link>. We then searched for
-          every distinctive series title. Nearly all hits are other things — Motorola&rsquo;s
-          DragonBall microprocessor, a San Jose gala called the Dragon Ball, the everyday a slam dunk — but a 2006ldquo;slam dunka slam dunk — but a 2006rdquo; — but a 2006
-          Senate tribute to a school in Mora, Minnesota, lists a{' '}
+          every distinctive series title. Nearly all hits are other things: Motorola&rsquo;s
+          DragonBall microprocessor, a San Jose gala called the Dragon Ball, the everyday &ldquo;slam dunk&rdquo;.
+          But a 2006 Senate tribute to a school in Mora, Minnesota, lists a{' '}
           <Link href="/wiki/series/yu-gi-oh">Yu-Gi-Oh</Link> card club among its after-school
           programs. Each appears on its series page with the Record&rsquo;s words, which the script
           checks against the text. Snapshot taken{' '}
@@ -772,7 +771,7 @@ export default async function OpenDataPage() {
         <p>
           GovInfo also publishes the printed transcripts of congressional hearings. We searched them
           for every series title distinctive enough to search and read every hit; nearly all are
-          other things — the phrase &ldquo;slam dunk&rdquo;, the word &ldquo;berserk&rdquo;. Two name
+          other things: the phrase &ldquo;slam dunk&rdquo;, the word &ldquo;berserk&rdquo;. Two name
           a series. In a 2003 House hearing on the youth anti-drug media campaign, a member asked how
           long research on what children think stays current, by way of a seven-year-old at home who
           had moved from Pok&eacute;mon to <Link href="/wiki/series/yu-gi-oh">Yu-Gi-Oh</Link>. In a
@@ -788,7 +787,7 @@ export default async function OpenDataPage() {
         <p>
           The Consumer Product Safety Commission publishes every recall it has announced since
           1990 through a keyless API. We searched all of them for every series&rsquo; English and
-          romanized titles. Nearly every hit is something else of the same name — bleach the
+          romanized titles. Nearly every hit is something else of the same name: bleach the
           cleaner, monster trucks, a &ldquo;Kingdom&rdquo; bicycle chain. Two name our series: Team
           Work Trading of Los Angeles recalled children&rsquo;s metal pendants for high levels of
           lead in September 2009, naming symbols from{' '}
@@ -807,7 +806,7 @@ export default async function OpenDataPage() {
           the Library of Congress divides the money among the copyright owners; its orders are
           published in the Federal Register. We ran the Federal Register&rsquo;s full-text search for
           every series title and for anime and manga publishers and licensors. Most hits are other
-          things of the same name — a shrimping vessel called Vagabond, flood-elevation tables, the
+          things of the same name: a shrimping vessel called Vagabond, flood-elevation tables, the
           macaque of the &ldquo;monkey selfie&rdquo; case. Two orders discuss{' '}
           <Link href="/wiki/series/dragon-ball">Dragon Ball</Link>: a 2001 order of the Librarian of
           Congress on the 1997 royalties, which recounts who held the syndication rights to Dragon
@@ -825,9 +824,9 @@ export default async function OpenDataPage() {
           showing them is in the national interest, and has published the determination in the
           Federal Register. We searched the State Department&rsquo;s notices for manga, anime,
           ukiyo-e and the painters our collection groups name. Four name such an exhibition: three
-          of Hokusai — at the Smithsonian&rsquo;s Sackler Gallery in 2006, and, in notices of 2023
-          and 2025, from the British Museum at the Bowers Museum and at the Cleve Carney Museum of
-          Art — shown with{' '}
+          of Hokusai (at the Smithsonian&rsquo;s Sackler Gallery in 2006, and, in notices of 2023
+          and 2025, from the British Museum at the Bowers Museum and at the Cleve Carney Museum of Art),
+          shown with{' '}
           <Link href="/collections/hokusai">his pictures</Link>, and <em>Inventing Utamaro</em> at
           the Sackler in 2017, shown with{' '}
           <Link href="/collections/actors-and-beauties">the actors and beauties</Link>. The script
@@ -839,8 +838,8 @@ export default async function OpenDataPage() {
         <h2 id="court-records">In the federal courts</h2>
         <p>
           GovInfo, the Government Publishing Office&rsquo;s library, publishes opinions and orders
-          from the federal courts. Searching case titles for manga and anime publishers returns 29
-          records — patent suits against streaming services, a dispute with a former law firm, and{' '}
+          from the federal courts. Searching case titles for manga and anime publishers returns 29 records: patent
+          suits against streaming services, a dispute with a former law firm, and{' '}
           {courts.length} orders on Shueisha&rsquo;s requests for evidence in the Northern District
           of California: two citing the statute that lets parties to foreign proceedings seek
           evidence here, one authorizing &ldquo;foreign discovery,&rdquo; and one on a DMCA subpoena
@@ -855,7 +854,7 @@ export default async function OpenDataPage() {
         <h2 id="medical-research">Medical and scientific research</h2>
         <p>
           PubMed, the National Library of Medicine&rsquo;s index, holds 51 records with
-          &ldquo;manga&rdquo; in the title. Most are not about comics — Changa Manga Forest in
+          &ldquo;manga&rdquo; in the title. Most are not about comics: Changa Manga Forest in
           Pakistan, La Manga del Mar Menor, the &ldquo;Manga report&rdquo; on chiropractic. We
           read the rest, and later searches for anime, Pokémon, otaku and cosplay, for glossary terms, and
           for the cognitive study of comics, and placed{' '}
@@ -875,7 +874,7 @@ export default async function OpenDataPage() {
         <h2 id="seattle-checkouts">Borrowed from the Seattle Public Library</h2>
         <p>
           The City of Seattle publishes how often every title in its public library was checked
-          out, month by month, since April 2005 — the library&rsquo;s own books and discs, and the
+          out, month by month, since April 2005. That covers the library&rsquo;s own books and discs, and the
           e-books and audiobooks it lends through its digital vendors. We counted, for each series,
           the books and e-books whose title names the series and whose creator is one of its
           creators: the catalogue gives creators in their Library of Congress form, which we
@@ -909,7 +908,7 @@ export default async function OpenDataPage() {
           <Link href="/glossary/kodansha-manga-award">Kodansha</Link>,{' '}
           <Link href="/glossary/shogakukan-manga-award">Shogakukan</Link> and{' '}
           <Link href="/glossary/tezuka-osamu-cultural-prize">Tezuka</Link> prizes, which in turn
-          list the winners — series and creators — we have pages for. Wikidata&rsquo;s coverage is partial, and the pages
+          list the winners, series and creators, we have pages for. Wikidata&rsquo;s coverage is partial, and the pages
           say so. Snapshot taken {WIKIDATA_AWARDS_RETRIEVED} by{' '}
           <code>scripts/import-wikidata-awards.ts</code>.
         </p>

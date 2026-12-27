@@ -70,7 +70,10 @@ export default function GuidesPage() {
         Guides
       </h1>
       <p className="text-lg leading-relaxed text-ink-2 dark:text-parchment/80 mb-10 max-w-2xl">
-        In-depth guides to manga, anime, and Japanese pop culture.
+        Longer introductions, for when a glossary entry is not enough. The first group is practical:
+        where to begin, what to read or watch, and how to approach one very long series. The section
+        guides take a subject each, such as the history of anime, the business behind it, Korean
+        webtoons or the big conventions, and go through it in order.
       </p>
 
 

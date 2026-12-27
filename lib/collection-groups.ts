@@ -29,10 +29,10 @@ export const COLLECTION_GROUPS: CollectionGroup[] = [
     slug: 'hokusai',
     title: 'Katsushika Hokusai',
     summary:
-      'Paintings and prints by the artist whose fifteen-volume Hokusai Manga put the word manga into print — from the largest group of his paintings outside Japan.',
+      'Paintings and prints by the artist whose fifteen-volume Hokusai Manga put the word manga into print, from one of the largest groups of his paintings outside Japan.',
     intro: `<p>Katsushika Hokusai (1760–1849) is the reason the word <em>manga</em> turns up in every history of the medium. His <em>Hokusai Manga</em>, a set of sketchbooks published in fifteen volumes from 1814 (the last appeared after his death), filled page after page with people, animals, gods, waves and faces caught mid-expression. "Manga" there meant something like random or whimsical sketches, not comics.</p>
-<p>Charles Lang Freer bought Hokusai paintings in quantity around 1900, and the gallery he gave to the Smithsonian holds one of the largest groups of them anywhere outside Japan. Freer's gift bars the collection from being lent, so these are pictures you can only see in Washington — or here, through the Smithsonian's open-access images. Alongside them are a few of his woodblock prints from Cooper Hewitt, the Smithsonian's design museum: landscapes from the series that made his name with a mass public, printed and sold the way the <em>Hokusai Manga</em> itself was.</p>
-<p>What a manga reader will notice is the economy of the line: a figure stated in a few strokes, movement shown by the pose rather than described. It is tempting to call that manga's ancestry. It is better described as a shared interest in the same problem — how much a drawing can leave out and still read at a glance.</p>`,
+<p>Charles Lang Freer bought Hokusai paintings in quantity around 1900, and the gallery he gave to the Smithsonian holds one of the largest groups of them anywhere outside Japan. Freer's gift bars the collection from being lent, so these are pictures you can only see in Washington, or here, through the Smithsonian's open-access images. Alongside them are a few of his woodblock prints from Cooper Hewitt, the Smithsonian's design museum: landscapes from the series that made his name with a mass public, printed and sold the way the <em>Hokusai Manga</em> itself was.</p>
+<p>What a manga reader will notice is the economy of the line: a figure stated in a few strokes, movement shown by the pose rather than described. It is tempting to call that manga's ancestry. It is better described as a shared interest in one question: how much can a drawing leave out and still be read at a glance?</p>`,
     artists: /Hokusai/,
     related: {
       learn: ['a-short-history-of-manga', 'how-to-read-classic-manga'],
@@ -46,7 +46,7 @@ export const COLLECTION_GROUPS: CollectionGroup[] = [
     summary:
       'Hishikawa Moronobu, the Torii, Okumura and Kaigetsudō painters: the seventeenth- and early eighteenth-century artists who made ukiyo-e a trade.',
     intro: `<p><em>Ukiyo-e</em>, pictures of the floating world, began as paintings and book illustrations of Edo's pleasure quarters and theatres in the later seventeenth century. Hishikawa Moronobu (d. 1694) is usually named as the painter who turned it into a recognisable school, and much of his output was for printed books, where text and picture shared the page.</p>
-<p>The painters filed here — Moronobu's followers, the Torii and Okumura masters, the Kaigetsudō and Miyagawa studios — worked when one picture often stood for a whole story the viewer already knew: a scene from a play, a famous courtesan, a poem. That habit of drawing for an audience that fills in the narrative is something manga readers still practise every week.</p>`,
+<p>The painters filed here (Moronobu's followers, the Torii and Okumura masters, the Kaigetsudō and Miyagawa studios) worked when one picture often stood for a whole story the viewer already knew: a scene from a play, a famous courtesan, a poem. That habit of drawing for an audience that fills in the narrative is something manga readers still practise every week.</p>`,
     artists: /Hishikawa Mor|Furuyama|Torii|Okumura|Miyagawa|Kaigetsudo|Kawamata|Ishikawa Toyonobu|Tamura Suio|Matabei|Nishikawa Sukenobu/,
     related: {
       learn: ['a-short-history-of-manga'],
@@ -58,7 +58,7 @@ export const COLLECTION_GROUPS: CollectionGroup[] = [
     slug: 'picture-book-makers',
     title: 'The picture-book makers',
     summary:
-      'Kitao Shigemasa, Kitao Masanobu, Kitao Masayoshi and Toriyama Sekien — the illustrators of comic picture books and yokai catalogues.',
+      'Kitao Shigemasa, Kitao Masanobu, Kitao Masayoshi and Toriyama Sekien, the illustrators of comic picture books and yokai catalogues.',
     intro: `<p>Late eighteenth-century Edo read <em>kibyōshi</em>, "yellow covers": short comic books in which pictures and text share every page, often satirical, often about the city itself. The Kitao studio illustrated a great many of them. Kitao Masanobu was the pen name under which Santō Kyōden drew; as Kyōden he also wrote, so one person made both the words and the pictures, as a mangaka does. His fellow pupil Kitao Masayoshi, later called Kuwagata Keisai, published books of quick abbreviated drawing that are often cited as a model for Hokusai's sketchbooks.</p>
 <p>Toriyama Sekien belongs here for a different reason. His illustrated catalogues of yokai, from 1776 on, gave many of Japan's spirits the faces they still have, and Shigeru Mizuki drew on them when he redrew the yokai for <em>GeGeGe no Kitarō</em> and his own encyclopaedias.</p>
 <p>The Freer holds paintings by these artists rather than their books, but the hands are the same.</p>`,
@@ -75,7 +75,7 @@ export const COLLECTION_GROUPS: CollectionGroup[] = [
     summary:
       'Katsukawa Shunshō, the Utagawa school, Utamaro and Eishi: actors and beauties drawn so the audience would know exactly who they were.',
     intro: `<p>Katsukawa Shunshō (1726–1792) made his name with actor prints in which a kabuki star could be recognised by his face, not just by his costume and crest. A young Hokusai trained in his studio under the name Shunrō. The Utagawa school, founded by Toyoharu and carried on by Toyokuni and Hiroshige, came to dominate the print market in the nineteenth century.</p>
-<p>Their problem is one every character designer knows: a face has to be recognisable across hundreds of pictures, by different hands, at any size. The answer was a stock of stylised features that an audience learned to read — a vocabulary closer to manga's eyes and hair than to a portrait.</p>`,
+<p>Their problem is one every character designer knows: a face has to be recognisable across hundreds of pictures, by different hands, at any size. The answer was a stock of stylised features that an audience learned to read, a vocabulary closer to manga's eyes and hair than to a portrait.</p>`,
     artists: /Katsukawa|Utagawa|Kuniyuki|Utamaro|Eishi|Gessai|Gakutei|Hokuga|Hishikawa Sori/,
     related: {
       learn: ['a-short-history-of-manga'],
@@ -87,9 +87,9 @@ export const COLLECTION_GROUPS: CollectionGroup[] = [
     slug: 'hanabusa-itcho',
     title: 'Hanabusa Itchō and comic painting',
     summary:
-      'Hanabusa Itchō, a Kanō-trained painter who left the school for humorous scenes of everyday Edo life — and was exiled for his satire.',
+      'Hanabusa Itchō, a Kanō-trained painter who left the school for humorous scenes of everyday Edo life and was exiled for his satire.',
     intro: `<p>Hanabusa Itchō (1652–1724) trained in the Kanō school, the official painters of the shogunate, and then spent his career painting what the Kanō did not: street performers, festivals, travellers, people being ridiculous. He was banished to the island of Miyakejima for about a decade, an exile usually connected with his satire, and kept painting there.</p>
-<p>A volume of his sketches, published long after his death, became one of the picture books later artists learned from. Comic observation of ordinary people, drawn for the pleasure of recognising them, is the oldest root of the gag manga.</p>`,
+<p>A volume of his sketches, published long after his death, became one of the picture books later artists learned from. Comic observation of ordinary people, drawn for the pleasure of recognising them, is something the gag manga still does.</p>`,
     artists: /Itcho/,
     related: {
       learn: ['a-short-history-of-manga'],

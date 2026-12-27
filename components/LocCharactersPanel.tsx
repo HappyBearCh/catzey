@@ -35,7 +35,7 @@ export function LocCharactersPanel({ characters, className = '' }: { characters:
       <p className="mt-3 text-xs text-ink-muted dark:text-parchment/55 leading-relaxed">
         The Library keeps a heading for a fictional character the way it does for a person, so
         that every book about them files in one place. The badge is the shelf the name reaches
-        here — the same in either order, since only the letters count.
+        here. It is the same in either order, since only the letters count.
       </p>
     </section>
   );

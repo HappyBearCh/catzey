@@ -25,7 +25,7 @@ const TOPICS: TopicInfo[] = [
     name: 'One Piece',
     aliases: ['onepiece'],
     intro:
-      'One Piece is Eiichiro Oda’s record-breaking pirate epic, serialized in Weekly Shōnen Jump since 1997 and the best-selling manga of all time. Its Final Saga, the last stretch of the story, began in July 2022.',
+      'One Piece is Eiichiro Oda’s pirate story, running in Weekly Shōnen Jump since 1997 and the best-selling manga there has been. Monkey D. Luffy, whose body stretches like rubber, is looking for a treasure and a crew. Its Final Saga began in July 2022.',
     facts: [
       { label: 'Creator', value: 'Eiichiro Oda' },
       { label: 'Magazine', value: 'Weekly Shōnen Jump' },
@@ -37,7 +37,7 @@ const TOPICS: TopicInfo[] = [
     name: 'Jujutsu Kaisen',
     aliases: ['jjk'],
     intro:
-      'Jujutsu Kaisen is Gege Akutami’s dark supernatural action series about sorcerers who battle Cursed Spirits. One of the defining Shōnen Jump hits of its generation, it spans a hit manga (now concluded), a chart-topping anime by MAPPA, and a blockbuster prequel film.',
+      'Jujutsu Kaisen, by Gege Akutami, ran in Weekly Shōnen Jump from 2018 to 2024. A schoolboy swallows a cursed finger, finds a very old and very unpleasant sorcerer living inside him, and is sent to a school for people who fight curses. MAPPA makes the anime.',
     facts: [
       { label: 'Creator', value: 'Gege Akutami' },
       { label: 'Magazine', value: 'Weekly Shōnen Jump' },
@@ -48,19 +48,19 @@ const TOPICS: TopicInfo[] = [
   {
     name: 'Chainsaw Man',
     intro:
-      'Chainsaw Man is Tatsuki Fujimoto’s chaotic, genre-bending series about Denji, a young man who merges with his devil dog to become the Chainsaw Man. Known for its brutal action and emotional whiplash, it ran in Weekly Shōnen Jump and then, for its second part, on Shōnen Jump+, ending in March 2026. MAPPA produced the anime.',
+      'Chainsaw Man is Tatsuki Fujimoto’s series about Denji, a boy with debts, no schooling and a small devil dog, who becomes something with chainsaws for arms. The first part ran in Weekly Shōnen Jump and the second on Shōnen Jump+, ending in March 2026. MAPPA made the anime.',
     facts: [
       { label: 'Creator', value: 'Tatsuki Fujimoto' },
       { label: 'Magazine', value: 'Shōnen Jump+' },
       { label: 'Anime studio', value: 'MAPPA' },
-      { label: 'Demographic', value: 'Shōnen / Seinen' },
+      { label: 'Demographic', value: 'Shōnen' },
     ],
   },
   {
     name: 'Demon Slayer',
     aliases: ['kimetsu no yaiba', 'demon slayer: kimetsu no yaiba'],
     intro:
-      'Demon Slayer: Kimetsu no Yaiba is Koyoharu Gotouge’s smash-hit series about Tanjiro Kamado’s quest to cure his sister and avenge his family. Its ufotable anime adaptation became a global phenomenon, and its film shattered box-office records in Japan.',
+      'Demon Slayer: Kimetsu no Yaiba, by Koyoharu Gotouge, ran in Weekly Shōnen Jump from 2016 to 2020. Tanjirō Kamado comes home to find his family killed and his sister turned into a demon, and takes up a sword to find a cure for her. The anime is by ufotable.',
     facts: [
       { label: 'Creator', value: 'Koyoharu Gotouge' },
       { label: 'Magazine', value: 'Weekly Shōnen Jump' },
@@ -72,7 +72,7 @@ const TOPICS: TopicInfo[] = [
     name: 'My Hero Academia',
     aliases: ['boku no hero academia', 'mha'],
     intro:
-      'My Hero Academia is Kohei Horikoshi’s superhero series set in a world where most people have powers called Quirks. Following Izuku Midoriya’s rise from powerless boy to hero-in-training, it grew into one of Jump’s biggest modern franchises across manga, anime, and film.',
+      'My Hero Academia, by Kōhei Horikoshi, ran in Weekly Shōnen Jump from 2014 to 2024. Nearly everybody in its world is born with a superpower. Izuku Midoriya is not, but he is given one by the hero he most admires, and has to go to school to learn how to use it.',
     facts: [
       { label: 'Creator', value: 'Kohei Horikoshi' },
       { label: 'Magazine', value: 'Weekly Shōnen Jump' },
@@ -84,7 +84,7 @@ const TOPICS: TopicInfo[] = [
     name: 'Frieren',
     aliases: ['frieren: beyond journey\'s end', 'sousou no frieren'],
     intro:
-      'Frieren: Beyond Journey’s End is Kanehito Yamada and Tsukasa Abe’s quietly profound fantasy about an elven mage reflecting on mortality after her hero’s party disbands. Its award-winning Madhouse anime brought a new wave of readers to this meditative, critically adored series.',
+      'Frieren: Beyond Journey’s End, written by Kanehito Yamada and drawn by Tsukasa Abe, begins where other fantasies stop. The demon king is dead and the party goes home. The elf Frieren will outlive them all by centuries, and only at a friend’s funeral does it strike her how little she knew him. Madhouse made the anime.',
     facts: [
       { label: 'Creators', value: 'Kanehito Yamada, Tsukasa Abe' },
       { label: 'Magazine', value: 'Weekly Shōnen Sunday' },
@@ -96,7 +96,7 @@ const TOPICS: TopicInfo[] = [
     name: 'Spy × Family',
     aliases: ['spy family', 'spy x family'],
     intro:
-      'Spy × Family is Tatsuya Endo’s comedy-thriller about a spy, an assassin, and a telepath who form a fake family — each hiding their true identity from the others. A breakout Shōnen Jump+ hit, it blends espionage, action, and warm domestic comedy.',
+      'Spy × Family is Tatsuya Endo’s comedy about a spy who needs a wife and child for a mission. The wife is an assassin and the child can read minds. Only the child knows all of this, and she thinks it is wonderful. It has run on Shōnen Jump+ since 2019.',
     facts: [
       { label: 'Creator', value: 'Tatsuya Endo' },
       { label: 'Magazine', value: 'Shōnen Jump+' },
@@ -107,7 +107,7 @@ const TOPICS: TopicInfo[] = [
   {
     name: 'Blue Lock',
     intro:
-      'Blue Lock is Muneyuki Kaneshiro and Yusuke Nomura’s high-intensity soccer series that reframes the sport as a ruthless competition to forge Japan’s ultimate striker. Its aggressive art and psychological edge made it one of the biggest sports manga of the decade.',
+      'Blue Lock, written by Muneyuki Kaneshiro and drawn by Yusuke Nomura, shuts three hundred young forwards in a training centre to find out which of them is selfish enough to be the best striker in the world. It has run in Weekly Shōnen Magazine since 2018.',
     facts: [
       { label: 'Creators', value: 'Muneyuki Kaneshiro, Yusuke Nomura' },
       { label: 'Magazine', value: 'Weekly Shōnen Magazine' },
@@ -124,7 +124,9 @@ for (const t of TOPICS) {
 }
 
 export function getTopicInfo(entity: string): TopicInfo | undefined {
-  return TOPIC_LOOKUP.get(entity.trim().toLowerCase());
+  const key = entity.trim().toLowerCase();
+  // Also accept a URL slug: "blue-lock" for "Blue Lock".
+  return TOPIC_LOOKUP.get(key) ?? TOPIC_LOOKUP.get(key.replace(/-/g, " "));
 }
 
 /** Every curated hub. Each is prerendered whatever its essay count. */

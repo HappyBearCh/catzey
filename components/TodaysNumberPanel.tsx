@@ -59,7 +59,7 @@ export function TodaysNumberPanel({ matches }: Props) {
         <div className="flex-1 px-5 py-4 min-w-0">
           {today && profile ? (
             <p className="text-sm text-gray-200 leading-relaxed">
-              The day vibrates to the <strong className="text-white">{today.number}</strong> — the
+              The number of the day is <strong className="text-white">{today.number}</strong>, the
               energy of {profile.vibration}.
             </p>
           ) : (

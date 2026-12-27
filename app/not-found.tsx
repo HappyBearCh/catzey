@@ -42,7 +42,7 @@ export default function NotFound() {
       </p>
       <p className="text-ink-2 dark:text-parchment/70 mb-8 max-w-md mx-auto leading-relaxed">
         The page you were looking for does not exist or has moved. For what it is worth, 404
-        reduces to {STATUS_VALUE} — {getGroup(STATUS_VALUE).tagline} — which is a fair description
+        reduces to {STATUS_VALUE}: {getGroup(STATUS_VALUE).tagline}. That is a fair description
         of a missing page: something was counted, and it came up short. Try searching, or take one
         of the shelves below.
       </p>

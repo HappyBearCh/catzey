@@ -17,14 +17,14 @@ export const metadata: Metadata = {
   // The root layout appends "| Catzye"; spelling the brand out here too gave
   // the tab "Essay Series — Catzye | Catzye".
   title: 'Essay Series',
-  description: 'In-depth essay series on manga history, culture, and society — from the origins of the medium to its most provocative modern works.',
+  description: 'In-depth essay series on manga history, culture and society, from the origins of the medium to its most provocative modern works.',
   alternates: { canonical: `${BASE}/series` },
   openGraph: {
     siteName: 'Catzye',
     locale: 'en_US',
     type: 'website',
     title: 'Essay Series | Catzye',
-    description: 'In-depth essay series on manga history, culture, and society — from the origins of the medium to its most provocative modern works.',
+    description: 'In-depth essay series on manga history, culture and society, from the origins of the medium to its most provocative modern works.',
     url: `${BASE}/series`,
     images: [{ url: `/og?title=${encodeURIComponent('Essay Series')}`, width: 1200, height: 630 }],
   },
@@ -66,7 +66,7 @@ export default async function SeriesIndexPage() {
       <div className="mb-8">
         <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-2">Essay Series</h1>
         <p className="text-gray-500 text-sm max-w-xl">
-          Long-form explorations of manga history, culture, and society — one series, multiple deep dives.
+          Essays that belong together. Each sequence takes one subject, such as the numbers inside stories or what is lost in translation, and returns to it from a different work every time. They can be read in any order.
         </p>
       </div>
 

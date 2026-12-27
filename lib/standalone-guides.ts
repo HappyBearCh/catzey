@@ -16,186 +16,217 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     slug: 'how-to-start-reading-manga',
     publishedAt: '2026-06-11',
     title: 'How to Start Reading Manga: A Complete Beginner\'s Guide',
-    subtitle: 'Everything you need to know before picking up your first volume',
-    readingTime: 6,
+    subtitle: 'What to pick, how to turn the pages, and where to read without breaking the law',
+    readingTime: 3,
     body: `
-<p>Picking up manga for the first time can feel overwhelming. Walk into any manga section and you face hundreds of volumes, dozens of genres, and series that have been running for thirty years. This guide cuts through the noise and tells you exactly what to read first, where to read it, and how the medium works — so you spend less time researching and more time reading.</p>
+<p>Starting manga is easy, and choosing where to start is not. There are thousands of series, some of them a hundred volumes long, and everyone you ask will recommend their own favourite. This guide gives you enough to choose one book, read it comfortably and know what to look for next.</p>
 
-<h2>How to Read Manga: Direction and Panels</h2>
-<p>The first thing every new reader needs to know: manga reads <strong>right to left</strong>, top to bottom. The spine of a manga volume is on the right, and pages turn right to left. Panels within each page also flow from right to left and top to bottom. Most publishers note this at the back of translated volumes and some include a visual guide inside. It feels unnatural for about five pages, then becomes completely automatic. Within a few chapters you will not think about it at all.</p>
-<p>Within a single panel, dialogue balloons and narration boxes are also read right to left, top to bottom. If two characters are speaking, the balloon on the right belongs to the speaker who talks first. When panels are stacked vertically, read from top-right to bottom-left. This grammar is consistent across all manga and will feel natural very quickly.</p>
+<h2>Which way to read</h2>
+<p>Hold the book with the spine on your right and begin at what looks like the back. Read each page from the top right corner to the bottom left. The balloons inside a panel follow the same rule, so the one further to the right normally comes first. Most translated volumes carry a small diagram for people who open them at the wrong end.</p>
+<p>It feels odd for a few pages. After a chapter or two most readers stop noticing. If you do lose your way, look for the balloon that answers the one you have just read, and the order usually becomes clear. Korean webtoons are different: they run straight down the screen.</p>
 
-<h2>The Best Manga for Beginners</h2>
-<p>The right starting point depends on what you enjoy in other stories.</p>
+<h2>Choose by what you already like</h2>
+<p>Forget the lists of the greatest manga for the moment. Think of the last book or series you enjoyed, and start near it. All of these are complete unless marked.</p>
 <ul>
-  <li><strong>For action and adventure:</strong> <em>Demon Slayer</em> (Koyoharu Gotouge, 23 volumes, complete) is the most beginner-friendly entry point in modern manga — short enough to finish in a weekend of reading, visually spectacular, and emotionally direct. <em>My Hero Academia</em> is a longer alternative with excellent character work.</li>
-  <li><strong>For rich fantasy:</strong> <em>Fullmetal Alchemist</em> (Hiromu Arakawa, 27 volumes, complete) is widely considered the best-plotted manga ever made. It tells a complete, satisfying story with no filler, strong female characters, and themes that hold up for adult readers.</li>
-  <li><strong>For something quiet:</strong> <em>Yotsuba&amp;!</em> (Kiyohiko Azuma, ongoing) follows a cheerful five-year-old discovering the world. No fighting, no stakes — just warm, precise slice-of-life storytelling that has converted thousands of skeptics into manga readers.</li>
-  <li><strong>For romance:</strong> <em>Fruits Basket</em> (Natsuki Takaya, 23 volumes, complete) is the definitive shōjo entry point — emotionally intelligent, funny, and deeply satisfying.</li>
-  <li><strong>For horror or psychological drama:</strong> <em>Monster</em> (Naoki Urasawa, 18 volumes, complete) is a clinical thriller about a surgeon who saves a child who grows up to become a serial killer. It reads like a prestige television series.</li>
+<li><strong>Adventure with a real plot:</strong> <em>Fullmetal Alchemist</em>, 27 volumes. Two brothers try to undo a terrible mistake. The story knows where it is going and gets there.</li>
+<li><strong>Action, quickly:</strong> <em>Demon Slayer</em>, 23 volumes that read fast. It is simple and striking, and it is fairly bloody.</li>
+<li><strong>A thriller:</strong> <em>Monster</em>, 18 volumes. A surgeon saves a boy, and years later begins to find out whom he saved.</li>
+<li><strong>Romance and family:</strong> <em>Fruits Basket</em>, 23 volumes. It starts as a comedy about people who turn into animals and becomes something much more serious.</li>
+<li><strong>Something gentle:</strong> <em>Yotsuba&amp;!</em>, still appearing slowly. A small girl finds out about swings, cicadas and air conditioning.</li>
+<li><strong>One evening only:</strong> <em>Look Back</em>, a single volume about two girls who draw.</li>
 </ul>
 
-<h2>Where to Read Manga Legally</h2>
-<p>You have several good options, from free to subscription to physical:</p>
+<h2>Read two volumes before you judge</h2>
+<p>A first volume has a lot to do. It must introduce the people, explain the rules and catch the attention of a magazine’s readers, all in a hurry. Many good series settle down only in the second. If you are bored after two, stop. Nobody is keeping score, and there is plenty more.</p>
+<p>For the same reason, leave the very long series for later. Beginning with a hundred volumes makes reading feel like a debt.</p>
+
+<h2>What the labels mean</h2>
+<p>You will see four Japanese words on shop shelves: <em>shōnen</em>, <em>shōjo</em>, <em>seinen</em> and <em>josei</em>. They mean boys, girls, men and women, and they describe the magazine in which a story first ran. They are not a rule about who may read it, and they say less about the contents than you would expect. For that, look at the age rating and the first few pages.</p>
+
+<h2>Where to read legally</h2>
 <ul>
-  <li><strong>Manga Plus</strong> (mangaplus.shueisha.co.jp) — Shueisha's official free platform. Legal, updated weekly, and includes the first and last three chapters of most major Jump series. The best free legal option.</li>
-  <li><strong>Viz Manga / Shōnen Jump app</strong> — $2.99/month gives access to the complete digital library of Viz-licensed titles including One Piece, Naruto, and hundreds more. Excellent value.</li>
-  <li><strong>Crunchyroll Manga</strong> — Included with some Crunchyroll subscriptions. Strong selection of simulpub titles updated weekly.</li>
-  <li><strong>Physical volumes</strong> — Available at most bookshops and online. Paperback volumes typically cost $10–13 each. Many readers prefer physical for longer series.</li>
+<li><strong>Libraries.</strong> Many have a manga shelf, and many lend e-books as well. This is the cheapest way to find out what you like.</li>
+<li><strong>Manga Plus,</strong> from the publisher Shueisha, offers the opening and the newest chapters of its current series free.</li>
+<li><strong>The Shonen Jump app,</strong> from Viz Media, opens a large back catalogue for a small monthly fee. It was $3.99 in the United States when this page was last checked.</li>
+<li><strong>Bookshops,</strong> new and second-hand. Older series are often sold in thicker volumes that hold two or three of the originals, which costs less per page.</li>
 </ul>
+<p>Sites that offer everything for nothing are usually unlicensed, and the artist receives nothing from them.</p>
 
-<h2>Understanding Manga Genres</h2>
-<p>Manga is categorised by demographic rather than content genre. <em>Shōnen</em> (少年, "boy") targets teenage boys and features action, friendship, and growth — this is where One Piece, Demon Slayer, and Naruto live. <em>Shōjo</em> (少女, "girl") targets teenage girls and emphasises relationships and emotional interiority. <em>Seinen</em> (青年, "young man") targets adult men and tends toward more complex or darker storytelling. <em>Josei</em> (女性, "woman") targets adult women with more grounded romantic and slice-of-life stories.</p>
-<p>These categories describe the magazine the manga runs in, not a hard limit on who reads it. Some of the most passionate shōnen readers are adult women; some of the most dedicated seinen readers are teenagers. Read what sounds interesting regardless of the label.</p>
+<h2>How long it takes</h2>
+<p>A volume of about two hundred pages takes most people less than an hour, and an action series less than that. Reading quickly the first time is no sin. But if a page is beautiful, or confusing, go back to it. The drawings carry at least half of the story, and beginners tend to read the balloons and skip the rest.</p>
 
-<h2>How Long Does It Take to Read Manga?</h2>
-<p>An average manga volume takes 20–30 minutes to read. A 23-volume completed series like Demon Slayer represents 8–10 hours of reading — a weekend. Longer ongoing series like One Piece (1,100+ chapters) are multi-month or multi-year commitments. There is no obligation to binge everything at once. Many readers follow ongoing series one chapter per week as they release, the same way the original Japanese readers do.</p>
-
-<h2>What to Read After Your First Series</h2>
-<p>Once you have finished your first series, the manga landscape opens up quickly. If you enjoyed Demon Slayer, try <em>Jujutsu Kaisen</em> or <em>Blue Exorcist</em>. If Fullmetal Alchemist captured you, move to <em>Vinland Saga</em> or <em>Berserk</em>. If Yotsuba&amp;! was your entry, try <em>A Silent Voice</em> or <em>March Comes in Like a Lion</em>. The medium rewards exploration — its range is wider than most Western readers expect on first encounter.</p>
+<h2>After the first one</h2>
+<p>Look at the name on the cover. Following an artist is a more reliable method than following a genre: whoever liked <em>Fullmetal Alchemist</em> has a good chance of liking <em>Silver Spoon</em>, although one is about alchemy and the other about cows. The <a href="/wiki">reference section</a> lists what each artist has done and suggests an order.</p>
     `,
   },
   {
     slug: 'what-is-isekai',
     publishedAt: '2026-06-11',
     title: 'What Is Isekai? The Complete Guide to the Genre',
-    subtitle: 'From humble web novel origins to the genre that conquered anime',
-    readingTime: 6,
+    subtitle: 'What the word means, why there is so much of it, and which ones to try',
+    readingTime: 3,
     body: `
-<p>Search any anime streaming platform and isekai is everywhere — a hero wakes up in a fantasy world, discovers they have a special ability, and begins an adventure that blends game mechanics with medieval world-building. The genre dominates seasonal anime charts, light novel bestseller lists, and manga rankings simultaneously. To understand modern manga and anime, you need to understand isekai: what it is, where it came from, and why it resonates with millions of readers worldwide.</p>
+<p>Isekai (異世界) means “another world”. As a label it covers stories in which somebody from an ordinary life, most often in present-day Japan, arrives in a different one and has to live there. The arrival may be by magic, by summons, or, notoriously, by being hit by a lorry.</p>
 
-<h2>What Does Isekai Mean?</h2>
-<p><em>Isekai</em> (異世界) is a Japanese word meaning "different world" or "another world." As a genre, it describes stories in which a character from the ordinary world is transported, reincarnated, or summoned into a parallel world — typically a fantasy realm that resembles a role-playing video game, complete with levels, stats, skills, and monsters. The protagonist usually possesses an unusual ability or advantage unavailable to native inhabitants: foreknowledge of game mechanics, skills from their previous life, or a divine blessing that makes them uniquely powerful.</p>
-<p>The appeal is legible: isekai is a power fantasy dressed in the mechanics of JRPGs. The reader, who likely has played games and understands their systems, can inhabit a character who navigates a fantasy world with the same logic they apply to Final Fantasy or Dragon Quest — but with narrative stakes and emotional consequences that a game cannot fully provide.</p>
+<h2>An old idea with a new name</h2>
+<p>Alice went down a rabbit hole and Dorothy was carried off by a storm. In the Japanese tale of Urashima Tarō a fisherman visits a palace under the sea and comes home to find that centuries have passed. Manga used the idea long before it had a label. In <em>Fushigi Yūgi</em> a schoolgirl is drawn into a book, in <em>Magic Knight Rayearth</em> three are summoned to save a kingdom, and in <em>Inuyasha</em> one falls down a well into the age of civil wars.</p>
+<p>Most of those heroines wanted to go home. That is the clearest difference from the modern kind, in which the hero has often died, cannot go back and does not much want to.</p>
 
-<h2>The Origins of Isekai</h2>
-<p>The isekai concept long predates its current genre label. Lewis Carroll's <em>Alice's Adventures in Wonderland</em> (1865) and L. Frank Baum's <em>The Wonderful Wizard of Oz</em> (1900) are structural isekai. Japanese literary antecedents include the 8th-century folk tale of <em>Urashima Tarō</em>, who visits an underwater kingdom. In manga, <em>Inuyasha</em> (Rumiko Takahashi, 1996) sent a modern Japanese schoolgirl to feudal Japan — a template the genre would develop further.</p>
-<p>The modern isekai genre crystallised in the 2000s on <a href="https://syosetu.com/" target="_blank" rel="noopener">Shōsetsuka ni Narō</a> ("Let's Become a Novelist"), a free Japanese web fiction platform where amateur writers could post serialised stories and receive immediate reader feedback. Authors discovered that isekai stories — particularly those featuring overpowered protagonists who rise to dominance through game-like progression — attracted enormous audiences. Publishers began acquiring successful Narou stories, adapting them into light novels, and then into manga and anime. <em>Sword Art Online</em>, <em>Re:Zero</em>, <em>Overlord</em>, and <em>That Time I Got Reincarnated as a Slime</em> all followed this pipeline.</p>
+<h2>Where the modern kind came from</h2>
+<p>In 2004 a Japanese website called Shōsetsuka ni Narō, “Let’s Become a Novelist”, began to let anyone post fiction. Readers ranked what they liked, writers saw what was popular and wrote more of it, and a shared set of conventions grew up very fast. The other world resembles a fantasy video game. The hero has levels and skills, sometimes on a floating screen, and one unfair advantage.</p>
+<p>Publishers turned the favourites into light novels, and manga and anime followed. <em>Re:Zero</em>, <em>Mushoku Tensei</em> and <em>That Time I Got Reincarnated as a Slime</em> all travelled that road.</p>
 
-<h2>The Most Popular Isekai Series</h2>
-<p>The isekai genre has produced some of the biggest commercial successes in recent manga and anime:</p>
+<h2>The main varieties</h2>
 <ul>
-  <li><strong>Sword Art Online</strong> (Reki Kawahara) — the series that mainstreamed isekai internationally, following players trapped inside a virtual reality game where death is permanent. Over 27 million volumes sold worldwide.</li>
-  <li><strong>Re:Zero − Starting Life in Another World</strong> (Tappei Nagatsuki) — a psychological deconstruction of isekai tropes, where the protagonist respawns after death with no memory gain but accumulating trauma. Critically acclaimed for its emotional depth.</li>
-  <li><strong>That Time I Got Reincarnated as a Slime</strong> (Fuse) — a subversive take where the protagonist reincarnates as a slime monster rather than a heroic figure. Over 37 million volumes sold; one of the genre's biggest ongoing franchises.</li>
-  <li><strong>Overlord</strong> (Kugane Maruyama) — the protagonist is trapped in a game's final moments and becomes the most powerful undead entity in a new world. Notable for its morally complex protagonist who is, by conventional standards, a villain.</li>
-  <li><strong>Mushoku Tensei: Jobless Reincarnation</strong> (Rifujin na Magonote) — considered by many the genre's most technically sophisticated entry, following a protagonist reincarnated as a baby with memories of his past life and extraordinary magical aptitude.</li>
+<li><strong>Summoned.</strong> A kingdom in trouble calls for a hero and gets a schoolboy.</li>
+<li><strong>Reincarnated.</strong> Someone dies and is born again, with an adult’s memories in a baby’s body. In <em>That Time I Got Reincarnated as a Slime</em> the new body is a blob.</li>
+<li><strong>The villainess.</strong> A woman wakes up inside a romance game or novel as the rival who is due to be exiled or executed, and sets about changing the plot. Many of the wittiest examples are of this type.</li>
+<li><strong>The quiet life.</strong> The hero ignores the demon king and opens a farm, a restaurant or a chemist’s shop.</li>
+<li><strong>Going the other way.</strong> A creature from the fantasy world has to manage in ours, where nobody is impressed and the rent is due.</li>
 </ul>
+<p>Stories about people trapped in a video game, such as <em>Sword Art Online</em>, are usually shelved nearby, though strictly nobody in them has left this world.</p>
 
-<h2>Types of Isekai Stories</h2>
-<p>The genre has diversified significantly as it matured. The main subgenres include:</p>
+<h2>Why it is popular</h2>
+<p>The obvious answer is wish fulfilment, and it is partly right. The hero is given a second chance in a place where effort is always rewarded, and visibly so, with numbers. That appeals to people whose real work is not like that.</p>
+<p>There is also a practical reason. A newcomer needs everything explained, so the reader can be told how the world works without anyone behaving strangely. And because the audience knows the conventions by heart, a writer can begin the joke, or the horror, on the first page.</p>
+
+<h2>The usual complaints</h2>
+<p>Many isekai are alike. The hero is too strong to be in danger, the girls admire him for very little, and the world has the same inn in it as the last one. Some treat slavery as a convenience, which has rightly been criticised. The better series notice these habits and do something about them.</p>
+
+<h2>Which to try</h2>
 <ul>
-  <li><strong>Classic transport isekai</strong> — protagonist is summoned or transported (truck-kun is a running joke: many protagonists die by being hit by a truck). Includes Sword Art Online and No Game No Life.</li>
-  <li><strong>Reincarnation isekai</strong> — protagonist dies and is reborn in another world, often as a baby. Mushoku Tensei is the landmark example.</li>
-  <li><strong>Villainess isekai</strong> — the protagonist reincarnates as the villain of an otome game and must avoid a "bad ending." <em>My Next Life as a Villainess</em> is the best-known example; the subgenre is particularly popular with female readers.</li>
-  <li><strong>Slow life isekai</strong> — protagonist uses modern knowledge to live comfortably rather than fighting. <em>Spice and Wolf</em> (economics-focused trading) and various farming/crafting isekai fit here.</li>
+<li><strong><em>That Time I Got Reincarnated as a Slime</em></strong> is the friendliest. Its hero prefers negotiation, and a good part of the story is about building a town.</li>
+<li><strong><em>Re:Zero</em></strong> is the harshest. Its hero returns to an earlier moment each time he dies, remembers every death, and cannot tell anyone.</li>
+<li><strong><em>Mushoku Tensei</em></strong> follows a whole life from birth and takes its world seriously. Its hero behaves badly towards women and girls, especially early on, and many readers give up for that reason.</li>
+<li><strong><em>Inuyasha</em></strong> is for readers who would like a door that opens both ways.</li>
 </ul>
-
-<h2>Why Is Isekai So Popular?</h2>
-<p>Isekai's dominance has several structural explanations. The genre offers explicit power progression — characters grow measurably stronger over time, a satisfaction borrowed directly from RPG mechanics. It offers wish fulfillment without the guilt of a conventional power fantasy, because the protagonist's advantages are framed as earned or divinely granted rather than arbitrary. And it provides the fantasy of a fresh start: a protagonist who was ordinary or even a failure in their original world discovers that in the new world, their mundane knowledge or latent abilities make them exceptional.</p>
-<p>Critics point out the genre's repetitiveness — the same overpowered protagonist template, the same harem of devoted companions, the same escalating threats — as evidence of creative stagnation. The counterargument is that genre conventions exist precisely so readers know what they are getting, and the best isekai authors (Nagatsuki, Maruyama, Kawahara) use those conventions as a framework for genuine character development and thematic exploration.</p>
-
-<h2>Best Isekai to Start With</h2>
-<p>If you are new to the genre, three starting points cover its range well. <strong>That Time I Got Reincarnated as a Slime</strong> is the most accessible and cheerful entry — no darkness, good pacing, satisfying world-building. <strong>Re:Zero</strong> is the most emotionally demanding and rewarding — it interrogates isekai assumptions rather than fulfilling them. <strong>Mushoku Tensei</strong> (manga adaptation recommended over light novel for newcomers) is the most ambitious and novelistic. Any of the three will give you a clear sense of what the genre can do at its best.</p>
     `,
   },
   {
     slug: 'new-to-one-piece',
     publishedAt: '2026-06-14',
     title: "New to One Piece? Your Complete Starting Guide",
-    subtitle: 'How to start one of the longest — and most rewarding — stories in manga history',
-    readingTime: 5,
+    subtitle: 'How to begin, how far to read before deciding, and whether to watch it instead',
+    readingTime: 3,
     body: `
-<p>One Piece has been running since 1997 and now runs to well over 1,100 chapters — which makes it one of the most intimidating starting points in manga. But it is also, by total copies sold (more than 500 million), the best-selling manga series in history, and its fans are among the most passionate in any medium. This guide tells you how to approach it, what to expect, and what not to worry about.</p>
+<p><em>One Piece</em> has been running since 1997 and has passed 1,100 chapters. It is the best-selling manga there has ever been, and it is still not finished. That is a lot to stand in front of. The good news is that it was written for twelve-year-olds buying a magazine on a Monday, and it is very easy to start.</p>
 
-<h2>What Is One Piece About?</h2>
-<p>Monkey D. Luffy wants to become King of the Pirates — the person who finds the legendary treasure "One Piece" and claims freedom beyond any authority. After eating a Devil Fruit that turned his body into rubber, Luffy sets out to sea and builds a crew: a swordsman, a navigator, a sniper, a cook, a doctor, an archaeologist, a shipwright, a musician, and a helmsman. Together, the Straw Hat Pirates sail the Grand Line through increasingly dangerous and emotionally complex arcs.</p>
-<p>The series is known for three things above all: its world-building (arguably the richest in manga history), its long-form payoffs (plot threads planted 500 chapters earlier that resolve in devastating fashion), and its emotional peaks — the moments where the story earns its sentiment through hundreds of pages of setup. People who love One Piece often describe it as nothing quite like it they have ever read.</p>
+<h2>What it is about</h2>
+<p>Monkey D. Luffy, a cheerful boy whose body has turned to rubber, wants to be King of the Pirates. To manage it he has to find One Piece, the treasure left behind by the last person to hold the title. First he needs a ship and a crew. He collects people one at a time, a swordsman, a navigator, a liar, a cook, and each brings a dream and an old injury.</p>
+<p>Pirates here are not quite pirates. Luffy’s crew hardly ever rob anyone. They arrive on an island, find out who is making the people there miserable, and hit him. Behind that simple pattern a much bigger story is being put together, about a government that has removed a hundred years from the history books.</p>
 
-<h2>Manga or Anime?</h2>
-<p>Both are good starting points, but they have different trade-offs. <strong>The manga is faster</strong> — Toei Animation's adaptation has pacing issues, particularly before the mid-series timeskip. The early arcs in the anime contain significant filler and slower pacing. The manga reads more efficiently and reaches the best arcs sooner.</p>
-<p><strong>The anime improves substantially after the timeskip</strong>, particularly from the Dressrosa arc onward, and the Wano arc is considered one of the most visually accomplished anime runs in years. Many fans read the manga and watch specific anime arcs for the music, voice acting, and visual spectacle.</p>
-<p>Recommendation: start with the manga on Manga Plus or Viz. Switch to the anime for arcs you want to experience with full visual production after you have read them.</p>
+<h2>Read it or watch it?</h2>
+<p>Read it, if you can. The manga moves quickly. The television series has followed close behind since 1999, and to avoid overtaking the original it stretches its scenes, so that in the later parts an episode may cover less than one chapter. It has fine music and voices, and from the Wano story onwards it looks splendid. Many people read the manga and look up the great moments afterwards.</p>
+<p>The live-action series on Netflix, which began in 2023, retells the opening in a few hours. It changes some things and is a perfectly good way of finding out whether you like the company.</p>
 
-<h2>Can I Skip the Early Arcs?</h2>
-<p>No. This is the most common mistake new readers make. The early arcs — East Blue, Alabasta, Skypiea — seem slow or simple compared to later material. They are not. One Piece is a story that <em>builds</em>. Every character introduced, every villain's motivation, every seemingly throwaway detail may return 400 chapters later as a linchpin of the plot. Readers who skip ahead consistently report feeling lost and returning to read what they missed. Trust the early material. It earns its place.</p>
+<h2>Where to stop and decide</h2>
+<p>Give it until the end of Arlong Park, which is chapter 95, in the eleventh volume. This is the story of Nami, the navigator, and of why she has been stealing. Before it <em>One Piece</em> is a funny adventure with good fights. After it you know what the author is able to do to you. If you reach that point and feel nothing, the rest will probably not change your mind.</p>
 
-<h2>What Is the Best Arc to Hook Someone?</h2>
-<p>If you are 20 chapters in and still unsure, keep going to the end of the Arlong Park arc (around chapter 90). That arc contains one of the most celebrated moments in the series and is the point at which most people's uncertainty turns into commitment. If Arlong Park does not hook you, One Piece may not be for you — and that is fine. Not every story works for every reader. But if it does hook you, you have 1,000+ chapters of one of the most elaborately constructed long-form stories in any medium waiting ahead.</p>
+<h2>Can the early parts be skipped?</h2>
+<p>It is a bad idea. They are the simplest chapters and among the best loved, and Eiichiro Oda has a long memory. A person seen once, or a remark that sounded like a joke, may matter hundreds of chapters later. Skipping also spoils the main pleasure, which is having known these people for a long time.</p>
+<p>What you may do is read fast. Some of the later battles involve dozens of fighters, and nobody will examine you on all of them.</p>
 
-<h2>Where to Read and Watch</h2>
+<h2>What may put you off</h2>
 <ul>
-  <li><strong>Manga Plus</strong> (mangaplus.shueisha.co.jp) — Free, official, legal. First three and latest chapters available for all volumes. The best free starting point.</li>
-  <li><strong>Viz Manga app</strong> — $2.99/month, complete archive including every chapter. Recommended for the full reading experience.</li>
-  <li><strong>Crunchyroll</strong> — Complete anime archive. Use this for the anime arcs.</li>
-  <li><strong>Physical volumes</strong> — Available from most bookshops. The Viz omnibus format (three-in-one volumes) is excellent value.</li>
+<li><strong>The drawing.</strong> Faces are rubbery, noses are enormous and pages are crowded. It is deliberate, and it grows on people.</li>
+<li><strong>The women’s figures,</strong> which become more and more improbable as the series goes on.</li>
+<li><strong>The crying.</strong> Everyone in <em>One Piece</em> cries with the whole face. You may find this ridiculous until you are doing it.</li>
+<li><strong>The length.</strong> The middle has slow stretches, and the Dressrosa story is the one most often called too long.</li>
 </ul>
+
+<h2>A sensible way to go on</h2>
+<p>Think of it as several series in a row. The first hundred chapters gather the crew. The Alabasta story, which follows, is a complete adventure with a beginning and an end. Water Seven and Enies Lobby, somewhat later, are the part many readers love most. There is a jump of two years at about the halfway point, which makes a natural place for a rest. Stop between stories, not in the middle of one, and come back when you miss them.</p>
+
+<h2>Where to find it</h2>
+<p>Shueisha’s Manga Plus carries the opening and the newest chapters free. Viz Media’s Shonen Jump app has everything for a monthly fee, and that is much the cheapest way to read a series of this size. In print, the English editions that put three volumes into one save both money and shelf. Libraries often have them.</p>
     `,
   },
   {
     slug: 'new-to-jujutsu-kaisen',
     publishedAt: '2026-06-14',
     title: 'New to Jujutsu Kaisen? Everything You Need to Know',
-    subtitle: 'The dark shōnen that changed what action manga could look like',
-    readingTime: 4,
+    subtitle: 'The story, the terms worth knowing first, and the order to read or watch it in',
+    readingTime: 3,
     body: `
-<p>Jujutsu Kaisen ran in Weekly Shōnen Jump from 2018 to 2024 and almost immediately became one of the fastest-growing manga series in history. It is complete in 30 volumes. By 2021, it had outsold One Piece in Japan for that year — a feat almost no series has achieved. This guide explains what the series is, why it matters, and how to start.</p>
+<p><em>Jujutsu Kaisen</em>, by Gege Akutami, ran in <em>Weekly Shōnen Jump</em> from 2018 to 2024 and is complete in 30 volumes. It is a battle manga with monsters, a school and a hero with a kind heart, which sounds familiar, and it is a good deal darker and stranger than that suggests.</p>
 
-<h2>What Is Jujutsu Kaisen About?</h2>
-<p>Yuji Itadori is a physically extraordinary high schooler who, in a single bad night, swallows a cursed object — a finger belonging to the most powerful and evil sorcerer in history, Ryomen Sukuna. Rather than being killed, Yuji becomes Sukuna's vessel, able to contain the curse. Tokyo Jujutsu High recruits him on one condition: he must swallow all of Sukuna's 20 fingers before being executed. What follows is a dark action story about sorcerers who exorcise monsters made of accumulated human malice.</p>
-<p>The series is written and drawn by Gege Akutami, who is known for subverting shōnen conventions: characters die permanently, protagonists do not always win, and the story's emotional register is closer to tragedy than triumph. This gives it an edge that distinguishes it from peers.</p>
+<h2>What it is about</h2>
+<p>Yuji Itadori is a schoolboy with a good nature and extraordinary strength. To save his friends from a monster he swallows a dried human finger. It belonged to Ryomen Sukuna, the worst sorcerer in history, and Sukuna wakes up inside him. By law Yuji ought to be executed at once. He is offered a delay: first he must find and eat the other nineteen fingers, so that Sukuna can be destroyed along with him.</p>
+<p>He is sent to a school in Tokyo for people who fight curses, with two classmates, the serious Megumi Fushiguro and the not at all serious Nobara Kugisaki, and a teacher, Satoru Gojo, who is the strongest sorcerer alive and knows it.</p>
 
-<h2>Manga or Anime?</h2>
-<p>The anime adaptation by MAPPA is excellent — arguably one of the best-produced shōnen anime of the decade. The fight choreography and visual design are exceptional. Either entry point works well. The manga moves faster and tells the complete story; the anime offers spectacular production values for the arcs it has adapted.</p>
-<p>Recommendation: the anime is an excellent way in. To finish the story, continue with the manga from the point where the anime you have watched leaves off.</p>
-
-<h2>What Makes It Different from Other Shōnen?</h2>
-<p>Three things: the curse system is based on negative human emotions rather than generic magic, which gives the worldbuilding a psychological coherence. The power hierarchy is clear and consistent, meaning fight outcomes feel earned. And the series is genuinely willing to harm its characters — not just temporarily, but permanently. This raises the stakes in a way that most shōnen intentionally avoid. It makes every major battle feel consequential rather than predetermined.</p>
-
-<h2>Where to Start</h2>
+<h2>Five terms to know</h2>
 <ul>
-  <li><strong>Manga Plus</strong> — Free, official, includes first and latest chapters.</li>
-  <li><strong>Viz Manga</strong> — Complete archive, $2.99/month. Recommended.</li>
-  <li><strong>Crunchyroll</strong> — The anime streams here. Its second season covers the Shibuya Incident, widely considered one of the strongest arcs in recent shōnen manga.</li>
+<li><strong>Curse.</strong> A monster formed from human fear, anger and regret. Places where people are unhappy, such as schools and hospitals, produce more of them.</li>
+<li><strong>Cursed energy.</strong> The same bad feeling used on purpose, as fuel.</li>
+<li><strong>Technique.</strong> The particular ability a sorcerer is born with. Most are odd, and all have limits.</li>
+<li><strong>Domain expansion.</strong> A sorcerer’s strongest move: a closed space in which the technique cannot miss.</li>
+<li><strong>Binding vow.</strong> A promise that makes one power stronger by giving up something else. Telling an enemy how your technique works is one example, which is a neat excuse for all the explaining.</li>
 </ul>
+<p>You need not follow every detail. Later fights are explained at such length that many devoted readers admit to being lost, and the outcome is usually plain from the drawings.</p>
+
+<h2>What sets it apart</h2>
+<p>It is not a safe story. Important people die suddenly, sometimes without a speech, and being good or popular does not protect them. Yuji does not dream of becoming the greatest. He wants people to have a proper death, and the series goes on testing how much that wish can cost.</p>
+<p>Akutami enjoys horror films and other people’s manga and says so on the page. The drawing in the early volumes is rough and energetic, the monsters are properly unpleasant, and the jokes arrive at odd moments.</p>
+
+<h2>Read or watch?</h2>
+<p>Either is a good way in. MAPPA’s anime began in 2020 and is admired for its fights, which are easier to follow in motion than on the page. The second season, from 2023, contains the Shibuya story, the part most readers remember best. A third began in January 2026 with the Culling Game. Only the manga tells the whole story so far.</p>
+
+<h2>The order</h2>
+<ol>
+<li><strong>Start with volume 1</strong> or the first episode.</li>
+<li><strong>Volume 0</strong> is a separate story, drawn before the series, about a boy called Yuta Okkotsu who is haunted by a childhood friend. The film <em>Jujutsu Kaisen 0</em> is based on it. It can be read first, but it means more once you have met Gojo, so after the first season is a good time.</li>
+<li><strong>Do not look anything up.</strong> The best-known deaths are discussed freely online, often in pictures.</li>
+</ol>
+
+<h2>Who should leave it alone</h2>
+<p>It is violent, with a fair amount of mutilation, and children are among the victims. Its last part divided readers: some admired its speed, and others thought that too much was left unsaid. If you would like the same kind of story with more warmth, try <em>Demon Slayer</em>. If you would like it stranger still, try <em>Chainsaw Man</em>.</p>
+
+<h2>Where to find it</h2>
+<p>Viz Media publishes the volumes in English, and its Shonen Jump app has all the chapters for a monthly fee. The anime is on Crunchyroll in many countries. Services change, so check before subscribing to one for a single series.</p>
     `,
   },
   {
     slug: 'your-first-anime',
     publishedAt: '2026-06-14',
     title: 'Your First Anime: Where to Start',
-    subtitle: 'A practical guide to entering one of the world\'s most popular storytelling mediums',
-    readingTime: 6,
+    subtitle: 'Six places to start, subtitles or dubbing, and when it is all right to give up',
+    readingTime: 3,
     body: `
-<p>Anime has never been more accessible. Major streaming platforms carry thousands of series, many with official English dubs. Studios like MAPPA, Ufotable, and WIT are producing animation that competes visually with any medium in the world. But "where do I start?" remains the question that stops most newcomers — this guide answers it.</p>
+<p>Anime is a way of making things and not a kind of story. It includes war films, cookery programmes, love stories and a long-running series about a family who have dinner. If you have tried one and disliked it, you have learned about as much as you would from disliking one film.</p>
 
-<h2>What Is Anime?</h2>
-<p>Anime is Japanese animation — but in practice, "anime" refers to a distinct storytelling tradition with its own visual language, genre conventions, and relationship to source material (most anime adapt manga, light novels, or video games). The medium spans every genre: action, romance, comedy, horror, sports, slice-of-life, science fiction, and fantasy. Its longest-running form is the seasonal television series (typically 12 or 24 episodes), but it also includes films and OVAs (original video animations).</p>
-
-<h2>The Best First Anime by What You Already Like</h2>
-<p>The fastest path to finding anime you love is to map your existing tastes onto the medium:</p>
+<h2>Start from something you know</h2>
 <ul>
-  <li><strong>If you liked Avengers or superhero action:</strong> <em>My Hero Academia</em> — a superhero school story with excellent character dynamics and escalating stakes.</li>
-  <li><strong>If you liked Breaking Bad or morally complex drama:</strong> <em>Death Note</em> — a high school student finds a notebook that kills anyone whose name he writes in it. A 37-episode cat-and-mouse psychological thriller.</li>
-  <li><strong>If you liked Lord of the Rings or epic fantasy:</strong> <em>Frieren: Beyond Journey's End</em> — an elven mage reflects on a completed hero's journey decades later. Emotionally sophisticated, visually beautiful.</li>
-  <li><strong>If you liked The Office or relaxed comedy:</strong> <em>Spy × Family</em> — a spy assembles a fake family for a mission, not knowing his adopted daughter is a telepath and his fake wife is an assassin.</li>
-  <li><strong>If you liked Game of Thrones or political intrigue:</strong> <em>Vinland Saga</em> — a Viking revenge story that becomes a meditation on violence and what it means to live without enemies.</li>
-  <li><strong>If you want pure spectacle and don't mind some emotional devastation:</strong> <em>Demon Slayer</em> — a boy trains to become a demon hunter to cure his sister. The animation is genuinely among the most technically accomplished ever produced for television.</li>
+<li><strong>You like clever thrillers:</strong> <em>Death Note</em>, 37 episodes. A student finds a notebook that kills anyone whose name is written in it, and a detective tries to work out who has it.</li>
+<li><strong>You like fantasy, and are a little tired of it:</strong> <em>Frieren: Beyond Journey’s End</em>. The heroes have already saved the world. The elf who was with them outlives the others and wonders why she never got to know them.</li>
+<li><strong>You like comedies about families:</strong> <em>Spy x Family</em>. A spy, an assassin and a small girl who can read minds pretend to be a normal household. Only the girl knows the truth.</li>
+<li><strong>You like history with some weight:</strong> <em>Vinland Saga</em>. A young Viking wants revenge, and the series is less and less sure that he should.</li>
+<li><strong>You want to be impressed:</strong> <em>Demon Slayer</em>, for fights that look like moving woodblock prints.</li>
+<li><strong>You want one complete adventure:</strong> <em>Fullmetal Alchemist: Brotherhood</em>, 64 episodes, with a proper ending.</li>
+</ul>
+<p>If a series is too much to take on, watch a film. <em>Spirited Away</em> or <em>My Neighbor Totoro</em> will do for any age, <em>Your Name</em> for anyone who likes a love story, and <em>Akira</em> for adults with strong nerves.</p>
+
+<h2>Subtitles or dubbing?</h2>
+<p>Whichever lets you enjoy it. Subtitles keep the original actors, whose voices are a large part of the performance. Dubbing leaves your eyes free for the picture, which somebody has taken trouble over. English dubs vary, but the good ones are very good. Try the same five minutes both ways and keep the one you forget about.</p>
+
+<h2>How it is organised</h2>
+<p>Most series are now made in seasons of twelve or thirteen episodes, each a little over twenty minutes long, opening and closing songs included. A season is therefore about four or five hours. New ones start in January, April, July and October. Older series may run to hundreds of episodes, because they were broadcast every week all the year round.</p>
+<p>Those older weekly series sometimes contain <em>filler</em>, episodes invented to give the manga time to get ahead. Lists of which ones can be skipped are easy to find.</p>
+
+<h2>Three episodes, then decide</h2>
+<p>A common rule is to watch three episodes before giving up. It makes sense, since the first is spent on introductions and the third is often where a series shows what it is really about. It is not a duty. If you dislike the main character’s voice, that is not going to improve.</p>
+
+<h2>Things that may surprise you</h2>
+<ul>
+<li><strong>The mood changes quickly.</strong> A serious scene may be interrupted by a joke drawn in a completely different style.</li>
+<li><strong>There may be no ending.</strong> Many anime cover only part of a manga and stop. The rest is in the books.</li>
+<li><strong>Some series put teenage characters in sexual jokes or poses.</strong> It is common enough to be worth knowing about before you choose something to watch with your family. Check the age rating and a review.</li>
 </ul>
 
-<h2>Subtitles or Dub?</h2>
-<p>Both are legitimate. Subtitles give you the original voice performances, which for many series are exceptional; dubs let you watch rather than read. Modern dubs have improved dramatically — Demon Slayer, My Hero Academia, and Attack on Titan all have strong English dubs. Start with whichever feels natural to you. Many people switch between them depending on the series or whether they are doing something else while watching.</p>
+<h2>Where to watch</h2>
+<p>Crunchyroll has the largest collection and shows many new series soon after Japan. Netflix, Prime Video, Disney+ and Hulu have some each, and which of them has a particular title depends on your country and the month. Some publishers put first episodes on YouTube. Look for the title you want first, and pay for a service second.</p>
 
-<h2>Where to Watch</h2>
-<ul>
-  <li><strong>Crunchyroll</strong> — The largest anime streaming platform. Simulcasts (same-day as Japan) for most major series. Essential for following current seasons.</li>
-  <li><strong>Netflix</strong> — A strong catalogue and its own original anime productions.</li>
-  <li><strong>Prime Video</strong> — A growing anime catalogue. Which service carries a given series changes over time, so check before subscribing.</li>
-  <li><strong>Funimation</strong> — Now merged with Crunchyroll; dub-focused library accessible via Crunchyroll.</li>
-</ul>
-
-<h2>How Long Should You Give a Series?</h2>
-<p>A standard anime season is 12 episodes of 22 minutes each — roughly 4 hours total. Give any series at least three episodes before deciding whether it works for you. Some series are slow to start (Vinland Saga's first episode is deliberately quiet); others are immediate. If you have committed three episodes and still feel nothing, try a different series from the list above — not every story works for every person, and anime is broad enough to have something for almost anyone.</p>
+<h2>What to do next</h2>
+<p>When you find something you like, look up who directed it and which studio made it, and whether there is a manga. The third question is the useful one. If the season has ended at the worst possible moment, the next chapter was very likely printed years ago.</p>
     `,
   },
 ];

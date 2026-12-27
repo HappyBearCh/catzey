@@ -11,7 +11,7 @@ export const revalidate = false;
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 const TITLE = 'Manga on the Shelves of the Smithsonian Libraries';
 const DESCRIPTION =
-  'Edo picture books printed as “manga” — Hokusai, Hokkei, Kōrin, Kyōsai — and the histories of the medium, as held by the Smithsonian Libraries.';
+  'Edo picture books printed as “manga” (Hokusai, Hokkei, Kōrin, Kyōsai) and the histories of the medium, as held by the Smithsonian Libraries.';
 
 export const metadata: Metadata = {
   title: documentTitle(TITLE),
@@ -68,7 +68,7 @@ export default function LibraryBooksPage() {
     url: `${BASE}/collections/books`,
     isBasedOn: {
       '@type': 'Dataset',
-      name: 'Smithsonian Open Access — Smithsonian Libraries and Archives',
+      name: 'Smithsonian Open Access: Smithsonian Libraries and Archives',
       url: 'https://www.si.edu/openaccess',
       license: 'https://creativecommons.org/publicdomain/zero/1.0/',
       creator: { '@type': 'Organization', name: 'Smithsonian Institution' },
@@ -102,8 +102,8 @@ export default function LibraryBooksPage() {
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2 dark:text-parchment/75">
           {printed.length} picture books printed under the title <em>manga</em> before there were
-          comics to call by that name, and {studies.length} of the books that later explained the
-          word — all held by the Smithsonian&rsquo;s libraries in Washington.
+          comics to call by that name, and {studies.length} of the books that later explained the word,
+          all held by the Smithsonian&rsquo;s libraries in Washington.
         </p>
       </header>
 
@@ -113,14 +113,14 @@ export default function LibraryBooksPage() {
           Smithsonian&rsquo;s museums. Its libraries hold something the museums do not: the books
           themselves. When Hokusai&rsquo;s sketchbooks appeared from 1814 as <em>Hokusai manga</em>,
           the title was soon copied. Pupils, rivals and publishers issued their own
-          &ldquo;manga&rdquo; — collections of loose, quick drawings with no story to connect
+          &ldquo;manga&rdquo;: collections of loose, quick drawings with no story to connect
           them. The Smithsonian Libraries own several, bound in the Japanese way on folded double
           leaves, and have scanned most of them; those catalogue records link to the scans.
         </p>
         <p>
           <em>Kōrin manga</em> is the oddest of them: a book of designs after Ogata Kōrin, who had
-          been dead a century when it was printed. It shows what the word was selling — not a
-          kind of story, but a name and a manner, put between covers.
+          been dead a century when it was printed. The word on the cover did not yet promise a story.
+          It promised a famous name and a manner of drawing.
         </p>
         <p>
           <strong>How they are shelved.</strong> Each title here is filed the way every title on
@@ -157,7 +157,7 @@ export default function LibraryBooksPage() {
         </h2>
         <p className="text-sm text-ink-2 dark:text-parchment/75 mb-5 leading-relaxed">
           Histories, exhibition catalogues and studies, oldest first. Where a record names one of
-          the creators this reference covers — as author, or as the subject — it links to them.
+          the creators this reference covers, as author or as subject, it links to them.
           For how we tell the history ourselves, see{' '}
           <Link href="/learn/a-short-history-of-manga" className="underline decoration-dotted hover:text-gold">
             a short history of manga
@@ -171,7 +171,7 @@ export default function LibraryBooksPage() {
               <span className="min-w-0">
                 <span className="block text-ink dark:text-parchment/90">
                   <em>{b.title}</em>
-                  {b.by && <span className="text-ink-2 dark:text-parchment/70"> — {b.by}</span>}
+                  {b.by && <span className="text-ink-2 dark:text-parchment/70">, {b.by}</span>}
                 </span>
                 <CreatorLinks book={b} />
                 <RecordLink book={b} />
@@ -182,7 +182,7 @@ export default function LibraryBooksPage() {
       </section>
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 max-w-2xl mx-auto text-center leading-relaxed">
-        Source: Smithsonian Open Access — Smithsonian Libraries and Archives catalogue records
+        Source: Smithsonian Open Access, Smithsonian Libraries and Archives catalogue records
         (CC0). The selection is ours, picked one by one from every record that mentions manga; titles
         are given in English or romanized as the records print them. Snapshot taken{' '}
         {LIBRARY_RETRIEVED};{' '}

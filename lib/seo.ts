@@ -189,7 +189,7 @@ export const organizationLd = {
   url: SITE_URL,
   logo: { '@type': 'ImageObject', url: `${SITE_URL}/icons/icon-512.png`, width: 512, height: 512 },
   description:
-    'A reference to how manga works — explainers, a glossary, and entries on series and creators — arranged by the number each title reduces to.',
+    'A reference to how manga works: explainers, a glossary, and entries on series and creators, arranged by the number each title reduces to.',
   publishingPrinciples: `${SITE_URL}/editorial-policy`,
   // Populate these env vars with your public profile URLs to strengthen
   // entity / Knowledge Graph signals (e.g. https://x.com/catzye).

@@ -151,8 +151,8 @@ export function CollectionGroupView({ g, page }: { g: CollectionGroup; page: num
       {page === 1 && <NehGrantsPanel kind="collection" slug={g.slug} className="max-w-reading mx-auto mt-6" />}
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 mt-10 text-center leading-relaxed">
-        Images and records: Smithsonian Open Access — the Freer Gallery of Art (National Museum
-        of Asian Art) and Cooper Hewitt, Smithsonian Design Museum — CC0. Each picture links to
+        Images and records: Smithsonian Open Access, the Freer Gallery of Art (National Museum
+        of Asian Art) and Cooper Hewitt, Smithsonian Design Museum (CC0). Each picture links to
         its page at the museum.
       </p>
 

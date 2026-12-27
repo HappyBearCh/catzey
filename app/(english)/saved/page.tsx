@@ -57,7 +57,7 @@ export default function SavedPage() {
             <p className="eyebrow mb-2">What you have been keeping</p>
             <p className="text-sm text-ink-2 dark:text-parchment/70 leading-relaxed">
               {count} of your {articles.length} saved {articles.length === 1 ? 'piece' : 'pieces'}{' '}
-              {count === 1 ? 'reduces' : 'reduce'} to {top} —{' '}
+              {count === 1 ? 'reduces' : 'reduce'} to {top},{' '}
               <Link href={`/number/${top}`} className="text-gold hover:underline">
                 {getGroup(top).shelf}
               </Link>

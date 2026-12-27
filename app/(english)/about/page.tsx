@@ -55,9 +55,8 @@ export default function AboutPage() {
 
       <div className="article-prose text-gray-800 dark:text-gray-200">
         <p>
-          Catzye explains how manga works — its genres, its craft, its history, and the industry
-          that produces it — in explainers meant to be read in order, a glossary of every term
-          you will meet, and reference entries for the series and the people who drew them.
+          Catzye explains how manga works: its genres, its craft, its history and the industry that produces it. There
+          are guides meant to be read in order, a glossary of the terms you are likely to meet, and reference entries for the series and the people who drew them.
           Longer essays read individual works closely, and{' '}
           <Link href="/collections">Before manga</Link> shows the Japanese prints and books the
           medium is often traced to.
@@ -66,15 +65,15 @@ export default function AboutPage() {
           What makes it unusual is the arrangement. Nothing here is filed by topic. Almost every
           text on the site is filed by <strong>the number its title reduces to</strong>, on one of{' '}
           <Link href="/numbers">twelve shelves</Link>. The exception is the one section where the
-          number was never ours to impose — see below.
+          number was never ours to choose, described below.
         </p>
 
         <h2>How a text is filed</h2>
         <p>
-          Each letter carries a digit — A is 1, B is 2, through I at 9, then the alphabet begins
+          Each letter carries a digit: A is 1, B is 2, through I at 9, then the alphabet begins
           again. Sum the letters of a title and reduce the total by adding its digits together
           until a single figure remains. The master numbers 11, 22 and 33 are never reduced,
-          which is why they have shelves of their own and why so few texts reach them.
+          which is why they have shelves of their own.
         </p>
         <p>
           &ldquo;{EXAMPLE}&rdquo; totals {example.raw}, which reduces to {example.value}. It is
@@ -86,24 +85,23 @@ export default function AboutPage() {
         <h2>The sets we did not number</h2>
         <p>
           Manga numbers itself constantly. The Four Emperors, the Nine Tailed Beasts, the Twelve
-          Kizuki split into an Upper Six and a Lower Six, the Gotei 13 — shōnen is full of sets
-          whose size an author chose deliberately, usually to make relative strength legible at a
-          glance without a word of explanation. Those entries live in{' '}
+          Kizuki split into an Upper Six and a Lower Six, the Gotei 13: battle manga in particular is full of groups with a number in
+          the name, because it is a quick way to show who is stronger than whom. Those entries live in{' '}
           <Link href="/sets">Numbered Sets</Link>, and they are filed by their own count rather
           than by their titles, because a number somebody chose outranks one this reference
-          calculated. It is the only section here where the shelf is not an imposition.
+          calculated. It is the only section here that works that way.
         </p>
 
         <h2>Reading the Japanese</h2>
         <p>
           The Pythagorean reduction has a real weakness and it is worth naming: applied to a manga
           it usually reduces an English title, and an English title is a licensing decision.
-          &ldquo;Attack on Titan&rdquo; was settled by a publisher in 2012;{' '}
+          &ldquo;Attack on Titan&rdquo; is the name on the English edition;{' '}
           <span lang="ja">進撃の巨人</span> is what Isayama wrote.
         </p>
         <p>
-          So series and creator entries also carry <span lang="ja">画数</span> — the stroke count
-          of the name as it is actually written — and, for people, the five figures of{' '}
+          So series and creator entries also carry <span lang="ja">画数</span>, the stroke count of the name as
+          it is actually written, and, for people, the five figures of{' '}
           <span lang="ja">姓名判断</span>, the Japanese system of name divination by stroke count.
           That system matters here for a specific reason: it is used in Japan to choose names,
           including pen names, so of every reading on this site those are the likeliest to have
@@ -119,18 +117,17 @@ export default function AboutPage() {
           and this site does not pretend otherwise.
         </p>
         <p>
-          What a constraint <em>does</em> do — even an arbitrary one — is force fresh attention.
+          What an arbitrary rule can do is make you look again.
           Filing by number puts a glossary entry, a thirty-year-old serialisation and a
           publisher&apos;s award on the same shelf, and asks what they have in common. Often
-          the answer is nothing. Often enough it is something, and it is something a topic-based
-          index would never have surfaced, because topic indexes only ever group things that
-          were already known to belong together.
+          the answer is nothing. Often enough it is something, and an index by topic would not have shown it, because
+          it only groups things that were already known to belong together.
         </p>
         <p>
           The shelves are also uneven, and were left that way. Nothing was moved to balance them.{' '}
           {getGroup(2).shelf} is nearly empty because a sum reducing to 11 stops at 11 rather
           than continuing down to 2, and {getGroup(22).shelf} and {getGroup(33).shelf} hold a
-          handful of texts each. That unevenness is the arithmetic being honest.
+          handful of texts each. That is simply how the sums came out.
         </p>
 
         <h2>The twelve shelves</h2>
@@ -141,7 +138,7 @@ export default function AboutPage() {
               <li key={n}>
                 <Link href={`/number/${n}`}>
                   <strong>
-                    {n} — {group.shelf}
+                    {n} · {group.shelf}
                   </strong>
                 </Link>
                 : {group.tagline}

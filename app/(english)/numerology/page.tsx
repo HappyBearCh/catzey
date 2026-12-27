@@ -10,7 +10,7 @@ const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 export const revalidate = false; // content is baked in at build time — never revalidate
 
 export const metadata: Metadata = {
-  title: 'Numerology Guide — What the Numbers Mean',
+  title: 'Numerology Guide: What the Numbers Mean',
   description:
     'The meaning of the numbers 1–9 and the master numbers 11, 22 and 33, plus how the Destiny, Heart and Personality readings on every Catzye page are worked out.',
   alternates: { canonical: `${BASE}/numerology` },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     images: [{ url: '/og?title=Numerology%20Guide', width: 1200, height: 630 }],
     title: 'Numerology Guide | Catzye',
     description:
-      'The meaning of numbers 1–9 and the master numbers 11, 22, 33 — the numerological lens behind every Catzye story.',
+      'The meaning of numbers 1–9 and the master numbers 11, 22 and 33, and how Catzye uses them to file its pages.',
     url: `${BASE}/numerology`,
   },
 };
@@ -37,8 +37,8 @@ export default function NumerologyPage() {
       <h1 className="text-3xl md:text-4xl font-semibold mb-4">The Numbers Behind the Manga</h1>
       <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-8 max-w-2xl">
         Catzye files every text on the site by the number its title reduces to, and reads every
-        day through the same system — an old one, mapping letters to numbers and numbers to
-        meaning. It is a lens for paying attention, not a forecast. Here is how the arithmetic
+        day through the same system, an old one that turns letters
+        into numbers and gives the numbers meanings. It is a lens for paying attention, not a forecast. Here is how the arithmetic
         works, what each number means, and which{' '}
         <Link href="/numbers" className="text-primary-dark dark:text-gold font-semibold hover:underline">
           shelf
@@ -72,25 +72,25 @@ export default function NumerologyPage() {
         <h2>The three core numbers</h2>
         <p>
           For any name or headline, Catzye calculates three numbers using standard Pythagorean
-          numerology — every letter A–Z mapped to a digit 1–9, summed, then reduced to a single
+          numerology: every letter A–Z mapped to a digit 1–9, summed, then reduced to a single
           digit (or a master number: 11, 22, 33).
         </p>
         <ul>
           <li>
-            <strong>Destiny (Expression) Number</strong> — the sum of <em>all</em> letters. The
+            <strong>Destiny (Expression) Number</strong>: the sum of <em>all</em> letters. The
             overall character and direction.
           </li>
           <li>
-            <strong>Heart&apos;s Desire (Soul) Number</strong> — the sum of the <em>vowels</em>. What
+            <strong>Heart&apos;s Desire (Soul) Number</strong>: the sum of the <em>vowels</em>. What
             it wants underneath.
           </li>
           <li>
-            <strong>Personality (Dream) Number</strong> — the sum of the <em>consonants</em>. How it
+            <strong>Personality (Dream) Number</strong>: the sum of the <em>consonants</em>. How it
             appears to the world.
           </li>
         </ul>
         <p>
-          Master numbers 11, 22, and 33 are never reduced — they carry a heightened, more demanding
+          Master numbers 11, 22, and 33 are never reduced. They are said to carry a heightened, more demanding
           version of their root (2, 4, and 6).
         </p>
       </div>
@@ -148,9 +148,8 @@ export default function NumerologyPage() {
 
       <div className="rounded-sm border-2 border-[rgb(var(--ink-line))] dark:border-primary/20 p-5 bg-site-light dark:bg-site-dark-2">
         <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-          Every text on Catzye carries a reading of its title — the working printed underneath it,
-          computed rather than written — and every one of them lives on the shelf its number
-          governs. Start with{' '}
+          Every text on Catzye carries a reading of its title, with the working printed underneath. The arithmetic is done by a script
+          and the note is written for that entry. The number decides which shelf the text is on. Start with{' '}
           <Link href="/numbers" className="text-primary-dark dark:text-gold font-semibold hover:underline">
             the twelve shelves
           </Link>{' '}

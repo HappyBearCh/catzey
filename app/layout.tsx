@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     template: '%s | Catzye',
   },
   description:
-    'How manga works — explainers, a full glossary, and reference entries for series and creators — arranged not by topic but by the number each title reduces to, across twelve shelves.',
+    'How manga works: explainers, a full glossary, and reference entries for series and creators, arranged not by topic but by the number each title reduces to, across twelve shelves.',
   // Google truncates image previews to a thumbnail and snippets to ~160 chars
   // unless told otherwise. `max-image-preview:large` is a hard requirement for
   // Google Discover eligibility and for large thumbnails in Top Stories — the

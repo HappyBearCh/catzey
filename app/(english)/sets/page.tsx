@@ -9,9 +9,9 @@ export const revalidate = false; // the edition is baked in at build time
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 
 export const metadata: Metadata = {
-  title: 'Numbered Sets — The Numerology Manga Practises on Itself',
+  title: 'Numbered Sets: The Numerology Manga Practises on Itself',
   description:
-    'The Four Emperors, the Twelve Kizuki, the Gotei 13, the Eight Inner Gates — the numbered sets manga invented for itself, and what each number is doing.',
+    'The Four Emperors, the Twelve Kizuki, the Gotei 13, the Eight Inner Gates: who is in the numbered sets of manga, how the stories use them, and why there are that many.',
   alternates: { canonical: `${BASE}/sets` },
   openGraph: {
     siteName: 'Catzye',
@@ -64,8 +64,8 @@ export default function SetsIndexPage() {
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2 dark:text-parchment/75">
           Four Emperors. Nine Tailed Beasts. Twelve Kizuki, split into an Upper Six and a Lower
-          Six. Thirteen numbered squads. Manga is saturated with sets whose size was chosen
-          deliberately, and the choice is nearly always doing work.
+          Six. Thirteen numbered squads. Manga is full of groups with a number in their name, and
+          readers remember the number long after they have forgotten half the members.
         </p>
         <div className="rule-ornament max-w-sm mx-auto mt-10">
           <span className="text-gold text-sm" aria-hidden="true">✦</span>
@@ -74,17 +74,15 @@ export default function SetsIndexPage() {
 
       <section className="max-w-reading mx-auto ref-prose mb-14">
         <p>
-          Shōnen has one problem it must solve on every page: making relative strength legible
-          instantly, in black and white, without stopping to explain. A numbered set solves it
-          outright. Upper Rank Three outranks Upper Rank Four and nobody has to be told; a
-          fox with nine tails is stronger than one with eight because a reader can count. Once a
-          medium finds a device that cheap, it uses it everywhere — which is why this section
-          exists.
+          The habit is a practical one. A battle manga has to show who is stronger than whom, in
+          black and white, without stopping the fight to explain. Give the enemies numbers and the
+          reader can work it out. It is also a way to promise more: if there are twelve of them and
+          we have met three, there is plenty still to come.
         </p>
         <p>
-          A number also creates a debt. Announce twelve and the reader is owed twelve, and a
-          serialisation that ends before it pays leaves the last few as names on a chart. The
-          entries here note where that happened.
+          Each entry says who or what is in the set, how the story uses it and, where it is known,
+          why there are that many. Some of the numbers are borrowed from Buddhism, astrology or
+          the Bible. Please note that the entries discuss how the stories turn out.
         </p>
         <p>
           <strong>These are the only texts on Catzye filed by a number nobody imposed.</strong>{' '}
@@ -150,7 +148,7 @@ export default function SetsIndexPage() {
       })}
 
       <p className="text-sm text-ink-muted dark:text-parchment/55 mt-10 max-w-2xl mx-auto text-center leading-relaxed">
-        {total} sets so far. Nothing here was included to fill a shelf — several numbers have no
+        {total} sets so far. Nothing here was included to fill a shelf. Several numbers have no
         entry at all, because manga did not happen to use them.
       </p>
     </div>

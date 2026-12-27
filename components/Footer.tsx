@@ -50,7 +50,7 @@ export function Footer() {
               <span className="font-display text-xl font-black tracking-tight text-ink dark:text-parchment">Catzye</span>
             </Link>
             <p className="text-sm leading-relaxed max-w-xs">
-              A reference to how manga works, and where it came from — each entry read against its numbers.
+              A reference to how manga works, and where it came from. Each entry comes with a reading of its number.
             </p>
 
             {/* The twelve shelves, as a row of seals. */}

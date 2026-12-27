@@ -55,8 +55,10 @@ export default async function LearnHubPage() {
 
       <h1 className="text-3xl md:text-4xl font-semibold tracking-tight mb-3">Learn Manga</h1>
       <p className="text-gray-600 dark:text-gray-300 mb-10 max-w-2xl">
-        Start anywhere. Each track is a short, ordered path — read it straight through, or
-        jump to the one question you came for.
+        These explainers answer the questions readers ask most, from which way to turn the page to how
+        an artist gets paid. They are arranged in tracks. Each track is a short path that can be read
+        straight through, and every page also stands alone, so you can go directly to the one question
+        you came for. If manga is completely new to you, begin with the basics and then choose a genre.
       </p>
 
 
@@ -106,6 +108,19 @@ export default async function LearnHubPage() {
           );
         })}
       </div>
+
+      <section className="max-w-2xl mt-12 pt-8 border-t border-line" aria-labelledby="where-to-begin">
+        <h2 id="where-to-begin" className="chapter-title text-2xl mb-4"><span>If you would rather have a route</span></h2>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          For a first week with manga, read <Link href="/learn/how-to-read-manga-right-to-left" className="text-gold hover:underline">how to read right to left</Link>, choose something from <Link href="/learn/twelve-manga-to-start-with" className="text-gold hover:underline">twelve manga to start with</Link> and see <Link href="/learn/where-to-read-manga-legally" className="text-gold hover:underline">where to read it legally</Link>. That is enough theory. The rest can wait until you have finished a volume and have questions.
+        </p>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          If you already read a lot and wonder how the pages work, go to <Link href="/learn/how-a-manga-page-is-composed" className="text-gold hover:underline">how a page is composed</Link> and then <Link href="/learn/how-manga-controls-pacing" className="text-gold hover:underline">how manga controls pacing</Link>. If you want to know why your favourite series has stopped, there is a page on <Link href="/learn/why-manga-series-go-on-hiatus" className="text-gold hover:underline">hiatuses</Link>.
+        </p>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          Words you do not know are in the <Link href="/glossary" className="text-gold hover:underline">glossary</Link>, and longer recommendations by theme are in the <Link href="/guides" className="text-gold hover:underline">guides</Link>.
+        </p>
+      </section>
     </div>
   );
 }

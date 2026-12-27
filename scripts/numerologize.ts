@@ -11,16 +11,14 @@
  * scripts/check-readings.ts to verify it.
  *
  * Running it twice is the same as running it once. HTML bodies carry markers the
- * composer strips before re-injecting; short plain-text fields keep their
- * original in a `…Source` companion, and the rewrite is always applied to that.
+ * composer strips before re-injecting; short plain-text fields are restored from
+ * their `…Source` companion, which holds the text as written.
  */
 
 import fs from 'fs';
 import path from 'path';
 import {
   injectReading,
-  numerologizeSummary,
-  editorCoda,
   figure,
   type Figure,
   type TextKind,
@@ -89,15 +87,8 @@ interface Spec {
   titleKey: string;
   /** Where the HTML body lives, if the record has one. */
   bodyKey?: string;
-  /** Plain-text summary fields to rewrite with the number. */
+  /** Plain-text summary fields, kept exactly as written: pages show the number separately. */
   summaryKeys?: string[];
-  /**
-   * Where the number goes in those summaries. Reporting leads with it; a
-   * reference definition trails it, so the definition still answers first.
-   * 'plain' leaves the summary as it was written: cards already show the number
-   * beside the title.
-   */
-  summaryPosition?: 'lead' | 'coda' | 'plain';
   /** Named subjects, if the record records any. */
   entitiesKey?: string;
   categoryKey?: string;
@@ -122,7 +113,6 @@ const SPECS: Spec[] = [
     entitiesKey: 'entities',
     categoryKey: 'category',
     seedKey: 'slug',
-    summaryPosition: 'plain',
   },
   {
     file: 'glossary.json',
@@ -132,7 +122,6 @@ const SPECS: Spec[] = [
     summaryKeys: ['shortDef'],
     categoryKey: 'category',
     seedKey: 'slug',
-    summaryPosition: 'coda',
     heading: () => 'The term by its numbers',
   },
   {
@@ -143,7 +132,6 @@ const SPECS: Spec[] = [
     summaryKeys: ['summary'],
     categoryKey: 'track',
     seedKey: 'slug',
-    summaryPosition: 'coda',
     heading: () => 'Where this explainer is shelved',
   },
   {
@@ -154,7 +142,6 @@ const SPECS: Spec[] = [
     summaryKeys: ['synopsis'],
     categoryKey: 'demographic',
     seedKey: 'slug',
-    summaryPosition: 'coda',
     heading: () => 'The title by its numbers',
     figures: (row) => {
       const figures = workFigures(row as never);
@@ -176,7 +163,6 @@ const SPECS: Spec[] = [
     summaryKeys: ['bio'],
     categoryKey: 'role',
     seedKey: 'slug',
-    summaryPosition: 'coda',
     heading: () => 'The name by its numbers',
     figures: (row) => {
       const figures: Figure[] = [];
@@ -203,7 +189,6 @@ const SPECS: Spec[] = [
     summaryKeys: ['description', 'synopsis'],
     categoryKey: 'category',
     seedKey: 'slug',
-    summaryPosition: 'plain',
   },
 ];
 
@@ -238,15 +223,7 @@ function processFile(spec: Spec): { file: string; rows: number; byNumber: Map<nu
 
     for (const key of spec.summaryKeys ?? []) {
       const original = source(row, key);
-      const position = spec.summaryPosition ?? 'lead';
-      if (original) row[key] = position === 'plain' ? original : numerologizeSummary(original, input, position);
-    }
-
-    // The editor's note is a judgement, so the original is kept whole and the
-    // shelf is added to the end of it rather than written over it.
-    if (typeof row.editorNote === 'string' || typeof row.editorNoteSource === 'string') {
-      const original = source(row, 'editorNote');
-      if (original) row.editorNote = `${original.trim()} ${editorCoda(input)}`;
+      if (original) row[key] = original;
     }
 
     // Tag the row with its shelf so existing tag pages and search surface it.

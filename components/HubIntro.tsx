@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { HubReference } from '@/lib/hub-intro';
 
 /** Splits "text [label](href) text" into text and links, rendered as JSX. */
-function withLinks(text: string) {
+export function withLinks(text: string) {
   const parts: React.ReactNode[] = [];
   const re = /\[([^\]]+)\]\(([^)]+)\)/g;
   let last = 0;

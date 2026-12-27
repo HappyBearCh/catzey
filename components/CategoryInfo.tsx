@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { CATEGORY_INFO } from '@/lib/category-info';
 import { titleValue, getGroup } from '@/lib/number-groups';
 import { reduce } from '@/lib/numerology';
+import { getAllWorks } from '@/lib/education';
 
 // A milestone year is a number the history already contained, so it reduces
 // like anything else. Ranges and decades ("2010s") do not, and get nothing
@@ -17,6 +18,7 @@ interface Props {
 export function CategoryInfo({ slug }: Props) {
   const info = CATEGORY_INFO[slug];
   if (!info) return null;
+  const hrefFor = new Map(getAllWorks().map((w) => [w.title, `/wiki/series/${w.slug}`]));
 
   return (
     <div className="mb-10 overflow-hidden panel">
@@ -25,7 +27,7 @@ export function CategoryInfo({ slug }: Props) {
         <p className="text-gray-300 text-sm leading-relaxed max-w-4xl">
           {info.intro}{' '}
           <span className="text-primary-accent">
-            The dates below carry their own reductions, and every name is a way into its shelf.
+            The small figure beside each date is the year reduced to a single number.
           </span>
         </p>
         <Link
@@ -75,16 +77,15 @@ export function CategoryInfo({ slug }: Props) {
 
           <div>
             <h2 className="panel-head -mx-6 mb-3">Notable Works &amp; Names</h2>
-            {/* Each name carries its own shelf, so the tag doubles as a way in
-                to everything else that reduced the same way. */}
+            {/* Each name opens its entry, or its shelf where there is no entry. */}
             <div className="flex flex-wrap gap-2">
               {info.notableWorks.map((work) => {
                 const n = titleValue(work);
                 return (
                   <Link
                     key={work}
-                    href={`/number/${n}`}
-                    title={`${work} reduces to ${n} — ${getGroup(n).shelf}`}
+                    href={hrefFor.get(work) ?? `/number/${n}`}
+                    title={`${work}, filed under ${n}: ${getGroup(n).shelf}`}
                     className="text-xs font-semibold px-2.5 py-1 bg-site-light text-primary-dark dark:bg-ground-2 dark:text-gold border-2 border-[rgb(var(--ink-line))] rounded-sm hover:border-seal transition-colors"
                   >
                     {work}

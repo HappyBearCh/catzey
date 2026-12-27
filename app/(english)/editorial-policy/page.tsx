@@ -46,7 +46,7 @@ export default function EditorialPolicyPage() {
       <div className="article-prose text-gray-800 dark:text-gray-200">
         <h2>Sourcing</h2>
         <p>
-          Reference entries — explainers, glossary terms, series and creator pages — are written
+          Reference entries (explainers, glossary terms, series and creator pages) are written
           against published scholarship, publisher and studio material, and the works themselves.
           The essays argue from the works themselves and from the same published record, and
           name the series, creators and events they discuss so that every claim can be checked.
@@ -77,16 +77,15 @@ export default function EditorialPolicyPage() {
         <p>
           <strong>They are a lens, not a claim.</strong> Catzye does not assert that numerology
           is predictive, that a title&apos;s sum reveals an author&apos;s intent, or that the
-          arrangement discovers anything the works did not already contain. A reading is an
-          organising frame — a constraint that forces attention onto texts you might otherwise
-          skim, and that occasionally puts two of them side by side to useful effect. Where a
+          arrangement discovers anything the works did not already contain. A reading is a way of arranging things. It may send you to a text you would otherwise have skipped,
+          and now and then it puts two side by side that turn out to have something in common. Where a
           reading and the facts disagree, the facts win, and the entry says so.
         </p>
 
         <h2>Where facts and readings are kept separate</h2>
         <p>
           A reading never alters the essay or the reference material it accompanies. It is
-          fitted around the text — above it and below it — and is marked as apparatus wherever it
+          fitted around the text, above it and below it, and is marked as apparatus wherever it
           appears. Quotations, figures, dates and names are never rephrased to suit a number.
         </p>
 
@@ -97,7 +96,7 @@ export default function EditorialPolicyPage() {
           the text and its modification date is updated. Because readings are computed from
           titles, correcting a title also recomputes its reading and may move the text to a
           different shelf; that is intended, and no attempt is made to keep a text where it was.
-          If you spot an error, please <Link href="/contact">contact us</Link> — correction
+          If you spot an error, please <Link href="/contact">contact us</Link>. Correction
           requests are prioritised over all other mail.
         </p>
 

@@ -10,6 +10,7 @@ import { hubCanonicalForTag } from '@/lib/hub-duplicates';
 import { HUB_MIN_TEXTS, capitalise, metaDescription, essayLdRef } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { HubIntro } from '@/components/HubIntro';
+import { HubSections } from '@/components/HubSections';
 import { findHubReference, getHubIntro, getHubIntroText } from '@/lib/hub-intro';
 
 // The edition behind these archives is a checked-in file (see lib/db.ts), so a
@@ -153,6 +154,8 @@ export default async function TagPage({ params }: Props) {
       </p>
 
       <HubIntro intro={getHubIntro('tag', slug)} reference={findHubReference(label)} className="mb-8" />
+
+      <HubSections kind="tag" slug={slug} className="mb-10" />
 
       <NumberReading title={label} label="tag" className="mb-8 max-w-3xl" />
 

@@ -62,8 +62,12 @@ export default async function GlossaryIndexPage() {
 
       <h1 className="text-3xl md:text-4xl font-semibold tracking-tight mb-3">Manga Glossary</h1>
       <p className="text-gray-600 dark:text-gray-300 mb-8 max-w-2xl">
-        Every term you&apos;ll run into reading manga — what it means, where it comes from, and
-        when it actually applies. {terms.length} entries and counting.
+        The words that turn up when people read or talk about manga: Japanese terms for genres and
+        magazines, the vocabulary of the printed page, publishing jargon and fan slang. Each of the{' '}
+        {terms.length} entries says what the word means, where it comes from and when it is misused, with
+        examples from real series. If you are new, start with <Link href="/glossary/shonen" className="text-gold hover:underline">shonen</Link>,{' '}
+        <Link href="/glossary/tankobon" className="text-gold hover:underline">tankobon</Link> and{' '}
+        <Link href="/glossary/mangaka" className="text-gold hover:underline">mangaka</Link>, which most of the others lean on.
       </p>
 
 
@@ -114,6 +118,19 @@ export default async function GlossaryIndexPage() {
           ))}
         </>
       )}
+
+      <section className="max-w-2xl mt-12 pt-8 border-t border-line" aria-labelledby="using-the-glossary">
+        <h2 id="using-the-glossary" className="chapter-title text-2xl mb-4"><span>Three things that help</span></h2>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          Some of these words name readers and not contents. <Link href="/glossary/shojo" className="text-gold hover:underline">Shōjo</Link> and <Link href="/glossary/seinen" className="text-gold hover:underline">seinen</Link> tell you which magazine a series ran in, so they do not describe a style of story. The guide to <Link href="/learn/shonen-seinen-shojo-josei-explained" className="text-gold hover:underline">the four labels</Link> goes through what they can and cannot tell you.
+        </p>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          Others changed on the way into English. <Link href="/glossary/otaku" className="text-gold hover:underline">Otaku</Link> is friendlier abroad than it has been in Japan, and <Link href="/glossary/manga" className="text-gold hover:underline">manga</Link> itself means comics of any origin in Japanese. The entries mention such differences where they matter.
+        </p>
+        <p className="text-ink-2 dark:text-parchment/75 leading-relaxed mb-4">
+          Spelling varies too. Japanese marks long vowels, English often drops them, and so you will meet both shōnen and shonen. They are the same word. The search box finds an entry under either spelling.
+        </p>
+      </section>
     </div>
   );
 }

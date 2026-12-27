@@ -188,12 +188,12 @@ export default async function NumberedSetPage({ params }: { params: Promise<{ sl
               <Link href={`/number/${byTitle.value}`} className="text-gold hover:underline">
                 {titleShelf.shelf}
               </Link>{' '}
-              — but that would be reducing wording this reference chose. The set is filed under{' '}
+              . That would be reducing the wording of an English title, though. The set is filed under{' '}
               <Link href={`/number/${n}`} className="text-gold hover:underline">
                 {n} · {group.shelf}
               </Link>{' '}
-              instead, because {set.count} is what its author chose, and a chosen number outranks
-              an imposed one.
+              instead, because {set.count} is the set&apos;s own number, and that outranks one worked out
+              from the letters.
             </>
           ) : (
             <>
@@ -201,15 +201,14 @@ export default async function NumberedSetPage({ params }: { params: Promise<{ sl
               <Link href={`/number/${n}`} className="text-gold hover:underline">
                 {n} · {group.shelf}
               </Link>
-              . The count is still what files it — the agreement is a coincidence, not the reason.
+              . The count is still what files it. The agreement is a coincidence.
             </>
           )}
         </p>
         {strokeTotal !== null && strokeTotal === set.count && (
           <p className="text-sm leading-relaxed text-ink-2 dark:text-parchment/70 mt-3">
             Worth noting on its own: <span lang="ja">{set.nativeName}</span> is written in {strokeTotal} strokes, which is
-            also how many members the set has. The reference has no theory about that and offers
-            none — it simply counted twice and got the same answer.
+            also how many members the set has.
           </p>
         )}
       </section>

@@ -13,6 +13,7 @@ import { canonicalEntity, canonicalEntitySlugs, entityFromSlug, isIndexableEntit
 import { entityHref, entitySlug } from '@/lib/entity-slug';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { HubIntro } from '@/components/HubIntro';
+import { HubSections } from '@/components/HubSections';
 import { findHubReference, getHubIntro, getHubIntroText } from '@/lib/hub-intro';
 
 // Hubs are assembled from a checked-in edition (see lib/db.ts) and cannot change
@@ -191,9 +192,13 @@ export default async function TopicPage({ params }: Props) {
       <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name, href: entityHref(name) }]} className="mb-5" />
 
       <h1 className="font-display text-3xl md:text-[2.6rem] font-bold tracking-tight leading-tight text-ink dark:text-parchment mb-2">{name}</h1>
-      <p className="text-site-gray text-sm mb-6">
-        {articles.length} article{articles.length !== 1 ? 's' : ''} about {name}
-      </p>
+      {articles.length > 0 ? (
+        <p className="text-site-gray text-sm mb-6">
+          {articles.length} essay{articles.length !== 1 ? 's' : ''} about {name}
+        </p>
+      ) : (
+        <div className="mb-6" />
+      )}
 
       {topicInfo && (
         <div className="mb-8 manga-panel p-5 max-w-3xl">
@@ -219,17 +224,12 @@ export default async function TopicPage({ params }: Props) {
         className="mb-8"
       />
 
+      <HubSections kind="topic" slug={entitySlug(name)} className="mb-10" />
+
       <NumberReading title={name} label="subject" className="mb-8 max-w-3xl" />
 
-      {articles.length === 0 ? (
-        <div className="py-20 text-center text-gray-400">
-          <p className="text-xl font-bold mb-2">No articles found</p>
-          <p className="text-sm">Try searching instead.</p>
-          <Link href={`/search?q=${encodeURIComponent(name)}`} className="mt-4 inline-block text-primary hover:underline text-sm font-bold">
-            Search for &ldquo;{name}&rdquo; →
-          </Link>
-        </div>
-      ) : (
+      {/* A curated hub may have no essays; its entry above is the page. */}
+      {articles.length > 0 && (
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {articles.map((article) => (
             <ArticleCard key={article.id} article={article} size="medium" />
