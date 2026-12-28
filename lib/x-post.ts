@@ -41,10 +41,10 @@ async function redis(...command: string[]): Promise<string | number | null> {
 
 export const isConnected = async () => (await redis('EXISTS', TOKEN_KEY)) === 1;
 
-/** Marks a date as handled; false if an earlier run already did. */
-export const claimDay = async (date: string) =>
-  (await redis('SET', `x:posted:${date}`, '1', 'NX', 'EX', '259200')) === 'OK';
-export const releaseDay = (date: string) => redis('DEL', `x:posted:${date}`);
+/** Marks a post as handled, by its date; false if an earlier run already did. */
+export const claimPost = async (key: string) =>
+  (await redis('SET', `x:posted:${key}`, '1', 'NX', 'EX', '259200')) === 'OK';
+export const releasePost = (key: string) => redis('DEL', `x:posted:${key}`);
 
 // The old token is already spent when this runs, so a lost write would mean
 // connecting the account again: try more than once.
