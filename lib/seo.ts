@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { X_HANDLE, X_URL } from '@/lib/social';
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
 export const SITE_NAME = 'Catzye';
@@ -47,6 +48,7 @@ export function openGraph(input: OgInput = {}): NonNullable<Metadata['openGraph'
 export function twitter(input: OgInput = {}): NonNullable<Metadata['twitter']> {
   return {
     card: 'summary_large_image',
+    site: X_HANDLE,
     ...(input.title && { title: input.title }),
     ...(input.description && { description: input.description }),
     images: [input.image ?? DEFAULT_OG_IMAGE],
@@ -191,10 +193,10 @@ export const organizationLd = {
   description:
     'A reference to how manga works: explainers, a glossary, and entries on series and creators, arranged by the number each title reduces to.',
   publishingPrinciples: `${SITE_URL}/editorial-policy`,
-  // Populate these env vars with your public profile URLs to strengthen
-  // entity / Knowledge Graph signals (e.g. https://x.com/catzye).
+  // The public profiles, as entity / Knowledge Graph signals. The others are
+  // set by env vars when there is an account to name.
   sameAs: [
-    process.env.NEXT_PUBLIC_TWITTER_URL,
+    X_URL,
     process.env.NEXT_PUBLIC_BLUESKY_URL,
     process.env.NEXT_PUBLIC_REDDIT_URL,
     process.env.NEXT_PUBLIC_INSTAGRAM_URL,

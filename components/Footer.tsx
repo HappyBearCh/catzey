@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { GROUP_NUMBERS, getGroup } from '@/lib/number-groups';
+import { X_URL } from '@/lib/social';
 
 const COLUMNS = [
   {
@@ -92,6 +93,7 @@ export function Footer() {
           <div className="flex items-center gap-5">
             <Link href="/privacy" className="inline-block py-1.5 hover:text-gold transition-colors">Privacy</Link>
             <Link href="/feed.xml" className="inline-block py-1.5 hover:text-gold transition-colors">RSS</Link>
+            <a href={X_URL} target="_blank" rel="me noopener" className="inline-block py-1.5 hover:text-gold transition-colors">X (Twitter)</a>
           </div>
         </div>
       </div>

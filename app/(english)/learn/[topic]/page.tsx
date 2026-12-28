@@ -23,6 +23,7 @@ import {
   parseFaq,
 } from '@/lib/education';
 import { fullerDescription, bodyProse, splitReading, documentTitle, ogImageFor, ORGANIZATION_AUTHOR } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -64,7 +65,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: topic.updatedAt,
       images: [{ url: ogImage, width: 1200, height: 630 }],
     },
-    twitter: { card: 'summary_large_image', title: topic.title, description, images: [ogImage] },
+    twitter: { card: 'summary_large_image', site: X_HANDLE, title: topic.title, description, images: [ogImage] },
   };
 }
 

@@ -10,6 +10,7 @@ import { ARCHIVE_CATEGORIES, getCategoryLabel } from '@/lib/types';
 import { prisma } from '@/lib/db';
 import { categoryCount } from '@/lib/articles';
 import { metaDescription } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 
 // Paginated archives are cut from a frozen edition, so they change only on
 // deploy. See the note on the article route.
@@ -72,7 +73,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [{ url: ogImage, width: 1200, height: 630 }],
     },
     twitter: {
-      card: 'summary_large_image',
+      card: 'summary_large_image', site: X_HANDLE,
       title: `${label} — Page ${page} | Catzye`,
       description,
       images: [ogImage],

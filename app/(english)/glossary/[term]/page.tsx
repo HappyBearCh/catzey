@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LangText } from '@/lib/lang';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import { fullerDescription, bodyProse, splitReading, documentTitle } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { OnThisPage } from '@/components/OnThisPage';
@@ -82,7 +83,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       images: [{ url: ogImage, width: 1200, height: 630 }],
     },
-    twitter: { card: 'summary_large_image', title, description, images: [ogImage] },
+    twitter: { card: 'summary_large_image', site: X_HANDLE, title, description, images: [ogImage] },
   };
 }
 

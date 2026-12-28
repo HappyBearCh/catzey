@@ -20,6 +20,7 @@ import { getLocAuthority, locYear } from '@/lib/collections';
 import { notFound } from 'next/navigation';
 import { getCreator, getAllCreators, getWorksByCreator, getWorksBySlugs, getLearnTopic, type Creator, type Work } from '@/lib/education';
 import { fullerDescription, splitReading, documentTitle } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 
 export const revalidate = false; // content is baked in at build time — never revalidate
 
@@ -88,7 +89,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'profile',
       images: [{ url: creator.imageUrl ?? ogImage, width: 1200, height: 630 }],
     },
-    twitter: { card: 'summary_large_image', title, description, images: [creator.imageUrl ?? ogImage] },
+    twitter: { card: 'summary_large_image', site: X_HANDLE, title, description, images: [creator.imageUrl ?? ogImage] },
   };
 }
 

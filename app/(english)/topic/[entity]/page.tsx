@@ -9,6 +9,7 @@ import { getTopicArticles } from '@/lib/articles';
 import { reviewOverall, RATING_SCALE } from '@/lib/reviews';
 import type { Article, ReviewData } from '@/lib/types';
 import { metaDescription, fullerDescription, essayLdRef, HUB_MIN_TEXTS } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 import { canonicalEntity, canonicalEntitySlugs, entityFromSlug, isIndexableEntity, hubName } from '@/lib/entity-canon';
 import { entityHref, entitySlug } from '@/lib/entity-slug';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -101,7 +102,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [{ url: ogImage, width: 1200, height: 630 }],
     },
     twitter: {
-      card: 'summary_large_image',
+      card: 'summary_large_image', site: X_HANDLE,
       title: `${name} | Catzye`,
       images: [ogImage],
     },

@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { markLanguages } from '@/lib/lang';
 import type { Metadata } from 'next';
 import { documentTitle, guideDescription, ogImageFor } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 import { linkReferenceMentions } from '@/lib/reference-links';
 import Link from 'next/link';
 import { ShelfBadge } from '@/components/ShelfBadge';
@@ -80,7 +81,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${BASE}/guides/${slug}`,
       images: [{ url: ogImage, width: 1200, height: 630 }],
     },
-    twitter: { card: 'summary_large_image', title: guide.title, images: [ogImage] },
+    twitter: { card: 'summary_large_image', site: X_HANDLE, title: guide.title, images: [ogImage] },
   };
 }
 

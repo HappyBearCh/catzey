@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import { SITE_URL, breadcrumbLd } from '@/lib/seo';
 import Link from 'next/link';
+import { X_HANDLE, X_URL } from '@/lib/social';
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://catzye.com';
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? 'hello@catzye.com';
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? 'catzye.com@gmail.com';
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -47,6 +48,11 @@ export default function ContactPage() {
           <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold">
             {CONTACT_EMAIL}
           </a>
+        </p>
+        <p>
+          Catzye is also on X (Twitter) as{' '}
+          <a href={X_URL} target="_blank" rel="me noopener">{X_HANDLE}</a>. For corrections,
+          please use email.
         </p>
 
         <h2>Corrections</h2>

@@ -8,6 +8,7 @@ import { tagSlug, tagHref, safeDecode, resolveTag, allTagSlugs, indexableTagSlug
 import type { Article } from '@/lib/types';
 import { hubCanonicalForTag } from '@/lib/hub-duplicates';
 import { HUB_MIN_TEXTS, capitalise, metaDescription, essayLdRef } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { HubIntro } from '@/components/HubIntro';
 import { HubSections } from '@/components/HubSections';
@@ -78,7 +79,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [{ url: ogImage, width: 1200, height: 630 }],
     },
     twitter: {
-      card: 'summary_large_image',
+      card: 'summary_large_image', site: X_HANDLE,
       title: `#${label} | Catzye`,
       images: [ogImage],
     },

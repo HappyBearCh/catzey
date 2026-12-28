@@ -1,5 +1,6 @@
 'use client';
 
+import { X_USERNAME } from '@/lib/social';
 import { useState, useEffect } from 'react';
 
 interface Props {
@@ -71,7 +72,7 @@ export function ShareButtons({ url, title }: Props) {
         WhatsApp
       </a>
       <a
-        href={`https://twitter.com/intent/tweet?text=${enc(title)}&url=${enc(url)}`}
+        href={`https://twitter.com/intent/tweet?text=${enc(title)}&url=${enc(url)}&via=${X_USERNAME}`}
         target="_blank"
         rel="noopener noreferrer"
         className="text-xs font-semibold px-3 py-1.5 rounded-full font-sans border-2 border-[rgb(var(--ink-line))] text-ink-2 dark:text-parchment/75 hover:border-gold/40 hover:text-gold transition-colors"

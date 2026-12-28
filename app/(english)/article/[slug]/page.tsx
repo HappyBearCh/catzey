@@ -30,6 +30,7 @@ import type { ReviewData } from '@/lib/types';
 import { STANDFIRST_OPEN, splitOffReading } from '@/lib/numerologize';
 import { titleValue, getGroup } from '@/lib/number-groups';
 import { fullerDescription, bodyProse, documentTitle, essayTitle, essayHeadline } from '@/lib/seo';
+import { X_HANDLE } from '@/lib/social';
 import { canonicalEntity, isIndexableEntity, hubName } from '@/lib/entity-canon';
 import { Breadcrumbs, crumbsFromLd } from '@/components/Breadcrumbs';
 import { entityHref } from '@/lib/entity-slug';
@@ -107,7 +108,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         tags: article.tags,
       },
       twitter: {
-        card: 'summary_large_image',
+        card: 'summary_large_image', site: X_HANDLE,
         title: article.title,
         description,
         images: [ogImageUrl],

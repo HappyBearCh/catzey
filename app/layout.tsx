@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import { Source_Serif_4, Inter } from 'next/font/google';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import { X_HANDLE } from '@/lib/social';
 import './globals.css';
 
 // A text serif for reading and a grotesque for labels and interface chrome.
@@ -76,6 +77,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    site: X_HANDLE,
   },
 };
 
